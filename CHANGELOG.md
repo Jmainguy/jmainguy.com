@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.3.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.2.0...v1.3.0) (2026-11-30)
+
+
+### Features
+
+* **family:** document the Clanton and Layton branches ([f6883e9](https://github.com/Jmainguy/jmainguy.com/commit/f6883e9a874a911c9d2fa921fbae523d4fed0f0b))
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/yuin/goldmark/v2 to v2.1.6 ([e155e0c](https://github.com/Jmainguy/jmainguy.com/commit/e155e0c74770007aaa3ee6602ab3069ee327c493))
+* **deps:** update module github.com/yuin/goldmark/v2 to v2.1.6 ([4732f23](https://github.com/Jmainguy/jmainguy.com/commit/4732f23d8ccaf2dff16bc753c0ddc8da8207710f))
+* **family:** cite the documented road appointment for Charles Clanton ([f95e00a](https://github.com/Jmainguy/jmainguy.com/commit/f95e00a1ee99ad5f4f32092ca54b45d7f59cb277))
+
 ## [1.2.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.1.2...v1.2.0) (2026-09-16)
 
 
