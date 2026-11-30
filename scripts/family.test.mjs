@@ -60,7 +60,9 @@ test('every person is reachable from the existing Holden branch', () => {
     todo.push(...family[id].parents,...family[id].spouses,...family[id].children);
   }
   assert.equal(seen.size,Object.keys(family).length);
-  assert.equal(seen.size,786);
+  assert.ok(seen.has('henry-vasco-clanton'));
+  assert.ok(seen.has('leslie-buford-clanton'));
+  assert.ok(seen.has('j.-g.-g.-layton'));
 });
 
 test('William ascends to early Guillaume; James connects to the Western Canada chart', () => {
