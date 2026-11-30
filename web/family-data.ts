@@ -2577,9 +2577,7 @@ export const family: Record<string, FamilyPerson> = {
   },
   "charles-william-clanton": {
     "name": "Charles William Clanton",
-    "facts": [
-      "Born between 1760 and 1767 in Virginia (family history)"
-    ],
+    "facts": [],
     "parents": [],
     "spouses": [
       "hannah-christian-etheridge"
@@ -2590,25 +2588,16 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "sources": [
       {
-        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
-        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+        "label": "Buddy Clanton’s genealogy, entry 31 (printed p. 52)",
+        "url": "https://www.scribd.com/embeds/49367079/content?start_page=54&view_mode=scroll"
       },
       {
         "label": "Bryan County court abstracts, June 1800",
         "url": "https://www.obcgs.com/wp-content/uploads/2023/02/Abstracts-of-Court-Records-of-Bryan-Co.-GA-1929.pdf"
-      },
-      {
-        "label": "Columbia County will abstract for Charles Clayton",
-        "url": "https://www.thegagenweb.com/gacolumbia/wills/C.htm"
-      },
-      {
-        "label": "John Doggett’s will naming his daughter Hannah",
-        "url": "https://genealogytrails.com/geo/columbia/abstracts_of%20_wills.htm"
       }
     ],
     "notes": [
-      "In June 1800 Bryan County appointed Charles Clanton to help lay out the road from Cowpen Ferry to Partin’s Big Gap. Buddy’s account supplies the family relationships shown here. The 1811 will he attributed to Charles closely matches the will of Charles Clayton of Columbia County, whose wife Hannah was a daughter of John Doggett. That will cannot establish Charles Clanton’s death, children or slaveholding.",
-      "Buddy proposed descent from an older Charles in Union County, South Carolina, whose will omits a son Charles. Descent from John, listed aboard the Virginia-bound Abraham in 1635, remains uncertain."
+      "In June 1800, Bryan County appointed Charles Clanton, Emanuel Harvey and Robert Partin to lay out a road from Bryan’s Cowpen Ferry to Partin’s Big Gap on the Bryan–Bulloch county line."
     ]
   },
   "hannah-christian-etheridge": {
