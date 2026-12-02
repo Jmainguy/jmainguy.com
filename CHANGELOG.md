@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.3.0...v1.4.0) (2026-12-02)
+
+
+### Features
+
+* **family:** trace the Creel, Robins and Philadelphia branches ([e9a68f9](https://github.com/Jmainguy/jmainguy.com/commit/e9a68f97d4222503bb6f615bdc5e21d315d45eb2))
+
 ## [1.3.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.2.0...v1.3.0) (2026-11-30)
 
 
