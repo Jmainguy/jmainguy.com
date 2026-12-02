@@ -640,9 +640,10 @@ export const family: Record<string, FamilyPerson> = {
   },
   "herbert-layton-mainguy": {
     "name": "Herbert Layton Mainguy",
+    "sources": [{ "label": "Florida death certificate, state file 11774", "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6WLS-JW3" }],
     "facts": [
-      "Born 1888 in Ottawa",
-      "Died 1935 in Ft. Lauderdale, Fla."
+      "Born October 14, 1888 in Ottawa, Ontario",
+      "Died July 9, 1936 in Fort Lauderdale, Florida"
     ],
     "parents": [
       "philip-anstruther-wynder-mainguy",
