@@ -87,6 +87,7 @@ func main() {
 
 	serveDir(mux, "/assets/", "web/dist")
 	serveDir(mux, "/images/", "static/images")
+	serveDir(mux, "/records/", "static/records")
 	mux.HandleFunc("/robots.txt", serveRobots)
 	mux.HandleFunc("/sitemap.xml", func(w http.ResponseWriter, _ *http.Request) { serveSitemap(w, posts, projects) })
 	mux.HandleFunc("/feed.xml", func(w http.ResponseWriter, _ *http.Request) { serveFeed(w, posts) })
