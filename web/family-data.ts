@@ -663,12 +663,16 @@ export const family: Record<string, FamilyPerson> = {
     ]
   },
   "gwendolyn-louise-robins": {
-    "name": "Gwendolyn Louise Robins",
+    "name": "Gwendoline Lilian Rosina Robins",
     "facts": [
-      "Born 1895 in Cardiff, Wales",
-      "Married 1915 in Canada"
+      "Birth registered in Cardiff, Wales, June quarter 1895 (11a, page 469).",
+      "Arrived at Quebec aboard the Virginian on May 8, 1909.",
+      "Married Herbert Layton Mainguy in Ottawa in 1915."
     ],
-    "parents": [],
+    "parents": [
+      "samuel-john-robins",
+      "louisa-martha-attwood"
+    ],
     "spouses": [
       "herbert-layton-mainguy"
     ],
@@ -681,6 +685,24 @@ export const family: Record<string, FamilyPerson> = {
       "john-herbert-layton-mainguy",
       "william-anstruther-mainguy-2",
       "florence-gwen-mainguy"
+    ],
+    "sources": [
+      {
+        "label": "General Register Office birth index",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      },
+      {
+        "label": "Virginian passenger index, May 8, 1909",
+        "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/"
+      },
+      {
+        "label": "Ottawa City Directory, 1915",
+        "url": "https://archive.org/details/ottawadirec191500midiuoft"
+      },
+      {
+        "label": "Gwendoline’s family profile",
+        "url": "https://ancestors.familysearch.org/en/LTHH-429/gwendolyn-lillian-rosina-robins-1895-1974"
+      }
     ]
   },
   "helen-mcleod-mainguy": {
@@ -1511,7 +1533,10 @@ export const family: Record<string, FamilyPerson> = {
       "Born 1955 in Florida",
       "Married 1977"
     ],
-    "parents": [],
+    "parents": [
+      "claude-ray-creel",
+      "dorothy-nan-johnson"
+    ],
     "spouses": [
       "david-holden-mainguy"
     ],
@@ -1526,6 +1551,12 @@ export const family: Record<string, FamilyPerson> = {
       "david-paul-mainguy",
       "margaret-mainguy",
       "benjamin-mainguy"
+    ],
+    "sources": [
+      {
+        "label": "Claude Ray Creel’s obituary",
+        "url": "https://www.legacy.com/us/obituaries/nwfdailynews/name/claude-creel-obituary?id=24423223"
+      }
     ]
   },
   "robert-mainguy": {
@@ -2496,11 +2527,14 @@ export const family: Record<string, FamilyPerson> = {
     "children": []
   },
   "leah-williams": {
-    "name": "Leah Williams",
+    "name": "Leah Elizabeth Williams Mainguy",
     "facts": [
       "Born in Philadelphia, Pennsylvania"
     ],
-    "parents": [],
+    "parents": [
+      "dallas-williams-jr",
+      "deborah-williams"
+    ],
     "spouses": [
       "jonathan-mainguy"
     ],
@@ -2509,7 +2543,776 @@ export const family: Record<string, FamilyPerson> = {
       "cora-cora-beth-elizabeth-mainguy",
       "deacon-ray-mainguy",
       "ezekiel-jay-mainguy"
+    ],
+    "sources": [
+      {
+        "label": "Nehemiah’s thesis dedication",
+        "url": "https://trace.tennessee.edu/server/api/core/bitstreams/6e4818a1-3a45-44cc-bee1-a3ef51a5f52b/content#page=3"
+      }
     ]
+  },
+  "george-lockman": {
+    "name": "George Lockman",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Herbert’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-66B7-PLX"
+      }
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "herbert-lockman"
+    ]
+  },
+  "martha-winters": {
+    "name": "Martha Winters",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Herbert’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-66B7-PLX"
+      }
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "herbert-lockman"
+    ]
+  },
+  "herbert-lockman": {
+    "name": "Herbert Lockman",
+    "facts": [
+      "Born April 26, 1887 in Philadelphia",
+      "Worked as a porter"
+    ],
+    "sources": [
+      {
+        "label": "Herbert’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-66B7-PLX"
+      },
+      {
+        "label": "Philadelphia household, 1910",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MGZG-BHL"
+      }
+    ],
+    "parents": [
+      "george-lockman",
+      "martha-winters"
+    ],
+    "spouses": [],
+    "children": [
+      "jennie-lockman",
+      "bertha-lockman",
+      "herbert-lockman-jr",
+      "martha-lockman"
+    ]
+  },
+  "blanche-little": {
+    "name": "Blanche Little",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Philadelphia household, 1910",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MGZG-BHL"
+      },
+      {
+        "label": "Bertha’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DRTS-R73"
+      }
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "jennie-lockman",
+      "bertha-lockman",
+      "herbert-lockman-jr",
+      "martha-lockman"
+    ]
+  },
+  "jennie-lockman": {
+    "name": "Jennie Lockman",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Philadelphia household, 1910",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MGZG-BHL"
+      },
+      {
+        "label": "Vivian’s Social Security record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K9Y-9HFQ"
+      }
+    ],
+    "parents": [
+      "herbert-lockman",
+      "blanche-little"
+    ],
+    "spouses": [],
+    "children": [
+      "vivian-charlotte-lockman",
+      "clifton-lockman"
+    ]
+  },
+  "bertha-lockman": {
+    "name": "Bertha Lockman",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Bertha’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DRTS-R73"
+      }
+    ],
+    "parents": [
+      "herbert-lockman",
+      "blanche-little"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "herbert-lockman-jr": {
+    "name": "Herbert Lockman Jr.",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Philadelphia household, 1910",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MGZG-BHL"
+      }
+    ],
+    "parents": [
+      "herbert-lockman",
+      "blanche-little"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "martha-lockman": {
+    "name": "Martha Lockman",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Martha’s death record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:JDRH-NB7"
+      }
+    ],
+    "parents": [
+      "herbert-lockman",
+      "blanche-little"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "william-bass": {
+    "name": "William Bass",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Vivian’s Social Security record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K9Y-9HFQ"
+      }
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "vivian-charlotte-lockman"
+    ]
+  },
+  "vivian-charlotte-lockman": {
+    "name": "Vivian Charlotte Lockman",
+    "facts": [
+      "Born July 10, 1925. Social Security gives Philadelphia and the 1930 census gives New York.",
+      "Married Dallas Williams in Philadelphia in 1949 (license 868079)",
+      "Lived at 3323 West Cumberland Street in Strawberry Mansion"
+    ],
+    "sources": [
+      {
+        "label": "Vivian’s Social Security record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K9Y-9HFQ"
+      },
+      {
+        "label": "Philadelphia marriage index, 1949",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6QNQ-M2L"
+      },
+      {
+        "label": "Brooklyn household, 1930",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RZD-6QM"
+      },
+      {
+        "label": "Film of Vivian with Ronald, 1967",
+        "url": "https://diva.sfsu.edu/collections/sfbatv/bundles/241909"
+      },
+      {
+        "label": "1950 Philadelphia household",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
+      }
+    ],
+    "parents": [
+      "william-bass",
+      "jennie-lockman"
+    ],
+    "spouses": [
+      "dallas-williams-sr"
+    ],
+    "children": [
+      "walter-thomas-lockman",
+      "ronald-lockman",
+      "herbert-vivians-son",
+      "dallas-williams-jr",
+      "dennis-williams-son",
+      "jennifer-williams-buttram",
+      "verhonda-williams",
+      "ann-graham-williams"
+    ]
+  },
+  "clifton-lockman": {
+    "name": "Clifton Lockman",
+    "facts": [
+      "Born February 10, 1924"
+    ],
+    "sources": [
+      {
+        "label": "Brooklyn household, 1930",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RZD-6QM"
+      },
+      {
+        "label": "Clifton’s draft card",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS7T-P7KV-Q"
+      }
+    ],
+    "parents": [
+      "jennie-lockman"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "edward-williams": {
+    "name": "Edward Williams",
+    "facts": [
+      "The 1910 Greenwood County census lists Edward with a son Dennis. Other children link this household to the farmer recorded as Ned Williams in 1900."
+    ],
+    "sources": [
+      {
+        "label": "Dennis and Elizabeth’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DR9N-N6"
+      },
+      {
+        "label": "1910 Greenwood census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:M56X-6L3"
+      },
+      {
+        "label": "Ned Williams’s death certificate",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6XL7-2NV"
+      }
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "dennis-williams-sr-parent"
+    ],
+    "notes": [
+      "Ned’s 1930 death certificate names Joe Williams and Malinda as his parents and gives Saluda, South Carolina, as their birthplace."
+    ]
+  },
+  "mariah-williams": {
+    "name": "Mariah",
+    "facts": [
+      "Dennis’s marriage application indexes his mother’s surname as Markin. Ned Williams named Maria Martin as Vanmelle’s mother on the 1917 Greenwood death certificate."
+    ],
+    "sources": [
+      {
+        "label": "Dennis and Elizabeth’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DR9N-N6"
+      },
+      {
+        "label": "Vanmelle Williams’s death certificate",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-XHR9-R7P"
+      }
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "dennis-williams-sr-parent"
+    ]
+  },
+  "dennis-williams-sr-parent": {
+    "name": "Dennis Williams",
+    "facts": [
+      "Born November 11, 1901 in Greenwood, South Carolina",
+      "Listed Crucible Steel as his employer in 1942"
+    ],
+    "sources": [
+      {
+        "label": "Dennis’s draft card",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHW-F38F-N"
+      },
+      {
+        "label": "Dennis and Elizabeth’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DR9N-N6"
+      }
+    ],
+    "parents": [
+      "edward-williams",
+      "mariah-williams"
+    ],
+    "spouses": [
+      "elizabeth-gaskin"
+    ],
+    "children": [
+      "dallas-williams-sr",
+      "anna-belle-williams",
+      "phillip-williams",
+      "ramona-williams",
+      "carl-benny-williams",
+      "angeline-williams",
+      "deborah-williams-aunt"
+    ]
+  },
+  "alexander-gaskin": {
+    "name": "Alexander Gaskin",
+    "facts": [
+      "Farmed rented land in the Evans district of Columbia County, Georgia, in 1910."
+    ],
+    "sources": [
+      {
+        "label": "Dennis and Elizabeth’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DR9N-N6"
+      },
+      {
+        "label": "Alfonzo’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6989-VG2"
+      },
+      {
+        "label": "1910 census, Evans district",
+        "url": "https://archive.org/details/13thcensus1910po181unit/page/n592/mode/1up"
+      }
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "elizabeth-gaskin",
+      "alfonzo-gaskin"
+    ]
+  },
+  "philis-gaskin": {
+    "name": "Philis Gaskin",
+    "facts": [
+      "Her given name also appears as Filertine. Her maiden surname is unknown."
+    ],
+    "sources": [
+      {
+        "label": "Alfonzo’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6989-VG2"
+      },
+      {
+        "label": "Dennis and Elizabeth’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DR9N-N6"
+      }
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "elizabeth-gaskin",
+      "alfonzo-gaskin"
+    ]
+  },
+  "elizabeth-gaskin": {
+    "name": "Elizabeth Gaskin",
+    "facts": [
+      "Worked as a laundress in Philadelphia in 1924"
+    ],
+    "sources": [
+      {
+        "label": "Dennis and Elizabeth’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DR9N-N6"
+      },
+      {
+        "label": "Philadelphia household, 1940",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:KQ44-4KR"
+      }
+    ],
+    "parents": [
+      "alexander-gaskin",
+      "philis-gaskin"
+    ],
+    "spouses": [
+      "dennis-williams-sr-parent"
+    ],
+    "children": [
+      "dallas-williams-sr",
+      "anna-belle-williams",
+      "phillip-williams",
+      "ramona-williams",
+      "carl-benny-williams",
+      "angeline-williams",
+      "deborah-williams-aunt"
+    ]
+  },
+  "alfonzo-gaskin": {
+    "name": "Alfonzo Gaskin",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Alfonzo’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6989-VG2"
+      }
+    ],
+    "parents": [
+      "alexander-gaskin",
+      "philis-gaskin"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "dallas-williams-sr": {
+    "name": "Dallas Williams Sr.",
+    "facts": [
+      "Born July 29, 1924 in Philadelphia",
+      "Signed his draft card as Dalles Williams while attending Benjamin Franklin High School",
+      "An Army enlistment filed under Dalles Williams in Philadelphia on May 15, 1943 matches his birth year and birthplace."
+    ],
+    "sources": [
+      {
+        "label": "Dalles’s signed draft card",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHW-HG1Y"
+      },
+      {
+        "label": "Philadelphia marriage index, 1949",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6QNQ-M2L"
+      },
+      {
+        "label": "Philadelphia household, 1940",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:KQ44-4KR"
+      },
+      {
+        "label": "1950 Philadelphia household",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
+      },
+      {
+        "label": "National Archives Army enlistment file",
+        "url": "https://catalog.archives.gov/id/1263923"
+      }
+    ],
+    "parents": [
+      "dennis-williams-sr-parent",
+      "elizabeth-gaskin"
+    ],
+    "spouses": [
+      "vivian-charlotte-lockman"
+    ],
+    "children": [
+      "dallas-williams-jr",
+      "dennis-williams-son",
+      "jennifer-williams-buttram",
+      "verhonda-williams",
+      "ann-graham-williams"
+    ]
+  },
+  "anna-belle-williams": {
+    "name": "Anna Belle Williams",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Philadelphia household, 1940",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:KQ44-4KR"
+      }
+    ],
+    "parents": [
+      "dennis-williams-sr-parent",
+      "elizabeth-gaskin"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "phillip-williams": {
+    "name": "Phillip Williams",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Philadelphia household, 1940",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:KQ44-4KR"
+      }
+    ],
+    "parents": [
+      "dennis-williams-sr-parent",
+      "elizabeth-gaskin"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "ramona-williams": {
+    "name": "Ramona Williams",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Philadelphia household, 1940",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:KQ44-4KR"
+      }
+    ],
+    "parents": [
+      "dennis-williams-sr-parent",
+      "elizabeth-gaskin"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "carl-benny-williams": {
+    "name": "Carl Benny Williams",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Philadelphia household, 1940",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:KQ44-4KR"
+      }
+    ],
+    "parents": [
+      "dennis-williams-sr-parent",
+      "elizabeth-gaskin"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "angeline-williams": {
+    "name": "Angeline Williams",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Philadelphia household, 1940",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:KQ44-4KR"
+      }
+    ],
+    "parents": [
+      "dennis-williams-sr-parent",
+      "elizabeth-gaskin"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "deborah-williams-aunt": {
+    "name": "Deborah Williams",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Gloucester County household, 1950",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6F95-4LPK"
+      }
+    ],
+    "parents": [
+      "dennis-williams-sr-parent",
+      "elizabeth-gaskin"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "dallas-williams-jr": {
+    "name": "Dallas Williams Jr.",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Verhonda’s obituary",
+        "url": "https://www.legacy.com/us/obituaries/name/verhonda-williams-obituary?id=62608640"
+      }
+    ],
+    "parents": [
+      "dallas-williams-sr",
+      "vivian-charlotte-lockman"
+    ],
+    "spouses": [
+      "deborah-williams"
+    ],
+    "children": [
+      "dallas-williams-son-of-jr",
+      "nehemiah-joel-williams",
+      "jeremiah-joshua-williams",
+      "leah-williams"
+    ]
+  },
+  "dallas-williams-son-of-jr": {
+    "name": "Dallas Williams",
+    "facts": [],
+    "parents": [
+      "dallas-williams-jr"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "verhonda-williams": {
+    "name": "Verhonda Vivian Williams",
+    "facts": [
+      "Her obituary also names siblings Dennis Williams, Ann Graham-Williams and Jennifer E. Williams-Buttram.",
+      "Worked as a payroll supervisor at Independence Blue Cross"
+    ],
+    "sources": [
+      {
+        "label": "Verhonda’s obituary",
+        "url": "https://www.legacy.com/us/obituaries/name/verhonda-williams-obituary?id=62608640"
+      }
+    ],
+    "parents": [
+      "dallas-williams-sr",
+      "vivian-charlotte-lockman"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "walter-thomas-lockman": {
+    "name": "Walter Thomas Lockman",
+    "facts": [
+      "Walter’s Social Security entry names Dallas Williams."
+    ],
+    "sources": [
+      {
+        "label": "Walter’s Social Security record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K9P-YS5D"
+      }
+    ],
+    "parents": [
+      "vivian-charlotte-lockman"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "herbert-vivians-son": {
+    "name": "Herbert",
+    "facts": [
+      "Listed at age four in Vivian’s 1950 household."
+    ],
+    "parents": [
+      "vivian-charlotte-lockman"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1950 Philadelphia household",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
+      }
+    ]
+  },
+  "dennis-williams-son": {
+    "name": "Dennis Williams",
+    "facts": [],
+    "parents": [
+      "dallas-williams-sr",
+      "vivian-charlotte-lockman"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1950 Philadelphia household",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
+      },
+      {
+        "label": "Verhonda’s obituary",
+        "url": "https://www.legacy.com/us/obituaries/name/verhonda-williams-obituary?id=62608640"
+      }
+    ]
+  },
+  "jennifer-williams-buttram": {
+    "name": "Jennifer E. Williams-Buttram",
+    "facts": [],
+    "parents": [
+      "dallas-williams-sr",
+      "vivian-charlotte-lockman"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1950 Philadelphia household",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
+      },
+      {
+        "label": "Verhonda’s obituary",
+        "url": "https://www.legacy.com/us/obituaries/name/verhonda-williams-obituary?id=62608640"
+      }
+    ]
+  },
+  "ann-graham-williams": {
+    "name": "Ann Graham-Williams",
+    "facts": [],
+    "parents": [
+      "dallas-williams-sr",
+      "vivian-charlotte-lockman"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Verhonda’s obituary",
+        "url": "https://www.legacy.com/us/obituaries/name/verhonda-williams-obituary?id=62608640"
+      }
+    ]
+  },
+  "ronald-lockman": {
+    "name": "Ronald Lockman",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Film of Vivian with Ronald, 1967",
+        "url": "https://diva.sfsu.edu/collections/sfbatv/bundles/241909"
+      },
+      {
+        "label": "Verhonda’s obituary",
+        "url": "https://www.legacy.com/us/obituaries/name/verhonda-williams-obituary?id=62608640"
+      }
+    ],
+    "parents": [
+      "vivian-charlotte-lockman"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "deborah-williams": {
+    "name": "Deborah Williams",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Nehemiah’s thesis dedication",
+        "url": "https://trace.tennessee.edu/server/api/core/bitstreams/6e4818a1-3a45-44cc-bee1-a3ef51a5f52b/content#page=3"
+      }
+    ],
+    "parents": [],
+    "spouses": [
+      "dallas-williams-jr"
+    ],
+    "children": [
+      "nehemiah-joel-williams",
+      "jeremiah-joshua-williams",
+      "leah-williams"
+    ]
+  },
+  "nehemiah-joel-williams": {
+    "name": "Nehemiah Joel Williams",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Nehemiah’s thesis dedication",
+        "url": "https://trace.tennessee.edu/server/api/core/bitstreams/6e4818a1-3a45-44cc-bee1-a3ef51a5f52b/content#page=3"
+      }
+    ],
+    "parents": [
+      "dallas-williams-jr",
+      "deborah-williams"
+    ],
+    "spouses": [],
+    "children": []
+  },
+  "jeremiah-joshua-williams": {
+    "name": "Jeremiah Joshua Williams",
+    "facts": [],
+    "sources": [
+      {
+        "label": "Nehemiah’s thesis dedication",
+        "url": "https://trace.tennessee.edu/server/api/core/bitstreams/6e4818a1-3a45-44cc-bee1-a3ef51a5f52b/content#page=3"
+      }
+    ],
+    "parents": [
+      "dallas-williams-jr",
+      "deborah-williams"
+    ],
+    "spouses": [],
+    "children": []
   },
   "seth-mainguy": {
     "name": "Seth Mainguy",
@@ -2853,9 +3656,7 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
       }
     ],
-    "notes": [
-      "Sarah Cowart Clanton recalled that Henry was stacking peanuts with his sons Vasco, Bura and Dewey when he collapsed and died."
-    ]
+    "notes": []
   },
   "ella-kelly": {
     "name": "Ella Kelly",
@@ -3027,10 +3828,15 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1940 census, Hahira district 92-19, sheet 3A",
         "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/lowndes-county/ed/92-19/m-t0627-00691-00678.jpg"
+      },
+      {
+        "label": "New River household, 1910",
+        "url": "https://archive.org/details/13thcensus1910po172unit/page/n802/mode/1up"
       }
     ],
     "notes": [
-      "Buddy’s genealogy spells her maiden surname Livington. The marriage date and maiden spelling await confirmation."
+      "Buddy’s genealogy spells her maiden surname Livington. The marriage date and maiden spelling await confirmation.",
+      "Thelma gave her age as 36 and her birthplace as Georgia in the 1940 census. A possible match in the 1910 New River household is Telma, daughter of William D. and Rebecca Livingston."
     ]
   },
   "billie-clanton": {
@@ -3116,6 +3922,360 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The family history says Patricia died in infancy."
+    ]
+  },
+  "samuel-john-robins": {
+    "name": "Samuel John Robins",
+    "facts": [
+      "Birth registered in Cardiff in 1871 (11a, page 257), mother’s maiden surname Perkins.",
+      "Private secretary to the superintendent general of the Department of Indian Affairs in Ottawa in 1915."
+    ],
+    "parents": [],
+    "spouses": [
+      "louisa-martha-attwood"
+    ],
+    "children": [
+      "ralph-gladstone-robins",
+      "maud-louise-robins",
+      "gwendolyn-louise-robins"
+    ],
+    "sources": [
+      {
+        "label": "General Register Office birth index",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      },
+      {
+        "label": "England and Wales marriage index",
+        "url": "https://www.freebmd.org.uk/cgi/search.pl"
+      },
+      {
+        "label": "Ottawa City Directory, 1915",
+        "url": "https://archive.org/details/ottawadirec191500midiuoft"
+      }
+    ],
+    "notes": [
+      "Probable parents John Robins and Margaret Perkins appear on the same Cardiff marriage-index page in 1866 (11a, page 369)."
+    ]
+  },
+  "louisa-martha-attwood": {
+    "name": "Louisa Martha Attwood",
+    "facts": [
+      "Birth registered in Clifton in 1867 (6a, page 143), mother’s maiden surname Boyer."
+    ],
+    "parents": [],
+    "spouses": [
+      "samuel-john-robins"
+    ],
+    "children": [
+      "ralph-gladstone-robins",
+      "maud-louise-robins",
+      "gwendolyn-louise-robins"
+    ],
+    "sources": [
+      {
+        "label": "General Register Office birth index",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      },
+      {
+        "label": "England and Wales marriage index",
+        "url": "https://www.freebmd.org.uk/cgi/search.pl"
+      }
+    ],
+    "notes": [
+      "Probable parents Aaron P. Attwood and Sarah A. Boyer appear on the same Clifton marriage-index page in 1866 (6a, page 292)."
+    ]
+  },
+  "ralph-gladstone-robins": {
+    "name": "Ralph Gladstone Robins",
+    "facts": [
+      "Birth registered in Huddersfield, September quarter 1898 (9a, page 371). Mother’s maiden surname Attwood."
+    ],
+    "parents": [
+      "samuel-john-robins",
+      "louisa-martha-attwood"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "General Register Office birth index",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      },
+      {
+        "label": "Virginian passenger index, May 8, 1909",
+        "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/"
+      }
+    ]
+  },
+  "maud-louise-robins": {
+    "name": "Maud Louise Robins",
+    "facts": [
+      "Birth registered in Todmorden, June quarter 1902 (9a, page 223). Mother’s maiden surname Attwood."
+    ],
+    "parents": [
+      "samuel-john-robins",
+      "louisa-martha-attwood"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "General Register Office birth index",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      },
+      {
+        "label": "Virginian passenger index, May 8, 1909",
+        "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/"
+      }
+    ]
+  },
+  "claude-ray-creel": {
+    "name": "Claude Ray Creel",
+    "facts": [
+      "Born in Ovett, Mississippi, in 1926. Grew up on a farm near Richton.",
+      "Died December 30, 2007."
+    ],
+    "parents": [
+      "benjamin-alva-creel",
+      "mahala-elizabeth-morris"
+    ],
+    "spouses": [
+      "dorothy-nan-johnson"
+    ],
+    "children": [
+      "terry-creel"
+    ],
+    "sources": [
+      {
+        "label": "Claude Ray Creel’s obituary",
+        "url": "https://www.legacy.com/us/obituaries/nwfdailynews/name/claude-creel-obituary?id=24423223"
+      },
+      {
+        "label": "Benjamin Alva Creel’s family profile",
+        "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      }
+    ]
+  },
+  "dorothy-nan-johnson": {
+    "name": "Dorothy Nan Johnson",
+    "facts": [
+      "Identified with her mother Nancy in a Johnson family photograph."
+    ],
+    "parents": [
+      "joseph-etheridge-johnson",
+      "nancy-kittrell"
+    ],
+    "spouses": [
+      "claude-ray-creel"
+    ],
+    "children": [
+      "terry-creel"
+    ],
+    "sources": [
+      {
+        "label": "Johnson family photograph, Perry County",
+        "url": "https://genealogytrails.com/miss/perry/johnson.html"
+      },
+      {
+        "label": "Claude Ray Creel’s obituary",
+        "url": "https://www.legacy.com/us/obituaries/nwfdailynews/name/claude-creel-obituary?id=24423223"
+      }
+    ]
+  },
+  "benjamin-alva-creel": {
+    "name": "Benjamin Alva Creel",
+    "facts": [
+      "1893–1980. Recorded as Ben in 1900 and Alva in 1910 in the Jones County household of Charles and Hattie Creel."
+    ],
+    "parents": [
+      "charles-everett-creel",
+      "hattie-melinda-bonner"
+    ],
+    "spouses": [
+      "mahala-elizabeth-morris"
+    ],
+    "children": [
+      "claude-ray-creel"
+    ],
+    "sources": [
+      {
+        "label": "Benjamin Alva Creel’s family profile",
+        "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      }
+    ]
+  },
+  "mahala-elizabeth-morris": {
+    "name": "Mahala Elizabeth Morris",
+    "facts": [
+      "1891–1972"
+    ],
+    "parents": [],
+    "spouses": [
+      "benjamin-alva-creel"
+    ],
+    "children": [
+      "claude-ray-creel"
+    ],
+    "sources": [
+      {
+        "label": "Benjamin Alva Creel’s family profile",
+        "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      }
+    ]
+  },
+  "charles-everett-creel": {
+    "name": "Charles Everett Creel",
+    "facts": [
+      "Ovett Cemetery gives February 9, 1868 to September 2, 1922. The 1900 census gives January 1872, while his 1910 age supports 1868."
+    ],
+    "parents": [],
+    "spouses": [
+      "hattie-melinda-bonner"
+    ],
+    "children": [
+      "benjamin-alva-creel"
+    ],
+    "sources": [
+      {
+        "label": "Ovett Cemetery transcription",
+        "url": "https://genealogytrails.com/miss/jones/cemeteries/ovett.html"
+      },
+      {
+        "label": "Benjamin Alva Creel’s family profile",
+        "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      }
+    ]
+  },
+  "hattie-melinda-bonner": {
+    "name": "Hattie Melinda Bonner",
+    "facts": [
+      "December 10, 1878 to May 12, 1922. Buried in Ovett Cemetery."
+    ],
+    "parents": [],
+    "spouses": [
+      "charles-everett-creel"
+    ],
+    "children": [
+      "benjamin-alva-creel"
+    ],
+    "sources": [
+      {
+        "label": "Ovett Cemetery transcription",
+        "url": "https://genealogytrails.com/miss/jones/cemeteries/ovett.html"
+      },
+      {
+        "label": "Benjamin Alva Creel’s family profile",
+        "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      }
+    ]
+  },
+  "joseph-etheridge-johnson": {
+    "name": "Joseph Etheridge Johnson",
+    "facts": [
+      "April 16, 1871 to February 13, 1951. Buried at Sunset Cemetery in Richton."
+    ],
+    "parents": [],
+    "spouses": [
+      "nancy-kittrell"
+    ],
+    "children": [
+      "dorothy-nan-johnson"
+    ],
+    "sources": [
+      {
+        "label": "Sunset Cemetery, Richton",
+        "url": "https://genealogytrails.com/miss/perry/cemeteries/sunset.htm"
+      },
+      {
+        "label": "Johnson family photograph, Perry County",
+        "url": "https://genealogytrails.com/miss/perry/johnson.html"
+      }
+    ]
+  },
+  "nancy-kittrell": {
+    "name": "Nancy Kittrell",
+    "facts": [
+      "January 30, 1884 to July 15, 1957. Her father’s death notice calls her Mrs. Joe Johnson."
+    ],
+    "parents": [
+      "jonathan-kittrell",
+      "catherine-breland"
+    ],
+    "spouses": [
+      "joseph-etheridge-johnson"
+    ],
+    "children": [
+      "dorothy-nan-johnson"
+    ],
+    "sources": [
+      {
+        "label": "Sunset Cemetery, Richton",
+        "url": "https://genealogytrails.com/miss/perry/cemeteries/sunset.htm"
+      },
+      {
+        "label": "Greene County Herald, October 18, 1912",
+        "url": "https://www.loc.gov/resource/sn87065327/1912-10-18/ed-1/?sp=4"
+      },
+      {
+        "label": "Johnson family photograph, Perry County",
+        "url": "https://genealogytrails.com/miss/perry/johnson.html"
+      }
+    ]
+  },
+  "jonathan-kittrell": {
+    "name": "Jonathan Kittrell",
+    "facts": [
+      "1842–1912. Served as Greene County sheriff and as a Mississippi state representative."
+    ],
+    "parents": [],
+    "spouses": [
+      "catherine-breland"
+    ],
+    "children": [
+      "nancy-kittrell"
+    ],
+    "sources": [
+      {
+        "label": "Greene County Herald, October 18, 1912",
+        "url": "https://www.loc.gov/resource/sn87065327/1912-10-18/ed-1/?sp=4"
+      },
+      {
+        "label": "Greene County Herald, November 1, 1912",
+        "url": "https://www.loc.gov/resource/sn87065327/1912-11-01/ed-1/?sp=5"
+      },
+      {
+        "label": "1850 census, Greene County",
+        "url": "https://archive.org/details/populationschedu0372unix/page/n70/mode/1up"
+      }
+    ],
+    "notes": [
+      "In 1850 seven-year-old Jonathan lived with Rubin Kittrell, born in South Carolina, and Mary, born in Georgia."
+    ]
+  },
+  "catherine-breland": {
+    "name": "Matilda Catherine Breland",
+    "facts": [
+      "Jonathan Kittrell’s funeral account names his first wife as Catherine Breland."
+    ],
+    "parents": [],
+    "spouses": [
+      "jonathan-kittrell"
+    ],
+    "children": [
+      "nancy-kittrell"
+    ],
+    "sources": [
+      {
+        "label": "Greene County Herald, November 1, 1912",
+        "url": "https://www.loc.gov/resource/sn87065327/1912-11-01/ed-1/?sp=5"
+      },
+      {
+        "label": "1850 census, Greene County",
+        "url": "https://archive.org/details/populationschedu0372unix/page/n78/mode/1up"
+      }
+    ],
+    "notes": [
+      "In 1850 three-year-old Catherine lived with Samuel and Annis Breland in Greene County, Mississippi."
     ]
   }
 } as Record<string, FamilyPerson>;
