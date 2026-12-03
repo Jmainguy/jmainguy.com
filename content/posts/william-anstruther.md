@@ -4,7 +4,7 @@ date: 2026-12-03T09:00:00-05:00
 categories: [Family history]
 ---
 
-In October 1783 William Anstruther, a British officer in Bermuda, wrote to his commander about a cistern and some barracks. What caught my eye was the line he added at the end. “My poor lad Phillip, half-pay would pay for his education at Glasgow.” I came looking for an ancestor who fought in the American Revolution and found a dad trying to pay for school. [William’s postscript, printed on page 388](https://electricscotland.com/history/america/amerimanuscript34greauoft.pdf#page=880)
+In October 1783 William Anstruther, a British officer in Bermuda, wrote to his commander about a cistern and some barracks. “My poor lad Phillip, half-pay would pay for his education at Glasgow.” [William’s postscript, printed on page 388](https://electricscotland.com/history/america/amerimanuscript34greauoft.pdf#page=880)
 
 We came to the colonel through his daughter Euphemia. Her son William Anstruther Maingy married Helen McLeod. Their story opens the [earlier post on Herbert and Gwendoline Mainguy](/logbook/herbert-and-gwendoline-mainguy/). [Euphemia’s family papers](https://collections.st-andrews.ac.uk/file/genealogy-of-col-william-anstruther/2054863) · [Peter Nicholas Maingy’s will](https://discovery.nationalarchives.gov.uk/details/r/D124998)
 
