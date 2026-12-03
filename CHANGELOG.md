@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.8.1...v1.9.0) (2026-12-03)
+
+
+### Features
+
+* document Helen McLeod and her parents in Glasgow and Sydney ([50cace4](https://github.com/Jmainguy/jmainguy.com/commit/50cace4a9365bf39fd620c535ebe4eb06ac47b4a))
+
 ## [1.8.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.8.0...v1.8.1) (2026-12-03)
 
 
