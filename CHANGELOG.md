@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.7.2...v1.7.3) (2026-12-03)
+
+
+### Bug Fixes
+
+* clarify the Crown Point inquiry and remove map material ([c165e93](https://github.com/Jmainguy/jmainguy.com/commit/c165e931f593c88705bedbde8062a6261f01f960))
+
 ## [1.7.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.7.1...v1.7.2) (2026-12-03)
 
 
