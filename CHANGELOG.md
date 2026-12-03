@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.8.0...v1.8.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* trim the opening of the Anstruther post ([56ff4e5](https://github.com/Jmainguy/jmainguy.com/commit/56ff4e594bb7b89655e2269a1d340eb85ee028df))
+
 ## [1.8.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.7.3...v1.8.0) (2026-12-03)
 
 
