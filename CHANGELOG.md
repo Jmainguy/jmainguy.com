@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.7.1...v1.7.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* replace reconstructed maps with period cartography ([ff85a65](https://github.com/Jmainguy/jmainguy.com/commit/ff85a65d37f2cdbf873af1f2b60d402bf281ba8f))
+
 ## [1.7.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.7.0...v1.7.1) (2026-12-03)
 
 
