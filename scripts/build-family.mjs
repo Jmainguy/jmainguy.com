@@ -56,6 +56,19 @@ for(const [i,p] of raw.entries()) {
   person.sources ??= [];
   if(!person.sources.some(s=>s.url===p.url)) person.sources.push({label:`Mainguy.ca — ${p.chart} chart, page ${p.page}`, url:p.url});
 }
+// Apply the documented Anstruther branch to the same identities used by the imported charts.
+const anstruthers = JSON.parse(fs.readFileSync(`${root}/research/family/anstruther.json`, 'utf8'));
+for (const [id, additions] of Object.entries(anstruthers)) {
+  const person = output[id] ??= structuredClone(base[id] ?? {
+    name: additions.name, facts: [], parents: [], spouses: [], children: []
+  });
+  for (const field of ['parents', 'spouses', 'facts', 'notes']) {
+    if (additions[field]) person[field] = unique([...(person[field] ?? []), ...additions[field]]);
+  }
+  person.sources = [...additions.sources, ...(person.sources ?? []).filter(
+    source => !additions.sources.some(added => added.url === source.url)
+  )];
+}
 const all = {...base,...output};
 // Make every link reciprocal, including links into the hand-maintained graph.
 for(const [id,p] of Object.entries(all)) for(const [relation,reverse] of [['parents','children'],['children','parents'],['spouses','spouses']]) {

@@ -4,9 +4,17 @@ date: 2026-12-03T09:00:00-05:00
 categories: [Family history]
 ---
 
-In October 1783 a British officer in Bermuda sent his commander an account of a cistern and some barracks. At the end he added a line about his son. “My poor lad Phillip, half-pay would pay for his education at Glasgow.” I know the officer as Colonel William Anstruther. He was a major when he wrote that letter, and it is the father worrying about school fees who first made me want to know the soldier. [William’s postscript, printed on page 388](https://electricscotland.com/history/america/amerimanuscript34greauoft.pdf#page=880)
+In October 1783 William Anstruther, a British officer in Bermuda, wrote to his commander about a cistern and some barracks. What caught my eye was the line he added at the end. “My poor lad Phillip, half-pay would pay for his education at Glasgow.” I came looking for an ancestor who fought in the American Revolution and found a dad trying to pay for school. [William’s postscript, printed on page 388](https://electricscotland.com/history/america/amerimanuscript34greauoft.pdf#page=880)
 
 We came to the colonel through his daughter Euphemia. Her son William Anstruther Maingy married Helen McLeod. Their story opens the [earlier post on Herbert and Gwendoline Mainguy](/logbook/herbert-and-gwendoline-mainguy/). [Euphemia’s family papers](https://collections.st-andrews.ac.uk/file/genealogy-of-col-william-anstruther/2054863) · [Peter Nicholas Maingy’s will](https://discovery.nationalarchives.gov.uk/details/r/D124998)
+
+### From Fife to Sydney
+
+Read the family line from top to bottom. Each arrow leads to a child in the next generation. The last three entries show how the colonel’s name reached Sydney through his daughter Euphemia.
+
+<figure><img loading="lazy" src="/records/anstruther/descent.svg" width="440" height="870" alt="John, Andrew and John Anstruther, then James, Robert the ambassador, Philip of Worcester, Robert and Philip of Balcaskie, Colonel William, Euphemia, and her son William Anstruther Maingy."></figure>
+
+[Explore the colonel’s parents, siblings and children in the family tree](/family/#colonel-william-anstruther).
 
 ### A fort on fire and a river full of prisoners
 
@@ -55,5 +63,3 @@ The ambassador’s parents were **Sir James Anstruther and Jean Scott**, daughte
 John inherited from **Andrew Anstruther**, who was killed at **Pinkie Cleugh near Musselburgh on September 10, 1547**. The English wanted the child Mary, Queen of Scots, to marry Edward VI of England. Scottish resistance to that marriage helped bring an invading English army up the east coast in a war remembered as the *Rough Wooing*. The English won at Pinkie. Mary was subsequently taken to France, where she married the French heir. For Andrew’s family the immediate consequence survives in a short piece of legal business. On October 2, 1548, a Fife inheritance record named John as Andrew’s son and heir and recorded where his father had died. [Historic Environment Scotland’s account of Pinkie](https://portal.historicenvironment.scot/apex/f?p=1505%3A300%3A%3A%3A%3A%3AVIEWTYPE%2CVIEWREF%3Adesignation%2CBTL15) · [John’s inheritance, entry 16](https://archive.org/details/inquisitionumadc00grea/page/n292/mode/1up)
 
 A 1532 settlement names Andrew’s wife **Margaret Abercromby**, her mother **Margaret Crichton**, and Andrew’s father, another **John Anstruther**. It even divides the forty acres between tenants’ holdings and the father’s own farm. A royal account from 1548 independently calls the elder John the heir’s grandfather. Beyond him, an Andrew whose lands fell into royal wardship by 1515 is a likely predecessor. The surviving wardship grant names no heir. That is where the documented sequence gives way to a plausible reconstruction. [1532 settlement, entry 2800](https://archive.org/details/registrummagnisi03scot/mode/1up?q=Abircrummy) · [Exchequer account naming the grandfather](https://archive.org/details/rotuliscaccariir18scot/page/448/mode/1up) · [1515 wardship](https://archive.org/details/registrumsecret00scotgoog/page/393/mode/2up)
-
-More than two centuries separate the clerk who wrote down Andrew’s fate at Pinkie from the major writing home from Bermuda. One needed to establish who inherited forty acres. The other wanted enough money to educate a boy in Glasgow. Both left the family something more exact than a tradition about an ancestor who went to war.

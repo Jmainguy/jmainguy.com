@@ -1,0 +1,900 @@
+{
+  "john-elder-anstruther": {
+    "sources": [
+      {
+        "label": "1532 settlement, entry 2800",
+        "url": "https://archive.org/details/registrummagnisi03scot/mode/1up?q=Abircrummy"
+      }
+    ],
+    "name": "John Anstruther of that Ilk",
+    "facts": [
+      "Named Andrew as his eldest son in the 1532 settlement."
+    ]
+  },
+  "margaret-crichton": {
+    "sources": [
+      {
+        "label": "1532 settlement, entry 2800",
+        "url": "https://archive.org/details/registrummagnisi03scot/mode/1up?q=Abircrummy"
+      }
+    ],
+    "name": "Margaret Crichton"
+  },
+  "margaret-abercromby": {
+    "sources": [
+      {
+        "label": "1532 settlement, entry 2800",
+        "url": "https://archive.org/details/registrummagnisi03scot/mode/1up?q=Abircrummy"
+      }
+    ],
+    "name": "Margaret Abercromby",
+    "parents": [
+      "margaret-crichton"
+    ]
+  },
+  "andrew-pinkie": {
+    "sources": [
+      {
+        "label": "1532 settlement, entry 2800",
+        "url": "https://archive.org/details/registrummagnisi03scot/mode/1up?q=Abircrummy"
+      },
+      {
+        "label": "John’s inheritance, entry 16",
+        "url": "https://archive.org/details/inquisitionumadc00grea/page/n292/mode/1up"
+      }
+    ],
+    "name": "Andrew Anstruther",
+    "parents": [
+      "john-elder-anstruther"
+    ],
+    "spouses": [
+      "margaret-abercromby"
+    ],
+    "facts": [
+      "Killed at Pinkie Cleugh, September 10, 1547."
+    ]
+  },
+  "george-clephane": {
+    "sources": [
+      {
+        "label": "Great Seal register IV, entries 357, 2032 and 2513",
+        "url": "https://archive.org/details/registrummagnisi04scot"
+      },
+      {
+        "label": "Whelplaw deeds",
+        "url": "https://www.rps.ac.uk/search.php?action=print&filename=charlesii_trans&id=36625&type=trans"
+      }
+    ],
+    "name": "George Clapen of Carslogie",
+    "notes": [
+      "Whelplaw deeds name George, son of John, in 1533, and John, son of an earlier George, in 1502. The younger George probably also appears as Margaret’s father in 1549."
+    ]
+  },
+  "margaret-clapen": {
+    "sources": [
+      {
+        "label": "Great Seal register IV, entries 357, 2032 and 2513",
+        "url": "https://archive.org/details/registrummagnisi04scot"
+      }
+    ],
+    "name": "Margaret Clapen",
+    "parents": [
+      "george-clephane"
+    ]
+  },
+  "john-mill-anstruther": {
+    "sources": [
+      {
+        "label": "John’s inheritance, entry 16",
+        "url": "https://archive.org/details/inquisitionumadc00grea/page/n292/mode/1up"
+      },
+      {
+        "label": "Great Seal register IV, entries 357, 2032 and 2513",
+        "url": "https://archive.org/details/registrummagnisi04scot"
+      }
+    ],
+    "name": "John Anstruther of that Ilk (Andrew’s heir)",
+    "parents": [
+      "andrew-pinkie"
+    ],
+    "spouses": [
+      "margaret-clapen"
+    ],
+    "notes": [
+      "The 1548 inheritance record names his father. His father’s wife Margaret Abercromby appears in the 1532 settlement."
+    ]
+  },
+  "thomas-scott-abbotshall": {
+    "sources": [
+      {
+        "label": "Great Seal register IV, entries 357, 2032 and 2513",
+        "url": "https://archive.org/details/registrummagnisi04scot"
+      }
+    ],
+    "name": "Thomas Scott of Abbotshall"
+  },
+  "jean-scott": {
+    "sources": [
+      {
+        "label": "Great Seal register IV, entries 357, 2032 and 2513",
+        "url": "https://archive.org/details/registrummagnisi04scot"
+      }
+    ],
+    "name": "Jean Scott of Abbotshall",
+    "parents": [
+      "thomas-scott-abbotshall"
+    ]
+  },
+  "james-scott-anstruther": {
+    "sources": [
+      {
+        "label": "Great Seal register IV, entries 357, 2032 and 2513",
+        "url": "https://archive.org/details/registrummagnisi04scot"
+      }
+    ],
+    "name": "Sir James Anstruther",
+    "parents": [
+      "john-mill-anstruther",
+      "margaret-clapen"
+    ],
+    "spouses": [
+      "jean-scott"
+    ]
+  },
+  "stephen-barnham": {
+    "sources": [
+      {
+        "label": "Swift pedigree",
+        "url": "https://archive.org/details/McGillLibrary-hssl_visitation-yorkshire_CS437Y4A2-19990/page/576/mode/1up"
+      }
+    ],
+    "name": "Stephen Barnham of Lewes"
+  },
+  "ursula-barnham": {
+    "sources": [
+      {
+        "label": "Swift pedigree",
+        "url": "https://archive.org/details/McGillLibrary-hssl_visitation-yorkshire_CS437Y4A2-19990/page/576/mode/1up"
+      }
+    ],
+    "name": "Ursula Barnham",
+    "parents": [
+      "stephen-barnham"
+    ]
+  },
+  "robert-swift": {
+    "sources": [
+      {
+        "label": "Swift pedigree",
+        "url": "https://archive.org/details/McGillLibrary-hssl_visitation-yorkshire_CS437Y4A2-19990/page/576/mode/1up"
+      }
+    ],
+    "name": "Sir Robert Swift of Rotherham",
+    "spouses": [
+      "ursula-barnham"
+    ]
+  },
+  "mary-swift": {
+    "sources": [
+      {
+        "label": "Swift pedigree",
+        "url": "https://archive.org/details/McGillLibrary-hssl_visitation-yorkshire_CS437Y4A2-19990/page/576/mode/1up"
+      },
+      {
+        "label": "Doncaster register",
+        "url": "https://archive.org/details/yorkshiremarriag03blag/page/43/mode/1up"
+      }
+    ],
+    "name": "Mary Swift",
+    "parents": [
+      "robert-swift",
+      "ursula-barnham"
+    ],
+    "notes": [
+      "The visitation pedigree and later marriage and estate records support this identification."
+    ]
+  },
+  "robert-ambassador": {
+    "sources": [
+      {
+        "label": "Robert’s parish reference",
+        "url": "https://www.st-andrews.ac.uk/history/ssne/item.php?id=1472"
+      },
+      {
+        "label": "Doncaster register",
+        "url": "https://archive.org/details/yorkshiremarriag03blag/page/43/mode/1up"
+      }
+    ],
+    "name": "Sir Robert Anstruther (ambassador)",
+    "parents": [
+      "james-scott-anstruther",
+      "jean-scott"
+    ],
+    "spouses": [
+      "mary-swift"
+    ],
+    "facts": [
+      "Negotiated in Denmark and Germany during the Thirty Years’ War."
+    ]
+  },
+  "james-lumsden": {
+    "sources": [
+      {
+        "label": "St Andrews life of James Lumsden",
+        "url": "https://www.st-andrews.ac.uk/history/ssne/item.php?id=3003"
+      }
+    ],
+    "name": "Sir James Lumsden of Innergellie",
+    "facts": [
+      "Fought at Marston Moor and was captured at Dunbar in 1650."
+    ],
+    "parents": [
+      "robert-lumsden-airdrie"
+    ]
+  },
+  "christian-lumsden": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Christian Lumsden",
+    "parents": [
+      "james-lumsden"
+    ]
+  },
+  "philip-worcester": {
+    "sources": [
+      {
+        "label": "Parliamentary biographies and family relationships",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Cornell_University_Library_digitization_%28IA_cu31924030499002%29.pdf#page=45"
+      },
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Sir Philip Anstruther of Anstruther",
+    "parents": [
+      "robert-ambassador",
+      "mary-swift"
+    ],
+    "spouses": [
+      "christian-lumsden"
+    ],
+    "facts": [
+      "Later accounts describe his capture at Worcester in 1651."
+    ]
+  },
+  "william-monteith": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "William Monteith of Wrea"
+  },
+  "jean-monteith": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      },
+      {
+        "label": "Edinburgh marriage entry",
+        "url": "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/register_of_marriages_for_the_parish_of_edinburgh_1595-1700_~_1898.pdf#page=40"
+      }
+    ],
+    "name": "Jean Monteith",
+    "parents": [
+      "william-monteith"
+    ]
+  },
+  "marion-preston": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Marion Preston of Valleyfield"
+  },
+  "sophia-kinnear": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Sophia Kinnear"
+  },
+  "robert-balcaskie": {
+    "sources": [
+      {
+        "label": "Parliamentary biographies and family relationships",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Cornell_University_Library_digitization_%28IA_cu31924030499002%29.pdf#page=45"
+      },
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Sir Robert Anstruther of Balcaskie (1st baronet)",
+    "parents": [
+      "philip-worcester",
+      "christian-lumsden"
+    ],
+    "spouses": [
+      "sophia-kinnear",
+      "jean-monteith",
+      "marion-preston"
+    ],
+    "facts": [
+      "1658–1737. Represented Fife communities in Parliament."
+    ]
+  },
+  "alexander-hay-lawfield": {
+    "sources": [
+      {
+        "label": "Marriage contract NRAS4/12",
+        "url": "https://catalogue.nrscotland.gov.uk/nrasregister/details.aspx?reference=NRAS4%2F12"
+      }
+    ],
+    "name": "Lord Alexander Hay of Lawfield"
+  },
+  "catherine-hay": {
+    "sources": [
+      {
+        "label": "Marriage contract NRAS4/12",
+        "url": "https://catalogue.nrscotland.gov.uk/nrasregister/details.aspx?reference=NRAS4%2F12"
+      }
+    ],
+    "name": "Catherine Hay",
+    "parents": [
+      "alexander-hay-lawfield"
+    ]
+  },
+  "philip-balcaskie": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      },
+      {
+        "label": "Marriage contract NRAS4/12",
+        "url": "https://catalogue.nrscotland.gov.uk/nrasregister/details.aspx?reference=NRAS4%2F12"
+      }
+    ],
+    "name": "Sir Philip Anstruther of Balcaskie (2nd baronet)",
+    "parents": [
+      "robert-balcaskie",
+      "jean-monteith"
+    ],
+    "spouses": [
+      "catherine-hay"
+    ],
+    "facts": [
+      "1688–1763. Scottish advocate."
+    ]
+  },
+  "colonel-william-anstruther": {
+    "sources": [
+      {
+        "label": "Euphemia’s family papers",
+        "url": "https://collections.st-andrews.ac.uk/file/genealogy-of-col-william-anstruther/2054863"
+      },
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      },
+      {
+        "label": "William’s postscript, printed on page 388",
+        "url": "https://electricscotland.com/history/america/amerimanuscript34greauoft.pdf#page=880"
+      }
+    ],
+    "name": "Colonel William Anstruther",
+    "parents": [
+      "philip-balcaskie",
+      "catherine-hay"
+    ],
+    "facts": [
+      "Commanded British troops in Bermuda and later served as commandant on Guernsey."
+    ]
+  },
+  "balcaskie-child-robert": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Robert Anstruther",
+    "parents": [
+      "philip-balcaskie",
+      "catherine-hay"
+    ],
+    "facts": [
+      "Third baronet, 1733–1818."
+    ]
+  },
+  "balcaskie-child-alexander": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Alexander Anstruther",
+    "parents": [
+      "philip-balcaskie",
+      "catherine-hay"
+    ],
+    "facts": [
+      "Baptized 1734."
+    ]
+  },
+  "balcaskie-child-catherine-1735": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Catherine Anstruther",
+    "parents": [
+      "philip-balcaskie",
+      "catherine-hay"
+    ],
+    "facts": [
+      "Born 1735. Died young."
+    ]
+  },
+  "balcaskie-child-john": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "John Anstruther",
+    "parents": [
+      "philip-balcaskie",
+      "catherine-hay"
+    ],
+    "facts": [
+      "Officer of the 62nd Foot."
+    ]
+  },
+  "balcaskie-child-philip": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Philip Anstruther",
+    "parents": [
+      "philip-balcaskie",
+      "catherine-hay"
+    ],
+    "facts": [
+      "Born 1737."
+    ]
+  },
+  "balcaskie-child-james": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "James Anstruther",
+    "parents": [
+      "philip-balcaskie",
+      "catherine-hay"
+    ],
+    "facts": [
+      "Captain, died December 1776."
+    ]
+  },
+  "balcaskie-child-jean": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Jean Anstruther",
+    "parents": [
+      "philip-balcaskie",
+      "catherine-hay"
+    ],
+    "facts": [
+      "Also called Jane. Born 1740."
+    ]
+  },
+  "balcaskie-child-christian": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Christian Anstruther",
+    "parents": [
+      "philip-balcaskie",
+      "catherine-hay"
+    ],
+    "facts": [
+      "1742–1803."
+    ]
+  },
+  "balcaskie-child-catherine-1743": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Catherine Anstruther",
+    "parents": [
+      "philip-balcaskie",
+      "catherine-hay"
+    ],
+    "facts": [
+      "1743–1826."
+    ]
+  },
+  "balcaskie-child-charles": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Charles Anstruther",
+    "parents": [
+      "philip-balcaskie",
+      "catherine-hay"
+    ],
+    "facts": [
+      "Died in Dominica in 1778."
+    ]
+  },
+  "balcaskie-child-agnes": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Agnes Anstruther",
+    "parents": [
+      "philip-balcaskie",
+      "catherine-hay"
+    ],
+    "facts": [
+      "Born 1748."
+    ]
+  },
+  "first-baronet-child-william": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "William Anstruther",
+    "parents": [
+      "robert-balcaskie",
+      "jean-monteith"
+    ]
+  },
+  "first-baronet-child-robert": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Robert Anstruther",
+    "parents": [
+      "robert-balcaskie",
+      "jean-monteith"
+    ]
+  },
+  "first-baronet-child-margaret": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Margaret Anstruther",
+    "parents": [
+      "robert-balcaskie",
+      "jean-monteith"
+    ]
+  },
+  "first-baronet-child-christian": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Christian Anstruther",
+    "parents": [
+      "robert-balcaskie",
+      "jean-monteith"
+    ]
+  },
+  "first-baronet-child-george": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "George Anstruther",
+    "parents": [
+      "robert-balcaskie",
+      "jean-monteith"
+    ]
+  },
+  "first-baronet-child-john": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "John Anstruther",
+    "parents": [
+      "robert-balcaskie",
+      "jean-monteith"
+    ]
+  },
+  "first-baronet-child-jean": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Jean Anstruther",
+    "parents": [
+      "robert-balcaskie",
+      "jean-monteith"
+    ]
+  },
+  "first-baronet-child-alexander": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Alexander Anstruther",
+    "parents": [
+      "robert-balcaskie",
+      "jean-monteith"
+    ]
+  },
+  "first-baronet-child-anne": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Anne Anstruther",
+    "parents": [
+      "robert-balcaskie",
+      "marion-preston"
+    ]
+  },
+  "first-baronet-child-isobel": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Isobel Anstruther",
+    "parents": [
+      "robert-balcaskie",
+      "marion-preston"
+    ]
+  },
+  "first-baronet-child-charles": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Charles Anstruther",
+    "parents": [
+      "robert-balcaskie",
+      "marion-preston"
+    ]
+  },
+  "first-baronet-child-prestina": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Prestina Anstruther",
+    "parents": [
+      "robert-balcaskie",
+      "marion-preston"
+    ]
+  },
+  "first-baronet-child-agnes": {
+    "sources": [
+      {
+        "label": "Balcaskie pedigree",
+        "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      }
+    ],
+    "name": "Agnes Anstruther",
+    "parents": [
+      "robert-balcaskie",
+      "marion-preston"
+    ]
+  },
+  "worcester-child-william": {
+    "sources": [
+      {
+        "label": "Parliamentary biographies and family relationships",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Cornell_University_Library_digitization_%28IA_cu31924030499002%29.pdf#page=45"
+      }
+    ],
+    "name": "Sir William Anstruther of Anstruther",
+    "parents": [
+      "philip-worcester",
+      "christian-lumsden"
+    ]
+  },
+  "worcester-child-james": {
+    "sources": [
+      {
+        "label": "Parliamentary biographies and family relationships",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Cornell_University_Library_digitization_%28IA_cu31924030499002%29.pdf#page=45"
+      }
+    ],
+    "name": "Sir James Anstruther of Airdrie",
+    "parents": [
+      "philip-worcester",
+      "christian-lumsden"
+    ]
+  },
+  "worcester-child-philip": {
+    "sources": [
+      {
+        "label": "Parliamentary biographies and family relationships",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Cornell_University_Library_digitization_%28IA_cu31924030499002%29.pdf#page=45"
+      }
+    ],
+    "name": "Sir Philip Anstruther of Anstrutherfield",
+    "parents": [
+      "philip-worcester",
+      "christian-lumsden"
+    ]
+  },
+  "worcester-child-alexander": {
+    "sources": [
+      {
+        "label": "Parliamentary biographies and family relationships",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Cornell_University_Library_digitization_%28IA_cu31924030499002%29.pdf#page=45"
+      }
+    ],
+    "name": "Sir Alexander Anstruther ",
+    "parents": [
+      "philip-worcester",
+      "christian-lumsden"
+    ]
+  },
+  "pierre-33": {
+    "sources": [
+      {
+        "label": "Euphemia’s family papers",
+        "url": "https://collections.st-andrews.ac.uk/file/genealogy-of-col-william-anstruther/2054863"
+      },
+      {
+        "label": "Peter Nicholas Maingy’s will",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D124998"
+      }
+    ],
+    "parents": [
+      "colonel-william-anstruther"
+    ],
+    "notes": [
+      "Her father’s 1804 letter survives in a typescript. Her mother’s identity remains open."
+    ]
+  },
+  "pierre-32": {
+    "sources": [
+      {
+        "label": "Peter Nicholas Maingy’s will",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D124998"
+      }
+    ]
+  },
+  "william-anstruther-maingy": {
+    "sources": [
+      {
+        "label": "Peter Nicholas Maingy’s will",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D124998"
+      }
+    ],
+    "facts": [
+      "Married Helen McLeod in New South Wales in 1830."
+    ]
+  },
+  "colonel-child-philip": {
+    "sources": [
+      {
+        "label": "William’s postscript, printed on page 388",
+        "url": "https://electricscotland.com/history/america/amerimanuscript34greauoft.pdf#page=880"
+      }
+    ],
+    "name": "Philip Anstruther",
+    "parents": [
+      "colonel-william-anstruther"
+    ]
+  },
+  "colonel-child-margaret": {
+    "sources": [
+      {
+        "label": "Euphemia’s family papers",
+        "url": "https://collections.st-andrews.ac.uk/file/genealogy-of-col-william-anstruther/2054863"
+      }
+    ],
+    "name": "Margaret Isabella Francis Anstruther",
+    "parents": [
+      "colonel-william-anstruther"
+    ]
+  },
+  "colonel-child-christian": {
+    "sources": [
+      {
+        "label": "Euphemia’s family papers",
+        "url": "https://collections.st-andrews.ac.uk/file/genealogy-of-col-william-anstruther/2054863"
+      }
+    ],
+    "name": "Christian Katherine Janet Anstruther",
+    "parents": [
+      "colonel-william-anstruther"
+    ]
+  },
+  "robert-lumsden-airdrie": {
+    "name": "Robert Lumsden of Airdrie",
+    "sources": [
+      {
+        "label": "St Andrews life of James Lumsden",
+        "url": "https://www.st-andrews.ac.uk/history/ssne/item.php?id=3003"
+      }
+    ]
+  },
+  "william-lumsden-dunbar": {
+    "name": "William Lumsden",
+    "parents": [
+      "robert-lumsden-airdrie"
+    ],
+    "facts": [
+      "Captured with his brother James at Dunbar."
+    ],
+    "sources": [
+      {
+        "label": "St Andrews life of James Lumsden",
+        "url": "https://www.st-andrews.ac.uk/history/ssne/item.php?id=3003"
+      }
+    ]
+  }
+}

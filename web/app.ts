@@ -48,6 +48,7 @@ const familyExplorer = document.querySelector<HTMLElement>("[data-family-explore
 if (familyExplorer) {
   const focus = familyExplorer.querySelector<HTMLElement>("[data-family-focus]")!;
   const children = familyExplorer.querySelector<HTMLElement>("[data-family-children]")!;
+  const siblings = familyExplorer.querySelector<HTMLElement>("[data-family-siblings]")!;
   const parents = familyExplorer.querySelector<HTMLElement>("[data-family-parents]")!;
   const connector = familyExplorer.querySelector<HTMLElement>(".family-connector")!;
   const parentConnector = familyExplorer.querySelector<HTMLElement>(".family-parent-connector")!;
@@ -88,6 +89,9 @@ if (familyExplorer) {
     focus.innerHTML = `<div class="family-couple"><div class="family-member family-member--primary"><span>Selected</span><h2>${escape(node.name)}</h2>${facts(node)}</div>${spouseMarkup}</div>${notes(node)}${node.children.length ? `<p class="family-count">${node.children.length} ${node.children.length === 1 ? "child" : "children"}</p>` : ""}`;
     parents.innerHTML = orderedParents(node).map((parentID) => personCard(parentID, "Parent", "family-person--parent")).join("");
     children.innerHTML = node.children.map((childID) => personCard(childID, "Child")).join("");
+    const siblingIDs = new Set(node.parents.flatMap(parentID => family[parentID].children));
+    siblingIDs.delete(id);
+    siblings.innerHTML = Array.from(siblingIDs, siblingID => personCard(siblingID, "Sibling")).join("");
     connector.hidden = node.children.length === 0;
     parentConnector.hidden = node.parents.length === 0;
     if (updateHash) {
