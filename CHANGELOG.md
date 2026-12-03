@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.7.3...v1.8.0) (2026-12-03)
+
+
+### Features
+
+* trace the Anstruther family through to Sydney ([ca100c5](https://github.com/Jmainguy/jmainguy.com/commit/ca100c5faf0666a06b6929b18097962aad8f3a7d))
+
 ## [1.7.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.7.2...v1.7.3) (2026-12-03)
 
 
