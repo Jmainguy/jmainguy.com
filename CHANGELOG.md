@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.5.6...v1.6.0) (2026-12-03)
+
+
+### Features
+
+* publish the Anstruther family history and interactive atlas ([a30b54c](https://github.com/Jmainguy/jmainguy.com/commit/a30b54c9210a49a70dfad59a5277003ed88a06dd))
+
 ## [1.4.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.3.0...v1.4.0) (2026-12-02)
 
 
