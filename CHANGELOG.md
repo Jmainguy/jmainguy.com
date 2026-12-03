@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.7.0...v1.7.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* widen historical maps and prevent label collisions ([f7de5e1](https://github.com/Jmainguy/jmainguy.com/commit/f7de5e162a03ba625f7ceb710714a1e44c38191c))
+
 ## [1.7.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.6.0...v1.7.0) (2026-12-03)
 
 
