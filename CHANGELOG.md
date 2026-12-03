@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.6.0...v1.7.0) (2026-12-03)
+
+
+### Features
+
+* place annotated maps alongside Anstruther family records ([c6a728b](https://github.com/Jmainguy/jmainguy.com/commit/c6a728b9ea513be512dd9d4758a1dcdf4e6cc15f))
+
 ## [1.6.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.5.6...v1.6.0) (2026-12-03)
 
 
