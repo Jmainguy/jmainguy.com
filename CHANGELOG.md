@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.9.1...v1.9.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** use shared Go workflows v2.1.2 ([12a1cf6](https://github.com/Jmainguy/jmainguy.com/commit/12a1cf6dd2e595603330352a90d676e524864eb2))
+
 ## [1.9.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.9.0...v1.9.1) (2026-12-07)
 
 
