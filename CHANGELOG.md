@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.9.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.9.0...v1.9.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** migrate YAML parser to v4 and update Goldmark ([f0c4c4a](https://github.com/Jmainguy/jmainguy.com/commit/f0c4c4a93a52d54a0c287a01021ae489bb25e62b))
+* **deps:** rebuild tracked stylesheet with Tailwind 4.3.5 ([e3fdedc](https://github.com/Jmainguy/jmainguy.com/commit/e3fdedc220072fa94a4da7eed3c27b3fb13f4526))
+* **deps:** update Tailwind and frontend dependencies ([224b1c9](https://github.com/Jmainguy/jmainguy.com/commit/224b1c93d60adc5a3059721a10352eb427d033ea))
+
 ## [1.9.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.8.1...v1.9.0) (2026-12-03)
 
 
