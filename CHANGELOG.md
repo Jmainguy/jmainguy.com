@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.9.2...v1.9.3) (2026-12-07)
+
+
+### Bug Fixes
+
+* create Goldmark extensions per parser and renderer ([9dae422](https://github.com/Jmainguy/jmainguy.com/commit/9dae422589511b0a0cfe12bc53403018b2cd7cb8))
+
 ## [1.9.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.9.1...v1.9.2) (2026-12-07)
 
 
