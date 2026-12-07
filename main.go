@@ -207,8 +207,8 @@ func loadPosts() ([]*post, map[string]*post, error) {
 	if err != nil {
 		return nil, nil, err
 	}
-	mdParser := parser.New(parser.WithExtensions(extension.GFMParser), parser.WithAutoHeadingID())
-	mdRenderer := html.New(html.WithExtensions(extension.GFMHTMLRenderer), html.WithUnsafe())
+	mdParser := parser.New(parser.WithExtensions(extension.NewGFMParser()), parser.WithAutoHeadingID())
+	mdRenderer := html.New(html.WithExtensions(extension.NewGFMHTMLRenderer()), html.WithUnsafe())
 	var posts []*post
 	legacy := map[string]*post{}
 	for _, entry := range entries {
