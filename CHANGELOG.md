@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.4](https://github.com/Jmainguy/jmainguy.com/compare/v1.9.3...v1.9.4) (2026-12-09)
+
+
+### Bug Fixes
+
+* show siblings through their shared parent ([b373520](https://github.com/Jmainguy/jmainguy.com/commit/b3735207eac95e95a60dd575c615eb90bfeab659))
+
 ## [1.9.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.9.2...v1.9.3) (2026-12-07)
 
 
