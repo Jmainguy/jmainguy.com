@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.1...v1.15.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* link Julia Mae and Rosevelt Horne to their mother Corene ([f3c164e](https://github.com/Jmainguy/jmainguy.com/commit/f3c164ef8f42dab0e6b0415828da1502ce9a7dcf))
+
 ## [1.15.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.0...v1.15.1) (2026-12-10)
 
 
