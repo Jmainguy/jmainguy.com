@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.10.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.10.0...v1.10.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* preserve the cemetery survey surname without expanding its given name ([b619a0e](https://github.com/Jmainguy/jmainguy.com/commit/b619a0ef5e96f0bb56d50fd6f69459d6083fbc38))
+* use Gwendoline and clarify the evidence for John Robins ([9a752b8](https://github.com/Jmainguy/jmainguy.com/commit/9a752b8268326a074db403c7e744f3a2656ad282))
+
 ## [1.10.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.9.4...v1.10.0) (2026-12-10)
 
 
