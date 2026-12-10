@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.10](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.9...v1.14.10) (2026-12-10)
+
+
+### Bug Fixes
+
+* cite the Robins family’s Ottawa appointments and Yorkshire birthplace ([3deaef2](https://github.com/Jmainguy/jmainguy.com/commit/3deaef2e7f915a0f629b17a5e3e3b253608b608f))
+
 ## [1.14.9](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.8...v1.14.9) (2026-12-10)
 
 
