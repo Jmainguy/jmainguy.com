@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.12.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.11.0...v1.12.0) (2026-12-10)
+
+
+### Features
+
+* connect four generations in the sourced Robins family tree ([c0545a2](https://github.com/Jmainguy/jmainguy.com/commit/c0545a20fda284e17cfd2652bee875210baac262))
+
 ## [1.11.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.10.4...v1.11.0) (2026-12-10)
 
 
