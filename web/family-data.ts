@@ -4712,10 +4712,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "James’s 1874 probate entry",
         "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/6fc5dfb0-0b82-443f-830a-ba727e2a32a0/file:content/003998_robins_1874.pdf"
+      },
+      {
+        "label": "Martha and Sarah Robins, 1841, dwelling 757",
+        "url": "https://www.freecen.org.uk/search_records/62cbc025f493fd10796b1ebc"
+      },
+      {
+        "label": "John Robins and Martha How marriage, Martock, entry 634",
+        "url": "https://www.freereg.org.uk/search_records/6851980f865574058ab705a0"
       }
     ],
     "notes": [
-      "Died December 10, 1873 at the Cardiff Custom House. His son Samuel proved the will at Llandaff on January 27, 1874."
+      "Died December 10, 1873 at the Cardiff Custom House. His son Samuel proved the will at Llandaff on January 27, 1874.",
+      "In 1841 the enumerator recorded Martha Robins, aged 70, immediately before James the baker and his family on Butt Lane. John Robins of South Petherton had married Martha How in Martock in 1794. Their son James, baptized in 1806, was buried in 1807. No record found identifies the baker as another son of this couple. The recurring name Howe and the nearby household leave a possible family connection open."
     ]
   },
   "elizabeth-wale": {
@@ -4867,6 +4876,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "General Register Office birth index",
         "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
       }
+    ],
+    "notes": [
+      "The March 1849 quarter includes both George’s Yeovil birth registration (volume 10, page 617) and his death registration at age zero (volume 10, page 415). He died before the 1851 household census."
     ]
   },
   "susan-robins": {
