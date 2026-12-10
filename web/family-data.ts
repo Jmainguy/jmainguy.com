@@ -40,7 +40,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "E. Deas Thomson’s June 1830 reference describes William’s year as a copying clerk in Sydney. In April 1833 Sir Charles Flint explained that the post had been abolished. A Downing Street introduction recommended William as a settler in Upper Canada.",
-      "A July 1833 Guernsey letter recommends his brother Robert Alexander, a mining and civil engineer. That November William wrote from Brantford seeking work collecting bridge tolls. By 1848 the Montréal register listed William on the Legislative Council staff."
+      "A July 1833 Guernsey letter recommends his brother Robert Alexander, a mining and civil engineer. That November William wrote from Brantford seeking work collecting bridge tolls. By 1848 the Montréal register listed William on the Legislative Council staff.",
+      "The Sydney Gazette announced their March 22, 1830 marriage by special licence. It identifies the minister as John McGarvie of the Scots’ Church at Portland Head. The exact wedding venue is uncertain."
     ],
     "sources": [
       {
@@ -66,6 +67,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Montréal pocket almanac and general register for 1848",
         "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_Montreal_pocket_almanac_and_general_register%2C_for_1848_%28microform%29_-_being_bissextile_or_leap_year_%28IA_cihm_40884%29.pdf#page=34"
+      },
+      {
+        "label": "Sydney Gazette, March 25, 1830, p. 3",
+        "url": "https://trove.nla.gov.au/newspaper/article/2194774"
       }
     ]
   },
@@ -98,12 +103,17 @@ export const family: Record<string, FamilyPerson> = {
       "peter-sydney-mainguy"
     ],
     "notes": [
-      "Governor Darling promised 320 acres at Mulbring as Helen’s marriage portion on April 17, 1830. The 1839 notice lists trustees for Helen. It does not establish that she lived on the land."
+      "Governor Darling promised 320 acres at Mulbring as Helen’s marriage portion on April 17, 1830. The 1839 notice lists trustees for Helen. It does not establish that she lived on the land.",
+      "The Sydney Gazette announced their March 22, 1830 marriage by special licence. It identifies the minister as John McGarvie of the Scots’ Church at Portland Head. The exact wedding venue is uncertain."
     ],
     "sources": [
       {
         "label": "1839 Government Gazette, p. 91, entry 37",
         "url": "https://trove.nla.gov.au/newspaper/article/230382578/12580813"
+      },
+      {
+        "label": "Sydney Gazette, March 25, 1830, p. 3",
+        "url": "https://trove.nla.gov.au/newspaper/article/2194774"
       }
     ]
   },
@@ -700,6 +710,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Anglican Diocese of Ottawa Archives, custodian of the parish registers",
         "url": "https://ottawa.anglican.ca/resources/archives"
+      },
+      {
+        "label": "Evergreen Cemetery, Herbert L. Mainguy",
+        "url": "https://www.learnwebskills.com/browardcem/evergreenmtop.htm"
       }
     ],
     "facts": [
@@ -725,7 +739,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "Herbert enlisted in November 1914. His commission in the 8th Canadian Mounted Rifles took effect three days after his August 2, 1915 marriage to Gwendoline at Saint George’s in Ottawa. The 1921 census records him as a draughtsman. The 1930 census places him at the Sparrows Point steel plant as a stationary engineer, and the 1935 Florida census records him as a bookkeeper.",
-      "The Anglican Diocese of Ottawa archivist located Herbert’s 1888 baptism at Saint George’s under Maingy. The 1915 marriage entry at the same church uses Mainguy (Parish Register 81, page 136)."
+      "The Anglican Diocese of Ottawa archivist located Herbert’s 1888 baptism at Saint George’s under Maingy. The 1915 marriage entry at the same church uses Mainguy (Parish Register 81, page 136).",
+      "Herbert was buried at Evergreen Cemetery in Fort Lauderdale on July 11, 1936, two days after his death."
     ]
   },
   "gwendolyn-louise-robins": {
@@ -2934,6 +2949,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Contemporary Guardian report, p. 8",
         "url": "https://digicoll.lib.berkeley.edu/record/206855/files/cubanc_16_1_01281278ta.pdf#page=8"
+      },
+      {
+        "label": "Berkeley Barb, November 17, 1967, p. 5",
+        "url": "https://s3.us-west-1.wasabisys.com/luminist/PR/BB_1967_11_17.pdf#page=5"
+      },
+      {
+        "label": "Presidio rally handbill",
+        "url": "https://www.crmvet.org/docs/671112_gi_draft_presidio.pdf"
       }
     ],
     "parents": [
@@ -2956,7 +2979,8 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "The Philadelphia deed traces Vivian and Dallas’s joint ownership to November 8, 1957 and records her death on September 30, 2004.",
       "Philadelphia’s 1949 bride and groom indexes pair Vivian Lockman with Dalles Williams under license 868079. In the 1950 census Vivian reported keeping house and living at the same North 13th Street address a year earlier. She had attended twelfth grade and reported that she had not completed it.",
-      "The Guardian records Vivian speaking at the September 1967 Women Strike for Peace rally in Washington in support of her son Ronald."
+      "The Guardian records Vivian speaking at the September 1967 Women Strike for Peace rally in Washington in support of her son Ronald.",
+      "The Berkeley Barb quoted Vivian speaking outside the Presidio on November 12, 1967. The Lockman Defense Committee’s handbill announced that rally."
     ]
   },
   "clifton-lockman": {
@@ -3632,7 +3656,8 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "notes": [
       "A November 1967 newsletter reported that Ronald’s brother Walter spoke at a New York rally supporting Ronald.",
-      "Photographs from the September 1967 convention at Columbia University show Ronald wearing his Philadelphia name badge and speaking at the microphone."
+      "Photographs from the September 1967 convention at Columbia University show Ronald wearing his Philadelphia name badge and speaking at the microphone.",
+      "The October 2, 1967 Militant described Ronald as a founding member of the national Du Bois Clubs, active in Philadelphia, and reported his election as honorary chairman."
     ]
   },
   "deborah-williams": {
