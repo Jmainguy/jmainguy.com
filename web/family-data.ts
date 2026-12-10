@@ -5689,7 +5689,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "FamilySearch death-index record",
         "url": "https://www.familysearch.org/ark:/61903/1:1:VVN5-SBQ"
+      },
+      {
+        "label": "1950 Broward census, household 330 and supplemental line 12",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Florida/43290879-Florida-234524/43290879-Florida-234524-0030.jpg"
       }
+    ],
+    "notes": [
+      "The 1950 census identifies Georgia-born Corene as Charles’s wife. Her supplemental answers show she had lived in another house in Broward County a year earlier. The enumerator recorded Julia Mae, Charles R. Jr. and Rosevelt as children of Charles, the head of household. Their entries leave their mother unnamed."
     ]
   },
   "charles-robert-horne": {
@@ -5719,7 +5726,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Draft card",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MN-HJPJ"
+      },
+      {
+        "label": "1950 Broward census, household 330 and supplemental line 12",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Florida/43290879-Florida-234524/43290879-Florida-234524-0030.jpg"
       }
+    ],
+    "notes": [
+      "Charles worked as a service station helper in 1950. The enumerator listed George Lewis, 35, born in Georgia, as his uncle. Charles’s own draft registration named Addie Lee Yopp as his aunt in Cochran, Georgia."
     ]
   },
   "charlie-jones-broward": {
