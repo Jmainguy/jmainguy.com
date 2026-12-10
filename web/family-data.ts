@@ -640,7 +640,12 @@ export const family: Record<string, FamilyPerson> = {
   },
   "herbert-layton-mainguy": {
     "name": "Herbert Layton Mainguy",
-    "sources": [{ "label": "Florida death certificate, state file 11774", "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6WLS-JW3" }],
+    "sources": [
+      {
+        "label": "Florida death certificate, state file 11774",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6WLS-JW3"
+      }
+    ],
     "facts": [
       "Born October 14, 1888 in Ottawa, Ontario",
       "Died July 9, 1936 in Fort Lauderdale, Florida"
@@ -664,8 +669,9 @@ export const family: Record<string, FamilyPerson> = {
     ]
   },
   "gwendolyn-louise-robins": {
-    "name": "Gwendoline Lilian Rosina Robins",
+    "name": "Gwendoline Lillian Rosina Robins",
     "facts": [
+      "Born May 10, 1895, in Cadoxton, Glamorgan. Federal civil service sorter in Ottawa.",
       "Birth registered in Cardiff, Wales, June quarter 1895 (11a, page 469).",
       "Arrived at Quebec aboard the Virginian on May 8, 1909.",
       "Married Herbert Layton Mainguy in Ottawa in 1915."
@@ -703,6 +709,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Gwendoline’s family profile",
         "url": "https://ancestors.familysearch.org/en/LTHH-429/gwendolyn-lillian-rosina-robins-1895-1974"
+      },
+      {
+        "label": "1915 civil service roster, page 34",
+        "url": "/records/mainguy/1915-civil-service-list-page-34.pdf"
+      },
+      {
+        "label": "Signed Ottawa marriage registration",
+        "url": "/records/mainguy/1915-ottawa-marriage-registration-002752.pdf"
+      },
+      {
+        "label": "1921 Ottawa household",
+        "url": "/records/mainguy/1921-canada-census-ottawa-mainguy.jpg"
+      },
+      {
+        "label": "1930 Sparrows Point census, children",
+        "url": "/records/mainguy/1930-us-census-sparrows-point-sheet-7B.pdf"
       }
     ]
   },
@@ -1219,6 +1241,7 @@ export const family: Record<string, FamilyPerson> = {
   },
   "william-anstruther-mainguy-2": {
     "name": "William Anstruther Mainguy",
+    "notes": ["The family tree records this child. An independent birth or death record has yet to be verified."],
     "facts": [
       "Born 1932",
       "Died 1932"
@@ -1232,6 +1255,7 @@ export const family: Record<string, FamilyPerson> = {
   },
   "florence-gwen-mainguy": {
     "name": "Florence Gwen Mainguy",
+    "notes": ["The family tree records this child. An independent birth or death record has yet to be verified."],
     "facts": [
       "Born 1932",
       "Died 1932"
@@ -3926,19 +3950,22 @@ export const family: Record<string, FamilyPerson> = {
     ]
   },
   "samuel-john-robins": {
-    "name": "Samuel John Robins",
+    "name": "Rev. Samuel John Robins",
     "facts": [
       "Birth registered in Cardiff in 1871 (11a, page 257), mother’s maiden surname Perkins.",
       "Private secretary to the superintendent general of the Department of Indian Affairs in Ottawa in 1915."
     ],
-    "parents": [],
+    "parents": [
+      "john-robins-dock-clerk",
+      "margaret-perkins"
+    ],
     "spouses": [
       "louisa-martha-attwood"
     ],
     "children": [
+      "gwendolyn-louise-robins",
       "ralph-gladstone-robins",
-      "maud-louise-robins",
-      "gwendolyn-louise-robins"
+      "maud-louise-robins"
     ],
     "sources": [
       {
@@ -3952,10 +3979,27 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Ottawa City Directory, 1915",
         "url": "https://archive.org/details/ottawadirec191500midiuoft"
+      },
+      {
+        "label": "Samuel John’s baptism",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:FM92-YTL"
+      },
+      {
+        "label": "1915 civil service roster, page 262",
+        "url": "/records/mainguy/1915-civil-service-list-page-262.pdf"
+      },
+      {
+        "label": "Captioned portrait",
+        "url": "/records/mainguy/rev-samuel-john-robins.jpg"
+      },
+      {
+        "label": "Scapegoat Hill church history",
+        "url": "/records/mainguy/scapegoat-hill-baptists-of-yorkshire.pdf"
+      },
+      {
+        "label": "Samuel Howe’s 1905 probate entry",
+        "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/0ede8144-105a-4deb-bc76-28c378b641d3/file:content/002206_robertson_1905.pdf"
       }
-    ],
-    "notes": [
-      "Probable parents John Robins and Margaret Perkins appear on the same Cardiff marriage-index page in 1866 (11a, page 369)."
     ]
   },
   "louisa-martha-attwood": {
@@ -3968,9 +4012,9 @@ export const family: Record<string, FamilyPerson> = {
       "samuel-john-robins"
     ],
     "children": [
+      "gwendolyn-louise-robins",
       "ralph-gladstone-robins",
-      "maud-louise-robins",
-      "gwendolyn-louise-robins"
+      "maud-louise-robins"
     ],
     "sources": [
       {
@@ -3980,6 +4024,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "England and Wales marriage index",
         "url": "https://www.freebmd.org.uk/cgi/search.pl"
+      },
+      {
+        "label": "Louisa’s baptism",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:XT31-SNR"
+      },
+      {
+        "label": "Virginian passenger index, May 8, 1909",
+        "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/"
       }
     ],
     "notes": [
@@ -4277,6 +4329,314 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "In 1850 three-year-old Catherine lived with Samuel and Annis Breland in Greene County, Mississippi."
+    ]
+  },
+  "james-robins-baker": {
+    "name": "James Robins",
+    "facts": [
+      "Born about 1812–13 in South Petherton, Somerset. Baker on Butt Lane in 1841 and confectioner on Cornhill in 1851. Later worked at Cardiff Custom House."
+    ],
+    "parents": [],
+    "spouses": [
+      "elizabeth-wale"
+    ],
+    "children": [
+      "martha-robins",
+      "mary-robins",
+      "samuel-howe-robins",
+      "elizabeth-robins",
+      "james-robins-son",
+      "john-robins-dock-clerk",
+      "george-howe-robins",
+      "susan-robins"
+    ],
+    "sources": [
+      {
+        "label": "1835 Robins–Wale marriage",
+        "url": "https://www.freereg.org.uk/search_records/68522e85865574058aeab808"
+      },
+      {
+        "label": "1851 South Petherton census, Cornhill",
+        "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
+      },
+      {
+        "label": "James’s 1874 probate entry",
+        "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/6fc5dfb0-0b82-443f-830a-ba727e2a32a0/file:content/003998_robins_1874.pdf"
+      }
+    ]
+  },
+  "elizabeth-wale": {
+    "name": "Elizabeth Wale",
+    "facts": [
+      "Married James Robins in South Petherton in 1835. Later housekeeper at Cardiff Custom House."
+    ],
+    "parents": [],
+    "spouses": [
+      "james-robins-baker"
+    ],
+    "children": [
+      "martha-robins",
+      "mary-robins",
+      "samuel-howe-robins",
+      "elizabeth-robins",
+      "james-robins-son",
+      "john-robins-dock-clerk",
+      "george-howe-robins",
+      "susan-robins"
+    ],
+    "sources": [
+      {
+        "label": "1835 Robins–Wale marriage",
+        "url": "https://www.freereg.org.uk/search_records/68522e85865574058aeab808"
+      },
+      {
+        "label": "1851 South Petherton census, Cornhill",
+        "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
+      },
+      {
+        "label": "General Register Office birth index",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      }
+    ]
+  },
+  "martha-robins": {
+    "name": "Martha Robins",
+    "facts": [],
+    "parents": [
+      "james-robins-baker",
+      "elizabeth-wale"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1851 South Petherton census, Cornhill",
+        "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
+      }
+    ]
+  },
+  "mary-robins": {
+    "name": "Mary Robins",
+    "facts": [],
+    "parents": [
+      "james-robins-baker",
+      "elizabeth-wale"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1851 South Petherton census, Cornhill",
+        "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
+      }
+    ]
+  },
+  "samuel-howe-robins": {
+    "name": "Samuel Howe Robins",
+    "facts": [
+      "Born in 1839. Shipping agent in Cardiff. Died in Swansea in 1905."
+    ],
+    "parents": [
+      "james-robins-baker",
+      "elizabeth-wale"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1851 South Petherton census, Cornhill",
+        "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
+      },
+      {
+        "label": "James’s 1874 probate entry",
+        "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/6fc5dfb0-0b82-443f-830a-ba727e2a32a0/file:content/003998_robins_1874.pdf"
+      },
+      {
+        "label": "Samuel Howe’s 1905 probate entry",
+        "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/0ede8144-105a-4deb-bc76-28c378b641d3/file:content/002206_robertson_1905.pdf"
+      }
+    ]
+  },
+  "elizabeth-robins": {
+    "name": "Elizabeth Robins",
+    "facts": [],
+    "parents": [
+      "james-robins-baker",
+      "elizabeth-wale"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1851 South Petherton census, Cornhill",
+        "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
+      }
+    ]
+  },
+  "james-robins-son": {
+    "name": "James Robins",
+    "facts": [],
+    "parents": [
+      "james-robins-baker",
+      "elizabeth-wale"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1851 South Petherton census, Cornhill",
+        "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
+      }
+    ]
+  },
+  "george-howe-robins": {
+    "name": "George Howe Robins",
+    "facts": [
+      "Birth and death registered in Yeovil in early 1849. Died in infancy. Mother’s maiden surname recorded as Wale."
+    ],
+    "parents": [
+      "james-robins-baker",
+      "elizabeth-wale"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "General Register Office birth index",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      }
+    ]
+  },
+  "susan-robins": {
+    "name": "Susan Robins",
+    "facts": [],
+    "parents": [
+      "james-robins-baker",
+      "elizabeth-wale"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1851 South Petherton census, Cornhill",
+        "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
+      }
+    ]
+  },
+  "john-robins-dock-clerk": {
+    "name": "John Robins",
+    "facts": [
+      "Born in South Petherton. Dock office clerk in Penarth in 1871."
+    ],
+    "parents": [
+      "james-robins-baker",
+      "elizabeth-wale"
+    ],
+    "spouses": [
+      "margaret-perkins"
+    ],
+    "children": [
+      "mary-elizabeth-robins",
+      "jennett-robins",
+      "samuel-john-robins"
+    ],
+    "sources": [
+      {
+        "label": "1851 South Petherton census, Cornhill",
+        "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
+      },
+      {
+        "label": "1871 Penarth census, John Street",
+        "url": "https://www.freecen.org.uk/search_records/67be5766b18f7c58367bd576"
+      },
+      {
+        "label": "James’s 1874 probate entry",
+        "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/6fc5dfb0-0b82-443f-830a-ba727e2a32a0/file:content/003998_robins_1874.pdf"
+      },
+      {
+        "label": "Samuel Howe’s 1905 probate entry",
+        "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/0ede8144-105a-4deb-bc76-28c378b641d3/file:content/002206_robertson_1905.pdf"
+      },
+      {
+        "label": "Samuel John’s baptism",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:FM92-YTL"
+      }
+    ],
+    "notes": [
+      "The age, birthplace and family probate records strongly identify the dock clerk with James and Elizabeth’s son on Cornhill. The 1866 Cardiff marriage index omits the groom’s father."
+    ]
+  },
+  "margaret-perkins": {
+    "name": "Margaret Perkins",
+    "facts": [
+      "Born in Llanblethian, Glamorgan. Lived in Penarth in 1871."
+    ],
+    "parents": [],
+    "spouses": [
+      "john-robins-dock-clerk"
+    ],
+    "children": [
+      "mary-elizabeth-robins",
+      "jennett-robins",
+      "samuel-john-robins"
+    ],
+    "sources": [
+      {
+        "label": "1871 Penarth census, John Street",
+        "url": "https://www.freecen.org.uk/search_records/67be5766b18f7c58367bd576"
+      },
+      {
+        "label": "General Register Office birth index",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      },
+      {
+        "label": "Samuel John’s baptism",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:FM92-YTL"
+      }
+    ]
+  },
+  "mary-elizabeth-robins": {
+    "name": "Mary Elizabeth Robins",
+    "facts": [
+      "Birth registered in 1867. Aged four in the 1871 census."
+    ],
+    "parents": [
+      "john-robins-dock-clerk",
+      "margaret-perkins"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "General Register Office birth index",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      },
+      {
+        "label": "1871 Penarth census, John Street",
+        "url": "https://www.freecen.org.uk/search_records/67be5766b18f7c58367bd576"
+      }
+    ]
+  },
+  "jennett-robins": {
+    "name": "Jennett Robins",
+    "facts": [
+      "Birth registered in 1868. Named Janet in the 1871 census, aged two."
+    ],
+    "parents": [
+      "john-robins-dock-clerk",
+      "margaret-perkins"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "General Register Office birth index",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      },
+      {
+        "label": "1871 Penarth census, John Street",
+        "url": "https://www.freecen.org.uk/search_records/67be5766b18f7c58367bd576"
+      }
     ]
   }
 } as Record<string, FamilyPerson>;

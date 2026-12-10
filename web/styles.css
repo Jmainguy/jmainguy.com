@@ -251,3 +251,12 @@
   .image-lightbox__image[data-zoomed="true"] { @apply max-h-none max-w-none cursor-zoom-out; }
   .image-lightbox__button { @apply cursor-pointer border border-white/30 bg-black/40 px-3 py-2 text-white hover:border-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white; }
 }
+
+.robins-line { margin-block: 3rem; max-width: 54rem; }
+.robins-line h2 { font-size: 1.7rem; font-weight: 700; }
+.robins-line > ol { list-style: none; padding-left: 1rem; margin-block: 1.5rem; }
+.robins-line > ol > li { border-left: 2px solid currentColor; padding: 0 0 1.4rem 1.25rem; position: relative; }
+.robins-line > ol > li::before { content: ""; position: absolute; left: -.33rem; top: .45rem; width: .55rem; height: .55rem; border-radius: 100%; background: currentColor; }
+.robins-line > ol > li:last-child { padding-bottom: 0; }
+.robins-line ul { display: flex; flex-wrap: wrap; gap: .25rem 1.3rem; margin: .5rem 0 0; padding-left: 1rem; list-style: disc; }
+.robins-line a { text-decoration: underline; text-underline-offset: .16em; }

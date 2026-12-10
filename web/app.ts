@@ -197,3 +197,42 @@ if (articleImages.length) {
     if (event.key === "ArrowRight") show(active + 1);
   });
 }
+
+const robinsLine = document.querySelector<HTMLOListElement>("[data-robins-line]");
+if (robinsLine) {
+  const generations = [
+    ["james-robins-baker", "elizabeth-wale", "South Petherton · baker and confectioner"],
+    ["john-robins-dock-clerk", "margaret-perkins", "Penarth · dock clerk"],
+    ["samuel-john-robins", "louisa-martha-attwood", "Wales, Yorkshire and Ontario · Baptist minister"],
+    ["gwendolyn-louise-robins", "herbert-layton-mainguy", "Ottawa · civil service sorter"],
+  ];
+  const profileLink = (id: string) => {
+    const link = document.createElement("a");
+    link.href = "/family/#" + id;
+    link.textContent = family[id].name;
+    return link;
+  };
+  generations.forEach(([id, spouse, detail], index) => {
+    const row = document.createElement("li");
+    const couple = document.createElement("strong");
+    couple.append(profileLink(id), " and ", profileLink(spouse));
+    const place = document.createElement("p");
+    place.textContent = detail;
+    const children = document.createElement("ul");
+    for (const child of family[id].children) {
+      if (!family[child].parents.includes(spouse)) continue;
+      const item = document.createElement("li");
+      const link = profileLink(child);
+      if (child === generations[index + 1]?.[0]) {
+        const direct = document.createElement("strong");
+        direct.append(link);
+        item.append(direct);
+      } else {
+        item.append(link);
+      }
+      children.append(item);
+    }
+    row.append(couple, place, children);
+    robinsLine.append(row);
+  });
+}
