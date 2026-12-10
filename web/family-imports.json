@@ -13266,10 +13266,17 @@
     "children": [
       "andrew-pinkie"
     ],
+    "notes": [
+      "The October 30, 1532 settlement names Janet Borthwick as John’s stepmother. It grants forty acres to his eldest son Andrew and Andrew’s wife Margaret Abercromby. A Crown account dated October 26, 1548 expressly identifies the elder John as the grandfather of the younger John who took possession of the lands."
+    ],
     "sources": [
       {
         "label": "1532 settlement, entry 2800",
         "url": "https://archive.org/details/registrummagnisi03scot/mode/1up?q=Abircrummy"
+      },
+      {
+        "label": "Scottish Exchequer Rolls, October 26, 1548, printed page 448",
+        "url": "https://archive.org/details/rotuliscaccariir18scot/page/448/mode/1up"
       }
     ]
   },
@@ -13384,7 +13391,8 @@
       "james-scott-anstruther"
     ],
     "notes": [
-      "The 1548 inheritance record names his father. His father’s wife Margaret Abercromby appears in the 1532 settlement."
+      "The 1548 inheritance record names his father. His father’s wife Margaret Abercromby appears in the 1532 settlement.",
+      "The October 2, 1548 Fife inheritance record identifies John as Andrew’s son and heir and records his father’s death at Pinkiecleuch. The October 26 Crown account identifies John’s grandfather by name and reserves the customary third for the elder John’s widow. The account leaves her unnamed."
     ],
     "sources": [
       {
@@ -13394,6 +13402,10 @@
       {
         "label": "Great Seal register IV, entries 357, 2032 and 2513",
         "url": "https://archive.org/details/registrummagnisi04scot"
+      },
+      {
+        "label": "Scottish Exchequer Rolls, October 26, 1548, printed page 448",
+        "url": "https://archive.org/details/rotuliscaccariir18scot/page/448/mode/1up"
       }
     ]
   },
