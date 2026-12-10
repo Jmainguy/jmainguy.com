@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.2...v1.13.3) (2026-12-10)
+
+
+### Bug Fixes
+
+* cite original Creel schedules and the Hargrove deed ([ac85270](https://github.com/Jmainguy/jmainguy.com/commit/ac85270096a189f784a57785a9a1cdde7f7f7b2f))
+
 ## [1.13.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.1...v1.13.2) (2026-12-10)
 
 
