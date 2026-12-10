@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.11...v1.15.0) (2026-12-10)
+
+
+### Features
+
+* center the tree on Jonathan and show couples and sibling relationships ([bf68b3c](https://github.com/Jmainguy/jmainguy.com/commit/bf68b3c91eac450a225c85ce05d44749875aca9a))
+
 ## [1.14.11](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.10...v1.14.11) (2026-12-10)
 
 
