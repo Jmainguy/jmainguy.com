@@ -6445,12 +6445,17 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "New South Wales Government Gazette, October 25, 1837, p. 794, first grant",
         "url": "https://gazette.slv.vic.gov.au/images/1837/N/general/300.pdf#page=12"
+      },
+      {
+        "label": "Henry Cockburn, Examination of the Trials for Sedition, vol. II, pp. 219–222",
+        "url": "https://archive.org/details/anexaminationtr00cockgoog/page/219/mode/2up"
       }
     ],
     "notes": [
       "Gilbert received a royal free pardon in 1823. He worked for the Sydney Gazette before becoming under sheriff. His indexed obituary reports that he died May 1, 1828, aged 37.",
       "Thomas M’Culloch wrote home that he often saw Gilbert in Sydney, identified him as the former printer of the Spirit of the Union and described him working as a schoolmaster.",
-      "The October 1837 New South Wales Government Gazette lists Gilbert McLeod as the original donee of 100 acres at Stockrington. The May 2 decision names Edward Biddulph as grantee."
+      "The October 1837 New South Wales Government Gazette lists Gilbert McLeod as the original donee of 100 acres at Stockrington. The May 2 decision names Edward Biddulph as grantee.",
+      "Gilbert’s lawyer Henry Cockburn later credited the case with prompting his own study of Scottish sedition trials. He also wrote about the selection of juries in the Edinburgh Review."
     ]
   },
   "catherine-mcleod-sydney": {

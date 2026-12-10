@@ -13599,6 +13599,9 @@
     "children": [
       "philip-worcester"
     ],
+    "notes": [
+      "On April 7, 1622, Sir Robert interpreted Count Schwarzenberg’s address to King James, rendering the ambassador’s German speech in English. The contemporary pamphlet identifies him as a gentleman of the king’s privy chamber."
+    ],
     "sources": [
       {
         "label": "Robert’s parish reference",
@@ -13607,6 +13610,10 @@
       {
         "label": "Doncaster register",
         "url": "https://archive.org/details/yorkshiremarriag03blag/page/43/mode/1up"
+      },
+      {
+        "label": "The Huntington, London pamphlet recording the 1622 audience",
+        "url": "https://www.huntington.org/collections/lib-433855"
       }
     ]
   },
