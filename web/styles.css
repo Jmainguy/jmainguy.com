@@ -35,14 +35,13 @@
   .site-header { @apply mx-auto mt-3 flex w-[calc(100%-1.5rem)] max-w-[98rem] items-stretch border-2 border-ink bg-paper dark:border-white; }
   .dark .site-header { background-color: var(--palette-dark-bg); }
   .wordmark { @apply flex items-center px-3 font-mono text-sm font-black no-underline sm:px-6; }
-  .wordmark-logo { @apply relative mr-3 block h-10 w-10 shrink-0; }
+  .wordmark-logo { @apply relative sm:mr-3 block h-10 w-10 shrink-0; }
   .wordmark-logo img { @apply absolute inset-0 h-full w-full object-contain; }
   .wordmark-logo-dark { @apply hidden; }
   .dark .wordmark-logo-light { @apply hidden; }
   .dark .wordmark-logo-dark { @apply block; }
   .site-nav { @apply flex flex-1 items-stretch font-mono text-[0.6rem] font-black uppercase tracking-[0.1em] sm:text-[0.64rem]; }
-  .site-nav > a { @apply hidden flex-1 items-center justify-center border-l-2 border-ink px-3 no-underline hover:bg-acid hover:text-ink dark:border-white sm:flex lg:px-6; }
-  .site-nav > a:first-child, .site-nav > a:nth-child(2) { @apply flex; }
+  .site-nav > a { @apply flex flex-1 items-center justify-center border-l-2 border-ink px-1 no-underline hover:bg-acid hover:text-ink dark:border-white sm:px-3 lg:px-6; }
   .theme-toggle { @apply flex min-h-12 min-w-12 cursor-pointer items-center justify-center gap-2 border-0 border-l-2 border-ink bg-transparent px-3 font-mono text-current hover:bg-moss hover:text-white dark:border-white; }
 
   .intro-shell { @apply mx-auto mt-4 w-full max-w-[100rem] px-3 sm:px-7 lg:px-10; }

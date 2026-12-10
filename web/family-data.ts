@@ -2661,6 +2661,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Bertha’s marriage application",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DRTS-R73"
+      },
+      {
+        "label": "Pennsylvania 1913 death index, p. 279",
+        "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1913/D-13%20K-L.pdf#page=279"
       }
     ],
     "parents": [],
@@ -2670,6 +2674,9 @@ export const family: Record<string, FamilyPerson> = {
       "bertha-lockman",
       "herbert-lockman-jr",
       "martha-lockman"
+    ],
+    "notes": [
+      "The Philadelphia death index records Blanche Lockman on February 20, 1913 (certificate 21528). Her daughter Bertha later named her as Blanche Little."
     ]
   },
   "jennie-lockman": {
@@ -2859,7 +2866,10 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
       }
     ],
-    "parents": [],
+    "parents": [
+      "joe-williams-saluda",
+      "malinda-mother-of-ned"
+    ],
     "spouses": [],
     "children": [
       "dennis-williams-sr-parent",
@@ -2875,7 +2885,8 @@ export const family: Record<string, FamilyPerson> = {
       "inez-williams"
     ],
     "notes": [
-      "Ned’s 1930 death certificate names Joe Williams and Malinda as his parents and gives Saluda, South Carolina, as their birthplace."
+      "Ned’s 1930 death certificate names Joe Williams and Malinda as his parents and gives Saluda, South Carolina, as their birthplace.",
+      "Ned died July 11, 1930, in Greenwood Township. His death certificate describes him as a married farmer, names his wife Mariah and gives his birthplace as Saluda."
     ]
   },
   "mariah-williams": {
@@ -2987,6 +2998,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Dennis and Elizabeth’s marriage application",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DR9N-N6"
+      },
+      {
+        "label": "Evans household, sheet 10A, lines 15–19",
+        "url": "https://archive.org/details/13thcensus1910po181unit/page/n592/mode/1up"
       }
     ],
     "parents": [],
@@ -2994,6 +3009,9 @@ export const family: Record<string, FamilyPerson> = {
     "children": [
       "elizabeth-gaskin",
       "alfonzo-gaskin"
+    ],
+    "notes": [
+      "In Evans, Georgia, in 1910, Philis reported three children born and three living. The three at home were Alphonso, Elizabeth and Susana. The evidence leaves open whether Susana and the later Philadelphia bride Sarah were the same daughter."
     ]
   },
   "elizabeth-gaskin": {
@@ -3554,10 +3572,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Bryan County court abstracts, June 1800",
         "url": "https://www.obcgs.com/wp-content/uploads/2023/02/Abstracts-of-Court-Records-of-Bryan-Co.-GA-1929.pdf"
+      },
+      {
+        "label": "Bryan County jury list",
+        "url": "https://genealogytrails.com/geo/bryan/jury-list.htm"
+      },
+      {
+        "label": "Columbia County estate notice, March 1812",
+        "url": "https://newspaperarchive.com/augusta-chronicle-mar-13-1812-p-8/"
       }
     ],
     "notes": [
-      "In June 1800, Bryan County appointed Charles Clanton, Emanuel Harvey and Robert Partin to lay out a road from Bryan’s Cowpen Ferry to Partin’s Big Gap on the Bryan–Bulloch county line."
+      "In June 1800, Bryan County appointed Charles Clanton, Emanuel Harvey and Robert Partin to lay out a road from Bryan’s Cowpen Ferry to Partin’s Big Gap on the Bryan–Bulloch county line.",
+      "A Bryan County jury list names Charles Clanton in 1797. The 1812 Columbia County estate notice names Charles Clayton and connects his executors to the Doggett family. The Columbia estate cannot verify the Bryan County man’s children."
     ]
   },
   "hannah-christian-etheridge": {
@@ -3607,10 +3634,15 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Berrien County deed abstracts, Book A, page 20",
         "url": "https://docs.google.com/spreadsheets/d/13OWcff4fktWPnhLeEwF0HxJwvX1Of9cUHjs5D-6ySgA/edit"
+      },
+      {
+        "label": "Berrien County deed index, row 18",
+        "url": "https://docs.google.com/spreadsheets/d/13OWcff4fktWPnhLeEwF0HxJwvX1Of9cUHjs5D-6ySgA/edit#gid=0&range=A18:L18"
       }
     ],
     "notes": [
-      "Buddy places Samuel in Houston County in 1830. A deed abstract records Samuel B. Clanton of Irwin County selling land to Wiley Tyson in 1846."
+      "Buddy places Samuel in Houston County in 1830. A deed abstract records Samuel B. Clanton of Irwin County selling land to Wiley Tyson in 1846.",
+      "The index records Samuel B. Clanton selling District 10, Land Lot 8, to Wiley Tyson for $50 on March 28, 1846. It gives no acreage. The seller’s identification as Samuel Bernard rests on initials and locality."
     ]
   },
   "daniel-sidney-clanton": {
@@ -3917,12 +3949,17 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Fort Lauderdale telephone directory, August 1949",
         "url": "https://www.loc.gov/resource/gdcmassbookdig.usteledirec06906/?sp=469"
+      },
+      {
+        "label": "Hollywood Sun-Tattler, October 8, 1964, p. 9-A",
+        "url": "https://digitalarchives.broward.org/digital/collection/p16146coll7/id/37291"
       }
     ],
     "notes": [
       "Recorded as H. Vascoe Clanton in 1940. His reported age was 43. Buddy’s genealogy gives 1898 as his birth year.",
       "On April 8, 1940, Thelma reported that Vasco sharecropped near Hahira. The family rented its Boyett Road home for $2 a month. The owner of the fields is unknown.",
-      "Fort Lauderdale directories list H. V. and Hazel at 93 Dr Kennedy Homes in 1948 and at 920 SW 17th Street in 1949."
+      "Fort Lauderdale directories list H. V. and Hazel at 93 Dr Kennedy Homes in 1948 and at 920 SW 17th Street in 1949.",
+      "A 1964 service-award photograph identifies Henry V. Clanton in Broward County Port Authority maintenance. The caption gives no age or relatives to establish that the employee was Vasco."
     ]
   },
   "bura-jones-clanton": {
@@ -4182,10 +4219,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1891 census",
         "url": "https://www.familysearch.org/ark:/61903/1:1:4K94-RT2"
+      },
+      {
+        "label": "Ottawa death registration 10175",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:J6VJ-XF7"
+      },
+      {
+        "label": "Minnedosa passenger entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:2HG6-7NV"
       }
     ],
     "notes": [
-      "Baptized March 31, 1867 at St Philip and Jacob, Bristol. The baptism names both parents. Her birth registration supplies Boyer as her mother’s maiden surname."
+      "Baptized March 31, 1867 at St Philip and Jacob, Bristol. The baptism names both parents. Her birth registration supplies Boyer as her mother’s maiden surname.",
+      "Louisa returned from Liverpool to Quebec on the Minnedosa in June 1920. Her death registration records her death in Ottawa on April 18, 1921 and burial at Beechwood Cemetery on April 20."
     ]
   },
   "ralph-gladstone-robins": {
@@ -4538,6 +4584,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "James’s 1874 probate entry",
         "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/6fc5dfb0-0b82-443f-830a-ba727e2a32a0/file:content/003998_robins_1874.pdf"
       }
+    ],
+    "notes": [
+      "Died December 10, 1873 at the Cardiff Custom House. His son Samuel proved the will at Llandaff on January 27, 1874."
     ]
   },
   "elizabeth-wale": {
@@ -4571,7 +4620,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "General Register Office birth index",
         "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      },
+      {
+        "label": "Cathays Cemetery memorial transcription",
+        "url": "https://cathayscemetery.coffeecup.com/inscriptions_mnk.html"
       }
+    ],
+    "notes": [
+      "The Cathays Cemetery memorial records her death on April 25, 1879, aged 72."
     ]
   },
   "martha-robins": {
@@ -4615,7 +4671,9 @@ export const family: Record<string, FamilyPerson> = {
       "james-robins-baker",
       "elizabeth-wale"
     ],
-    "spouses": [],
+    "spouses": [
+      "jane-watkin-robins"
+    ],
     "children": [],
     "sources": [
       {
@@ -5869,7 +5927,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Muster heading for the Mary",
         "url": "https://www.freesettlerorfelon.com/searchaction.php?firstname=&page=1&ship=mary+1823"
+      },
+      {
+        "label": "Governor Brisbane’s confirmation of the pardon",
+        "url": "https://electricscotland.com/history/australia/historicalrecordsofaustralia11.pdf#page=184"
       }
+    ],
+    "notes": [
+      "Gilbert received a royal free pardon in 1823. He worked for the Sydney Gazette before becoming under sheriff. His indexed obituary reports that he died May 1, 1828, aged 37."
     ]
   },
   "catherine-mcleod-sydney": {
@@ -5897,7 +5962,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Asia voyage and muster reconstruction",
         "url": "https://www.freesettlerorfelon.com/convict_ship_asia_1820.htm"
+      },
+      {
+        "label": "Indexed Sydney death and funeral notices",
+        "url": "https://www.freesettlerorfelon.com/searchaction.php?firstname=&page=10&ship=&surname=mcleod"
       }
+    ],
+    "notes": [
+      "An April 1829 Sydney newspaper identified the deceased Catherine as Gilbert’s widow. Her burial place and birth surname remain unknown."
     ]
   },
   "george-mcleod-sydney": {
@@ -5923,6 +5995,57 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Asia voyage and muster reconstruction",
         "url": "https://www.freesettlerorfelon.com/convict_ship_asia_1820.htm"
+      }
+    ]
+  },
+  "joe-williams-saluda": {
+    "name": "Joe Williams",
+    "facts": [
+      "Named as Ned Williams’s father on Ned’s 1930 death certificate. The informant reported Saluda, South Carolina, as his birthplace."
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "edward-williams"
+    ],
+    "sources": [
+      {
+        "label": "1930 Greenwood death certificate, no. 12269",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6XL7-2NV"
+      }
+    ]
+  },
+  "malinda-mother-of-ned": {
+    "name": "Malinda",
+    "facts": [
+      "Named as Ned Williams’s mother on his 1930 death certificate. Williams is entered in the maiden-name field. Her birth surname remains uncertain."
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "edward-williams"
+    ],
+    "sources": [
+      {
+        "label": "1930 Greenwood death certificate, no. 12269",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6XL7-2NV"
+      }
+    ]
+  },
+  "jane-watkin-robins": {
+    "name": "Jane Watkin Robins",
+    "facts": [
+      "Samuel Howe’s wife, recorded aged 31 and born in Cardiff in 1871."
+    ],
+    "parents": [],
+    "spouses": [
+      "samuel-howe-robins"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "1871 Cardiff household at 7 Stuart Street",
+        "url": "https://www.freecen.org.uk/search_records/6aaf4aeaf7568aee1a41ccdd"
       }
     ]
   }
