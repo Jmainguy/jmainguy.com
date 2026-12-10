@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.13.9](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.8...v1.13.9) (2026-12-10)
+
+
+### Bug Fixes
+
+* distinguish Johnson household evidence and photo identifications ([e5e21e0](https://github.com/Jmainguy/jmainguy.com/commit/e5e21e0e86d34043cc0649c879ff9d2f8acaeda9))
+* document Sarah Gaskin and the Matthis family ([821cfb4](https://github.com/Jmainguy/jmainguy.com/commit/821cfb40d3e3f787f16b28f5203fe159346345b2))
+
 ## [1.13.8](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.7...v1.13.8) (2026-12-10)
 
 
