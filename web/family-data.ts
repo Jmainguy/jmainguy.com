@@ -4422,6 +4422,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Claude Ray Creel’s obituary",
         "url": "https://www.legacy.com/us/obituaries/nwfdailynews/name/claude-creel-obituary?id=24423223"
       }
+    ],
+    "notes": [
+      "Brett Johnson’s caption identifies Dorothy at the far left of the front row. John Henry Stewart Johnson sits between her and her mother, Nancy Kittrell Johnson. The contributor expressed uncertainty about the people in the back row."
     ]
   },
   "benjamin-alva-creel": {
@@ -4571,7 +4574,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Johnson family photograph, Perry County",
         "url": "https://genealogytrails.com/miss/perry/johnson.html"
+      },
+      {
+        "label": "Scott County census, 1880, household 204",
+        "url": "https://archive.org/details/10thcensus0663unit/page/n583/mode/1up"
+      },
+      {
+        "label": "Contributed Joseph Johnson family profile",
+        "url": "https://www.werelate.org/wiki/Person%3AJoseph_Johnson_%2890%29"
       }
+    ],
+    "notes": [
+      "A contributed genealogy names William Henry Johnson and Julia Annette Moreman as Joseph’s parents. The 1880 Scott County census records farmer William H. Johnson and his wife Nettie, both born in Georgia, with six Alabama-born children. The nine-year-old boy’s name appears as John E. The record leaves Joseph’s parentage and birthplace unresolved."
     ]
   },
   "nancy-kittrell": {
