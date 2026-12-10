@@ -74,7 +74,7 @@ A later newspaper profile dates their son Robert’s arrival in **Oakland Park**
 
 Herbert was injured in an automobile accident on **July 8, 1936**, and died the next day, **July 9**, in **Fort Lauderdale**, aged 47. The certificate names Gwendolyn as his wife and again gives his birthday and birthplace as October 14, 1888, in Ottawa. [Herbert’s original death certificate](https://www.familysearch.org/ark:/61903/3:1:S3HY-6WLS-JW3) ([local mirror](/records/mainguy/1936-florida-death-certificate-11774.pdf))
 
-My dad knew Gwendoline as **Granny Harris**. The cemetery survey lists her as **Gwendoline Mainguy Harriss**, with two s’s, at Lauderdale Memorial Park. The Florida death index gives her name as **Gwendolyn Harriss** and records her death on **April 3, 1974**, in Broward County. [Cemetery survey, block 20](https://www.learnwebskills.com/browardcem/lauderdale20.htm) · [Gwendolyn Harriss death index](https://www.familysearch.org/ark:/61903/1:1:VV8K-7T6)
+My dad knew Gwendoline as **Granny Harris**. The Lauderdale Memorial Park cemetery survey records her married surname as **Harriss**, with two s’s. The Florida death index gives her name as **Gwendolyn Harriss** and records her death on **April 3, 1974**, in Broward County. [Cemetery survey, block 20](https://www.learnwebskills.com/browardcem/lauderdale20.htm) · [Gwendolyn Harriss death index](https://www.familysearch.org/ark:/61903/1:1:VV8K-7T6)
 
 ### The Oakland Park telephone books
 
