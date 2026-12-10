@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.11.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.10.4...v1.11.0) (2026-12-10)
+
+
+### Features
+
+* publish the captioned portrait of Rev Samuel John Robins ([a07b2f9](https://github.com/Jmainguy/jmainguy.com/commit/a07b2f984535b089556cd98c21655e29dac1a208))
+
 ## [1.10.4](https://github.com/Jmainguy/jmainguy.com/compare/v1.10.3...v1.10.4) (2026-12-10)
 
 
