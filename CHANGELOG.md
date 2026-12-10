@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.5](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.4...v1.13.5) (2026-12-10)
+
+
+### Bug Fixes
+
+* cite Brockville resignation and complete Kittrell household evidence ([a3cddd9](https://github.com/Jmainguy/jmainguy.com/commit/a3cddd93644e64e0a1bca5d185ffb4f62c43f74f))
+
 ## [1.13.4](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.3...v1.13.4) (2026-12-10)
 
 
