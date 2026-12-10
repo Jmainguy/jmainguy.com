@@ -1,7 +1,7 @@
 import { family, familyStart, type FamilyPerson } from "./family-data";
 import { orderedParents } from "./family-parent-layout";
 
-import { households } from './family-households';
+import { birthKey, households } from './family-households';
 const root = document.documentElement;
 const themeButton = document.querySelector<HTMLButtonElement>("[data-theme-toggle]");
 const storedTheme = localStorage.getItem("theme");
@@ -94,8 +94,11 @@ if (familyExplorer) {
       const title = other ? `Children of ${[id, ...other.split('|')].map(key => escape(family[key].name)).join(" and ")}`
         : `Children of ${escape(node.name)} · other parent unrecorded`;
       const additional = (node.knownChildCounts?.[other] ?? 0) - ids.length;
+      const partialOrder = ids.length > 1 && !ids.every(child => family[child].birthOrder !== undefined);
+      const unknownDates = partialOrder && ids.some(child => !Number.isFinite(birthKey(family[child])));
+      const orderNote = unknownDates ? "<p>Children with recorded birth dates appear first. The remaining birth order is unknown.</p>" : "";
       const countNote = additional > 0 ? `<p>${additional} additional ${additional === 1 ? 'child' : 'children'} documented. Names await confirmation.</p>` : "";
-      return `<section class="family-household">${partner}${ids.length || additional > 0 ? `<h3>${title}</h3><div class="family-child-list">${ids.map(child => personCard(child, "Child")).join("")}</div>${countNote}` : ""}</section>`;
+      return `<section class="family-household">${partner}${ids.length || additional > 0 ? `<h3>${title}</h3>${orderNote}<div class="family-child-list">${ids.map(child => personCard(child, "Child")).join("")}</div>${countNote}` : ""}</section>`;
     }).join("");
     connector.hidden = groups.size === 0;
     const details = familyExplorer.querySelector<HTMLElement>('[data-family-details]')!;

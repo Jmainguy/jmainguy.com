@@ -1,8 +1,9 @@
 import type { FamilyPerson } from './family-data';
 
-function birthKey(person: FamilyPerson): number {
+export function birthKey(person: FamilyPerson): number {
   for (const fact of person.facts) {
     const birth = fact.match(/^(?:Born\s+(?:about\s+|in\s+)?|Birth registered.*?)([^.;]*?\b(\d{4})\b)/i)
+      ?? fact.match(/^((?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, ([12]\d{3})) (?:to|–|—)/i)
       ?? fact.match(/^()([12]\d{3})[–—-]/);
     if (!birth) continue;
     const month = birth[1].match(/(January|February|March|April|May|June|July|August|September|October|November|December)(?:\s+(\d{1,2}),)?/i);
