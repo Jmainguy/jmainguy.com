@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.16](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.15...v1.13.16) (2026-12-10)
+
+
+### Bug Fixes
+
+* distinguish documented Gaskin and Lockman relationships ([63074f3](https://github.com/Jmainguy/jmainguy.com/commit/63074f32ccb6e7dc73e1ea22c1c770a005556246))
+
 ## [1.13.15](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.14...v1.13.15) (2026-12-10)
 
 
