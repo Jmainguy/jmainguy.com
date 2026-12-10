@@ -5996,10 +5996,15 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Governor Brisbane’s confirmation of the pardon",
         "url": "https://electricscotland.com/history/australia/historicalrecordsofaustralia11.pdf#page=184"
+      },
+      {
+        "label": "M’Culloch’s printed letter home, National Library of Scotland",
+        "url": "https://digital.nls.uk/74460112"
       }
     ],
     "notes": [
-      "Gilbert received a royal free pardon in 1823. He worked for the Sydney Gazette before becoming under sheriff. His indexed obituary reports that he died May 1, 1828, aged 37."
+      "Gilbert received a royal free pardon in 1823. He worked for the Sydney Gazette before becoming under sheriff. His indexed obituary reports that he died May 1, 1828, aged 37.",
+      "Thomas M’Culloch wrote home that he often saw Gilbert in Sydney, identified him as the former printer of the Spirit of the Union and described him working as a schoolmaster."
     ]
   },
   "catherine-mcleod-sydney": {
@@ -6031,10 +6036,15 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Indexed Sydney death and funeral notices",
         "url": "https://www.freesettlerorfelon.com/searchaction.php?firstname=&page=10&ship=&surname=mcleod"
+      },
+      {
+        "label": "Glasgow report beneath Andrew White’s letter, National Library of Scotland",
+        "url": "https://digital.nls.uk/74459948"
       }
     ],
     "notes": [
-      "An April 1829 Sydney newspaper identified the deceased Catherine as Gilbert’s widow. Her burial place and birth surname remain unknown."
+      "An April 1829 Sydney newspaper identified the deceased Catherine as Gilbert’s widow. Her burial place and birth surname remain unknown.",
+      "A Glasgow broadside reports that Mrs M’Leod and her family had joined her husband. Its April date conflicts with the Mary Ann’s recorded arrival in Sydney on May 20, 1822. The paragraph leaves the children unnamed."
     ]
   },
   "george-mcleod-sydney": {

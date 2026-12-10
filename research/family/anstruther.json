@@ -863,10 +863,25 @@
       {
         "label": "Peter Nicholas Maingy’s will",
         "url": "https://discovery.nationalarchives.gov.uk/details/r/D124998"
+      },
+      {
+        "label": "Hobart customs ledger, Wave passengers",
+        "url": "https://libraries.tas.gov.au/Digital/CUS33-1-1P034"
+      },
+      {
+        "label": "Hobart customs ledger, Alice passengers",
+        "url": "https://libraries.tas.gov.au/Digital/CUS33-1-1P055"
+      },
+      {
+        "label": "Sydney Gazette, April 9, 1829",
+        "url": "https://trove.nla.gov.au/newspaper/article/2192191"
       }
     ],
     "facts": [
       "Married Helen McLeod in New South Wales in 1830."
+    ],
+    "notes": [
+      "The family identifies William with Mr Maingy, a passenger from Europe aboard the Wave who arrived in Hobart on November 1, 1828. In March 1829 the Alice’s departure register paired Mr Mingay with Thomas Cumming. The Sydney Gazette records their arrival from Hobart on April 6. Neither ledger spells out William’s given names."
     ]
   },
   "colonel-child-philip": {
