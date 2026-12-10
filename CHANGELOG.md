@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.7](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.6...v1.14.7) (2026-12-10)
+
+
+### Bug Fixes
+
+* document Berkeley certificate honoring Ronald Lockman ([73e4e2f](https://github.com/Jmainguy/jmainguy.com/commit/73e4e2f4b08735e8ce4738267f755d19e1ffc46a))
+
 ## [1.14.6](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.5...v1.14.6) (2026-12-10)
 
 
