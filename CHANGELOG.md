@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.1...v1.13.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* document the Lockman marriage and wartime and census records ([0d67406](https://github.com/Jmainguy/jmainguy.com/commit/0d67406592bb46e461ad11910fb8f78451b16954))
+
 ## [1.13.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.0...v1.13.1) (2026-12-10)
 
 
