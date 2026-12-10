@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.8](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.7...v1.13.8) (2026-12-10)
+
+
+### Bug Fixes
+
+* document the Vineland crossing and Philadelphia household records ([8b71cdf](https://github.com/Jmainguy/jmainguy.com/commit/8b71cdf72c5427f62541886ba5838a36a8da3d17))
+
 ## [1.13.7](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.6...v1.13.7) (2026-12-10)
 
 
