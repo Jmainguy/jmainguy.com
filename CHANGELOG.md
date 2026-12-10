@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.5](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.4...v1.14.5) (2026-12-10)
+
+
+### Bug Fixes
+
+* add contemporary wedding, burial and civil rights sources ([41d272c](https://github.com/Jmainguy/jmainguy.com/commit/41d272c5ec0aac9fc553bf8a22a914229ac7e441))
+
 ## [1.14.4](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.3...v1.14.4) (2026-12-10)
 
 
