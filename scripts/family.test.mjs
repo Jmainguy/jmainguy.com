@@ -53,11 +53,12 @@ test('all relationships exist, are reciprocal, have no self links or ancestry cy
   }
 });
 
-test('every person is reachable from the existing Holden branch', () => {
+test('every person is reachable from Jonathan’s profile', () => {
+  assert.equal(familyStart, 'jonathan-mainguy');
   const seen = new Set(), todo = [familyStart];
   while(todo.length) {
     const id=todo.pop(); if(seen.has(id))continue; seen.add(id);
-    todo.push(...family[id].parents,...family[id].spouses,...family[id].children);
+    todo.push(...family[id].parents,...family[id].spouses,...family[id].children,...(family[id].siblings ?? []));
   }
   assert.equal(seen.size,Object.keys(family).length);
   assert.ok(seen.has('henry-vasco-clanton'));

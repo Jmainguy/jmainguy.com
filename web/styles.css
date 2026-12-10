@@ -265,3 +265,15 @@
 .family-child-list { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap: .75rem; }
 .family-details { margin: 2rem auto; max-width: 70rem; }
 .family-household .family-person::before { display: none; }
+.family-union { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .6rem; padding: 1rem; border-bottom: 2px solid currentColor; }
+.family-union > strong { font-size: 1.25rem; }
+.family-union .family-marriage { min-width: 2rem; }
+.family-union-partner { min-height: 0; padding: .65rem 1rem; }
+.family-union-partner span { margin-top: 0; }
+.family-sibling-list { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap: .8rem; }
+.family-sibling-list button { font-weight: bold; text-decoration: underline; text-underline-offset: .2rem; }
+.family-sibling-list small { display: block; }
+.family-notes figure img { width: min(15rem,100%); height: auto; }
+.family-notes h3 { font-weight: bold; margin-top: 1rem; }
+.family-notes li a { margin-top: .4rem; }
+.family-notes figure a { margin: 0; }

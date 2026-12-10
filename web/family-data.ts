@@ -3,6 +3,8 @@ import importedFamily from './family-imports.json';
 export type FamilyPerson = {
   name: string;
   facts: string[];
+  siblings?: string[];
+  portrait?: { url: string; caption: string };
   birthOrder?: number;
   knownChildCounts?: Record<string, number>;
   notes?: string[];
@@ -2670,7 +2672,7 @@ export const family: Record<string, FamilyPerson> = {
     "children": []
   },
   "jonathan-mainguy": {
-    "name": "Jonathan Mainguy",
+    "name": "Jonathan Seth Mainguy",
     "facts": [
       "Born November 15, 1985 in Winston-Salem, North Carolina"
     ],
@@ -3794,6 +3796,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1986 Broward deed, book 14033, page 193",
         "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/14033/193"
+      },
+      {
+        "label": "1950 Broward census, household 330 and supplemental line 12",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Florida/43290879-Florida-234524/43290879-Florida-234524-0030.jpg"
+      },
+      {
+        "label": "Louise Horne obituary transcription",
+        "url": "https://www.mesaieux.com/genealogy/louise_horne"
       }
     ],
     "parents": [
@@ -3811,7 +3821,15 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "The family identifies Charlie Jones as her father. The Broward judgment records that he and Corene had three children and leaves their names unstated.",
       "Plantation High School’s 1972 and 1973 yearbook indexes list Deborah under Horne. The indexed image sequences are 89 and 283 for 1972 and 184 for 1973. Her family recognized her in a portrait result. The available caption does not identify a specific student activity.",
-      "Her family identifies Laura and Bernie as her siblings and identifies Bernie as Rufus B. Horne, whose name appears on the 1986 Larkdale deed. That deed does not specify his parents."
+      "Her family identifies Laura and Bernie as her siblings and identifies Bernie as Rufus B. Horne, whose name appears on the 1986 Larkdale deed. That deed does not specify his parents.",
+      "The family remembers two brothers named Charles. The older brother fits Charles R. Horne Jr., who appears with Julia Mae and Rosevelt in the 1950 household of Charles R. Horne and Corene. The census identifies all three as children of Charles R. Horne and leaves their maternity open. The younger brother’s full recorded name is unknown.",
+      "Louise’s 2004 obituary counted seven surviving sisters and four surviving brothers. It leaves their names and shared parents unspecified. That count describes Louise’s siblings."
+    ],
+    "siblings": [
+      "laura-sister-of-deborah",
+      "rufus-b-horne",
+      "charles-younger-brother-of-deborah",
+      "charles-r-horne-jr"
     ]
   },
   "nehemiah-joel-williams": {
@@ -3859,7 +3877,7 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [],
     "children": [],
     "notes": [
-      "Family account from Jonathan Mainguy: His middle name honors his great-grandfather Holden Leonard Mainguy."
+      "His father, Jonathan Seth Mainguy, says Seth’s first name comes from Jonathan’s middle name. Holden honors Seth’s great-grandfather Holden Leonard Mainguy."
     ]
   },
   "cora-cora-beth-elizabeth-mainguy": {
@@ -4573,7 +4591,11 @@ export const family: Record<string, FamilyPerson> = {
       "On September 10, 1898, Samuel laid a foundation stone for the new Baptist chapel at Scapegoat Hill on behalf of his congregation. He left for Birchcliffe before the chapel opened. The church history includes his portrait.",
       "The Morrisburg Leader of March 30, 1911 reported that Samuel resigned his Brockville Baptist pastorate after a disagreement in the congregation. Many parishioners attended his service at Victoria Hall the preceding Sunday. Several Sunday school teachers resigned, and pupils left with them. The newspaper did not identify the issue in dispute.",
       "The 1913 Ottawa directory identifies Samuel as private secretary to William James Roche, superintendent general of Indian Affairs. The federal roster dates Samuel’s appointment to January 28, 1913."
-    ]
+    ],
+    "portrait": {
+      "url": "/records/mainguy/rev-samuel-john-robins.jpg",
+      "caption": "Rev. Samuel John Robins, as pictured in the 1921 chapel history."
+    }
   },
   "louisa-martha-attwood": {
     "name": "Louisa Martha Attwood",
@@ -6416,6 +6438,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Original census, lines 11–16",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Florida/43290879-Florida-234524/43290879-Florida-234524-0030.jpg"
       }
+    ],
+    "siblings": [
+      "deborah-williams"
     ]
   },
   "rosevelt-horne": {
@@ -7202,9 +7227,55 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://www.legacy.com/us/obituaries/atlanta/name/beverly-bradburn-stern-obituary?id=16566285"
       }
     ]
+  },
+  "laura-sister-of-deborah": {
+    "name": "Laura",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "siblings": [
+      "deborah-williams"
+    ],
+    "notes": [
+      "Identified by the family as Deborah’s sibling. The shared parentage remains unverified."
+    ]
+  },
+  "rufus-b-horne": {
+    "name": "Rufus B. “Bernie” Horne",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "siblings": [
+      "deborah-williams"
+    ],
+    "notes": [
+      "Identified by the family as Deborah’s sibling. The shared parentage remains unverified.",
+      "The 1986 Larkdale deed names Rufus B. Horne. The identification as Bernie comes from the family."
+    ],
+    "sources": [
+      {
+        "label": "1986 Broward deed, book 14033, page 193",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/14033/193"
+      }
+    ]
+  },
+  "charles-younger-brother-of-deborah": {
+    "name": "Charles (younger brother)",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "siblings": [
+      "deborah-williams"
+    ],
+    "notes": [
+      "Identified by the family as Deborah’s sibling. The shared parentage remains unverified."
+    ]
   }
 } as Record<string, FamilyPerson>;
 
 Object.assign(family, importedFamily);
 
-export const familyStart = "holden-leonard-mainguy";
+export const familyStart = "jonathan-mainguy";
