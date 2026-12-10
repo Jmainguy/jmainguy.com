@@ -6672,7 +6672,10 @@ export const family: Record<string, FamilyPerson> = {
   "bruce-bradburn": {
     "name": "Bruce Bradburn",
     "facts": [],
-    "parents": [],
+    "parents": [
+      "gordon-f-bradburn",
+      "romayne-mclaughlin"
+    ],
     "spouses": [
       "frances-creel"
     ],
@@ -6681,11 +6684,18 @@ export const family: Record<string, FamilyPerson> = {
       "kristen-oliver"
     ],
     "notes": [
-      "Family account from Jonathan Mainguy: Attended the University of Florida."
+      "Family account from Jonathan Mainguy: Attended the University of Florida.",
+      "Beverly’s obituary identifies Bruce and Barbara as her siblings and names their parents."
     ],
     "knownChildCounts": {
       "frances-creel": 2
-    }
+    },
+    "sources": [
+      {
+        "label": "Beverly Bradburn-Stern obituary, Atlanta Journal-Constitution",
+        "url": "https://www.legacy.com/us/obituaries/atlanta/name/beverly-bradburn-stern-obituary?id=16566285"
+      }
+    ]
   },
   "ryan-bradburn": {
     "name": "Ryan Bradburn",
@@ -6760,6 +6770,157 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [
       "ryan-bradburn"
     ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Beverly Bradburn-Stern obituary, Atlanta Journal-Constitution",
+        "url": "https://www.legacy.com/us/obituaries/atlanta/name/beverly-bradburn-stern-obituary?id=16566285"
+      }
+    ]
+  },
+  "gordon-f-bradburn": {
+    "name": "Gordon F. Bradburn",
+    "facts": [
+      "Air Force colonel and pilot."
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "beverly-bradburn-stern",
+      "barbara-bradburn",
+      "bruce-bradburn"
+    ],
+    "sources": [
+      {
+        "label": "Beverly Bradburn-Stern obituary, Atlanta Journal-Constitution",
+        "url": "https://www.legacy.com/us/obituaries/atlanta/name/beverly-bradburn-stern-obituary?id=16566285"
+      }
+    ]
+  },
+  "romayne-mclaughlin": {
+    "name": "Romayne McLaughlin Bradburn",
+    "facts": [
+      "Mother of Barbara, Beverly and Bruce."
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "beverly-bradburn-stern",
+      "barbara-bradburn",
+      "bruce-bradburn"
+    ],
+    "sources": [
+      {
+        "label": "Beverly Bradburn-Stern obituary, Atlanta Journal-Constitution",
+        "url": "https://www.legacy.com/us/obituaries/atlanta/name/beverly-bradburn-stern-obituary?id=16566285"
+      }
+    ]
+  },
+  "beverly-bradburn-stern": {
+    "name": "Beverly Bradburn-Stern",
+    "facts": [
+      "Died September 20, 2017 in Atlanta, aged 72. Her obituary describes her as the middle child."
+    ],
+    "parents": [
+      "gordon-f-bradburn",
+      "romayne-mclaughlin"
+    ],
+    "spouses": [
+      "edwin-h-stern"
+    ],
+    "children": [
+      "megan-romayne-stern"
+    ],
+    "sources": [
+      {
+        "label": "Beverly Bradburn-Stern obituary, Atlanta Journal-Constitution",
+        "url": "https://www.legacy.com/us/obituaries/atlanta/name/beverly-bradburn-stern-obituary?id=16566285"
+      }
+    ]
+  },
+  "barbara-bradburn": {
+    "name": "Barbara Bradburn",
+    "facts": [
+      "Sister of Beverly and Bruce."
+    ],
+    "parents": [
+      "gordon-f-bradburn",
+      "romayne-mclaughlin"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Beverly Bradburn-Stern obituary, Atlanta Journal-Constitution",
+        "url": "https://www.legacy.com/us/obituaries/atlanta/name/beverly-bradburn-stern-obituary?id=16566285"
+      }
+    ]
+  },
+  "edwin-h-stern": {
+    "name": "Edwin H. Stern",
+    "facts": [
+      "Married Beverly in 1980. Died in 1996."
+    ],
+    "parents": [],
+    "spouses": [
+      "beverly-bradburn-stern"
+    ],
+    "children": [
+      "megan-romayne-stern",
+      "richard-stern",
+      "dana-meline"
+    ],
+    "sources": [
+      {
+        "label": "Beverly Bradburn-Stern obituary, Atlanta Journal-Constitution",
+        "url": "https://www.legacy.com/us/obituaries/atlanta/name/beverly-bradburn-stern-obituary?id=16566285"
+      }
+    ]
+  },
+  "megan-romayne-stern": {
+    "name": "Megan Romayne Stern",
+    "facts": [
+      "Daughter of Beverly and Edwin."
+    ],
+    "parents": [
+      "edwin-h-stern",
+      "beverly-bradburn-stern"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Beverly Bradburn-Stern obituary, Atlanta Journal-Constitution",
+        "url": "https://www.legacy.com/us/obituaries/atlanta/name/beverly-bradburn-stern-obituary?id=16566285"
+      }
+    ]
+  },
+  "richard-stern": {
+    "name": "Richard Stern",
+    "facts": [
+      "Identified as Beverly’s stepson in her obituary."
+    ],
+    "parents": [
+      "edwin-h-stern"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Beverly Bradburn-Stern obituary, Atlanta Journal-Constitution",
+        "url": "https://www.legacy.com/us/obituaries/atlanta/name/beverly-bradburn-stern-obituary?id=16566285"
+      }
+    ]
+  },
+  "dana-meline": {
+    "name": "Dana Meline",
+    "facts": [
+      "Identified as Beverly’s stepdaughter in her obituary."
+    ],
+    "parents": [
+      "edwin-h-stern"
+    ],
+    "spouses": [],
     "children": [],
     "sources": [
       {
