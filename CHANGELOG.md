@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.9.4...v1.10.0) (2026-12-10)
+
+
+### Features
+
+* publish Gwen Robins family history ([490155e](https://github.com/Jmainguy/jmainguy.com/commit/490155e036e4e29186518c831a88cc9cb8473aef))
+
 ## [1.9.4](https://github.com/Jmainguy/jmainguy.com/compare/v1.9.3...v1.9.4) (2026-12-09)
 
 
