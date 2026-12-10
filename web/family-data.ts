@@ -3513,6 +3513,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Judgment, findings 3–5",
         "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/8182/600"
+      },
+      {
+        "label": "Plantation High School yearbook listings",
+        "url": "https://plantationhighschoolalumni.com/yearbooks.html"
       }
     ],
     "parents": [
@@ -3528,7 +3532,8 @@ export const family: Record<string, FamilyPerson> = {
       "leah-williams"
     ],
     "notes": [
-      "The family identifies Charlie Jones as her father. The Broward judgment records that he and Corene had three children and leaves their names unstated."
+      "The family identifies Charlie Jones as her father. The Broward judgment records that he and Corene had three children and leaves their names unstated.",
+      "Plantation High School’s 1972 and 1973 yearbook indexes list Deborah under Horne. The indexed image sequences are 89 and 283 for 1972 and 184 for 1973. Her family recognized her in a portrait result. The available caption does not identify a specific student activity."
     ]
   },
   "nehemiah-joel-williams": {
