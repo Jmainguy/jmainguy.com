@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.12](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.11...v1.13.12) (2026-12-10)
+
+
+### Bug Fixes
+
+* cite Louisa Robins crossings and Ralph’s Ottawa employment ([0f46cf9](https://github.com/Jmainguy/jmainguy.com/commit/0f46cf9e52d4d81c2b0c5e5fa677018e33c89d44))
+
 ## [1.13.11](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.10...v1.13.11) (2026-12-10)
 
 
