@@ -3182,14 +3182,27 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Philadelphia household, 1940",
         "url": "https://www.familysearch.org/ark:/61903/1:1:KQ44-4KR"
+      },
+      {
+        "label": "Gloucester County deed book 1242, page 1125; access easement, book 2596, page 62",
+        "url": "https://i2e.uslandrecords.com/NJ/Gloucester/"
+      },
+      {
+        "label": "1950 Monroe Township census, lines 22–29",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-New_Jersey/43290879-New_Jersey-161324/43290879-New_Jersey-161324-0021.jpg"
       }
     ],
     "parents": [
       "dennis-williams-sr-parent",
       "elizabeth-gaskin"
     ],
-    "spouses": [],
-    "children": []
+    "spouses": [
+      "frederick-hargrove"
+    ],
+    "children": [],
+    "notes": [
+      "The family identifies Ramona Williams as Ramona Hargrove. The 1950 census places daughter Remona in Dennis and Elizabeth’s household beside Will and Fannie Dudley. In July 1972 Fannie, by then widowed, conveyed 9.22 acres to Frederick Hargrove and his wife Ramona for a stated $1. The 1995 Arbours agreement granted access over adjoining land. A county index search through December 1, 2026 found no subsequent sale of their tract."
+    ]
   },
   "carl-benny-williams": {
     "name": "Carl Benny Williams",
@@ -4446,10 +4459,29 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Mississippi state enumeration, Jones County, scan 226",
         "url": "https://da.mdah.ms.gov/series/sos/jones/100/1880/detail/40930"
+      },
+      {
+        "label": "Jones County school enumeration, Erata, 1885",
+        "url": "/records/creel/1885-erata-school-enumeration.jpg"
+      },
+      {
+        "label": "Jones County census, Charles and Hattie with Ben, 1900",
+        "url": "/records/creel/1900-creel-household.jpg"
+      },
+      {
+        "label": "Jones County census, Charley and Hattie with Alva, 1910",
+        "url": "/records/creel/1910-creel-household.jpg"
+      },
+      {
+        "label": "Mississippi death index, 1922",
+        "url": "/records/creel/1922-death-index.jpg"
       }
     ],
     "notes": [
-      "The 1880 Mississippi state enumeration calls twelve-year-old C. E. Creel an orphan and field hand. The federal census lists him as a hired boy with W. J. Smith. Neither record names his parents."
+      "The 1880 Mississippi state enumeration calls twelve-year-old C. E. Creel an orphan and field hand. The federal census lists him as a hired boy with W. J. Smith. Neither record names his parents.",
+      "The 1885 Erata school enumeration lists C. E. Creel, seventeen, with a guardian indicated but unnamed. Alexander Creel appears on the next line in a list grouped by surname initial. Their relationship remains unknown.",
+      "In 1900 and 1910 Charles’s household reported both his parents born in Mississippi. The schedules place his son Ben, later recorded as Alva, with Charles and Hattie. Isaac and Catharine Creel lived near Charles’s future employer in 1870, but no record reviewed identifies them as his parents.",
+      "Mississippi’s 1922 death index records him as Charlie E. Creel, certificate 14841."
     ]
   },
   "hattie-melinda-bonner": {
@@ -6133,6 +6165,23 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Philadelphia marriage, March 17, 1914",
         "url": "https://www.familysearch.org/ark:/61903/1:1:Q299-FJMC"
+      }
+    ]
+  },
+  "frederick-hargrove": {
+    "name": "Frederick Hargrove",
+    "facts": [
+      "Named with his wife Ramona in their 1972 Monroe Township deed."
+    ],
+    "parents": [],
+    "spouses": [
+      "ramona-williams"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Gloucester County deed book 1242, page 1125; access easement, book 2596, page 62",
+        "url": "https://i2e.uslandrecords.com/NJ/Gloucester/"
       }
     ]
   }
