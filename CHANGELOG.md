@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.4](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.3...v1.14.4) (2026-12-10)
+
+
+### Bug Fixes
+
+* document colonial land grants and family employment and rally records ([e9f6d7f](https://github.com/Jmainguy/jmainguy.com/commit/e9f6d7f0e8c7aa563987e63414457aa17f88ce0c))
+
 ## [1.14.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.2...v1.14.3) (2026-12-10)
 
 
