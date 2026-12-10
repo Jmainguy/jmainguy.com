@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.0...v1.15.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* document the Horne siblings in school, census and deed records ([74d8657](https://github.com/Jmainguy/jmainguy.com/commit/74d8657b1ce433a8810f9567295b2830d14862db))
+
 ## [1.15.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.11...v1.15.0) (2026-12-10)
 
 
