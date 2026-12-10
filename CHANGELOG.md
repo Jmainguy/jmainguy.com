@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.10](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.9...v1.13.10) (2026-12-10)
+
+
+### Bug Fixes
+
+* trace Christine Matthis and her documented children ([41e3701](https://github.com/Jmainguy/jmainguy.com/commit/41e3701660b16c8f0e0ad09502b8856d60c199d4))
+
 ## [1.13.9](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.8...v1.13.9) (2026-12-10)
 
 
