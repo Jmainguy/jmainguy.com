@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.4](https://github.com/Jmainguy/jmainguy.com/compare/v1.10.3...v1.10.4) (2026-12-10)
+
+
+### Bug Fixes
+
+* cite a readable scan for Samuel’s Scapegoat Hill pastorate ([40b8c71](https://github.com/Jmainguy/jmainguy.com/commit/40b8c71b5ccdea81aea97c7b2fc01e73044eabd5))
+
 ## [1.10.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.10.2...v1.10.3) (2026-12-10)
 
 
