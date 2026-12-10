@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.17](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.16...v1.13.17) (2026-12-10)
+
+
+### Bug Fixes
+
+* include Deborah Horne’s documented school years ([86e12ea](https://github.com/Jmainguy/jmainguy.com/commit/86e12ea1db3b97d131fa13fb273d9b90cd3450c9))
+
 ## [1.13.16](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.15...v1.13.16) (2026-12-10)
 
 
