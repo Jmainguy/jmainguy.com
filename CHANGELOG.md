@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.8](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.7...v1.14.8) (2026-12-10)
+
+
+### Bug Fixes
+
+* connect Maryland deeds and Oakland Park records to family profiles ([9df07a6](https://github.com/Jmainguy/jmainguy.com/commit/9df07a683be381ce9436947914bd5ca1b7db6a47))
+
 ## [1.14.7](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.6...v1.14.7) (2026-12-10)
 
 
