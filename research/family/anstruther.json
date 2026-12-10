@@ -907,7 +907,15 @@
       {
         "label": "Peter Nicholas Maingy’s will",
         "url": "https://discovery.nationalarchives.gov.uk/details/r/D124998"
+      },
+      {
+        "label": "Mary Maingy, administration with will annexed, PROB 11/1753/149",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D188719"
       }
+    ],
+    "notes": [
+      "Peter Nicholas called himself son of Peter and named his wife Euphemia Anstruther. His will records lifetime advances of £280 to William Anstruther, £414 to Robert Alexander and £610 to his late son Edwin. It also names Martha Mansell, Margaret Rivoire, Jane and Marianne. The London probate was granted June 1, 1848.",
+      "In March 1829 Peter Nicholas administered the will of his aunt Mary Maingy. She named Peter and Nicholas as her brothers. This establishes Nicholas as William Anstruther Maingy’s great-uncle. The will leaves his identification with the captain of the Lord Chatham open."
     ]
   },
   "william-anstruther-maingy": {
@@ -993,6 +1001,17 @@
       {
         "label": "St Andrews life of James Lumsden",
         "url": "https://www.st-andrews.ac.uk/history/ssne/item.php?id=3003"
+      }
+    ]
+  },
+  "pierre-36": {
+    "notes": [
+      "Mary named Peter Nicholas Maingy as her brother. She directed her estate to repay £650 that her niece Martha Mansell Maingy had lent to her father, Peter Nicholas. Her niece Margaret Rivoire received the residue and appears as Margaret Corfe in the London probate of February 12, 1845."
+    ],
+    "sources": [
+      {
+        "label": "Mary Maingy, registered will, PROB 11/2012/311",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D103801"
       }
     ]
   }

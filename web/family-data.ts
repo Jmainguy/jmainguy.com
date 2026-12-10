@@ -3979,6 +3979,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Georgia Probate Records marriage index, select Berrien and search Johnson with Clanton",
         "url": "https://www.georgiaprobaterecords.com/Marriage/SearchMarriages.aspx"
+      },
+      {
+        "label": "Berrien County marriage book, C index, entry for page 34",
+        "url": "https://vault.georgiaarchives.org/digital/collection/countyfilm/id/190075"
       }
     ],
     "notes": [
@@ -3986,7 +3990,8 @@ export const family: Record<string, FamilyPerson> = {
       "On April 8, 1940, Thelma reported that Vasco sharecropped near Hahira. The family rented its Boyett Road home for $2 a month. The owner of the fields is unknown.",
       "Fort Lauderdale directories list H. V. and Hazel at 93 Dr Kennedy Homes in 1948 and at 920 SW 17th Street in 1949.",
       "A 1964 service-award photograph identifies Henry V. Clanton in Broward County Port Authority maintenance. The caption gives no age or relatives to establish that the employee was Vasco.",
-      "The Clanton genealogy identifies Allene Clanton as Vasco’s sister. The Berrien marriage register independently records her marriage to B.S. Johnson on December 26, 1909. That entry gives no parents or siblings."
+      "The Clanton genealogy identifies Allene Clanton as Vasco’s sister. The Berrien marriage register independently records her marriage to B.S. Johnson on December 26, 1909. That entry gives no parents or siblings.",
+      "Family research identifies Leland Clanton as Vasco’s brother. Berrien County recorded Leland’s marriage to Hattie E. Coppage on June 25, 1916. The marriage index establishes the couple; it gives no sibling relationship."
     ]
   },
   "bura-jones-clanton": {
@@ -4064,7 +4069,8 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "Buddy’s genealogy spells her maiden surname Livington. The marriage date and maiden spelling await confirmation.",
       "Thelma gave her age as 36 and her birthplace as Georgia in the 1940 census. A possible match in the 1910 New River household is Telma, daughter of William D. and Rebecca Livingston.",
-      "If the New River identification is correct, her siblings included Henry C., Audrey and Hillman. Henry’s later household also identifies John C. and Ruth as siblings."
+      "If the New River identification is correct, her siblings included Henry C., Audrey and Hillman. Henry’s later household also identifies John C. and Ruth as siblings.",
+      "Thelma supplied the family’s 1940 census answers on Boyett Road. She reported living on a Lowndes County farm in 1935 and completing one year of high school. In 1940 the family rented their house for two dollars a month. Vasco worked as a sharecropper. Billie, Hazel and Hill were at home."
     ]
   },
   "billie-clanton": {
