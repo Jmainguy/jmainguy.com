@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.19...v1.14.0) (2026-12-10)
+
+
+### Features
+
+* show children by documented parents and expand family profiles ([f785cb8](https://github.com/Jmainguy/jmainguy.com/commit/f785cb8b986daa4b436de9c20cae8ff981e6c197))
+
 ## [1.13.19](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.18...v1.13.19) (2026-12-10)
 
 
