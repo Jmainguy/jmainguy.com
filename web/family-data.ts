@@ -3530,6 +3530,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Plantation High School yearbook listings",
         "url": "https://plantationhighschoolalumni.com/yearbooks.html"
+      },
+      {
+        "label": "1986 Broward deed, book 14033, page 193",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/14033/193"
       }
     ],
     "parents": [
@@ -3546,7 +3550,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The family identifies Charlie Jones as her father. The Broward judgment records that he and Corene had three children and leaves their names unstated.",
-      "Plantation High School’s 1972 and 1973 yearbook indexes list Deborah under Horne. The indexed image sequences are 89 and 283 for 1972 and 184 for 1973. Her family recognized her in a portrait result. The available caption does not identify a specific student activity."
+      "Plantation High School’s 1972 and 1973 yearbook indexes list Deborah under Horne. The indexed image sequences are 89 and 283 for 1972 and 184 for 1973. Her family recognized her in a portrait result. The available caption does not identify a specific student activity.",
+      "Her family identifies Laura and Bernie as her siblings and identifies Bernie as Rufus B. Horne, whose name appears on the 1986 Larkdale deed. That deed does not specify his parents."
     ]
   },
   "nehemiah-joel-williams": {
