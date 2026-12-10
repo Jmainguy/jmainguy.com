@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.12.0...v1.13.0) (2026-12-10)
+
+
+### Features
+
+* add family navigation and connect sourced ancestry branches ([ff3094f](https://github.com/Jmainguy/jmainguy.com/commit/ff3094fe259c544c806dcebf814cca2a3166c9cd))
+
 ## [1.12.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.11.0...v1.12.0) (2026-12-10)
 
 
