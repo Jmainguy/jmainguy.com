@@ -647,6 +647,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Florida death certificate, state file 11774",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6WLS-JW3"
+      },
+      {
+        "label": "Herbert and Gwendoline, with the family’s deeds, censuses and military records",
+        "url": "/logbook/herbert-and-gwendoline-mainguy/"
+      },
+      {
+        "label": "Herbert’s Canadian military service file",
+        "url": "https://central.bac-lac.gc.ca/.item/?id=B5854-S044&app=PfFww&op=pdf"
       }
     ],
     "facts": [
@@ -669,6 +677,9 @@ export const family: Record<string, FamilyPerson> = {
       "john-herbert-layton-mainguy",
       "william-anstruther-mainguy-2",
       "florence-gwen-mainguy"
+    ],
+    "notes": [
+      "Herbert enlisted in November 1914. His commission in the 8th Canadian Mounted Rifles took effect three days after his August 2, 1915 marriage to Gwendoline at Saint George’s in Ottawa. The 1921 census records him as a draughtsman. The 1930 census places him at the Sparrows Point steel plant as a stationary engineer, and the 1935 Florida census records him as a bookkeeper."
     ]
   },
   "gwendolyn-louise-robins": {
@@ -732,10 +743,23 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Original census page, lines 9–13",
         "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-223031%2F43290879-Florida-223031-0007.jpg/full/full/0/default.jpg"
+      },
+      {
+        "label": "Herbert and Gwendoline, with the family’s deeds, censuses and military records",
+        "url": "/logbook/herbert-and-gwendoline-mainguy/"
+      },
+      {
+        "label": "Rouses Point border manifest, front",
+        "url": "/records/mainguy/1922-rouses-point-border-manifest-front.pdf"
+      },
+      {
+        "label": "Rouses Point border manifest, reverse",
+        "url": "/records/mainguy/1922-rouses-point-border-manifest-back.pdf"
       }
     ],
     "notes": [
-      "The 1950 census records her as Gwendolyn Harriss, a South Wales-born widow at 349 SE 1st Street in Oakland Park. Her daughter Dorothy and son-in-law William Hasenauer lived with her. Herbert and Alice Mainguy formed a separate household at the same address."
+      "The 1950 census records her as Gwendolyn Harriss, a South Wales-born widow at 349 SE 1st Street in Oakland Park. Her daughter Dorothy and son-in-law William Hasenauer lived with her. Herbert and Alice Mainguy formed a separate household at the same address.",
+      "In 1921 Gwendoline and Herbert lived at 201 Waverley in Ottawa with Constance, Robert and Gwendoline’s sister Maud. All five headed for Vineland, New Jersey. Herbert’s railway entry gives December 27, 1921 at Rouses Point. The family manifest carries a January 1922 stamp. Later, Herbert and Gwendoline bought a Chesapeake Terrace lot in Maryland in 1925 and sold it back in 1926. By 1930 they were renting at 1221 Forest Road in Sparrows Point."
     ]
   },
   "helen-mcleod-mainguy": {
@@ -2807,6 +2831,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "2006 Philadelphia deed, instrument 51374599",
         "url": "https://epayss.phila-records.com/web/document/DOCC51374599?search=DOCSEARCH1076S2"
+      },
+      {
+        "label": "1949 manuscript groom index, Williams (Lockman) Dalles",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6Q47-8YL"
       }
     ],
     "parents": [
@@ -2827,7 +2855,8 @@ export const family: Record<string, FamilyPerson> = {
       "ann-graham-williams"
     ],
     "notes": [
-      "The Philadelphia deed traces Vivian and Dallas’s joint ownership to November 8, 1957 and records her death on September 30, 2004."
+      "The Philadelphia deed traces Vivian and Dallas’s joint ownership to November 8, 1957 and records her death on September 30, 2004.",
+      "Philadelphia’s 1949 bride and groom indexes pair Vivian Lockman with Dalles Williams under license 868079. In the 1950 census Vivian reported keeping house and living at the same North 13th Street address a year earlier. She had attended twelfth grade and reported that she had not completed it."
     ]
   },
   "clifton-lockman": {
@@ -3126,7 +3155,8 @@ export const family: Record<string, FamilyPerson> = {
       "ann-graham-williams"
     ],
     "notes": [
-      "A 2011 deed identifies Dallas Oakley as his grandson and records Dallas Sr. appearing before the notary on February 26. The 2006 transfer had been to himself as Vivian’s surviving husband."
+      "A 2011 deed identifies Dallas Oakley as his grandson and records Dallas Sr. appearing before the notary on February 26. The 2006 transfer had been to himself as Vivian’s surviving husband.",
+      "The 1950 census gives his trade as presser in a coat factory. During the week covered by the employment questions he was looking for work."
     ]
   },
   "anna-belle-williams": {
