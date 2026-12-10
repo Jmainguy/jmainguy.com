@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.1...v1.14.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* distinguish unknown sibling order on family profiles ([4623f8a](https://github.com/Jmainguy/jmainguy.com/commit/4623f8ac676abd581bd76d490ddd51e62ad3b0c1))
+
 ## [1.14.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.0...v1.14.1) (2026-12-10)
 
 
