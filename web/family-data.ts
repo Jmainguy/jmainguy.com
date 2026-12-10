@@ -714,6 +714,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Evergreen Cemetery, Herbert L. Mainguy",
         "url": "https://www.learnwebskills.com/browardcem/evergreenmtop.htm"
+      },
+      {
+        "label": "Baltimore County deed, WPC 613, p. 93",
+        "url": "/records/mainguy/1925-janssen-maingay-purchase-wpc613-93.pdf"
+      },
+      {
+        "label": "Baltimore County deed, WPC 630, p. 164",
+        "url": "/records/mainguy/1926-maingay-janssen-deed-wpc630-164.pdf"
+      },
+      {
+        "label": "1930 census, Sparrows Point, sheet 7A",
+        "url": "/records/mainguy/1930-us-census-sparrows-point-sheet-7A.pdf"
       }
     ],
     "facts": [
@@ -740,7 +752,8 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "Herbert enlisted in November 1914. His commission in the 8th Canadian Mounted Rifles took effect three days after his August 2, 1915 marriage to Gwendoline at Saint George’s in Ottawa. The 1921 census records him as a draughtsman. The 1930 census places him at the Sparrows Point steel plant as a stationary engineer, and the 1935 Florida census records him as a bookkeeper.",
       "The Anglican Diocese of Ottawa archivist located Herbert’s 1888 baptism at Saint George’s under Maingy. The 1915 marriage entry at the same church uses Mainguy (Parish Register 81, page 136).",
-      "Herbert was buried at Evergreen Cemetery in Fort Lauderdale on July 11, 1936, two days after his death."
+      "Herbert was buried at Evergreen Cemetery in Fort Lauderdale on July 11, 1936, two days after his death.",
+      "Recorded as Maingay, Herbert and Gwendoline bought Lot 8A in Chesapeake Terrace in March 1925 and sold it back to George and Elizabeth Janssen in February 1926. Their 1930 census address was a rented home at 1221 Forest Road, Sparrows Point."
     ]
   },
   "gwendolyn-louise-robins": {
@@ -816,11 +829,24 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Rouses Point border manifest, reverse",
         "url": "/records/mainguy/1922-rouses-point-border-manifest-back.pdf"
+      },
+      {
+        "label": "Baltimore County deed, WPC 613, p. 93",
+        "url": "/records/mainguy/1925-janssen-maingay-purchase-wpc613-93.pdf"
+      },
+      {
+        "label": "Baltimore County deed, WPC 630, p. 164",
+        "url": "/records/mainguy/1926-maingay-janssen-deed-wpc630-164.pdf"
+      },
+      {
+        "label": "1930 census, Sparrows Point, sheet 7A",
+        "url": "/records/mainguy/1930-us-census-sparrows-point-sheet-7A.pdf"
       }
     ],
     "notes": [
       "The 1950 census records her as Gwendolyn Harriss, a South Wales-born widow at 349 SE 1st Street in Oakland Park. Her daughter Dorothy and son-in-law William Hasenauer lived with her. Herbert and Alice Mainguy formed a separate household at the same address.",
-      "In 1921 Gwendoline and Herbert lived at 201 Waverley in Ottawa with Constance, Robert and Gwendoline’s sister Maud. All five headed for Vineland, New Jersey. Herbert’s railway entry gives December 27, 1921 at Rouses Point. The family manifest carries a January 1922 stamp. Later, Herbert and Gwendoline bought a Chesapeake Terrace lot in Maryland in 1925 and sold it back in 1926. By 1930 they were renting at 1221 Forest Road in Sparrows Point."
+      "In 1921 Gwendoline and Herbert lived at 201 Waverley in Ottawa with Constance, Robert and Gwendoline’s sister Maud. All five headed for Vineland, New Jersey. Herbert’s railway entry gives December 27, 1921 at Rouses Point. The family manifest carries a January 1922 stamp. Later, Herbert and Gwendoline bought a Chesapeake Terrace lot in Maryland in 1925 and sold it back in 1926. By 1930 they were renting at 1221 Forest Road in Sparrows Point.",
+      "Recorded as Maingay, Herbert and Gwendoline bought Lot 8A in Chesapeake Terrace in March 1925 and sold it back to George and Elizabeth Janssen in February 1926. Their 1930 census address was a rented home at 1221 Forest Road, Sparrows Point."
     ]
   },
   "helen-mcleod-mainguy": {
@@ -1124,10 +1150,11 @@ export const family: Record<string, FamilyPerson> = {
       "Died December 15, 1993"
     ],
     "notes": [
-      "Moved from Ottawa to Oakland Park in 1933 and began working at Tarpon Electric at age 15.",
+      "Arrived in Oakland Park in 1933 and began working at Tarpon Electric at age 15.",
       "Served in the U.S. Army Signal Corps in Europe during World War II and received the Bronze Star for his participation in the D-Day invasion.",
       "Founded R.S. Mainguy Electric after returning to Oakland Park in 1945 and owned the company until 1985.",
-      "Lauderdale Memorial Park lists Robert S. Mainguy in section 41, Circle 2. Both dates match his birth and death dates."
+      "Lauderdale Memorial Park lists Robert S. Mainguy in section 41, Circle 2. Both dates match his birth and death dates.",
+      "Southern Bell listed Robert at 400 SW 2nd Street in August 1951. His March 1961 advertisement gave 699 NE 21st Street as the address of his electrical business."
     ],
     "source": {
       "label": "Sun-Sentinel profile",
@@ -1149,6 +1176,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Lauderdale Memorial Park cemetery transcription, M surnames",
         "url": "https://www.learnwebskills.com/browardcem/lauderdalem.htm"
+      },
+      {
+        "label": "Southern Bell directories, Library of Congress",
+        "url": "https://www.loc.gov/item/usteledirec06906/"
+      },
+      {
+        "label": "The Voice, March 31, 1961, p. 24",
+        "url": "/records/mainguy/voice-1961-03-31-page-24.pdf"
       }
     ]
   },
@@ -1235,6 +1270,15 @@ export const family: Record<string, FamilyPerson> = {
       "daniel-hasenauer",
       "timothy-hasenauer",
       "amy-hasenauer"
+    ],
+    "notes": [
+      "Southern Bell listed Dorothy on East Pine Street in Oakland Park in its August 1947 and December 1948 directories."
+    ],
+    "sources": [
+      {
+        "label": "Southern Bell directories, Library of Congress",
+        "url": "https://www.loc.gov/item/usteledirec06906/"
+      }
     ]
   },
   "william-hasenauer": {
@@ -1272,12 +1316,17 @@ export const family: Record<string, FamilyPerson> = {
       "hazel-yvonne-mainguy"
     ],
     "notes": [
-      "Lauderdale Memorial Park lists Holden L. Mainguy in section 34, Circle 2, with dates April 28, 1928 and February 1, 1995."
+      "Lauderdale Memorial Park lists Holden L. Mainguy in section 34, Circle 2, with dates April 28, 1928 and February 1, 1995.",
+      "Florida’s July 24, 1974 filing for Cypress Electric Co. lists Holden as president, director and registered agent and Hazel as secretary and director."
     ],
     "sources": [
       {
         "label": "Lauderdale Memorial Park cemetery transcription, M surnames",
         "url": "https://www.learnwebskills.com/browardcem/lauderdalem.htm"
+      },
+      {
+        "label": "Florida Division of Corporations, document 455993 (transcription)",
+        "url": "/records/mainguy/cypress-electric-455993.txt"
       }
     ]
   },
@@ -1301,7 +1350,8 @@ export const family: Record<string, FamilyPerson> = {
       "hazel-yvonne-mainguy"
     ],
     "notes": [
-      "At eleven Hazel lived with her parents and brothers on Boyett Road near Hahira. In 1948 and 1949 she and her father shared a Fort Lauderdale address."
+      "At eleven Hazel lived with her parents and brothers on Boyett Road near Hahira. In 1948 and 1949 she and her father shared a Fort Lauderdale address.",
+      "Florida’s July 24, 1974 filing for Cypress Electric Co. lists Holden as president, director and registered agent and Hazel as secretary and director."
     ],
     "sources": [
       {
@@ -1319,6 +1369,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Hazel Clanton Mainguy, Sun-Sentinel obituary",
         "url": "https://www.legacy.com/us/obituaries/sunsentinel/name/hazel-mainguy-obituary?id=34754034"
+      },
+      {
+        "label": "Florida Division of Corporations, document 455993 (transcription)",
+        "url": "/records/mainguy/cypress-electric-455993.txt"
       }
     ]
   },
@@ -1340,6 +1394,23 @@ export const family: Record<string, FamilyPerson> = {
       "barbara-darienne-mainguy",
       "nancy-kirk-mainguy",
       "sandra-mccartney-mainguy"
+    ],
+    "notes": [
+      "Layton served as a volunteer fire lieutenant and received a temporary appointment as constable in 1952. A 1979 state ethics opinion identifies him as Oakland Park’s mayor."
+    ],
+    "sources": [
+      {
+        "label": "Ruth Brenner’s Oakland Park history, p. 10",
+        "url": "/records/mainguy/oakland-park-history-page-10.pdf"
+      },
+      {
+        "label": "Florida State Archives, constable appointment",
+        "url": "https://floridamemory.com/items/show/346876"
+      },
+      {
+        "label": "Florida Commission on Ethics, opinion 79-46",
+        "url": "https://www.ethics.state.fl.us/Documents/Opinions/79/CEO%2079-046.htm"
+      }
     ]
   },
   "alice-garner": {
