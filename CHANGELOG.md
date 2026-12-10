@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.6](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.5...v1.13.6) (2026-12-10)
+
+
+### Bug Fixes
+
+* record Horne census relationships and Bermuda correspondence ([6fc76e8](https://github.com/Jmainguy/jmainguy.com/commit/6fc76e868b0374b13c38e1d0289f28499592f16c))
+
 ## [1.13.5](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.4...v1.13.5) (2026-12-10)
 
 
