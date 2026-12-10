@@ -3581,7 +3581,10 @@
       "Married 1830 in Australia",
       "Died 1892 in Ottawa, Canada"
     ],
-    "parents": [],
+    "parents": [
+      "gilbert-mcleod",
+      "catherine-mcleod-sydney"
+    ],
     "spouses": [
       "william-anstruther-maingy"
     ],

@@ -44,7 +44,10 @@ export const family: Record<string, FamilyPerson> = {
       "Married 1830 in Australia",
       "Died 1892 in Ottawa, Canada"
     ],
-    "parents": [],
+    "parents": [
+      "gilbert-mcleod",
+      "catherine-mcleod-sydney"
+    ],
     "spouses": [
       "william-anstruther-maingy"
     ],
@@ -1241,7 +1244,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "william-anstruther-mainguy-2": {
     "name": "William Anstruther Mainguy",
-    "notes": ["The family tree records this child. An independent birth or death record has yet to be verified."],
+    "notes": [
+      "The family tree records this child. An independent birth or death record has yet to be verified."
+    ],
     "facts": [
       "Born 1932",
       "Died 1932"
@@ -1255,7 +1260,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "florence-gwen-mainguy": {
     "name": "Florence Gwen Mainguy",
-    "notes": ["The family tree records this child. An independent birth or death record has yet to be verified."],
+    "notes": [
+      "The family tree records this child. An independent birth or death record has yet to be verified."
+    ],
     "facts": [
       "Born 1932",
       "Died 1932"
@@ -2588,7 +2595,10 @@ export const family: Record<string, FamilyPerson> = {
     "parents": [],
     "spouses": [],
     "children": [
-      "herbert-lockman"
+      "herbert-lockman",
+      "lydia-lockman",
+      "edward-lockman",
+      "william-lockman"
     ]
   },
   "martha-winters": {
@@ -2603,7 +2613,11 @@ export const family: Record<string, FamilyPerson> = {
     "parents": [],
     "spouses": [],
     "children": [
-      "herbert-lockman"
+      "herbert-lockman",
+      "lydia-lockman",
+      "edward-lockman",
+      "william-lockman",
+      "georgana-lockman"
     ]
   },
   "herbert-lockman": {
@@ -2636,7 +2650,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "blanche-little": {
     "name": "Blanche Little",
-    "facts": [],
+    "facts": [
+      "Born about 1887 in Pennsylvania according to the 1910 census."
+    ],
     "sources": [
       {
         "label": "Philadelphia household, 1910",
@@ -2681,7 +2697,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "bertha-lockman": {
     "name": "Bertha Lockman",
-    "facts": [],
+    "facts": [
+      "Born July 10, 1904 in Philadelphia according to her signed marriage application."
+    ],
     "sources": [
       {
         "label": "Bertha’s marriage application",
@@ -2769,6 +2787,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 Philadelphia household",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
+      },
+      {
+        "label": "2006 Philadelphia deed, instrument 51374599",
+        "url": "https://epayss.phila-records.com/web/document/DOCC51374599?search=DOCSEARCH1076S2"
       }
     ],
     "parents": [
@@ -2787,6 +2809,9 @@ export const family: Record<string, FamilyPerson> = {
       "jennifer-williams-buttram",
       "verhonda-williams",
       "ann-graham-williams"
+    ],
+    "notes": [
+      "The Philadelphia deed traces Vivian and Dallas’s joint ownership to November 8, 1957 and records her death on September 30, 2004."
     ]
   },
   "clifton-lockman": {
@@ -2813,6 +2838,7 @@ export const family: Record<string, FamilyPerson> = {
   "edward-williams": {
     "name": "Edward Williams",
     "facts": [
+      "The 1900 census gives December 1858. His age of 73 at death in July 1930 implies about 1857.",
       "The 1910 Greenwood County census lists Edward with a son Dennis. Other children link this household to the farmer recorded as Ned Williams in 1900."
     ],
     "sources": [
@@ -2827,12 +2853,26 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Ned Williams’s death certificate",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6XL7-2NV"
+      },
+      {
+        "label": "1900 Greenwood census",
+        "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
       }
     ],
     "parents": [],
     "spouses": [],
     "children": [
-      "dennis-williams-sr-parent"
+      "dennis-williams-sr-parent",
+      "wiley-williams",
+      "joseph-williams",
+      "malinda-williams",
+      "mary-williams",
+      "ned-williams-jr",
+      "bennie-williams",
+      "mike-williams",
+      "john-h-williams",
+      "vanderbilt-williams",
+      "inez-williams"
     ],
     "notes": [
       "Ned’s 1930 death certificate names Joe Williams and Malinda as his parents and gives Saluda, South Carolina, as their birthplace."
@@ -2841,6 +2881,7 @@ export const family: Record<string, FamilyPerson> = {
   "mariah-williams": {
     "name": "Mariah",
     "facts": [
+      "The 1900 census gives November 1864. Her reported ages in 1880 and 1920 point to an earlier birth.",
       "Dennis’s marriage application indexes his mother’s surname as Markin. Ned Williams named Maria Martin as Vanmelle’s mother on the 1917 Greenwood death certificate."
     ],
     "sources": [
@@ -2851,18 +2892,32 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Vanmelle Williams’s death certificate",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-XHR9-R7P"
+      },
+      {
+        "label": "1900 Greenwood census",
+        "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
       }
     ],
     "parents": [],
     "spouses": [],
     "children": [
-      "dennis-williams-sr-parent"
+      "dennis-williams-sr-parent",
+      "wiley-williams",
+      "joseph-williams",
+      "malinda-williams",
+      "mary-williams",
+      "ned-williams-jr",
+      "bennie-williams",
+      "mike-williams",
+      "john-h-williams",
+      "vanderbilt-williams",
+      "inez-williams"
     ]
   },
   "dennis-williams-sr-parent": {
     "name": "Dennis Williams",
     "facts": [
-      "Born November 11, 1901 in Greenwood, South Carolina",
+      "Born November 11, 1901 in Greenwood, South Carolina according to his draft card. His signed marriage application gives December 11, 1901.",
       "Listed Crucible Steel as his employer in 1942"
     ],
     "sources": [
@@ -2915,7 +2970,8 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [],
     "children": [
       "elizabeth-gaskin",
-      "alfonzo-gaskin"
+      "alfonzo-gaskin",
+      "sarah-gaskin"
     ]
   },
   "philis-gaskin": {
@@ -2943,6 +2999,7 @@ export const family: Record<string, FamilyPerson> = {
   "elizabeth-gaskin": {
     "name": "Elizabeth Gaskin",
     "facts": [
+      "Born April 27, 1902 in Florida according to her signed marriage application. The 1910 census reports South Carolina.",
       "Worked as a laundress in Philadelphia in 1924"
     ],
     "sources": [
@@ -2974,11 +3031,17 @@ export const family: Record<string, FamilyPerson> = {
   },
   "alfonzo-gaskin": {
     "name": "Alfonzo Gaskin",
-    "facts": [],
+    "facts": [
+      "His draft card gives February 22, 1903 in Greenwood, South Carolina. His marriage application appears to give June 26, 1900."
+    ],
     "sources": [
       {
         "label": "Alfonzo’s marriage application",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6989-VG2"
+      },
+      {
+        "label": "Draft registration",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHF-S9BY-5"
       }
     ],
     "parents": [
@@ -3015,6 +3078,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "National Archives Army enlistment file",
         "url": "https://catalog.archives.gov/id/1263923"
+      },
+      {
+        "label": "2011 Philadelphia deed, instrument 52322765",
+        "url": "https://epayss.phila-records.com/web/document/DOCC52322765?search=DOCSEARCH1076S2"
       }
     ],
     "parents": [
@@ -3030,15 +3097,24 @@ export const family: Record<string, FamilyPerson> = {
       "jennifer-williams-buttram",
       "verhonda-williams",
       "ann-graham-williams"
+    ],
+    "notes": [
+      "A 2011 deed identifies Dallas Oakley as his grandson and records Dallas Sr. appearing before the notary on February 26. The 2006 transfer had been to himself as Vivian’s surviving husband."
     ]
   },
   "anna-belle-williams": {
     "name": "Anna Belle Williams",
-    "facts": [],
+    "facts": [
+      "Born October 6, 1925"
+    ],
     "sources": [
       {
         "label": "Philadelphia household, 1940",
         "url": "https://www.familysearch.org/ark:/61903/1:1:KQ44-4KR"
+      },
+      {
+        "label": "Social Security application and claims record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K38-D4TY"
       }
     ],
     "parents": [
@@ -3050,11 +3126,17 @@ export const family: Record<string, FamilyPerson> = {
   },
   "phillip-williams": {
     "name": "Phillip Williams",
-    "facts": [],
+    "facts": [
+      "Born June 1, 1928"
+    ],
     "sources": [
       {
         "label": "Philadelphia household, 1940",
         "url": "https://www.familysearch.org/ark:/61903/1:1:KQ44-4KR"
+      },
+      {
+        "label": "Social Security application and claims record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K3C-B5WJ"
       }
     ],
     "parents": [
@@ -3066,7 +3148,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "ramona-williams": {
     "name": "Ramona Williams",
-    "facts": [],
+    "facts": [
+      "Born about 1930 in Pennsylvania, based on the 1940 census."
+    ],
     "sources": [
       {
         "label": "Philadelphia household, 1940",
@@ -3082,11 +3166,17 @@ export const family: Record<string, FamilyPerson> = {
   },
   "carl-benny-williams": {
     "name": "Carl Benny Williams",
-    "facts": [],
+    "facts": [
+      "Born June 28, 1931"
+    ],
     "sources": [
       {
         "label": "Philadelphia household, 1940",
         "url": "https://www.familysearch.org/ark:/61903/1:1:KQ44-4KR"
+      },
+      {
+        "label": "Social Security application and claims record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K9L-FVMB"
       }
     ],
     "parents": [
@@ -3098,7 +3188,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "angeline-williams": {
     "name": "Angeline Williams",
-    "facts": [],
+    "facts": [
+      "Born about 1934 in Pennsylvania, based on the 1940 census."
+    ],
     "sources": [
       {
         "label": "Philadelphia household, 1940",
@@ -3130,11 +3222,21 @@ export const family: Record<string, FamilyPerson> = {
   },
   "dallas-williams-jr": {
     "name": "Dallas Williams Jr.",
-    "facts": [],
+    "facts": [
+      "Born about 1948 in Pennsylvania according to the 1950 census."
+    ],
     "sources": [
       {
         "label": "Verhonda’s obituary",
         "url": "https://www.legacy.com/us/obituaries/name/verhonda-williams-obituary?id=62608640"
+      },
+      {
+        "label": "1950 Philadelphia census, household 80",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
+      },
+      {
+        "label": "U.S. Labor Department annual reports, filing number 501498",
+        "url": "https://olmsapps.dol.gov/olpdr/#Union%20Reports/Yearly%20Data%20Download/"
       }
     ],
     "parents": [
@@ -3149,6 +3251,9 @@ export const family: Record<string, FamilyPerson> = {
       "nehemiah-joel-williams",
       "jeremiah-joshua-williams",
       "leah-williams"
+    ],
+    "notes": [
+      "Philadelphia Mint Local 1023 named Dallas Williams as second vice president in its 2001, 2002, 2003 and 2004 federal filings. The reports omit the generational suffix. The family identifies the Mint employee as Dallas Jr."
     ]
   },
   "dallas-williams-son-of-jr": {
@@ -3163,6 +3268,7 @@ export const family: Record<string, FamilyPerson> = {
   "verhonda-williams": {
     "name": "Verhonda Vivian Williams",
     "facts": [
+      "Born May 7, 1953 in Philadelphia",
       "Her obituary also names siblings Dennis Williams, Ann Graham-Williams and Jennifer E. Williams-Buttram.",
       "Worked as a payroll supervisor at Independence Blue Cross"
     ],
@@ -3182,12 +3288,17 @@ export const family: Record<string, FamilyPerson> = {
   "walter-thomas-lockman": {
     "name": "Walter Thomas Lockman",
     "facts": [
+      "Born about 1943 in Pennsylvania according to the 1950 census.",
       "Walter’s Social Security entry names Dallas Williams."
     ],
     "sources": [
       {
         "label": "Walter’s Social Security record",
         "url": "https://www.familysearch.org/ark:/61903/1:1:6K9P-YS5D"
+      },
+      {
+        "label": "1950 Philadelphia census, household 80",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
       }
     ],
     "parents": [
@@ -3199,6 +3310,7 @@ export const family: Record<string, FamilyPerson> = {
   "herbert-vivians-son": {
     "name": "Herbert",
     "facts": [
+      "Born about 1946 in Pennsylvania according to the 1950 census.",
       "Listed at age four in Vivian’s 1950 household."
     ],
     "parents": [
@@ -3215,7 +3327,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "dennis-williams-son": {
     "name": "Dennis Williams",
-    "facts": [],
+    "facts": [
+      "Born about 1949 in Pennsylvania according to the 1950 census."
+    ],
     "parents": [
       "dallas-williams-sr",
       "vivian-charlotte-lockman"
@@ -3235,7 +3349,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "jennifer-williams-buttram": {
     "name": "Jennifer E. Williams-Buttram",
-    "facts": [],
+    "facts": [
+      "Born in March 1950 in Pennsylvania according to the 1950 census."
+    ],
     "parents": [
       "dallas-williams-sr",
       "vivian-charlotte-lockman"
@@ -3271,7 +3387,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "ronald-lockman": {
     "name": "Ronald Lockman",
-    "facts": [],
+    "facts": [
+      "Born about 1945 in Pennsylvania according to the 1950 census."
+    ],
     "sources": [
       {
         "label": "Film of Vivian with Ronald, 1967",
@@ -3280,6 +3398,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Verhonda’s obituary",
         "url": "https://www.legacy.com/us/obituaries/name/verhonda-williams-obituary?id=62608640"
+      },
+      {
+        "label": "1950 Philadelphia census, household 80",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
       }
     ],
     "parents": [
@@ -3295,9 +3417,16 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Nehemiah’s thesis dedication",
         "url": "https://trace.tennessee.edu/server/api/core/bitstreams/6e4818a1-3a45-44cc-bee1-a3ef51a5f52b/content#page=3"
+      },
+      {
+        "label": "Judgment, findings 3–5",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/8182/600"
       }
     ],
-    "parents": [],
+    "parents": [
+      "charlie-jones-broward",
+      "corene-folston-horne"
+    ],
     "spouses": [
       "dallas-williams-jr"
     ],
@@ -3305,6 +3434,9 @@ export const family: Record<string, FamilyPerson> = {
       "nehemiah-joel-williams",
       "jeremiah-joshua-williams",
       "leah-williams"
+    ],
+    "notes": [
+      "The family identifies Charlie Jones as her father. The Broward judgment records that he and Corene had three children and leaves their names unstated."
     ]
   },
   "nehemiah-joel-williams": {
@@ -3833,7 +3965,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "thelma-clanton": {
     "name": "Thelma Clanton",
-    "facts": [],
+    "facts": [
+      "Born about 1903–04 in Georgia, based on the age she gave in 1940."
+    ],
     "parents": [],
     "spouses": [
       "henry-vasco-clanton"
@@ -3857,11 +3991,16 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "New River household, 1910",
         "url": "https://archive.org/details/13thcensus1910po172unit/page/n802/mode/1up"
+      },
+      {
+        "label": "1930 Cecil household",
+        "url": "https://archive.org/details/georgiacensus00reel349/page/n338/mode/1up"
       }
     ],
     "notes": [
       "Buddy’s genealogy spells her maiden surname Livington. The marriage date and maiden spelling await confirmation.",
-      "Thelma gave her age as 36 and her birthplace as Georgia in the 1940 census. A possible match in the 1910 New River household is Telma, daughter of William D. and Rebecca Livingston."
+      "Thelma gave her age as 36 and her birthplace as Georgia in the 1940 census. A possible match in the 1910 New River household is Telma, daughter of William D. and Rebecca Livingston.",
+      "If the New River identification is correct, her siblings included Henry C., Audrey and Hillman. Henry’s later household also identifies John C. and Ruth as siblings."
     ]
   },
   "billie-clanton": {
@@ -4007,7 +4146,10 @@ export const family: Record<string, FamilyPerson> = {
     "facts": [
       "Birth registered in Clifton in 1867 (6a, page 143), mother’s maiden surname Boyer."
     ],
-    "parents": [],
+    "parents": [
+      "aaron-purnell-attwood",
+      "sarah-ann-boyer"
+    ],
     "spouses": [
       "samuel-john-robins"
     ],
@@ -4032,10 +4174,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Virginian passenger index, May 8, 1909",
         "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/"
+      },
+      {
+        "label": "Bristol baptism",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:XT31-SNR"
+      },
+      {
+        "label": "1891 census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:4K94-RT2"
       }
     ],
     "notes": [
-      "Probable parents Aaron P. Attwood and Sarah A. Boyer appear on the same Clifton marriage-index page in 1866 (6a, page 292)."
+      "Baptized March 31, 1867 at St Philip and Jacob, Bristol. The baptism names both parents. Her birth registration supplies Boyer as her mother’s maiden surname."
     ]
   },
   "ralph-gladstone-robins": {
@@ -4107,6 +4257,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Benjamin Alva Creel’s family profile",
         "url": "https://ancestors.familysearch.org/en/M43W-JVX"
       }
+    ],
+    "notes": [
+      "His obituary reports Army combat service in the Philippines, where he was wounded, and a move to Fort Walton Beach in 1950 for civilian work at Eglin Air Force Base. It names his wife Dorothy, daughter Terri and sisters Grace and Doris, and identifies his Moose lodge as 2193."
     ]
   },
   "dorothy-nan-johnson": {
@@ -4138,7 +4291,7 @@ export const family: Record<string, FamilyPerson> = {
   "benjamin-alva-creel": {
     "name": "Benjamin Alva Creel",
     "facts": [
-      "1893–1980. Recorded as Ben in 1900 and Alva in 1910 in the Jones County household of Charles and Hattie Creel."
+      "Born April 17, 1893 in Blodgett, Mississippi according to his compiled family profile. 1893–1980. Recorded as Ben in 1900 and Alva in 1910 in the Jones County household of Charles and Hattie Creel."
     ],
     "parents": [
       "charles-everett-creel",
@@ -4148,7 +4301,14 @@ export const family: Record<string, FamilyPerson> = {
       "mahala-elizabeth-morris"
     ],
     "children": [
-      "claude-ray-creel"
+      "claude-ray-creel",
+      "alma-ree-creel",
+      "grace-creel",
+      "doris-creel",
+      "william-s-creel",
+      "george-edward-creel",
+      "elma-creel",
+      "james-roscoe-creel"
     ],
     "sources": [
       {
@@ -4167,7 +4327,14 @@ export const family: Record<string, FamilyPerson> = {
       "benjamin-alva-creel"
     ],
     "children": [
-      "claude-ray-creel"
+      "claude-ray-creel",
+      "alma-ree-creel",
+      "grace-creel",
+      "doris-creel",
+      "william-s-creel",
+      "george-edward-creel",
+      "elma-creel",
+      "james-roscoe-creel"
     ],
     "sources": [
       {
@@ -4196,7 +4363,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Benjamin Alva Creel’s family profile",
         "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      },
+      {
+        "label": "Mississippi state enumeration, Jones County, scan 226",
+        "url": "https://da.mdah.ms.gov/series/sos/jones/100/1880/detail/40930"
       }
+    ],
+    "notes": [
+      "The 1880 Mississippi state enumeration calls twelve-year-old C. E. Creel an orphan and field hand. The federal census lists him as a hired boy with W. J. Smith. Neither record names his parents."
     ]
   },
   "hattie-melinda-bonner": {
@@ -4308,6 +4482,7 @@ export const family: Record<string, FamilyPerson> = {
   "catherine-breland": {
     "name": "Matilda Catherine Breland",
     "facts": [
+      "Born about 1847, based on age three in the 1850 Greene County census.",
       "Jonathan Kittrell’s funeral account names his first wife as Catherine Breland."
     ],
     "parents": [],
@@ -4636,6 +4811,1118 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1871 Penarth census, John Street",
         "url": "https://www.freecen.org.uk/search_records/67be5766b18f7c58367bd576"
+      }
+    ]
+  },
+  "wiley-williams": {
+    "name": "Wiley Williams",
+    "facts": [
+      "Born January 1881 in South Carolina according to the 1900 census."
+    ],
+    "parents": [
+      "edward-williams",
+      "mariah-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1900 Greenwood census, lines 59–70",
+        "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
+      }
+    ]
+  },
+  "joseph-williams": {
+    "name": "Joseph Williams",
+    "facts": [
+      "Born February 1883 in South Carolina according to the 1900 census."
+    ],
+    "parents": [
+      "edward-williams",
+      "mariah-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1900 Greenwood census, lines 59–70",
+        "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
+      }
+    ]
+  },
+  "malinda-williams": {
+    "name": "Malinda Williams",
+    "facts": [
+      "Born October 1884 in South Carolina according to the 1900 census."
+    ],
+    "parents": [
+      "edward-williams",
+      "mariah-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1900 Greenwood census, lines 59–70",
+        "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
+      }
+    ]
+  },
+  "mary-williams": {
+    "name": "Mary Williams",
+    "facts": [
+      "Born January 1887 in South Carolina according to the 1900 census."
+    ],
+    "parents": [
+      "edward-williams",
+      "mariah-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1900 Greenwood census, lines 59–70",
+        "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
+      }
+    ]
+  },
+  "ned-williams-jr": {
+    "name": "Ned Williams Jr.",
+    "facts": [
+      "Born April 1889 in South Carolina according to the 1900 census."
+    ],
+    "parents": [
+      "edward-williams",
+      "mariah-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1900 Greenwood census, lines 59–70",
+        "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
+      }
+    ]
+  },
+  "bennie-williams": {
+    "name": "Bennie Williams",
+    "facts": [
+      "Born July 1890 in South Carolina according to the 1900 census."
+    ],
+    "parents": [
+      "edward-williams",
+      "mariah-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1900 Greenwood census, lines 59–70",
+        "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
+      }
+    ]
+  },
+  "mike-williams": {
+    "name": "Mike Williams",
+    "facts": [
+      "Born June 1892 in South Carolina according to the 1900 census."
+    ],
+    "parents": [
+      "edward-williams",
+      "mariah-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1900 Greenwood census, lines 59–70",
+        "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
+      }
+    ]
+  },
+  "john-h-williams": {
+    "name": "John H. Williams",
+    "facts": [
+      "Born April 1895 in South Carolina according to the 1900 census."
+    ],
+    "parents": [
+      "edward-williams",
+      "mariah-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1900 Greenwood census, lines 59–70",
+        "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
+      }
+    ]
+  },
+  "vanderbilt-williams": {
+    "name": "Vanderbilt Williams",
+    "facts": [
+      "Born October 1896 in South Carolina according to the 1900 census."
+    ],
+    "parents": [
+      "edward-williams",
+      "mariah-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1900 Greenwood census, lines 59–70",
+        "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
+      }
+    ]
+  },
+  "inez-williams": {
+    "name": "Inez Williams",
+    "facts": [
+      "Born September 1899 in South Carolina according to the 1900 census."
+    ],
+    "parents": [
+      "edward-williams",
+      "mariah-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1900 Greenwood census, lines 59–70",
+        "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
+      }
+    ]
+  },
+  "lydia-lockman": {
+    "name": "Lydia Lockman",
+    "facts": [],
+    "parents": [
+      "george-lockman",
+      "martha-winters"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Philadelphia marriage record naming both parents",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:Q2ZM-9YCK"
+      }
+    ]
+  },
+  "edward-lockman": {
+    "name": "Edward Lockman",
+    "facts": [],
+    "parents": [
+      "george-lockman",
+      "martha-winters"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Philadelphia marriage record naming both parents",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:Q2ZM-WMSC"
+      }
+    ]
+  },
+  "william-lockman": {
+    "name": "William Lockman",
+    "facts": [],
+    "parents": [
+      "george-lockman",
+      "martha-winters"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Philadelphia marriage record naming both parents",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:Q28P-TXPB"
+      }
+    ]
+  },
+  "georgana-lockman": {
+    "name": "Georgana Lockman",
+    "facts": [
+      "Born about 1900, based on age ten in 1910."
+    ],
+    "parents": [
+      "martha-winters"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1910 Philadelphia census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MG85-881"
+      }
+    ]
+  },
+  "alma-ree-creel": {
+    "name": "Alma Ree Creel",
+    "facts": [
+      "Born January 10, 1918 according to her compiled family profile."
+    ],
+    "parents": [
+      "benjamin-alva-creel",
+      "mahala-elizabeth-morris"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Benjamin Alva Creel family profile",
+        "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      },
+      {
+        "label": "1930 Jones County census, family 18",
+        "url": "https://archive.org/details/15thcensus1151unit/page/n426/mode/1up"
+      },
+      {
+        "label": "Alma Ree Creel family profile",
+        "url": "https://ancestors.familysearch.org/en/LTHC-33J"
+      }
+    ]
+  },
+  "grace-creel": {
+    "name": "Grace Creel",
+    "facts": [
+      "Born 1924 according to the compiled family profile."
+    ],
+    "parents": [
+      "benjamin-alva-creel",
+      "mahala-elizabeth-morris"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Benjamin Alva Creel family profile",
+        "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      },
+      {
+        "label": "1930 Jones County census, family 18",
+        "url": "https://archive.org/details/15thcensus1151unit/page/n426/mode/1up"
+      },
+      {
+        "label": "Claude Ray Creel obituary",
+        "url": "https://www.legacy.com/us/obituaries/nwfdailynews/name/claude-creel-obituary?id=24423223"
+      }
+    ]
+  },
+  "doris-creel": {
+    "name": "Doris Creel",
+    "facts": [
+      "Born 1932 according to the compiled family profile."
+    ],
+    "parents": [
+      "benjamin-alva-creel",
+      "mahala-elizabeth-morris"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Benjamin Alva Creel family profile",
+        "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      },
+      {
+        "label": "Claude Ray Creel obituary",
+        "url": "https://www.legacy.com/us/obituaries/nwfdailynews/name/claude-creel-obituary?id=24423223"
+      }
+    ]
+  },
+  "sarah-gaskin": {
+    "name": "Sarah Gaskin",
+    "facts": [
+      "Reported her birth as February 3, 1904 in Philadelphia."
+    ],
+    "parents": [
+      "alexander-gaskin"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1925 Philadelphia marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-D1P9-WSP"
+      }
+    ],
+    "notes": [
+      "Sarah named Alexander and Rose. Her possible identification with Susana, aged three in Alexander and Philis’s 1910 household, remains unresolved."
+    ]
+  },
+  "william-s-creel": {
+    "name": "William S. Creel",
+    "facts": [
+      "Born 1915 according to the compiled family profile."
+    ],
+    "parents": [
+      "benjamin-alva-creel",
+      "mahala-elizabeth-morris"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Benjamin Alva Creel family profile",
+        "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      },
+      {
+        "label": "1930 Jones County census, family 18",
+        "url": "https://archive.org/details/15thcensus1151unit/page/n426/mode/1up"
+      }
+    ]
+  },
+  "george-edward-creel": {
+    "name": "George Edward Creel",
+    "facts": [
+      "Born 1919 according to the compiled family profile."
+    ],
+    "parents": [
+      "benjamin-alva-creel",
+      "mahala-elizabeth-morris"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Benjamin Alva Creel family profile",
+        "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      },
+      {
+        "label": "1930 Jones County census, family 18",
+        "url": "https://archive.org/details/15thcensus1151unit/page/n426/mode/1up"
+      }
+    ]
+  },
+  "elma-creel": {
+    "name": "Elma Creel",
+    "facts": [
+      "Born 1919 according to the compiled family profile."
+    ],
+    "parents": [
+      "benjamin-alva-creel",
+      "mahala-elizabeth-morris"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Benjamin Alva Creel family profile",
+        "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      },
+      {
+        "label": "1930 Jones County census, family 18",
+        "url": "https://archive.org/details/15thcensus1151unit/page/n426/mode/1up"
+      }
+    ],
+    "notes": [
+      "The daughter between George and Grace in the 1930 household was recorded as eight, suggesting birth about 1922."
+    ]
+  },
+  "james-roscoe-creel": {
+    "name": "James Roscoe Creel",
+    "facts": [
+      "Born 1928 according to the compiled family profile."
+    ],
+    "parents": [
+      "benjamin-alva-creel",
+      "mahala-elizabeth-morris"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Benjamin Alva Creel family profile",
+        "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      },
+      {
+        "label": "1930 Jones County census, family 18",
+        "url": "https://archive.org/details/15thcensus1151unit/page/n426/mode/1up"
+      }
+    ]
+  },
+  "aaron-purnell-attwood": {
+    "name": "Aaron Purnell Attwood",
+    "facts": [
+      "Born in Clutton district in 1842. Baptized March 5, 1843. Later a Bristol insurance agent. Died March 14, 1920."
+    ],
+    "parents": [
+      "john-attwood-clutton",
+      "martha-hopkins"
+    ],
+    "spouses": [
+      "sarah-ann-boyer"
+    ],
+    "children": [
+      "louisa-martha-attwood",
+      "rosa-attwood",
+      "elizabeth-attwood-bristol",
+      "frank-stanley-attwood"
+    ],
+    "sources": [
+      {
+        "label": "Quebec vessel index, item 7098",
+        "url": "https://www.bac-lac.gc.ca/eng/discover/immigration/immigration-records/passenger-lists/passenger-lists-1865-1922/Pages/list.aspx?Year=1920"
+      },
+      {
+        "label": "Louisa’s passenger entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:2HG6-7NV"
+      },
+      {
+        "label": "Original probate calendar, right column",
+        "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/93aa0413-93bb-4ca1-99b8-7e9a5c21bb68/file:content/000085_attenborough_1920.pdf"
+      }
+    ]
+  },
+  "sarah-ann-boyer": {
+    "name": "Sarah Ann Boyer",
+    "facts": [
+      "Born in Wiltshire. Died July 13, 1939. Her son Frank Stanley, a railway clerk, received probate."
+    ],
+    "parents": [],
+    "spouses": [
+      "aaron-purnell-attwood"
+    ],
+    "children": [
+      "louisa-martha-attwood",
+      "rosa-attwood",
+      "elizabeth-attwood-bristol",
+      "frank-stanley-attwood"
+    ],
+    "sources": [
+      {
+        "label": "Original probate calendar, right column",
+        "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/61cd0122-1ee5-434c-a96c-6325d2db40a3/file:content/000139_attwood_1939.pdf"
+      },
+      {
+        "label": "Bristol death index",
+        "url": "https://www.freebmd.org.uk/cgi/information.pl?r=179213180:4899"
+      }
+    ]
+  },
+  "john-attwood-clutton": {
+    "name": "John Attwood",
+    "facts": [
+      "Collier at Aaron’s baptism in 1843, labourer at Moses’s baptism in 1845, and schoolmaster in Clutton in 1851."
+    ],
+    "parents": [],
+    "spouses": [
+      "martha-hopkins"
+    ],
+    "children": [
+      "aaron-purnell-attwood",
+      "moses-purnell-attwood",
+      "martha-attwood",
+      "elizabeth-attwood-clutton"
+    ],
+    "sources": [
+      {
+        "label": "Aaron's baptism transcription",
+        "url": "https://www.freereg.org.uk/search_records/604261daf493fd7629db82ff/aaron-purnell-atwood-baptism-somerset-clutton-1843-03-05"
+      },
+      {
+        "label": "Moses's baptism transcription",
+        "url": "https://www.freereg.org.uk/search_records/604261ddf493fd7629db84f1/moses-purnell-atwood-baptism-somerset-clutton-1845-04-06"
+      }
+    ]
+  },
+  "martha-hopkins": {
+    "name": "Martha Hopkins",
+    "facts": [
+      "Born in Glamorgan. Married Francis Hillier in 1857 as a widow."
+    ],
+    "parents": [
+      "david-hopkins"
+    ],
+    "spouses": [
+      "john-attwood-clutton",
+      "francis-hillier"
+    ],
+    "children": [
+      "aaron-purnell-attwood",
+      "moses-purnell-attwood",
+      "martha-attwood"
+    ],
+    "sources": [
+      {
+        "label": "Clutton parish marriage transcription, entry 114",
+        "url": "https://www.freereg.org.uk/search_records/68506102865574058a4b36de/francis-hillier-martha-atwood-marriage-somerset-clutton-1857-01-20"
+      }
+    ]
+  },
+  "david-hopkins": {
+    "name": "David Hopkins",
+    "facts": [
+      "Named as Martha’s father and described as a farmer at her second marriage."
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "martha-hopkins"
+    ],
+    "sources": [
+      {
+        "label": "Clutton parish marriage transcription, entry 114",
+        "url": "https://www.freereg.org.uk/search_records/68506102865574058a4b36de/francis-hillier-martha-atwood-marriage-somerset-clutton-1857-01-20"
+      }
+    ]
+  },
+  "francis-hillier": {
+    "name": "Francis Hillier",
+    "facts": [
+      "Widowed labourer of Clutton when he married Martha in 1857."
+    ],
+    "parents": [],
+    "spouses": [
+      "martha-hopkins"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Clutton parish marriage transcription, entry 114",
+        "url": "https://www.freereg.org.uk/search_records/68506102865574058a4b36de/francis-hillier-martha-atwood-marriage-somerset-clutton-1857-01-20"
+      }
+    ]
+  },
+  "moses-purnell-attwood": {
+    "name": "Moses Purnell Attwood",
+    "facts": [
+      "Baptized April 6, 1845 in Clutton."
+    ],
+    "parents": [
+      "john-attwood-clutton",
+      "martha-hopkins"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Aaron's baptism transcription",
+        "url": "https://www.freereg.org.uk/search_records/604261daf493fd7629db82ff/aaron-purnell-atwood-baptism-somerset-clutton-1843-03-05"
+      },
+      {
+        "label": "Moses's baptism transcription",
+        "url": "https://www.freereg.org.uk/search_records/604261ddf493fd7629db84f1/moses-purnell-atwood-baptism-somerset-clutton-1845-04-06"
+      }
+    ]
+  },
+  "martha-attwood": {
+    "name": "Martha Attwood",
+    "facts": [
+      "Birth registered in Pontypool in 1839. The birth index gives Hopkins as her mother’s maiden name."
+    ],
+    "parents": [
+      "john-attwood-clutton",
+      "martha-hopkins"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "GRO historic birth index",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      },
+      {
+        "label": "FreeBMD birth index",
+        "url": "https://www.freebmd.org.uk/cgi/search.pl"
+      },
+      {
+        "label": "1851 household",
+        "url": "https://www.freecen.org.uk/search_records/697c8627b18f7c1f725fe5e3/aaron-attwood-1851-somerset-clutton-1843-"
+      }
+    ]
+  },
+  "elizabeth-attwood-clutton": {
+    "name": "Elizabeth Attwood",
+    "facts": [
+      "Recorded aged fourteen in the 1851 Clutton household."
+    ],
+    "parents": [
+      "john-attwood-clutton"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1851 census transcription, HO 107/1939, page 45, schedule 156",
+        "url": "https://www.freecen.org.uk/search_records/697c8627b18f7c1f725fe5e3/aaron-attwood-1851-somerset-clutton-1843-"
+      },
+      {
+        "label": "1861 census transcription",
+        "url": "https://www.freecen.org.uk/search_records/5904a443e9379091b19bafb3/aaron-attwood-1861-somerset-kilmersdon-1844-"
+      }
+    ]
+  },
+  "rosa-attwood": {
+    "name": "Rosa Attwood",
+    "facts": [],
+    "parents": [
+      "aaron-purnell-attwood",
+      "sarah-ann-boyer"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Bristol baptism",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:XT31-SNR"
+      },
+      {
+        "label": "1891 census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:4K94-RT2"
+      },
+      {
+        "label": "Profile source list",
+        "url": "https://www.familysearch.org/en/tree/person/sources/MJXM-J9L"
+      }
+    ]
+  },
+  "elizabeth-attwood-bristol": {
+    "name": "Elizabeth Attwood",
+    "facts": [],
+    "parents": [
+      "aaron-purnell-attwood",
+      "sarah-ann-boyer"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Bristol baptism",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:XT31-SNR"
+      },
+      {
+        "label": "1891 census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:4K94-RT2"
+      },
+      {
+        "label": "Profile source list",
+        "url": "https://www.familysearch.org/en/tree/person/sources/MJXM-J9L"
+      }
+    ]
+  },
+  "frank-stanley-attwood": {
+    "name": "Frank Stanley Attwood",
+    "facts": [
+      "Birth registered in 1888. Railway clerk named in his mother’s probate grant."
+    ],
+    "parents": [
+      "aaron-purnell-attwood",
+      "sarah-ann-boyer"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Bristol baptism index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:XT31-SNR"
+      },
+      {
+        "label": "Ottawa death registration index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:J6VJ-XF7"
+      },
+      {
+        "label": "Gloucestershire birth index",
+        "url": "https://ww3.gloucestershire.gov.uk/grsi/BirthSearch.aspx"
+      },
+      {
+        "label": "1901 household transcription",
+        "url": "https://www.freecen.org.uk/search_records/678dd3dcb18f7c451e467851/aaron-atwood-1901-gloucestershire-bristol-1843-"
+      }
+    ]
+  },
+  "corene-folston-horne": {
+    "name": "Corene Folston Horne",
+    "facts": [
+      "Born October 2, 1922. Died February 6, 1981 in Broward County. The Florida record does not establish her parents."
+    ],
+    "parents": [],
+    "spouses": [
+      "charles-robert-horne"
+    ],
+    "children": [
+      "deborah-williams",
+      "louise-horne",
+      "verdelle-deloras-horne"
+    ],
+    "sources": [
+      {
+        "label": "FamilySearch death-index record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:VVN5-SBQ"
+      }
+    ]
+  },
+  "charles-robert-horne": {
+    "name": "Charles Robert Horne",
+    "facts": [
+      "Born September 11, 1912. Died September 10, 1995."
+    ],
+    "parents": [
+      "jessie-horne",
+      "annie-m-yoee"
+    ],
+    "spouses": [
+      "corene-folston-horne"
+    ],
+    "children": [
+      "louise-horne",
+      "verdelle-deloras-horne",
+      "julia-mae-horne",
+      "charles-r-horne-jr",
+      "rosevelt-horne"
+    ],
+    "sources": [
+      {
+        "label": "Social Security entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6KS2-CBNL"
+      },
+      {
+        "label": "Draft card",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MN-HJPJ"
+      }
+    ]
+  },
+  "charlie-jones-broward": {
+    "name": "Charlie Jones",
+    "facts": [
+      "Married Wordis Brown in Fort Pierce in 1925. Lived with Corene from 1957 until his death in July 1966, according to the court findings."
+    ],
+    "parents": [],
+    "spouses": [
+      "wordis-brown"
+    ],
+    "children": [
+      "deborah-williams",
+      "leola-arpha-jones"
+    ],
+    "sources": [
+      {
+        "label": "Marriage register",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C91S-TNRT"
+      },
+      {
+        "label": "Arpha’s Social Security record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6KS5-VWN5"
+      },
+      {
+        "label": "1930 census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:SBYL-2ZM"
+      },
+      {
+        "label": "Death entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:VV86-P66"
+      }
+    ]
+  },
+  "wordis-brown": {
+    "name": "Wordis Brown",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "charlie-jones-broward"
+    ],
+    "children": [
+      "leola-arpha-jones"
+    ],
+    "sources": [
+      {
+        "label": "Marriage register",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C91S-TNRT"
+      },
+      {
+        "label": "Arpha’s Social Security record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6KS5-VWN5"
+      },
+      {
+        "label": "1930 census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:SBYL-2ZM"
+      },
+      {
+        "label": "Death entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:VV86-P66"
+      }
+    ]
+  },
+  "leola-arpha-jones": {
+    "name": "Leola Arpha Jones",
+    "facts": [
+      "Born in Fort Pierce in September 1927. Later married Osceola Chatman."
+    ],
+    "parents": [
+      "charlie-jones-broward",
+      "wordis-brown"
+    ],
+    "spouses": [
+      "osceola-chatman"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Marriage register",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C91S-TNRT"
+      },
+      {
+        "label": "Arpha’s Social Security record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6KS5-VWN5"
+      },
+      {
+        "label": "1930 census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:SBYL-2ZM"
+      },
+      {
+        "label": "Death entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:VV86-P66"
+      }
+    ]
+  },
+  "osceola-chatman": {
+    "name": "Osceola Chatman",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "leola-arpha-jones"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Original warranty deed, book 8963, page 549",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/8963/549"
+      }
+    ]
+  },
+  "jessie-horne": {
+    "name": "Jessie Horne",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "charles-robert-horne"
+    ],
+    "sources": [
+      {
+        "label": "Social Security entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6KS2-CBNL"
+      },
+      {
+        "label": "Draft card",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MN-HJPJ"
+      }
+    ]
+  },
+  "annie-m-yoee": {
+    "name": "Annie M. Yoee",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "charles-robert-horne"
+    ],
+    "sources": [
+      {
+        "label": "Social Security entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6KS2-CBNL"
+      },
+      {
+        "label": "Draft card",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MN-HJPJ"
+      }
+    ]
+  },
+  "louise-horne": {
+    "name": "Louise Horne",
+    "facts": [
+      "Born in Cochran, Georgia, in 1941. Her Social Security record also gives the surnames Lyons and Russ."
+    ],
+    "parents": [
+      "charles-robert-horne",
+      "corene-folston-horne"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Louise",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K36-M7GS"
+      },
+      {
+        "label": "Verdelle",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6KS5-HKY5"
+      }
+    ]
+  },
+  "verdelle-deloras-horne": {
+    "name": "Verdelle Deloras Horne",
+    "facts": [
+      "Born in Oakland Park in 1952. Later recorded under Washington."
+    ],
+    "parents": [
+      "charles-robert-horne",
+      "corene-folston-horne"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Louise",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K36-M7GS"
+      },
+      {
+        "label": "Verdelle",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6KS5-HKY5"
+      }
+    ]
+  },
+  "julia-mae-horne": {
+    "name": "Julia Mae Horne",
+    "facts": [],
+    "parents": [
+      "charles-robert-horne"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Original census, lines 11–16",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Florida/43290879-Florida-234524/43290879-Florida-234524-0030.jpg"
+      }
+    ]
+  },
+  "charles-r-horne-jr": {
+    "name": "Charles R. Horne Jr.",
+    "facts": [],
+    "parents": [
+      "charles-robert-horne"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Original census, lines 11–16",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Florida/43290879-Florida-234524/43290879-Florida-234524-0030.jpg"
+      }
+    ]
+  },
+  "rosevelt-horne": {
+    "name": "Rosevelt Horne",
+    "facts": [],
+    "parents": [
+      "charles-robert-horne"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Original census, lines 11–16",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Florida/43290879-Florida-234524/43290879-Florida-234524-0030.jpg"
+      }
+    ]
+  },
+  "gilbert-mcleod": {
+    "name": "Gilbert McLeod",
+    "facts": [
+      "Glasgow printer and editor of The Spirit of the Union. Convicted of sedition in 1820 and transported aboard the Asia. Later a Sydney schoolmaster and under sheriff."
+    ],
+    "parents": [],
+    "spouses": [
+      "catherine-mcleod-sydney"
+    ],
+    "children": [
+      "helen-mcleod",
+      "george-mcleod-sydney"
+    ],
+    "sources": [
+      {
+        "label": "Examiner, 11 March 1821, “Case of Oppression”",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/The_Examiner_1821-03-11-_Iss_688_%28IA_sim_examiner-a-weekly-paper-on-politics-literature-music_1821-03-11_688%29.pdf#page=14"
+      },
+      {
+        "label": "Mary Ann passengers",
+        "url": "https://freesettlerorfelon.com/convict_ship_mary_anne_1822.htm"
+      },
+      {
+        "label": "Asia voyage and muster reconstruction",
+        "url": "https://www.freesettlerorfelon.com/convict_ship_asia_1820.htm"
+      },
+      {
+        "label": "State Library newspaper holdings",
+        "url": "https://www.sl.nsw.gov.au/research-and-collections/using-library/newspapers"
+      },
+      {
+        "label": "Gilbert’s obituary issue, 2 May 1828",
+        "url": "https://nla.gov.au/nla.news-issue53222"
+      },
+      {
+        "label": "Helen’s wedding announcement issue, 25 March 1830",
+        "url": "https://nla.gov.au/nla.news-issue52856"
+      },
+      {
+        "label": "Issue metadata",
+        "url": "https://doi.org/10.5281/zenodo.13761491"
+      },
+      {
+        "label": "Gazette entries for 2 May 1828 and 25 March 1830",
+        "url": "https://www.freesettlerorfelon.com/searchaction.php?firstname=&page=10&ship=&surname=mcleod"
+      },
+      {
+        "label": "Muster heading for the Mary",
+        "url": "https://www.freesettlerorfelon.com/searchaction.php?firstname=&page=1&ship=mary+1823"
+      }
+    ]
+  },
+  "catherine-mcleod-sydney": {
+    "name": "Catherine McLeod",
+    "facts": [
+      "Arrived in Sydney with children Helen and George on the Mary Ann in May 1822."
+    ],
+    "parents": [],
+    "spouses": [
+      "gilbert-mcleod"
+    ],
+    "children": [
+      "helen-mcleod",
+      "george-mcleod-sydney"
+    ],
+    "sources": [
+      {
+        "label": "Examiner, 11 March 1821, “Case of Oppression”",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/The_Examiner_1821-03-11-_Iss_688_%28IA_sim_examiner-a-weekly-paper-on-politics-literature-music_1821-03-11_688%29.pdf#page=14"
+      },
+      {
+        "label": "Mary Ann passengers",
+        "url": "https://freesettlerorfelon.com/convict_ship_mary_anne_1822.htm"
+      },
+      {
+        "label": "Asia voyage and muster reconstruction",
+        "url": "https://www.freesettlerorfelon.com/convict_ship_asia_1820.htm"
+      }
+    ]
+  },
+  "george-mcleod-sydney": {
+    "name": "George McLeod",
+    "facts": [
+      "Travelled to Sydney with Catherine and Helen on the Mary Ann in 1822."
+    ],
+    "parents": [
+      "gilbert-mcleod",
+      "catherine-mcleod-sydney"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Examiner, 11 March 1821, “Case of Oppression”",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/The_Examiner_1821-03-11-_Iss_688_%28IA_sim_examiner-a-weekly-paper-on-politics-literature-music_1821-03-11_688%29.pdf#page=14"
+      },
+      {
+        "label": "Mary Ann passengers",
+        "url": "https://freesettlerorfelon.com/convict_ship_mary_anne_1822.htm"
+      },
+      {
+        "label": "Asia voyage and muster reconstruction",
+        "url": "https://www.freesettlerorfelon.com/convict_ship_asia_1820.htm"
       }
     ]
   }
