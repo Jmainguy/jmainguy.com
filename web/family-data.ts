@@ -4533,11 +4533,20 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Morrisburg Leader, March 30, 1911, front page",
         "url": "https://archive.sdgcounties.ca/uploads/r/dundas-county-archives/b/4/3/b43b2b2c9c476f13dd258199e0f22021d60cb1a10ba15f8016d7c8ab9cea4293/1911-03-30.pdf#page=1"
+      },
+      {
+        "label": "1913 Ottawa directory, department listing",
+        "url": "https://archive.org/details/ottawadirec191300midiuoft/mode/2up?q=%22S.+J.+Robins%22"
+      },
+      {
+        "label": "Civil Service List of Canada, printed p. 262",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/The_Civil_Service_List_of_Canada_for_1915._%28IA_1916v51i25p30_1213%29.pdf#page=270"
       }
     ],
     "notes": [
       "On September 10, 1898, Samuel laid a foundation stone for the new Baptist chapel at Scapegoat Hill on behalf of his congregation. He left for Birchcliffe before the chapel opened. The church history includes his portrait.",
-      "The Morrisburg Leader of March 30, 1911 reported that Samuel resigned his Brockville Baptist pastorate after a disagreement in the congregation. Many parishioners attended his service at Victoria Hall the preceding Sunday. Several Sunday school teachers resigned, and pupils left with them. The newspaper did not identify the issue in dispute."
+      "The Morrisburg Leader of March 30, 1911 reported that Samuel resigned his Brockville Baptist pastorate after a disagreement in the congregation. Many parishioners attended his service at Victoria Hall the preceding Sunday. Several Sunday school teachers resigned, and pupils left with them. The newspaper did not identify the issue in dispute.",
+      "The 1913 Ottawa directory identifies Samuel as private secretary to William James Roche, superintendent general of Indian Affairs. The federal roster dates Samuel’s appointment to January 28, 1913."
     ]
   },
   "louisa-martha-attwood": {
@@ -4633,10 +4642,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Ottawa city directory, Robins listings",
         "url": "https://archive.org/details/opl-1922-OttawaCityDirectory/page/n744/mode/1up"
+      },
+      {
+        "label": "1921 Ottawa directory",
+        "url": "https://archive.org/details/opl-1921-OttawaCityDirectory"
+      },
+      {
+        "label": "1922 Ottawa directory, Ralph Robins",
+        "url": "https://archive.org/details/opl-1922-OttawaCityDirectory/mode/2up?q=Robins+Ralph"
       }
     ],
     "notes": [
-      "Ottawa directories list Ralph as a clerk in the Department of Soldiers’ Civil Re-establishment. His individual duties there remain unknown."
+      "Ottawa directories list Ralph as a clerk in the Department of Soldiers’ Civil Re-establishment. His individual duties there remain unknown.",
+      "The 1921 Ottawa directory lists Ralph at apartment 2, 219 Waverley. His name also appears in the 1922 edition, the year his sisters crossed into New York."
     ]
   },
   "maud-louise-robins": {
@@ -4674,10 +4692,15 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Original state birth index, reel 77, image 17, lower part of page",
         "url": "https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_77_-_1925-1929/page/n17/mode/1up"
+      },
+      {
+        "label": "Maud Robins, border entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:X2PL-JZ9"
       }
     ],
     "notes": [
-      "In 1950 Charles T. Morrison and his English-born wife Maud L. lived at 402 SE 1st Street in Oakland Park with his stepson William Darch and William’s wife Roxie. Age, birthplace and proximity to Gwendoline strongly support identifying Maud as her sister. A New Jersey birth index lists William Darch on June 19, 1925. George William Darch remains a probable earlier husband."
+      "In 1950 Charles T. Morrison and his English-born wife Maud L. lived at 402 SE 1st Street in Oakland Park with his stepson William Darch and William’s wife Roxie. Age, birthplace and proximity to Gwendoline strongly support identifying Maud as her sister. A New Jersey birth index lists William Darch on June 19, 1925. George William Darch remains a probable earlier husband.",
+      "Maud’s border entry gives Hebden Bridge in Yorkshire as her birthplace."
     ]
   },
   "claude-ray-creel": {
