@@ -84,3 +84,20 @@ test('compact vertical siblings and multiple marriages are interpreted correctly
   assert.equal(identities['pierre:25'],identities['peter:2']); // Undated Anne de la Combe.
   assert.ok(family['pierre-8'].notes.some(n=>n.startsWith('Source discrepancy:')));
 });
+
+test('children appear once per parent and only with their own recorded co-parent', async () => {
+  const result = await build({entryPoints:['web/family-households.ts'],bundle:true,write:false,platform:'node',format:'esm'});
+  const { households } = await import(`data:text/javascript;base64,${Buffer.from(result.outputFiles[0].text).toString('base64')}`);
+  for (const [id, person] of Object.entries(family)) {
+    const groups = households(id, family);
+    assert.deepEqual([...groups.values()].flat().sort(), [...person.children].sort(), id);
+    for (const [other, children] of groups) {
+      for (const child of children) assert.equal(family[child].parents.filter(p => p !== id).sort().join('|'), other);
+    }
+  }
+  const charlie = households('charlie-jones-broward', family);
+  assert.deepEqual(charlie.get('wordis-brown'), ['leola-arpha-jones']);
+  assert.deepEqual(charlie.get('corene-folston-horne'), ['deborah-williams']);
+  assert.equal(family['charlie-jones-broward'].knownChildCounts['corene-folston-horne'], 3);
+  assert.deepEqual(households('claude-ray-creel',family).get('dorothy-nan-johnson'), ['karen-creel','frances-creel','terry-creel','mark-jay-creel']);
+});

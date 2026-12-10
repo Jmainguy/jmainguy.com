@@ -3,6 +3,8 @@ import importedFamily from './family-imports.json';
 export type FamilyPerson = {
   name: string;
   facts: string[];
+  birthOrder?: number;
+  knownChildCounts?: Record<string, number>;
   notes?: string[];
   source?: { label: string; url: string };
   sources?: { label: string; url: string }[];
@@ -1588,6 +1590,9 @@ export const family: Record<string, FamilyPerson> = {
       "david-paul-mainguy",
       "margaret-mainguy",
       "benjamin-mainguy"
+    ],
+    "notes": [
+      "Attended Florida State University, according to Jonathan Mainguy."
     ]
   },
   "terry-creel": {
@@ -1619,7 +1624,15 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Claude Ray Creel’s obituary",
         "url": "https://www.legacy.com/us/obituaries/nwfdailynews/name/claude-creel-obituary?id=24423223"
+      },
+      {
+        "label": "Claude Ray Creel obituary, Northwest Florida Daily News",
+        "url": "https://www.legacy.com/us/obituaries/nwfdailynews/name/claude-creel-obituary?id=24423223"
       }
+    ],
+    "birthOrder": 3,
+    "notes": [
+      "Attended Florida State University, according to Jonathan Mainguy."
     ]
   },
   "robert-mainguy": {
@@ -2478,7 +2491,7 @@ export const family: Record<string, FamilyPerson> = {
   "jonathan-mainguy": {
     "name": "Jonathan Mainguy",
     "facts": [
-      "Born 1985 in Winston-Salem, North Carolina"
+      "Born November 15, 1985 in Winston-Salem, North Carolina"
     ],
     "parents": [
       "david-holden-mainguy",
@@ -2492,6 +2505,9 @@ export const family: Record<string, FamilyPerson> = {
       "cora-cora-beth-elizabeth-mainguy",
       "deacon-ray-mainguy",
       "ezekiel-jay-mainguy"
+    ],
+    "notes": [
+      "Jonathan and Leah met at Liberty University. Their birth dates and university connection were supplied by Jonathan."
     ]
   },
   "ed-long": {
@@ -2592,7 +2608,7 @@ export const family: Record<string, FamilyPerson> = {
   "leah-williams": {
     "name": "Leah Elizabeth Williams Mainguy",
     "facts": [
-      "Born in Philadelphia, Pennsylvania"
+      "Born January 26, 1987 in Philadelphia, Pennsylvania"
     ],
     "parents": [
       "dallas-williams-jr",
@@ -2612,6 +2628,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Nehemiah’s thesis dedication",
         "url": "https://trace.tennessee.edu/server/api/core/bitstreams/6e4818a1-3a45-44cc-bee1-a3ef51a5f52b/content#page=3"
       }
+    ],
+    "notes": [
+      "Jonathan and Leah met at Liberty University. Their birth dates and university connection were supplied by Jonathan."
     ]
   },
   "george-lockman": {
@@ -3587,7 +3606,7 @@ export const family: Record<string, FamilyPerson> = {
     "children": []
   },
   "seth-mainguy": {
-    "name": "Seth Mainguy",
+    "name": "Seth Holden Mainguy",
     "facts": [
       "Born August 20, 2014 in Raleigh, North Carolina",
       "Died April 23, 2016 at home in Garner, North Carolina"
@@ -3597,7 +3616,10 @@ export const family: Record<string, FamilyPerson> = {
       "leah-williams"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "Family account from Jonathan Mainguy: His middle name honors his great-grandfather Holden Leonard Mainguy."
+    ]
   },
   "cora-cora-beth-elizabeth-mainguy": {
     "name": "Cora \"Cora Beth\" Elizabeth Mainguy",
@@ -3609,7 +3631,10 @@ export const family: Record<string, FamilyPerson> = {
       "leah-williams"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "Family account from Jonathan Mainguy: Named for Leah’s grandmother Corene Folston Horne, who went by Cora."
+    ]
   },
   "deacon-ray-mainguy": {
     "name": "Deacon Ray Mainguy",
@@ -3621,7 +3646,10 @@ export const family: Record<string, FamilyPerson> = {
       "leah-williams"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "Family account from Jonathan Mainguy: His middle name honors Claude Ray Creel."
+    ]
   },
   "ezekiel-jay-mainguy": {
     "name": "Ezekiel Jay Mainguy",
@@ -3633,7 +3661,10 @@ export const family: Record<string, FamilyPerson> = {
       "leah-williams"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "Family account from Jonathan Mainguy: His middle name honors his great-uncle Mark Jay Creel."
+    ]
   },
   "j.-g.-g.-layton": {
     "name": "J. G. G. Layton",
@@ -4448,7 +4479,10 @@ export const family: Record<string, FamilyPerson> = {
       "dorothy-nan-johnson"
     ],
     "children": [
-      "terry-creel"
+      "terry-creel",
+      "karen-creel",
+      "frances-creel",
+      "mark-jay-creel"
     ],
     "sources": [
       {
@@ -4477,7 +4511,10 @@ export const family: Record<string, FamilyPerson> = {
       "claude-ray-creel"
     ],
     "children": [
-      "terry-creel"
+      "terry-creel",
+      "karen-creel",
+      "frances-creel",
+      "mark-jay-creel"
     ],
     "sources": [
       {
@@ -5852,7 +5889,10 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The 1950 census identifies Georgia-born Corene as Charles’s wife. Her supplemental answers show she had lived in another house in Broward County a year earlier. The enumerator recorded Julia Mae, Charles R. Jr. and Rosevelt as children of Charles, the head of household. Their entries leave their mother unnamed."
-    ]
+    ],
+    "knownChildCounts": {
+      "charlie-jones-broward": 3
+    }
   },
   "charles-robert-horne": {
     "name": "Charles Robert Horne",
@@ -5921,7 +5961,10 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Death entry",
         "url": "https://www.familysearch.org/ark:/61903/1:1:VV86-P66"
       }
-    ]
+    ],
+    "knownChildCounts": {
+      "corene-folston-horne": 3
+    }
   },
   "wordis-brown": {
     "name": "Wordis Brown",
@@ -6553,6 +6596,175 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Herman’s signed draft registration",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHF-ZLRZ"
+      }
+    ]
+  },
+  "karen-creel": {
+    "name": "Karen Creel",
+    "facts": [],
+    "parents": [
+      "claude-ray-creel",
+      "dorothy-nan-johnson"
+    ],
+    "spouses": [],
+    "children": [
+      "jamie-son-of-karen"
+    ],
+    "birthOrder": 1,
+    "sources": [
+      {
+        "label": "Claude Ray Creel obituary, Northwest Florida Daily News",
+        "url": "https://www.legacy.com/us/obituaries/nwfdailynews/name/claude-creel-obituary?id=24423223"
+      }
+    ],
+    "notes": [
+      "Attended Florida State University, according to Jonathan Mainguy."
+    ]
+  },
+  "frances-creel": {
+    "name": "Frances Creel Bradburn",
+    "facts": [],
+    "parents": [
+      "claude-ray-creel",
+      "dorothy-nan-johnson"
+    ],
+    "spouses": [
+      "bruce-bradburn"
+    ],
+    "children": [
+      "ryan-bradburn",
+      "kristen-oliver"
+    ],
+    "birthOrder": 2,
+    "sources": [
+      {
+        "label": "Claude Ray Creel obituary, Northwest Florida Daily News",
+        "url": "https://www.legacy.com/us/obituaries/nwfdailynews/name/claude-creel-obituary?id=24423223"
+      }
+    ],
+    "notes": [
+      "Attended Florida State University, according to Jonathan Mainguy."
+    ],
+    "knownChildCounts": {
+      "bruce-bradburn": 2
+    }
+  },
+  "mark-jay-creel": {
+    "name": "Mark Jay Creel",
+    "facts": [],
+    "parents": [
+      "claude-ray-creel",
+      "dorothy-nan-johnson"
+    ],
+    "spouses": [],
+    "children": [],
+    "birthOrder": 4,
+    "sources": [
+      {
+        "label": "Claude Ray Creel obituary, Northwest Florida Daily News",
+        "url": "https://www.legacy.com/us/obituaries/nwfdailynews/name/claude-creel-obituary?id=24423223"
+      }
+    ],
+    "notes": [
+      "Family account from Jonathan Mainguy: Known as Jay. He died as an adult from AIDS-related illness. His possible attendance at Tulane University remains unconfirmed."
+    ]
+  },
+  "bruce-bradburn": {
+    "name": "Bruce Bradburn",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "frances-creel"
+    ],
+    "children": [
+      "ryan-bradburn",
+      "kristen-oliver"
+    ],
+    "notes": [
+      "Family account from Jonathan Mainguy: Attended the University of Florida."
+    ],
+    "knownChildCounts": {
+      "frances-creel": 2
+    }
+  },
+  "ryan-bradburn": {
+    "name": "Ryan Bradburn",
+    "facts": [],
+    "parents": [
+      "bruce-bradburn",
+      "frances-creel"
+    ],
+    "spouses": [
+      "emily-ryan-wife"
+    ],
+    "children": [],
+    "notes": [
+      "Family account from Jonathan Mainguy: Attended the University of Georgia."
+    ]
+  },
+  "jamie-son-of-karen": {
+    "name": "Jamie",
+    "facts": [],
+    "parents": [
+      "karen-creel"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "Family account from Jonathan Mainguy: Named for his father."
+    ]
+  },
+  "kristen-oliver": {
+    "name": "Kristen Oliver",
+    "facts": [
+      "Jonathan identifies Kristen as Fran and Bruce’s daughter. Her aunt Beverly’s obituary names her as Kristen Oliver."
+    ],
+    "parents": [
+      "frances-creel",
+      "bruce-bradburn"
+    ],
+    "spouses": [
+      "chuck-kristen-husband"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Beverly Bradburn-Stern obituary, Atlanta Journal-Constitution",
+        "url": "https://www.legacy.com/us/obituaries/atlanta/name/beverly-bradburn-stern-obituary?id=16566285"
+      }
+    ]
+  },
+  "chuck-kristen-husband": {
+    "name": "Chuck",
+    "facts": [
+      "Named with Kristen in Beverly’s obituary and identified by Jonathan as Kristen’s husband."
+    ],
+    "parents": [],
+    "spouses": [
+      "kristen-oliver"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Beverly Bradburn-Stern obituary, Atlanta Journal-Constitution",
+        "url": "https://www.legacy.com/us/obituaries/atlanta/name/beverly-bradburn-stern-obituary?id=16566285"
+      }
+    ]
+  },
+  "emily-ryan-wife": {
+    "name": "Emily",
+    "facts": [
+      "Named with Ryan in Beverly’s obituary and identified by Jonathan as Ryan’s wife."
+    ],
+    "parents": [],
+    "spouses": [
+      "ryan-bradburn"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Beverly Bradburn-Stern obituary, Atlanta Journal-Constitution",
+        "url": "https://www.legacy.com/us/obituaries/atlanta/name/beverly-bradburn-stern-obituary?id=16566285"
       }
     ]
   }

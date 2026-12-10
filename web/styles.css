@@ -259,3 +259,9 @@
 .robins-line > ol > li:last-child { padding-bottom: 0; }
 .robins-line ul { display: flex; flex-wrap: wrap; gap: .25rem 1.3rem; margin: .5rem 0 0; padding-left: 1rem; list-style: disc; }
 .robins-line a { text-decoration: underline; text-underline-offset: .16em; }
+[data-family-children] { display: grid; grid-template-columns: minmax(0, 1fr); }
+.family-household { padding: 1rem; border: 1px solid currentColor; }
+.family-household h3, .family-details h2 { margin: 1rem 0; font-weight: bold; }
+.family-child-list { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap: .75rem; }
+.family-details { margin: 2rem auto; max-width: 70rem; }
+.family-household .family-person::before { display: none; }

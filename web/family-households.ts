@@ -1,0 +1,33 @@
+import type { FamilyPerson } from './family-data';
+
+function birthKey(person: FamilyPerson): number {
+  for (const fact of person.facts) {
+    const birth = fact.match(/^(?:Born\s+(?:about\s+|in\s+)?|Birth registered.*?)([^.;]*?\b(\d{4})\b)/i)
+      ?? fact.match(/^()([12]\d{3})[–—-]/);
+    if (!birth) continue;
+    const month = birth[1].match(/(January|February|March|April|May|June|July|August|September|October|November|December)(?:\s+(\d{1,2}),)?/i);
+    const monthNumber = month ? new Date(month[1] + ' 1, 2000').getMonth() + 1 : 0;
+    return Number(birth[2]) * 10000 + monthNumber * 100 + Number(month?.[2] ?? 0);
+  }
+  return Infinity;
+}
+
+export function households(id: string, tree: Record<string, FamilyPerson>) {
+  const person = tree[id];
+  const groups = new Map<string, string[]>();
+  for (const spouse of person.spouses) groups.set(spouse, []);
+  for (const other of Object.keys(person.knownChildCounts ?? {})) groups.set(other, []);
+  for (const child of person.children) {
+    const other = tree[child].parents.filter(parent => parent !== id).sort().join('|');
+    if (!groups.has(other)) groups.set(other, []);
+    groups.get(other)!.push(child);
+  }
+  for (const group of groups.values()) {
+    if (group.every(child => tree[child].birthOrder !== undefined)) {
+      group.sort((a,b) => tree[a].birthOrder! - tree[b].birthOrder!);
+    } else {
+      group.sort((a,b) => birthKey(tree[a]) - birthKey(tree[b]));
+    }
+  }
+  return groups;
+}

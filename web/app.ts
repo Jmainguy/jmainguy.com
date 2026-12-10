@@ -1,6 +1,7 @@
 import { family, familyStart, type FamilyPerson } from "./family-data";
 import { orderedParents } from "./family-parent-layout";
 
+import { households } from './family-households';
 const root = document.documentElement;
 const themeButton = document.querySelector<HTMLButtonElement>("[data-theme-toggle]");
 const storedTheme = localStorage.getItem("theme");
@@ -71,7 +72,7 @@ if (familyExplorer) {
   const familySummary = (node: FamilyPerson) => {
     const parts: string[] = [];
     if (node.spouses.length) parts.push(`${node.spouses.length} ${node.spouses.length === 1 ? "spouse" : "spouses"}`);
-    if (node.children.length) parts.push(`${node.children.length} ${node.children.length === 1 ? "child" : "children"}`);
+    if (node.children.length) parts.push(`${node.children.length} named ${node.children.length === 1 ? "child" : "children"}`);
     return parts.join(" / ");
   };
 
@@ -84,11 +85,21 @@ if (familyExplorer) {
   const renderFamily = (id: string, updateHash = true) => {
     const node = family[id];
     if (!node) return;
-    const spouseMarkup = node.spouses.map((spouseID) => `<div class="family-marriage"><span aria-hidden="true"></span></div>${personCard(spouseID, "Spouse", "family-member family-member--spouse")}`).join("");
-    focus.innerHTML = `<div class="family-couple"><div class="family-member family-member--primary"><span>Selected</span><h2>${escape(node.name)}</h2>${facts(node)}</div>${spouseMarkup}</div>${notes(node)}${node.children.length ? `<p class="family-count">${node.children.length} ${node.children.length === 1 ? "child" : "children"}</p>` : ""}`;
-    parents.innerHTML = orderedParents(node).map((parentID) => personCard(parentID, "Parent", "family-person--parent")).join("");
-    children.innerHTML = node.children.map((childID) => personCard(childID, "Child")).join("");
-    connector.hidden = node.children.length === 0;
+    focus.innerHTML = `<div class="family-member family-member--primary"><span>Selected</span><h2>${escape(node.name)}</h2></div>`;
+    parents.innerHTML = orderedParents(node).map(parent => personCard(parent, "Parent", "family-person--parent")).join("");
+    const groups = households(id, family);
+    children.innerHTML = [...groups].map(([other, ids]) => {
+      const partner = other.split('|').filter(Boolean).map(key =>
+        personCard(key, node.spouses.includes(key) ? "Spouse" : "Other parent")).join("");
+      const title = other ? `Children of ${[id, ...other.split('|')].map(key => escape(family[key].name)).join(" and ")}`
+        : `Children of ${escape(node.name)} · other parent unrecorded`;
+      const additional = (node.knownChildCounts?.[other] ?? 0) - ids.length;
+      const countNote = additional > 0 ? `<p>${additional} additional ${additional === 1 ? 'child' : 'children'} documented. Names await confirmation.</p>` : "";
+      return `<section class="family-household">${partner}${ids.length || additional > 0 ? `<h3>${title}</h3><div class="family-child-list">${ids.map(child => personCard(child, "Child")).join("")}</div>${countNote}` : ""}</section>`;
+    }).join("");
+    connector.hidden = groups.size === 0;
+    const details = familyExplorer.querySelector<HTMLElement>('[data-family-details]')!;
+    details.innerHTML = `<h2>About ${escape(node.name)}</h2>${facts(node)}${notes(node)}`;
     parentConnector.hidden = node.parents.length === 0;
     if (updateHash) {
       history.pushState(null, "", `#${id}`);
