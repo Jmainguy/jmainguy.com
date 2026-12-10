@@ -1014,5 +1014,49 @@
         "url": "https://discovery.nationalarchives.gov.uk/details/r/D103801"
       }
     ]
+  },
+  "pierre-16": {
+    "notes": [
+      "Nicholas signed his will at Les Roquettes in St Peter Port on July 8, 1824, identifying himself as the son of Peter. He appointed his wife Mary Falla executrix and provided for his son James while under twenty-one. A July 20 codicil names his daughter Susanna and her marriage contract with William James Broun. London probate was granted April 11, 1826."
+    ],
+    "sources": [
+      {
+        "label": "Nicholas Maingy of Les Roquettes, will and codicil, PROB 11/1711/156",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D178443"
+      }
+    ]
+  },
+  "pierre-17": {
+    "notes": [
+      "Named Mary Falla in her husband’s registered will. Nicholas appointed her sole executrix and left her an annuity of £200 for life."
+    ],
+    "sources": [
+      {
+        "label": "Nicholas Maingy of Les Roquettes, will and codicil, PROB 11/1711/156",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D178443"
+      }
+    ]
+  },
+  "pierre-45": {
+    "notes": [
+      "His father Nicholas’s 1824 will entrusted James to Mary Falla’s care if Nicholas died before James turned twenty-one."
+    ],
+    "sources": [
+      {
+        "label": "Nicholas Maingy of Les Roquettes, will and codicil, PROB 11/1711/156",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D178443"
+      }
+    ]
+  },
+  "pierre-47": {
+    "notes": [
+      "Her father Nicholas’s July 1824 codicil identifies her marriage contract with William James Broun and provides for her portion to pass to trustees."
+    ],
+    "sources": [
+      {
+        "label": "Nicholas Maingy of Les Roquettes, will and codicil, PROB 11/1711/156",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D178443"
+      }
+    ]
   }
 }
