@@ -728,7 +728,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1930 Sparrows Point census, children",
         "url": "/records/mainguy/1930-us-census-sparrows-point-sheet-7B.pdf"
+      },
+      {
+        "label": "Original census page, lines 9–13",
+        "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-223031%2F43290879-Florida-223031-0007.jpg/full/full/0/default.jpg"
       }
+    ],
+    "notes": [
+      "The 1950 census records her as Gwendolyn Harriss, a South Wales-born widow at 349 SE 1st Street in Oakland Park. Her daughter Dorothy and son-in-law William Hasenauer lived with her. Herbert and Alice Mainguy formed a separate household at the same address."
     ]
   },
   "helen-mcleod-mainguy": {
@@ -2640,7 +2647,9 @@ export const family: Record<string, FamilyPerson> = {
       "george-lockman",
       "martha-winters"
     ],
-    "spouses": [],
+    "spouses": [
+      "nannie-lewis"
+    ],
     "children": [
       "jennie-lockman",
       "bertha-lockman",
@@ -3953,13 +3962,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Hollywood Sun-Tattler, October 8, 1964, p. 9-A",
         "url": "https://digitalarchives.broward.org/digital/collection/p16146coll7/id/37291"
+      },
+      {
+        "label": "Georgia Probate Records marriage index, select Berrien and search Johnson with Clanton",
+        "url": "https://www.georgiaprobaterecords.com/Marriage/SearchMarriages.aspx"
       }
     ],
     "notes": [
       "Recorded as H. Vascoe Clanton in 1940. His reported age was 43. Buddy’s genealogy gives 1898 as his birth year.",
       "On April 8, 1940, Thelma reported that Vasco sharecropped near Hahira. The family rented its Boyett Road home for $2 a month. The owner of the fields is unknown.",
       "Fort Lauderdale directories list H. V. and Hazel at 93 Dr Kennedy Homes in 1948 and at 920 SW 17th Street in 1949.",
-      "A 1964 service-award photograph identifies Henry V. Clanton in Broward County Port Authority maintenance. The caption gives no age or relatives to establish that the employee was Vasco."
+      "A 1964 service-award photograph identifies Henry V. Clanton in Broward County Port Authority maintenance. The caption gives no age or relatives to establish that the employee was Vasco.",
+      "The Clanton genealogy identifies Allene Clanton as Vasco’s sister. The Berrien marriage register independently records her marriage to B.S. Johnson on December 26, 1909. That entry gives no parents or siblings."
     ]
   },
   "bura-jones-clanton": {
@@ -4275,7 +4289,26 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Virginian passenger index, May 8, 1909",
         "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/"
+      },
+      {
+        "label": "1950 callback sheet, lines 20–23",
+        "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-223031%2F43290879-Florida-223031-0016.jpg/full/full/0/default.jpg"
+      },
+      {
+        "label": "Darch family compilation",
+        "url": "https://www.dickglover.co.uk/e5094.html#p2881"
+      },
+      {
+        "label": "Original New Jersey marriage index, bottom of page",
+        "url": "https://archive.org/details/NJ_Marriage_Index_Brides_1920-1929_P-S/page/n296/mode/1up"
+      },
+      {
+        "label": "Original state birth index, reel 77, image 17, lower part of page",
+        "url": "https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_77_-_1925-1929/page/n17/mode/1up"
       }
+    ],
+    "notes": [
+      "In 1950 Charles T. Morrison and his English-born wife Maud L. lived at 402 SE 1st Street in Oakland Park with his stepson William Darch and William’s wife Roxie. Age, birthplace and proximity to Gwendoline strongly support identifying Maud as her sister. A New Jersey birth index lists William Darch on June 19, 1925. George William Darch remains a probable earlier husband."
     ]
   },
   "claude-ray-creel": {
@@ -6046,6 +6079,60 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1871 Cardiff household at 7 Stuart Street",
         "url": "https://www.freecen.org.uk/search_records/6aaf4aeaf7568aee1a41ccdd"
+      }
+    ]
+  },
+  "nannie-lewis": {
+    "name": "Nannie Lewis",
+    "facts": [
+      "Married Herbert Lockman in Philadelphia on March 17, 1914."
+    ],
+    "parents": [
+      "thomas-lewis-nannie",
+      "phillis-gatewood"
+    ],
+    "spouses": [
+      "herbert-lockman"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Philadelphia marriage, March 17, 1914",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:Q299-FJMC"
+      }
+    ]
+  },
+  "thomas-lewis-nannie": {
+    "name": "Thomas Lewis",
+    "facts": [
+      "Named as Nannie’s father on her marriage record."
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "nannie-lewis"
+    ],
+    "sources": [
+      {
+        "label": "Philadelphia marriage, March 17, 1914",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:Q299-FJMC"
+      }
+    ]
+  },
+  "phillis-gatewood": {
+    "name": "Phillis Gatewood Lewis",
+    "facts": [
+      "Named as Nannie’s mother on her marriage record."
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "nannie-lewis"
+    ],
+    "sources": [
+      {
+        "label": "Philadelphia marriage, March 17, 1914",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:Q299-FJMC"
       }
     ]
   }
