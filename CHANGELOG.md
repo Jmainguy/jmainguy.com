@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.0...v1.14.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* document the Bradburn and Stern households ([986e97b](https://github.com/Jmainguy/jmainguy.com/commit/986e97b1217339c6a3ebde1a61f2a2c3499258e6))
+
 ## [1.14.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.19...v1.14.0) (2026-12-10)
 
 
