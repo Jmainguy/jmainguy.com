@@ -6314,7 +6314,9 @@ export const family: Record<string, FamilyPerson> = {
     "parents": [],
     "spouses": [],
     "children": [
-      "joshua-matthis"
+      "joshua-matthis",
+      "christine-matthis",
+      "timothy-matthis"
     ],
     "sources": [
       {
@@ -6331,7 +6333,9 @@ export const family: Record<string, FamilyPerson> = {
     "parents": [],
     "spouses": [],
     "children": [
-      "joshua-matthis"
+      "joshua-matthis",
+      "christine-matthis",
+      "timothy-matthis"
     ],
     "sources": [
       {
@@ -6373,6 +6377,87 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Social Security record",
         "url": "https://www.familysearch.org/ark:/61903/1:1:6K9J-DV1G"
+      }
+    ]
+  },
+  "christine-matthis": {
+    "name": "Christine Matthis",
+    "facts": [
+      "Recorded with Wade and Mattie in Greenwood in 1920. In Philadelphia in 1930 the census identifies Christina as Timothy’s sister and Mattie as their mother."
+    ],
+    "parents": [
+      "wade-matthis",
+      "mattie-perrin"
+    ],
+    "spouses": [],
+    "children": [
+      "gussie-matthis",
+      "herman-matthis-philadelphia"
+    ],
+    "sources": [
+      {
+        "label": "Greenwood, South Carolina, 1920 census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:M6C5-NYD"
+      },
+      {
+        "label": "Philadelphia, 1930 census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:XH7X-P9R"
+      }
+    ]
+  },
+  "timothy-matthis": {
+    "name": "Timothy Matthis",
+    "facts": [
+      "Recorded with Wade and Mattie in Greenwood in 1920. In Philadelphia in 1930 the census identifies Christina as Timothy’s sister and Mattie as their mother."
+    ],
+    "parents": [
+      "wade-matthis",
+      "mattie-perrin"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Greenwood, South Carolina, 1920 census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:M6C5-NYD"
+      },
+      {
+        "label": "Philadelphia, 1930 census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:XH7X-P9R"
+      }
+    ]
+  },
+  "gussie-matthis": {
+    "name": "Gussie Matthis Anderson",
+    "facts": [
+      "Her Social Security record gives April 12, 1927 in Philadelphia and names Christine Matthis and Dennis Williams as her parents. It gives too little identifying information to establish that Dennis was the father of Dalles Williams Sr."
+    ],
+    "parents": [
+      "christine-matthis"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Gussie’s Social Security record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K9R-29ZX"
+      }
+    ]
+  },
+  "herman-matthis-philadelphia": {
+    "name": "Herman Matthis",
+    "facts": [
+      "On his October 24, 1946 draft card Herman gave his Philadelphia birth date as October 24, 1928 and named Christine Matthis as his mother."
+    ],
+    "parents": [
+      "christine-matthis"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Herman’s signed draft registration",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHF-ZLRZ"
       }
     ]
   }
