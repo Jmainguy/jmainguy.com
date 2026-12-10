@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.19](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.18...v1.13.19) (2026-12-10)
+
+
+### Bug Fixes
+
+* cite Guernsey command and identify Horne sibling evidence ([fd44957](https://github.com/Jmainguy/jmainguy.com/commit/fd4495706722e42366ac9a046338e47b97ff2234))
+
 ## [1.13.18](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.17...v1.13.18) (2026-12-10)
 
 
