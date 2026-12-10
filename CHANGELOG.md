@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.14](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.13...v1.13.14) (2026-12-10)
+
+
+### Bug Fixes
+
+* cite the 1548 record identifying John Anstruther’s grandfather ([09cc716](https://github.com/Jmainguy/jmainguy.com/commit/09cc71638594323b4aa26f211af5b2f4e8dcb72f))
+
 ## [1.13.13](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.12...v1.13.13) (2026-12-10)
 
 
