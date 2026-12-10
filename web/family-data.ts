@@ -4298,11 +4298,25 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Minnedosa passenger entry",
         "url": "https://www.familysearch.org/ark:/61903/1:1:2HG6-7NV"
+      },
+      {
+        "label": "1911 Brockville household",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QV9R-PBHT"
+      },
+      {
+        "label": "Victoria Daily Times shipping column, June 28",
+        "url": "https://archive.org/details/victoriadailytimes19200628/mode/2up?q=Minnedosa"
+      },
+      {
+        "label": "Canadian vessel index for 1920, item 7098",
+        "url": "https://www.bac-lac.gc.ca/eng/discover/immigration/immigration-records/passenger-lists/passenger-lists-1865-1922/Pages/list.aspx?Year=1920"
       }
     ],
     "notes": [
       "Baptized March 31, 1867 at St Philip and Jacob, Bristol. The baptism names both parents. Her birth registration supplies Boyer as her mother’s maiden surname.",
-      "Louisa returned from Liverpool to Quebec on the Minnedosa in June 1920. Her death registration records her death in Ottawa on April 18, 1921 and burial at Beechwood Cemetery on April 20."
+      "Louisa returned from Liverpool to Quebec on the Minnedosa in June 1920. Her death registration records her death in Ottawa on April 18, 1921 and burial at Beechwood Cemetery on April 20.",
+      "The May 8, 1909 Virginian passenger index places Mrs. Robins, 41, on the same manifest page as S. J., G. L., Ralph and M. L. Robins (film T-4760, page 010-00J). The five appear together by name in Brockville in 1911. These records strongly identify the passenger as Louisa, despite the one-year difference from her registered age.",
+      "The Minnedosa reached Quebec from Liverpool on June 27, 1920. Her father Aaron had died in Bristol on March 14. Her eastbound sailing, travelling companions and reason for the visit remain unverified."
     ]
   },
   "ralph-gladstone-robins": {
@@ -4324,7 +4338,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Virginian passenger index, May 8, 1909",
         "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/"
+      },
+      {
+        "label": "Ottawa city directory, Robins listings",
+        "url": "https://archive.org/details/opl-1922-OttawaCityDirectory/page/n744/mode/1up"
       }
+    ],
+    "notes": [
+      "Ottawa directories list Ralph as a clerk in the Department of Soldiers’ Civil Re-establishment. His individual duties there remain unknown."
     ]
   },
   "maud-louise-robins": {
