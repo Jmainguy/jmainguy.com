@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.0...v1.13.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* verify ancestry dates and expose family navigation on mobile ([409c3c8](https://github.com/Jmainguy/jmainguy.com/commit/409c3c814816ff8348b25eec8f2258cd42c4cbb2))
+
 ## [1.13.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.12.0...v1.13.0) (2026-12-10)
 
 
