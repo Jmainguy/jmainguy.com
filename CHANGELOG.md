@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.2...v1.14.3) (2026-12-10)
+
+
+### Bug Fixes
+
+* cite Mainguy parish and burial records and Lockman rally ([6af4ec8](https://github.com/Jmainguy/jmainguy.com/commit/6af4ec86cd623399a7f1d5859b1c3eeb98784788))
+
 ## [1.14.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.1...v1.14.2) (2026-12-10)
 
 
