@@ -5471,7 +5471,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Original probate calendar, right column",
         "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/93aa0413-93bb-4ca1-99b8-7e9a5c21bb68/file:content/000085_attenborough_1920.pdf"
+      },
+      {
+        "label": "1861 census transcription",
+        "url": "https://www.freecen.org.uk/search_records/5904a443e9379091b19bafb3/aaron-attwood-1861-somerset-kilmersdon-1844-"
       }
+    ],
+    "notes": [
+      "In 1861 a seventeen-year-old Aaron Attwood, born in Clutton, boarded in Writhlington and worked as a coal miner."
     ]
   },
   "sarah-ann-boyer": {
@@ -5523,7 +5530,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Moses's baptism transcription",
         "url": "https://www.freereg.org.uk/search_records/604261ddf493fd7629db84f1/moses-purnell-atwood-baptism-somerset-clutton-1845-04-06"
+      },
+      {
+        "label": "Parish burial transcription",
+        "url": "https://www.freereg.org.uk/search_records/68506091865574058a4b1721/john-atwood-burial-somerset-clutton-1855-01-28"
       }
+    ],
+    "notes": [
+      "Clutton’s register records the burial of John Atwood, 39, on January 28, 1855. The surname, age, village and his wife’s subsequent remarriage as a widow strongly identify him as Aaron’s father. His parents remain unknown."
     ]
   },
   "martha-hopkins": {
@@ -5651,6 +5665,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "1861 census transcription",
         "url": "https://www.freecen.org.uk/search_records/5904a443e9379091b19bafb3/aaron-attwood-1861-somerset-kilmersdon-1844-"
       }
+    ],
+    "notes": [
+      "In the 1851 Clutton census Elizabeth was fourteen and a dressmaker. The transcribed birthplace for Elizabeth and her younger sister Martha reads Trefelin or Trefellyn. Its county is uncertain."
     ]
   },
   "rosa-attwood": {
