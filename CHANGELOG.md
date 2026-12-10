@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.11](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.10...v1.14.11) (2026-12-10)
+
+
+### Bug Fixes
+
+* cite the Maingy sisters’ early records and Guernsey vessel ownership ([8ea85b7](https://github.com/Jmainguy/jmainguy.com/commit/8ea85b7c1bd96bd801ed54063199ec932a71d95b))
+
 ## [1.14.10](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.9...v1.14.10) (2026-12-10)
 
 
