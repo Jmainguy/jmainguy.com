@@ -3828,7 +3828,8 @@ export const family: Record<string, FamilyPerson> = {
       "Her family identifies Laura and Bernie as her siblings and identifies Bernie as Rufus B. Horne, whose name appears on the 1986 Larkdale deed. That deed does not specify his parents.",
       "The family remembers two brothers named Charles. The older brother fits Charles R. Horne Jr., who appears with Julia Mae and Rosevelt in the 1950 household of Charles R. Horne and Corene. The census identifies all three as children of Charles R. Horne and leaves their maternity open. The younger brother’s full recorded name is unknown.",
       "Louise’s 2004 obituary counted seven surviving sisters and four surviving brothers. It leaves their names and shared parents unspecified. That count describes Louise’s siblings.",
-      "Plantation High’s 1975 yearbook lists Deborah Horne and Rufus Horne on the Graduation Committee. Deborah’s entry also lists Powder Puff."
+      "Plantation High’s 1975 yearbook lists Deborah Horne and Rufus Horne on the Graduation Committee. Deborah’s entry also lists Powder Puff.",
+      "Jonathan confirms that Julia Mae and Rosevelt were children of Corene and Charles R. Horne, making them Deborah’s maternal half-siblings."
     ],
     "siblings": [
       "laura-sister-of-deborah",
@@ -6166,7 +6167,9 @@ export const family: Record<string, FamilyPerson> = {
     "children": [
       "deborah-williams",
       "louise-horne",
-      "verdelle-deloras-horne"
+      "verdelle-deloras-horne",
+      "julia-mae-horne",
+      "rosevelt-horne"
     ],
     "sources": [
       {
@@ -6179,7 +6182,8 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
-      "The 1950 census identifies Georgia-born Corene as Charles’s wife. Her supplemental answers show she had lived in another house in Broward County a year earlier. The enumerator recorded Julia Mae, Charles R. Jr. and Rosevelt as children of Charles, the head of household. Their entries leave their mother unnamed."
+      "The 1950 census identifies Georgia-born Corene as Charles’s wife. Her supplemental answers show she had lived in another house in Broward County a year earlier. The enumerator recorded Julia Mae, Charles R. Jr. and Rosevelt as children of Charles, the head of household. Their entries leave their mother unnamed.",
+      "Jonathan confirms that Julia Mae and Rosevelt were children of Corene and Charles R. Horne, making them Deborah’s maternal half-siblings."
     ],
     "knownChildCounts": {
       "charlie-jones-broward": 3
@@ -6421,7 +6425,8 @@ export const family: Record<string, FamilyPerson> = {
       "Born about 1944 in Georgia (age 6 in the 1950 census)."
     ],
     "parents": [
-      "charles-robert-horne"
+      "charles-robert-horne",
+      "corene-folston-horne"
     ],
     "spouses": [],
     "children": [],
@@ -6430,6 +6435,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Original census, lines 11–16",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Florida/43290879-Florida-234524/43290879-Florida-234524-0030.jpg"
       }
+    ],
+    "notes": [
+      "Jonathan identifies Corene as the mother of Julia Mae and Rosevelt. The 1950 census lists both as children of Charles R. Horne, with Corene listed as his wife."
     ]
   },
   "charles-r-horne-jr": {
@@ -6465,7 +6473,8 @@ export const family: Record<string, FamilyPerson> = {
       "Born about 1948 in Florida (age 2 in the 1950 census)."
     ],
     "parents": [
-      "charles-robert-horne"
+      "charles-robert-horne",
+      "corene-folston-horne"
     ],
     "spouses": [],
     "children": [],
@@ -6474,6 +6483,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Original census, lines 11–16",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Florida/43290879-Florida-234524/43290879-Florida-234524-0030.jpg"
       }
+    ],
+    "notes": [
+      "Jonathan identifies Corene as the mother of Julia Mae and Rosevelt. The 1950 census lists both as children of Charles R. Horne, with Corene listed as his wife."
     ]
   },
   "gilbert-mcleod": {
