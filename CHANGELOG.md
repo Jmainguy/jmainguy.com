@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.15](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.14...v1.13.15) (2026-12-10)
+
+
+### Bug Fixes
+
+* connect Edward Williams and Mariah as documented spouses ([bb712d8](https://github.com/Jmainguy/jmainguy.com/commit/bb712d8fda6ed2a83b16eef884b67b3741996ddc))
+
 ## [1.13.14](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.13...v1.13.14) (2026-12-10)
 
 
