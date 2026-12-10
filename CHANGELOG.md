@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.10.1...v1.10.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* point readers to Samuel in the Cadoxton directory ([5e8c769](https://github.com/Jmainguy/jmainguy.com/commit/5e8c769a726f76b94ce522dba1f896a2cf8b85d8))
+
 ## [1.10.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.10.0...v1.10.1) (2026-12-10)
 
 
