@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.13.11](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.10...v1.13.11) (2026-12-10)
+
+
+### Bug Fixes
+
+* cite Clutton burial and Attwood household occupations ([2d7bdba](https://github.com/Jmainguy/jmainguy.com/commit/2d7bdba867c160f5b31616ca104c795479d25182))
+* cite George Howe Robins registrations and the Butt Lane evidence ([799eaaa](https://github.com/Jmainguy/jmainguy.com/commit/799eaaa4ef4ea1a87d8ef58dcb5ed1b265167938))
+
 ## [1.13.10](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.9...v1.13.10) (2026-12-10)
 
 
