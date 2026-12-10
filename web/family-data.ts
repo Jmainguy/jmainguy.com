@@ -2908,7 +2908,9 @@ export const family: Record<string, FamilyPerson> = {
       "joe-williams-saluda",
       "malinda-mother-of-ned"
     ],
-    "spouses": [],
+    "spouses": [
+      "mariah-williams"
+    ],
     "children": [
       "dennis-williams-sr-parent",
       "wiley-williams",
@@ -2945,10 +2947,16 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1900 Greenwood census",
         "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
+      },
+      {
+        "label": "Greenwood death certificate, July 1930",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6XL7-2NV"
       }
     ],
     "parents": [],
-    "spouses": [],
+    "spouses": [
+      "edward-williams"
+    ],
     "children": [
       "dennis-williams-sr-parent",
       "wiley-williams",
@@ -2961,6 +2969,9 @@ export const family: Record<string, FamilyPerson> = {
       "john-h-williams",
       "vanderbilt-williams",
       "inez-williams"
+    ],
+    "notes": [
+      "Ned Williams’s 1930 Greenwood death certificate identifies Mariah as his wife."
     ]
   },
   "dennis-williams-sr-parent": {
