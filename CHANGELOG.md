@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.6](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.5...v1.14.6) (2026-12-10)
+
+
+### Bug Fixes
+
+* include updated notes in imported family profiles ([bfc6979](https://github.com/Jmainguy/jmainguy.com/commit/bfc6979e4e90f6c4bb19be3e9ab00fbcb23addfa))
+
 ## [1.14.5](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.4...v1.14.5) (2026-12-10)
 
 
