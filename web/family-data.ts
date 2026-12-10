@@ -5328,16 +5328,26 @@ export const family: Record<string, FamilyPerson> = {
     "parents": [
       "alexander-gaskin"
     ],
-    "spouses": [],
-    "children": [],
+    "spouses": [
+      "joshua-matthis"
+    ],
+    "children": [
+      "eugenia-barbra-mathis",
+      "joyce-patrica-brand"
+    ],
     "sources": [
       {
         "label": "1925 Philadelphia marriage application",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-D1P9-WSP"
+      },
+      {
+        "label": "1930 Philadelphia census, dwelling 56",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RCZ-78R"
       }
     ],
     "notes": [
-      "Sarah named Alexander and Rose. Her possible identification with Susana, aged three in Alexander and Philis’s 1910 household, remains unresolved."
+      "Sarah named Alexander and Rose. Her possible identification with Susana, aged three in Alexander and Philis’s 1910 household, remains unresolved.",
+      "Sarah named Alexander as her deceased father and Rose as her mother in Florida. Her given name, age and reported birthplace differ from the 1910 entry for Susana. In 1930 Joshua and Susie’s family occupied the same Philadelphia dwelling as Elizabeth’s family, with separate household numbers."
     ]
   },
   "william-s-creel": {
@@ -6270,6 +6280,99 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Gloucester County deed book 1242, page 1125; access easement, book 2596, page 62",
         "url": "https://i2e.uslandrecords.com/NJ/Gloucester/"
+      }
+    ]
+  },
+  "joshua-matthis": {
+    "name": "Joshua Matthis",
+    "facts": [
+      "Signed the 1925 Philadelphia marriage application with Sarah Gaskin. His surname also appears as Mathis."
+    ],
+    "parents": [
+      "wade-matthis",
+      "mattie-perrin"
+    ],
+    "spouses": [
+      "sarah-gaskin"
+    ],
+    "children": [
+      "eugenia-barbra-mathis",
+      "joyce-patrica-brand"
+    ],
+    "sources": [
+      {
+        "label": "Signed Philadelphia marriage application, license 516704",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-D1P9-WSP"
+      }
+    ]
+  },
+  "wade-matthis": {
+    "name": "Wade Matthis",
+    "facts": [
+      "Named as a parent in Joshua’s signed 1925 Philadelphia marriage application."
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "joshua-matthis"
+    ],
+    "sources": [
+      {
+        "label": "Signed Philadelphia marriage application, license 516704",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-D1P9-WSP"
+      }
+    ]
+  },
+  "mattie-perrin": {
+    "name": "Mattie Perrin",
+    "facts": [
+      "Named as a parent in Joshua’s signed 1925 Philadelphia marriage application."
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "joshua-matthis"
+    ],
+    "sources": [
+      {
+        "label": "Signed Philadelphia marriage application, license 516704",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-D1P9-WSP"
+      }
+    ]
+  },
+  "eugenia-barbra-mathis": {
+    "name": "Eugenia Barbra Mathis",
+    "facts": [
+      "The Social Security record names Joshua Mathis and Susie Gaskin as her parents."
+    ],
+    "parents": [
+      "joshua-matthis",
+      "sarah-gaskin"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Social Security record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K9G-RRKL"
+      }
+    ]
+  },
+  "joyce-patrica-brand": {
+    "name": "Joyce Patrica Brand",
+    "facts": [
+      "The Social Security record names Joshua Mathis and Susie Gaskin as her parents."
+    ],
+    "parents": [
+      "joshua-matthis",
+      "sarah-gaskin"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Social Security record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K9J-DV1G"
       }
     ]
   }
