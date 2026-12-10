@@ -49,6 +49,10 @@ test('all relationships exist, are reciprocal, have no self links or ancestry cy
         assert.ok(family[other]?.[reverse].includes(id),`${id} ${relation} ${other}`);
       });
     }
+    for (const sibling of person.siblings ?? []) {
+      assert.notEqual(sibling, id);
+      assert.ok(family[sibling]?.siblings?.includes(id), `Missing reciprocal sibling for ${id}`);
+    }
     visit(id);
   }
 });

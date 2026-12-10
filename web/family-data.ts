@@ -3804,6 +3804,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Louise Horne obituary transcription",
         "url": "https://www.mesaieux.com/genealogy/louise_horne"
+      },
+      {
+        "label": "Plantation High School, 1975 yearbook, viewer image 253",
+        "url": "https://www.myheritage.com/research/record-10568-34539330/plantation-high-school"
       }
     ],
     "parents": [
@@ -3823,7 +3827,8 @@ export const family: Record<string, FamilyPerson> = {
       "Plantation High School’s 1972 and 1973 yearbook indexes list Deborah under Horne. The indexed image sequences are 89 and 283 for 1972 and 184 for 1973. Her family recognized her in a portrait result. The available caption does not identify a specific student activity.",
       "Her family identifies Laura and Bernie as her siblings and identifies Bernie as Rufus B. Horne, whose name appears on the 1986 Larkdale deed. That deed does not specify his parents.",
       "The family remembers two brothers named Charles. The older brother fits Charles R. Horne Jr., who appears with Julia Mae and Rosevelt in the 1950 household of Charles R. Horne and Corene. The census identifies all three as children of Charles R. Horne and leaves their maternity open. The younger brother’s full recorded name is unknown.",
-      "Louise’s 2004 obituary counted seven surviving sisters and four surviving brothers. It leaves their names and shared parents unspecified. That count describes Louise’s siblings."
+      "Louise’s 2004 obituary counted seven surviving sisters and four surviving brothers. It leaves their names and shared parents unspecified. That count describes Louise’s siblings.",
+      "Plantation High’s 1975 yearbook lists Deborah Horne and Rufus Horne on the Graduation Committee. Deborah’s entry also lists Powder Puff."
     ],
     "siblings": [
       "laura-sister-of-deborah",
@@ -6412,7 +6417,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "julia-mae-horne": {
     "name": "Julia Mae Horne",
-    "facts": [],
+    "facts": [
+      "Born about 1944 in Georgia (age 6 in the 1950 census)."
+    ],
     "parents": [
       "charles-robert-horne"
     ],
@@ -6427,7 +6434,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "charles-r-horne-jr": {
     "name": "Charles R. Horne Jr.",
-    "facts": [],
+    "facts": [
+      "Born about 1947 in Florida (age 3 in the 1950 census)."
+    ],
     "parents": [
       "charles-robert-horne"
     ],
@@ -6437,15 +6446,24 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Original census, lines 11–16",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Florida/43290879-Florida-234524/43290879-Florida-234524-0030.jpg"
+      },
+      {
+        "label": "1986 Broward deed, book 14033, page 193",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/14033/193"
       }
     ],
     "siblings": [
       "deborah-williams"
+    ],
+    "notes": [
+      "The 1986 Larkdale deed names Charles R. Horne Jr. as grantor and Rufus B. Horne and Livia A. Horne as grantees."
     ]
   },
   "rosevelt-horne": {
     "name": "Rosevelt Horne",
-    "facts": [],
+    "facts": [
+      "Born about 1948 in Florida (age 2 in the 1950 census)."
+    ],
     "parents": [
       "charles-robert-horne"
     ],
@@ -7252,12 +7270,17 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "Identified by the family as Deborah’s sibling. The shared parentage remains unverified.",
-      "The 1986 Larkdale deed names Rufus B. Horne. The identification as Bernie comes from the family."
+      "The 1986 Larkdale deed names Rufus B. Horne. The identification as Bernie comes from the family.",
+      "Plantation High’s 1975 yearbook lists Deborah Horne and Rufus Horne on the Graduation Committee. Deborah’s entry also lists Powder Puff."
     ],
     "sources": [
       {
         "label": "1986 Broward deed, book 14033, page 193",
         "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/14033/193"
+      },
+      {
+        "label": "Plantation High School, 1975 yearbook, viewer image 253",
+        "url": "https://www.myheritage.com/research/record-10568-34539330/plantation-high-school"
       }
     ]
   },
