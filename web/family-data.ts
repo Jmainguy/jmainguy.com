@@ -37,6 +37,36 @@ export const family: Record<string, FamilyPerson> = {
       "herbert-claude-mainguy",
       "charles-edward-small-mainguy",
       "peter-sydney-mainguy"
+    ],
+    "notes": [
+      "E. Deas Thomson’s June 1830 reference describes William’s year as a copying clerk in Sydney. In April 1833 Sir Charles Flint explained that the post had been abolished. A Downing Street introduction recommended William as a settler in Upper Canada.",
+      "A July 1833 Guernsey letter recommends his brother Robert Alexander, a mining and civil engineer. That November William wrote from Brantford seeking work collecting bridge tolls. By 1848 the Montréal register listed William on the Legislative Council staff."
+    ],
+    "sources": [
+      {
+        "label": "Thomson’s Sydney employment reference",
+        "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c6878/1024"
+      },
+      {
+        "label": "Flint’s account of the abolition of the post",
+        "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c6878/1022"
+      },
+      {
+        "label": "Introduction to Upper Canada",
+        "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c6878/1018"
+      },
+      {
+        "label": "Letter recommending Robert",
+        "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c6879/1326"
+      },
+      {
+        "label": "William’s Brantford application",
+        "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c6880/1395"
+      },
+      {
+        "label": "Montréal pocket almanac and general register for 1848",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_Montreal_pocket_almanac_and_general_register%2C_for_1848_%28microform%29_-_being_bissextile_or_leap_year_%28IA_cihm_40884%29.pdf#page=34"
+      }
     ]
   },
   "helen-mcleod": {
@@ -66,6 +96,15 @@ export const family: Record<string, FamilyPerson> = {
       "herbert-claude-mainguy",
       "charles-edward-small-mainguy",
       "peter-sydney-mainguy"
+    ],
+    "notes": [
+      "Governor Darling promised 320 acres at Mulbring as Helen’s marriage portion on April 17, 1830. The 1839 notice lists trustees for Helen. It does not establish that she lived on the land."
+    ],
+    "sources": [
+      {
+        "label": "1839 Government Gazette, p. 91, entry 37",
+        "url": "https://trove.nla.gov.au/newspaper/article/230382578/12580813"
+      }
     ]
   },
   "william-mcleod-mainguy": {
@@ -2891,6 +2930,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1949 manuscript groom index, Williams (Lockman) Dalles",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6Q47-8YL"
+      },
+      {
+        "label": "Contemporary Guardian report, p. 8",
+        "url": "https://digicoll.lib.berkeley.edu/record/206855/files/cubanc_16_1_01281278ta.pdf#page=8"
       }
     ],
     "parents": [
@@ -2912,7 +2955,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The Philadelphia deed traces Vivian and Dallas’s joint ownership to November 8, 1957 and records her death on September 30, 2004.",
-      "Philadelphia’s 1949 bride and groom indexes pair Vivian Lockman with Dalles Williams under license 868079. In the 1950 census Vivian reported keeping house and living at the same North 13th Street address a year earlier. She had attended twelfth grade and reported that she had not completed it."
+      "Philadelphia’s 1949 bride and groom indexes pair Vivian Lockman with Dalles Williams under license 868079. In the 1950 census Vivian reported keeping house and living at the same North 13th Street address a year earlier. She had attended twelfth grade and reported that she had not completed it.",
+      "The Guardian records Vivian speaking at the September 1967 Women Strike for Peace rally in Washington in support of her son Ronald."
     ]
   },
   "clifton-lockman": {
@@ -3567,6 +3611,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "November 1967 newsletter reproduced in Senate hearings, printed page 320",
         "url": "https://www.govinfo.gov/content/pkg/CHRG-91shrg46540p3/pdf/CHRG-91shrg46540p3.pdf#page=106"
+      },
+      {
+        "label": "NYU photograph collection, frame 38",
+        "url": "https://sites.dlib.nyu.edu/viewer/photos/tamwag_photos223_001_cuid38616/38"
+      },
+      {
+        "label": "NYU photograph collection, frame 40",
+        "url": "https://sites.dlib.nyu.edu/viewer/photos/tamwag_photos223_001_cuid38616/40"
+      },
+      {
+        "label": "The Militant, October 2, 1967, p. 5",
+        "url": "https://www.marxists.org/history/etol/newspape/themilitant/1967/v31n35-oct-02-1967-mil.pdf#page=5"
       }
     ],
     "parents": [
@@ -3575,7 +3631,8 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [],
     "children": [],
     "notes": [
-      "A November 1967 newsletter reported that Ronald’s brother Walter spoke at a New York rally supporting Ronald."
+      "A November 1967 newsletter reported that Ronald’s brother Walter spoke at a New York rally supporting Ronald.",
+      "Photographs from the September 1967 convention at Columbia University show Ronald wearing his Philadelphia name badge and speaking at the microphone."
     ]
   },
   "deborah-williams": {
@@ -6270,11 +6327,16 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "M’Culloch’s printed letter home, National Library of Scotland",
         "url": "https://digital.nls.uk/74460112"
+      },
+      {
+        "label": "New South Wales Government Gazette, October 25, 1837, p. 794, first grant",
+        "url": "https://gazette.slv.vic.gov.au/images/1837/N/general/300.pdf#page=12"
       }
     ],
     "notes": [
       "Gilbert received a royal free pardon in 1823. He worked for the Sydney Gazette before becoming under sheriff. His indexed obituary reports that he died May 1, 1828, aged 37.",
-      "Thomas M’Culloch wrote home that he often saw Gilbert in Sydney, identified him as the former printer of the Spirit of the Union and described him working as a schoolmaster."
+      "Thomas M’Culloch wrote home that he often saw Gilbert in Sydney, identified him as the former printer of the Spirit of the Union and described him working as a schoolmaster.",
+      "The October 1837 New South Wales Government Gazette lists Gilbert McLeod as the original donee of 100 acres at Stockrington. The May 2 decision names Edward Biddulph as grantee."
     ]
   },
   "catherine-mcleod-sydney": {
