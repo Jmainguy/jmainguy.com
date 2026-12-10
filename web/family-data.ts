@@ -3355,7 +3355,20 @@ export const family: Record<string, FamilyPerson> = {
       "dallas-williams-jr"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "Known to the family as Dallas Williams. The February 26, 2011 Philadelphia deed names the recipient Dallas Oakley and explicitly identifies him as Dallas Sr.’s grandson. The family identifies Dallas Jr. as his father. The city records a February 26, 2016 sale under Oakley for $5,000."
+    ],
+    "sources": [
+      {
+        "label": "2011 Philadelphia deed, instrument 52322765",
+        "url": "https://epayss.phila-records.com/web/document/DOCC52322765?search=DOCSEARCH1076S2"
+      },
+      {
+        "label": "Philadelphia transfer summary, 2016 sale",
+        "url": "https://phl.carto.com/api/v2/sql?q=select%20document_date,grantors,grantees,total_consideration%20from%20rtt_summary%20where%20document_id%3D53030348"
+      }
+    ]
   },
   "verhonda-williams": {
     "name": "Verhonda Vivian Williams",
