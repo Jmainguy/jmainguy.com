@@ -657,6 +657,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Herbert’s Canadian military service file",
         "url": "https://central.bac-lac.gc.ca/.item/?id=B5854-S044&app=PfFww&op=pdf"
+      },
+      {
+        "label": "Anglican Diocese of Ottawa Archives, custodian of the parish registers",
+        "url": "https://ottawa.anglican.ca/resources/archives"
       }
     ],
     "facts": [
@@ -681,7 +685,8 @@ export const family: Record<string, FamilyPerson> = {
       "florence-gwen-mainguy"
     ],
     "notes": [
-      "Herbert enlisted in November 1914. His commission in the 8th Canadian Mounted Rifles took effect three days after his August 2, 1915 marriage to Gwendoline at Saint George’s in Ottawa. The 1921 census records him as a draughtsman. The 1930 census places him at the Sparrows Point steel plant as a stationary engineer, and the 1935 Florida census records him as a bookkeeper."
+      "Herbert enlisted in November 1914. His commission in the 8th Canadian Mounted Rifles took effect three days after his August 2, 1915 marriage to Gwendoline at Saint George’s in Ottawa. The 1921 census records him as a draughtsman. The 1930 census places him at the Sparrows Point steel plant as a stationary engineer, and the 1935 Florida census records him as a bookkeeper.",
+      "The Anglican Diocese of Ottawa archivist located Herbert’s 1888 baptism at Saint George’s under Maingy. The 1915 marriage entry at the same church uses Mainguy (Parish Register 81, page 136)."
     ]
   },
   "gwendolyn-louise-robins": {
@@ -1067,7 +1072,8 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "Moved from Ottawa to Oakland Park in 1933 and began working at Tarpon Electric at age 15.",
       "Served in the U.S. Army Signal Corps in Europe during World War II and received the Bronze Star for his participation in the D-Day invasion.",
-      "Founded R.S. Mainguy Electric after returning to Oakland Park in 1945 and owned the company until 1985."
+      "Founded R.S. Mainguy Electric after returning to Oakland Park in 1945 and owned the company until 1985.",
+      "Lauderdale Memorial Park lists Robert S. Mainguy in section 41, Circle 2. Both dates match his birth and death dates."
     ],
     "source": {
       "label": "Sun-Sentinel profile",
@@ -1084,6 +1090,12 @@ export const family: Record<string, FamilyPerson> = {
       "linda-mainguy",
       "brenda-mainguy",
       "susan-mainguy"
+    ],
+    "sources": [
+      {
+        "label": "Lauderdale Memorial Park cemetery transcription, M surnames",
+        "url": "https://www.learnwebskills.com/browardcem/lauderdalem.htm"
+      }
     ]
   },
   "willa-belle-delegal": {
@@ -1100,6 +1112,15 @@ export const family: Record<string, FamilyPerson> = {
       "linda-mainguy",
       "brenda-mainguy",
       "susan-mainguy"
+    ],
+    "notes": [
+      "The cemetery transcription lists Willa D. Mainguy in the same section and circle as Robert, with dates June 24, 1923 and May 21, 2001. The birth year differs from the family chart’s 1924."
+    ],
+    "sources": [
+      {
+        "label": "Lauderdale Memorial Park cemetery transcription, M surnames",
+        "url": "https://www.learnwebskills.com/browardcem/lauderdalem.htm"
+      }
     ]
   },
   "phyllis-maude-mainguy": {
@@ -1195,6 +1216,15 @@ export const family: Record<string, FamilyPerson> = {
       "david-holden-mainguy",
       "robert-mainguy",
       "hazel-yvonne-mainguy"
+    ],
+    "notes": [
+      "Lauderdale Memorial Park lists Holden L. Mainguy in section 34, Circle 2, with dates April 28, 1928 and February 1, 1995."
+    ],
+    "sources": [
+      {
+        "label": "Lauderdale Memorial Park cemetery transcription, M surnames",
+        "url": "https://www.learnwebskills.com/browardcem/lauderdalem.htm"
+      }
     ]
   },
   "hazel": {
@@ -3423,13 +3453,20 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 Philadelphia census, household 80",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
+      },
+      {
+        "label": "November 1967 newsletter reproduced in Senate hearings, printed page 320",
+        "url": "https://www.govinfo.gov/content/pkg/CHRG-91shrg46540p3/pdf/CHRG-91shrg46540p3.pdf#page=106"
       }
     ],
     "parents": [
       "vivian-charlotte-lockman"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "A November 1967 newsletter reported that Ronald’s brother Walter spoke at a New York rally supporting Ronald."
+    ]
   },
   "herbert-vivians-son": {
     "name": "Herbert",
@@ -3526,13 +3563,20 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 Philadelphia census, household 80",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
+      },
+      {
+        "label": "November 1967 newsletter reproduced in Senate hearings, printed page 320",
+        "url": "https://www.govinfo.gov/content/pkg/CHRG-91shrg46540p3/pdf/CHRG-91shrg46540p3.pdf#page=106"
       }
     ],
     "parents": [
       "vivian-charlotte-lockman"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "A November 1967 newsletter reported that Ronald’s brother Walter spoke at a New York rally supporting Ronald."
+    ]
   },
   "deborah-williams": {
     "name": "Deborah Williams",
