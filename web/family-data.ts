@@ -4202,7 +4202,15 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Samuel Howe’s 1905 probate entry",
         "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/0ede8144-105a-4deb-bc76-28c378b641d3/file:content/002206_robertson_1905.pdf"
+      },
+      {
+        "label": "Morrisburg Leader, March 30, 1911, front page",
+        "url": "https://archive.sdgcounties.ca/uploads/r/dundas-county-archives/b/4/3/b43b2b2c9c476f13dd258199e0f22021d60cb1a10ba15f8016d7c8ab9cea4293/1911-03-30.pdf#page=1"
       }
+    ],
+    "notes": [
+      "On September 10, 1898, Samuel laid a foundation stone for the new Baptist chapel at Scapegoat Hill on behalf of his congregation. He left for Birchcliffe before the chapel opened. The church history includes his portrait.",
+      "The Morrisburg Leader of March 30, 1911 reported that Samuel resigned his Brockville Baptist pastorate after a disagreement in the congregation. Many parishioners attended his service at Victoria Hall the preceding Sunday. Several Sunday school teachers resigned, and pupils left with them. The newspaper did not identify the issue in dispute."
     ]
   },
   "louisa-martha-attwood": {
@@ -4584,10 +4592,15 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1850 census, Greene County",
         "url": "https://archive.org/details/populationschedu0372unix/page/n70/mode/1up"
+      },
+      {
+        "label": "Continuation of the Kittrell household, including Jonathan",
+        "url": "https://archive.org/details/populationschedu0372unix/page/n71/mode/1up"
       }
     ],
     "notes": [
-      "In 1850 seven-year-old Jonathan lived with Rubin Kittrell, born in South Carolina, and Mary, born in Georgia."
+      "In 1850 seven-year-old Jonathan lived with Rubin Kittrell, born in South Carolina, and Mary, born in Georgia.",
+      "The 1850 schedule continues household 26 on a second page. William, 10, Jonathan, 7, Elizabeth, 5, and Mary, 2, were all born in Mississippi. The schedule records household membership without specifying relationships."
     ]
   },
   "catherine-breland": {
@@ -4614,7 +4627,8 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
-      "In 1850 three-year-old Catherine lived with Samuel and Annis Breland in Greene County, Mississippi."
+      "In 1850 three-year-old Catherine lived with Samuel and Annis Breland in Greene County, Mississippi.",
+      "The Greene County schedule lists Samuel, 33, born in South Carolina, and Annis, born in Mississippi. Elizabeth Breland, 58, born in South Carolina, lived in the next household. These entries leave their kinship unstated."
     ]
   },
   "james-robins-baker": {
