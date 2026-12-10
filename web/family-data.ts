@@ -168,6 +168,15 @@ export const family: Record<string, FamilyPerson> = {
       "charles-pope-2",
       "norman-pope",
       "helen-pope"
+    ],
+    "notes": [
+      "The Scots Kirk register transcription names her Euphemia Catherine Mary. It records her birth on December 27, 1830 and baptism on March 1, 1831. Her father is listed as a clerk."
+    ],
+    "sources": [
+      {
+        "label": "Scots Kirk baptisms, vol. 45, entry 168",
+        "url": "https://fellowshipfirstfleeters.org.au/cjsmee_database/sks_b_4.htm"
+      }
     ]
   },
   "charles-pope": {
@@ -197,7 +206,24 @@ export const family: Record<string, FamilyPerson> = {
       "helen-mcleod"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "The 1851 household return in York records Martha’s birthplace as England. The 1871 and 1911 censuses give Guernsey. In 1911 she was living in Deschênes Village, Quebec. That return gives September 1832 as her birth month and 1833 as her immigration year. Her ship and traveling companions remain unknown."
+    ],
+    "sources": [
+      {
+        "label": "1851 York household, p. 316",
+        "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=23291411"
+      },
+      {
+        "label": "1871 Russell district census",
+        "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=41258318"
+      },
+      {
+        "label": "1911 Hull South census, family 240",
+        "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=16492585"
+      }
+    ]
   },
   "isabella-georgina-mainguy": {
     "name": "Isabella Georgina Mainguy",
