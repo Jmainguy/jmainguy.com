@@ -2957,6 +2957,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Presidio rally handbill",
         "url": "https://www.crmvet.org/docs/671112_gi_draft_presidio.pdf"
+      },
+      {
+        "label": "Cedar Rapids Gazette, May 18, 1968, p. 7",
+        "url": "https://www.weather.gov/media/arx/May_15_1968/newspaper/cedarrapidsgazette/05181968page7.pdf"
+      },
+      {
+        "label": "KPIX catalog, Vietnam Commencement, May 17, 1968",
+        "url": "https://library.sfsu.edu/bata-db/vietnam-commencement"
       }
     ],
     "parents": [
@@ -2980,7 +2988,8 @@ export const family: Record<string, FamilyPerson> = {
       "The Philadelphia deed traces Vivian and Dallas’s joint ownership to November 8, 1957 and records her death on September 30, 2004.",
       "Philadelphia’s 1949 bride and groom indexes pair Vivian Lockman with Dalles Williams under license 868079. In the 1950 census Vivian reported keeping house and living at the same North 13th Street address a year earlier. She had attended twelfth grade and reported that she had not completed it.",
       "The Guardian records Vivian speaking at the September 1967 Women Strike for Peace rally in Washington in support of her son Ronald.",
-      "The Berkeley Barb quoted Vivian speaking outside the Presidio on November 12, 1967. The Lockman Defense Committee’s handbill announced that rally."
+      "The Berkeley Barb quoted Vivian speaking outside the Presidio on November 12, 1967. The Lockman Defense Committee’s handbill announced that rally.",
+      "In May 1968 Vivian accepted a certificate honoring Ronald at a Berkeley rally. The Cedar Rapids Gazette identified her by name in its report the next day."
     ]
   },
   "clifton-lockman": {
@@ -3647,6 +3656,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "The Militant, October 2, 1967, p. 5",
         "url": "https://www.marxists.org/history/etol/newspape/themilitant/1967/v31n35-oct-02-1967-mil.pdf#page=5"
+      },
+      {
+        "label": "Cedar Rapids Gazette, May 18, 1968, p. 7",
+        "url": "https://www.weather.gov/media/arx/May_15_1968/newspaper/cedarrapidsgazette/05181968page7.pdf"
+      },
+      {
+        "label": "KPIX catalog, Vietnam Commencement, May 17, 1968",
+        "url": "https://library.sfsu.edu/bata-db/vietnam-commencement"
       }
     ],
     "parents": [
@@ -3657,7 +3674,8 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "A November 1967 newsletter reported that Ronald’s brother Walter spoke at a New York rally supporting Ronald.",
       "Photographs from the September 1967 convention at Columbia University show Ronald wearing his Philadelphia name badge and speaking at the microphone.",
-      "The October 2, 1967 Militant described Ronald as a founding member of the national Du Bois Clubs, active in Philadelphia, and reported his election as honorary chairman."
+      "The October 2, 1967 Militant described Ronald as a founding member of the national Du Bois Clubs, active in Philadelphia, and reported his election as honorary chairman.",
+      "In May 1968 Vivian accepted a certificate honoring Ronald at a Berkeley rally. The Cedar Rapids Gazette identified her by name in its report the next day."
     ]
   },
   "deborah-williams": {
