@@ -2665,6 +2665,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Philadelphia household, 1910",
         "url": "https://www.familysearch.org/ark:/61903/1:1:MGZG-BHL"
+      },
+      {
+        "label": "Philadelphia household, 1910",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MGZG-BHP"
       }
     ],
     "parents": [
@@ -2679,6 +2683,9 @@ export const family: Record<string, FamilyPerson> = {
       "bertha-lockman",
       "herbert-lockman-jr",
       "martha-lockman"
+    ],
+    "notes": [
+      "The 1910 census records Blanche as Herbert’s wife. On his 1914 marriage application to Nannie Lewis, Herbert reported no prior marriage. The records agree on Herbert and Blanche’s household, while their civil marriage remains unresolved."
     ]
   },
   "blanche-little": {
@@ -3027,7 +3034,9 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "parents": [],
-    "spouses": [],
+    "spouses": [
+      "philis-gaskin"
+    ],
     "children": [
       "elizabeth-gaskin",
       "alfonzo-gaskin",
@@ -3054,7 +3063,9 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "parents": [],
-    "spouses": [],
+    "spouses": [
+      "alexander-gaskin"
+    ],
     "children": [
       "elizabeth-gaskin",
       "alfonzo-gaskin"
