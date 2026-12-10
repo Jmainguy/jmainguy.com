@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.9](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.8...v1.14.9) (2026-12-10)
+
+
+### Bug Fixes
+
+* cite the 1622 royal audience and Cockburn’s account of McLeod ([7bdcbcb](https://github.com/Jmainguy/jmainguy.com/commit/7bdcbcbd34f153af2e8189c683aeac740c5c6c04))
+
 ## [1.14.8](https://github.com/Jmainguy/jmainguy.com/compare/v1.14.7...v1.14.8) (2026-12-10)
 
 
