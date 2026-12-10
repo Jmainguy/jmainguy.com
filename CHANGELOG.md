@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.7](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.6...v1.13.7) (2026-12-10)
+
+
+### Bug Fixes
+
+* cite Guernsey probate and the Clanton family records ([27adbdc](https://github.com/Jmainguy/jmainguy.com/commit/27adbdc368fed09e8457f7468e2e464154391ac1))
+
 ## [1.13.6](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.5...v1.13.6) (2026-12-10)
 
 
