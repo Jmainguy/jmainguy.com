@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.4](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.3...v1.13.4) (2026-12-10)
+
+
+### Bug Fixes
+
+* document McLeod reunion and Maingy passenger records ([5a97993](https://github.com/Jmainguy/jmainguy.com/commit/5a979935b0e5acbabfee632cbd94628e1cb588ba))
+
 ## [1.13.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.2...v1.13.3) (2026-12-10)
 
 
