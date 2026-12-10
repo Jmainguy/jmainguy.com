@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.18](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.17...v1.13.18) (2026-12-10)
+
+
+### Bug Fixes
+
+* cite the third-generation Williams deed evidence ([1046a3d](https://github.com/Jmainguy/jmainguy.com/commit/1046a3dc7acfbbd2730f194e6d44c43e6f0449e2))
+
 ## [1.13.17](https://github.com/Jmainguy/jmainguy.com/compare/v1.13.16...v1.13.17) (2026-12-10)
 
 
