@@ -8313,9 +8313,11 @@ export const family: Record<string, FamilyPerson> = {
   "corene-folston-horne": {
     "name": "Corene Folston Horne",
     "facts": [
-      "Born October 2, 1922. Died February 6, 1981 in Broward County. The Florida record does not establish her parents."
+      "Born October 2, 1922. Died February 6, 1981 in Broward County."
     ],
-    "parents": [],
+    "parents": [
+      "rosa-lewis-folsom"
+    ],
     "spouses": [
       "charles-robert-horne"
     ],
@@ -8324,7 +8326,8 @@ export const family: Record<string, FamilyPerson> = {
       "louise-horne",
       "verdelle-deloras-horne",
       "julia-mae-horne",
-      "rosevelt-horne"
+      "rosevelt-horne",
+      "laura-horne-cochran"
     ],
     "sources": [
       {
@@ -8354,6 +8357,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Broward order assessing costs, book 8229, page 87",
         "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/8229/87"
+      },
+      {
+        "label": "1930 Cochran census, Lee and Laura Gordon with Corene Folsom, lines 25–27",
+        "url": "https://archive.org/download/georgiacensus00reel340/page/n76.jpg"
+      },
+      {
+        "label": "1925 death certificate of Rosia Folsom",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/249102"
+      },
+      {
+        "label": "1950 Cochran census, Laura Gordon and Laura Horne, lines 10–11",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Georgia/43290879-Georgia-088821/43290879-Georgia-088821-0037.jpg"
       }
     ],
     "notes": [
@@ -8363,11 +8378,235 @@ export const family: Record<string, FamilyPerson> = {
       "In December 1980, Corene conveyed her interest in the Larkdale home to Charles R. Horne Jr.",
       "Corene reported completing ninth grade. In the 1950 census reference week she worked twelve hours doing paid housework in a private home. For the preceding calendar year, her supplemental answers recorded no weeks of paid work and no personal income.",
       "On May 22, 1979, the court awarded Corene $356.50 in costs in addition to the $2,000 judgment concerning the Larkdale house.",
-      "Leah identifies George Lewis, who lived with Corene in 1950, as a possible brother of her grandmother. The census lists him as an uncle of Charles Horne, the head of household. George’s relationship to Corene remains open."
+      "The family identifies Rosa Lewis Folsom as Corene’s mother and Rosa’s brother George as Corene’s uncle. In 1930 eight-year-old Corene Folsom lived with Lee and Laura Gordon as a granddaughter of the household head. Rosa’s death certificate names her parents. Corene’s relationship to Rosa is reconstructed from the census, the Lewis and Folsom records, and family testimony."
     ],
     "knownChildCounts": {
       "charlie-jones-broward": 3
-    }
+    },
+    "relatives": [
+      {
+        "id": "george-lewis-broward",
+        "relationship": "Maternal uncle"
+      },
+      {
+        "id": "willie-lewis-cochran",
+        "relationship": "Maternal uncle"
+      }
+    ]
+  },
+  "rosa-lewis-folsom": {
+    "name": "Rosa Lewis Folsom",
+    "facts": [
+      "Born May 22, 1904. Died May 22, 1925 in Bleckley County, Georgia."
+    ],
+    "parents": [
+      "boston-lewis",
+      "laura-franklin-lewis-gordon"
+    ],
+    "spouses": [
+      "willie-mc-folson"
+    ],
+    "children": [
+      "corene-folston-horne",
+      "willie-bee-folson"
+    ],
+    "sources": [
+      {
+        "label": "1920 Cochran census, Boston and Laura Lewis with their children, lines 32–39",
+        "url": "https://archive.org/download/14thcensusofpopu236unit/page/n999.jpg"
+      },
+      {
+        "label": "1925 death certificate of Rosia Folsom",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/249102"
+      },
+      {
+        "label": "1925 death certificate of Willie Bee Folson",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/239291"
+      },
+      {
+        "label": "1930 Cochran census, Lee and Laura Gordon with Corene Folsom, lines 25–27",
+        "url": "https://archive.org/download/georgiacensus00reel340/page/n76.jpg"
+      }
+    ],
+    "notes": [
+      "Listed as a public-school teacher in the 1920 census. Her husband Willie gave her name as Rosa Lewis on their son’s death certificate. Her own certificate records Rosia Folsom."
+    ]
+  },
+  "boston-lewis": {
+    "name": "Boston Lewis",
+    "facts": [
+      "Died December 13, 1922 in Bleckley County, Georgia."
+    ],
+    "parents": [],
+    "spouses": [
+      "laura-franklin-lewis-gordon"
+    ],
+    "children": [
+      "rosa-lewis-folsom",
+      "willie-lewis-cochran",
+      "george-lewis-broward"
+    ],
+    "sources": [
+      {
+        "label": "1920 Cochran census, Boston and Laura Lewis with their children, lines 32–39",
+        "url": "https://archive.org/download/14thcensusofpopu236unit/page/n999.jpg"
+      },
+      {
+        "label": "1922 death certificate of Boston Lewis",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/148107"
+      },
+      {
+        "label": "1925 death certificate of Rosia Folsom",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/249102"
+      }
+    ]
+  },
+  "laura-franklin-lewis-gordon": {
+    "name": "Laura Franklin Lewis Gordon",
+    "facts": [
+      "Recorded as Laura Lewis, 44, in 1920 and Laura Gordon, 54, in 1930."
+    ],
+    "parents": [],
+    "spouses": [
+      "boston-lewis",
+      "lee-gordon-cochran"
+    ],
+    "children": [
+      "rosa-lewis-folsom",
+      "willie-lewis-cochran",
+      "george-lewis-broward"
+    ],
+    "sources": [
+      {
+        "label": "1920 Cochran census, Boston and Laura Lewis with their children, lines 32–39",
+        "url": "https://archive.org/download/14thcensusofpopu236unit/page/n999.jpg"
+      },
+      {
+        "label": "1922 death certificate of Boston Lewis",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/148107"
+      },
+      {
+        "label": "1925 death certificate of Rosia Folsom",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/249102"
+      },
+      {
+        "label": "1930 Cochran census, Lee and Laura Gordon with Corene Folsom, lines 25–27",
+        "url": "https://archive.org/download/georgiacensus00reel340/page/n76.jpg"
+      },
+      {
+        "label": "1950 Cochran census, Laura Gordon and Laura Horne, lines 10–11",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Georgia/43290879-Georgia-088821/43290879-Georgia-088821-0037.jpg"
+      }
+    ],
+    "notes": [
+      "The family identifies Boston’s widow as Lee Gordon’s wife. The two census households and the Folsom grandchildren support this identification. The date of her marriage to Lee remains unknown. In 1950 Laura Gordon, 68, lived with seven-year-old Laura Horne, recorded as her granddaughter. The family reconstruction places one additional generation between them."
+    ]
+  },
+  "lee-gordon-cochran": {
+    "name": "Lee Gordon",
+    "facts": [
+      "Railroad laborer in Cochran in 1930."
+    ],
+    "parents": [],
+    "spouses": [
+      "laura-franklin-lewis-gordon"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "1930 Cochran census, Lee and Laura Gordon with Corene Folsom, lines 25–27",
+        "url": "https://archive.org/download/georgiacensus00reel340/page/n76.jpg"
+      }
+    ]
+  },
+  "willie-lewis-cochran": {
+    "name": "Willie Lewis",
+    "facts": [
+      "Aged 19 in the 1920 Cochran census."
+    ],
+    "parents": [
+      "boston-lewis",
+      "laura-franklin-lewis-gordon"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1920 Cochran census, Boston and Laura Lewis with their children, lines 32–39",
+        "url": "https://archive.org/download/14thcensusofpopu236unit/page/n999.jpg"
+      }
+    ],
+    "notes": [
+      "The family remembers an Uncle Billy or Bully. Willie is the brother whose census name fits that recollection."
+    ],
+    "relatives": [
+      {
+        "id": "corene-folston-horne",
+        "relationship": "Niece"
+      }
+    ]
+  },
+  "willie-mc-folson": {
+    "name": "Willie Mc Folson",
+    "facts": [
+      "Born in Pulaski County according to his son’s death certificate."
+    ],
+    "parents": [],
+    "spouses": [
+      "rosa-lewis-folsom"
+    ],
+    "children": [
+      "willie-bee-folson"
+    ],
+    "sources": [
+      {
+        "label": "1925 death certificate of Willie Bee Folson",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/239291"
+      },
+      {
+        "label": "1925 death certificate of Rosia Folsom",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/249102"
+      }
+    ]
+  },
+  "willie-bee-folson": {
+    "name": "Willie Bee Folson",
+    "facts": [
+      "Born September 19, 1924. Died April 1, 1925 in Bleckley County."
+    ],
+    "parents": [
+      "willie-mc-folson",
+      "rosa-lewis-folsom"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1925 death certificate of Willie Bee Folson",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/239291"
+      }
+    ]
+  },
+  "laura-horne-cochran": {
+    "name": "Laura Horne",
+    "facts": [
+      "Lived with Laura Gordon in Cochran in 1950."
+    ],
+    "parents": [
+      "charles-robert-horne",
+      "corene-folston-horne"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1950 Cochran census, Laura Gordon and Laura Horne, lines 10–11",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Georgia/43290879-Georgia-088821/43290879-Georgia-088821-0037.jpg"
+      }
+    ],
+    "notes": [
+      "Deborah recalled that Laura and Louise stayed in separate Georgia households."
+    ]
   },
   "addie-lee-yopp": {
     "name": "Addie Lee Yopp",
@@ -8455,22 +8694,34 @@ export const family: Record<string, FamilyPerson> = {
     "facts": [
       "Born in Georgia. Aged 35 in the 1950 Broward County census."
     ],
-    "parents": [],
+    "parents": [
+      "boston-lewis",
+      "laura-franklin-lewis-gordon"
+    ],
     "spouses": [],
     "children": [],
     "notes": [
-      "George lived with Charles and Corene Horne in 1950 and worked as a laborer in a junkyard. The census lists him as separated and as an uncle of the household head, Charles."
+      "George lived with Charles and Corene Horne in 1950 and worked as a laborer in a junkyard. The census lists him as separated and as an uncle of the household head, Charles.",
+      "The family identifies him as Rosa’s younger brother. George was five in the 1920 Cochran household and 35 in the 1950 Broward household."
     ],
     "sources": [
       {
         "label": "1950 Broward census, sheet 29, lines 11–16",
         "url": "/records/horne/1950-broward-household.jpg"
+      },
+      {
+        "label": "1920 Cochran census, Boston and Laura Lewis with their children, lines 32–39",
+        "url": "https://archive.org/download/14thcensusofpopu236unit/page/n999.jpg"
       }
     ],
     "relatives": [
       {
         "id": "charles-robert-horne",
         "relationship": "Head of household that listed George as his uncle"
+      },
+      {
+        "id": "corene-folston-horne",
+        "relationship": "Niece"
       }
     ]
   },
@@ -8491,7 +8742,8 @@ export const family: Record<string, FamilyPerson> = {
       "verdelle-deloras-horne",
       "julia-mae-horne",
       "charles-r-horne-jr",
-      "rosevelt-horne"
+      "rosevelt-horne",
+      "laura-horne-cochran"
     ],
     "sources": [
       {
