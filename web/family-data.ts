@@ -3370,6 +3370,14 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "sources": [
       {
+        "label": "1910 Greenwood census, lines 66–74",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9T8Y-978"
+      },
+      {
+        "label": "1920 Greenwood census, sheet 9A, lines 1–3",
+        "url": "https://archive.org/details/14thcensusofpopu1694unit/page/n110/mode/1up"
+      },
+      {
         "label": "Dennis and Elizabeth’s marriage application",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DR9N-N6"
       },
@@ -3408,6 +3416,8 @@ export const family: Record<string, FamilyPerson> = {
       "inez-williams"
     ],
     "notes": [
+      "In 1910 Edward’s wife was recorded as Annie B. Both reported thirty years of marriage. John H., Edward Jr., Vanderbilt, Inez, Benjamin and Michael correspond to children in the 1900 household of Ned and Maria. The 1910 entry also names Dennis, age six. Several children’s ages differ between records. Whether Annie B. and Maria were the same woman remains uncertain.",
+      "In 1920 Ned rented a home in Greenwood Township. The census lists his wife Mariah, age 60, and Lafayette, age 18, as Ned’s son. Lafayette worked as a farm laborer. His age fits Dennis’s reported birth year, but no record reviewed connects the two given names. Lafayette’s mother and his relationship to Dennis remain unresolved.",
       "Ned’s 1930 death certificate names Joe Williams and Malinda as his parents and gives Saluda, South Carolina, as their birthplace.",
       "Ned died July 11, 1930, in Greenwood Township. His death certificate describes him as a married farmer, names his wife Mariah and gives his birthplace as Saluda.",
       "In June 1900 Ned rented the farm listed as number 172 in the Greenwood Township schedule. His eldest son at home, Wiley, aged nineteen, worked as a farm laborer."
