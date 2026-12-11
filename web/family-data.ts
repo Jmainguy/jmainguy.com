@@ -4618,7 +4618,7 @@ export const family: Record<string, FamilyPerson> = {
     "name": "Deborah Williams",
     "birthOrder": 1,
     "facts": [
-      "Born Deborah Horne in Florida according to her family."
+      "Born about 1957 in Florida as Deborah Horne, according to her family."
     ],
     "sources": [
       {
@@ -4694,7 +4694,7 @@ export const family: Record<string, FamilyPerson> = {
       "The 1975 yearbook caption on viewer image 311 names Debra Horne among three seniors in Powder Puff photo A on image 310. The family has questioned the resemblance. Her position in the photograph remains uncertain.",
       "The family places her marriage to Dallas Williams Jr. in Philadelphia. The date and license number are unverified. Philadelphia license 868079 belongs to Dallas’s parents, Dallas Williams and Vivian Lockman.",
       "The family identifies Deborah as Dallas Williams Jr.’s third wife. The marriage application that could confirm the number of prior marriages has yet to be located.",
-      "Her family remembers Deborah as about eight when her father died in July 1966, suggesting birth around 1958. Her exact birth date remains unverified."
+      "Deborah recalled being about eight when her father died in July 1966. Her family estimates that she was born in 1957. Her exact birth date remains unverified."
     ],
     "siblings": [
       "rufus-b-horne",
