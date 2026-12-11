@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.49](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.48...v1.15.49) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the Johnson children in the 1910 Richton census ([a1d8019](https://github.com/Jmainguy/jmainguy.com/commit/a1d80199138a60d8ba536f50cda28ee84685f712))
+
 ## [1.15.48](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.47...v1.15.48) (2026-12-11)
 
 
