@@ -3856,6 +3856,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Plantation High School, 1975 yearbook, viewer image 253",
         "url": "https://www.myheritage.com/research/record-10568-34539330/plantation-high-school"
+      },
+      {
+        "label": "View the 1950 Broward census, household 330, lines 11–16",
+        "url": "/records/horne/1950-broward-household.jpg"
       }
     ],
     "parents": [
@@ -3874,10 +3878,12 @@ export const family: Record<string, FamilyPerson> = {
       "The family identifies Charlie Jones as her father. The Broward judgment records that he and Corene had three children and leaves their names unstated.",
       "Plantation High School’s 1972 and 1973 yearbook indexes list Deborah under Horne. The indexed image sequences are 89 and 283 for 1972 and 184 for 1973. Her family recognized her in a portrait result. The available caption does not identify a specific student activity.",
       "Her family identifies Laura and Bernie as her siblings and identifies Bernie as Rufus B. Horne, whose name appears on the 1986 Larkdale deed. That deed does not specify his parents.",
-      "The family remembers two brothers named Charles. The older brother fits Charles R. Horne Jr., who appears with Julia Mae and Rosevelt in the 1950 household of Charles R. Horne and Corene. The census identifies all three as children of Charles R. Horne and leaves their maternity open. The younger brother’s full recorded name is unknown.",
+      "The family remembers two brothers named Charles. The older brother fits Charles R. Horne Jr., who appears with Julia Mae and Rosevelt in the 1950 household of Charles R. Horne and Corene. The census identifies all three as children of Charles R. Horne without naming their mother. The younger brother’s full recorded name is unknown.",
       "Louise’s 2004 obituary counted seven surviving sisters and four surviving brothers. It leaves their names and shared parents unspecified. That count describes Louise’s siblings.",
       "Plantation High’s 1975 yearbook lists Deborah Horne and Rufus Horne on the Graduation Committee. Deborah’s entry also lists Powder Puff.",
-      "Jonathan confirms that Julia Mae and Rosevelt were children of Corene and Charles R. Horne, making them Deborah’s maternal half-siblings."
+      "Jonathan confirms that Julia Mae and Rosevelt were children of Corene and Charles R. Horne, making them Deborah’s maternal half-siblings.",
+      "The 1975 yearbook caption on viewer image 311 names Debra Horne among three seniors in Powder Puff photo A on image 310. The family has questioned the resemblance. Her position in the photograph remains uncertain.",
+      "The family places her marriage to Dallas Williams Jr. in Philadelphia. The date and license number are unverified. Philadelphia license 868079 belongs to Dallas’s parents, Dallas Williams and Vivian Lockman."
     ],
     "siblings": [
       "laura-sister-of-deborah",
@@ -6439,6 +6445,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 Broward census, household 330 and supplemental line 12",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Florida/43290879-Florida-234524/43290879-Florida-234524-0030.jpg"
+      },
+      {
+        "label": "View the 1950 Broward census, household 330, lines 11–16",
+        "url": "/records/horne/1950-broward-household.jpg"
       }
     ],
     "notes": [
@@ -6723,6 +6733,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Original census, lines 11–16",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Florida/43290879-Florida-234524/43290879-Florida-234524-0030.jpg"
+      },
+      {
+        "label": "View the 1950 Broward census, household 330, lines 11–16",
+        "url": "/records/horne/1950-broward-household.jpg"
       }
     ],
     "notes": [
@@ -6747,6 +6761,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1986 Broward deed, book 14033, page 193",
         "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/14033/193"
+      },
+      {
+        "label": "View the 1950 Broward census, household 330, lines 11–16",
+        "url": "/records/horne/1950-broward-household.jpg"
       }
     ],
     "siblings": [
@@ -6771,6 +6789,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Original census, lines 11–16",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Florida/43290879-Florida-234524/43290879-Florida-234524-0030.jpg"
+      },
+      {
+        "label": "View the 1950 Broward census, household 330, lines 11–16",
+        "url": "/records/horne/1950-broward-household.jpg"
       }
     ],
     "notes": [
