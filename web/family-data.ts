@@ -7511,11 +7511,20 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "View the 1950 Broward census, household 330, lines 11–16",
         "url": "/records/horne/1950-broward-household.jpg"
+      },
+      {
+        "label": "1979 Broward judgment, Corene Horne v. Arpha Chatman",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/8182/600"
+      },
+      {
+        "label": "June 1980 warranty deed, Broward book 8963, page 549",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/8963/549"
       }
     ],
     "notes": [
       "The 1950 census identifies Georgia-born Corene as Charles’s wife. Her supplemental answers show she had lived in another house in Broward County a year earlier. The enumerator recorded Julia Mae, Charles R. Jr. and Rosevelt as children of Charles, the head of household. Their entries leave their mother unnamed.",
-      "Jonathan confirms that Julia Mae and Rosevelt were children of Corene and Charles R. Horne, making them Deborah’s maternal half-siblings."
+      "Jonathan confirms that Julia Mae and Rosevelt were children of Corene and Charles R. Horne, making them Deborah’s maternal half-siblings.",
+      "Corene and Charlie Jones made the down payment on their Larkdale home on December 20, 1965. Corene continued paying the mortgage after Charlie died. In 1979 the court awarded her $2,000 plus costs, secured by a lien on the property. Arpha and Osceola Chatman conveyed the home to Corene on June 17, 1980."
     ],
     "knownChildCounts": {
       "charlie-jones-broward": 3
@@ -7587,11 +7596,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Death entry",
         "url": "https://www.familysearch.org/ark:/61903/1:1:VV86-P66"
+      },
+      {
+        "label": "1979 Broward judgment, Corene Horne v. Arpha Chatman",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/8182/600"
       }
     ],
     "knownChildCounts": {
       "corene-folston-horne": 3
-    }
+    },
+    "notes": [
+      "A Broward judge found that Charlie and Corene made the down payment on their Larkdale home on December 20, 1965."
+    ]
   },
   "wordis-brown": {
     "name": "Wordis Brown",
@@ -7656,10 +7672,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1946 application and parental consent",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94X-BZHS"
+      },
+      {
+        "label": "1979 Broward judgment, Corene Horne v. Arpha Chatman",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/8182/600"
+      },
+      {
+        "label": "June 1980 warranty deed, Broward book 8963, page 549",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/8963/549"
       }
     ],
     "notes": [
-      "Leola and James Henry Vones applied to marry in Suwannee County on April 1, 1946. Wordis Jones signed the parental consent. The application does not certify that a wedding took place."
+      "Leola and James Henry Vones applied to marry in Suwannee County on April 1, 1946. Wordis Jones signed the parental consent. The application does not certify that a wedding took place.",
+      "A 1979 Broward judgment identified Arpha as the titleholder of the Larkdale home. On June 17, 1980, she and her husband, Osceola Chatman, signed a warranty deed conveying it to Corene Horne."
     ]
   },
   "osceola-chatman": {
@@ -7681,6 +7706,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Florida divorce index, certificate 061459",
         "url": "https://www.familysearch.org/ark:/61903/1:1:VKQD-PJB"
       }
+    ],
+    "notes": [
+      "The June 17, 1980 warranty deed identifies Osceola and Arpha Chatman as husband and wife living in Dade County."
     ]
   },
   "jessie-horne": {
