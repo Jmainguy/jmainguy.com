@@ -4888,10 +4888,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1910 U.S. census, Jones County, Beat 4, lines 65–70",
         "url": "/records/mainguy/creel-1910-jones-census.jpg"
+      },
+      {
+        "label": "1920 U.S. census, Jones County, Mississippi, ED 92, sheet 15A, lines 23–35",
+        "url": "https://archive.org/details/14thcensusofpopu881unit/page/n578/mode/1up"
+      },
+      {
+        "label": "View the 1920 census sheet",
+        "url": "/records/mainguy/creel-1920-jones-census.jpg"
       }
     ],
     "notes": [
-      "The 1900 Jones County household includes Ben A., Vannie M. and Retta A. The enumerator recorded four children born to Hattie and three living. The 1910 household lists Alva, Retta, Elbert and Edward."
+      "The 1900 Jones County household includes Ben A., Vannie M. and Retta A. The enumerator recorded four children born to Hattie and three living. The 1910 household lists Alva, Retta, Elbert and Edward.",
+      "On January 13, 1920, Charley and Hattie were enumerated with six children in Beat 4 Southeast. Elbert and Edward appear again, followed by David, Austin, Artis and Jesse. The next household is Benjamin and Mahala with William, Alma and George."
     ]
   },
   "mahala-elizabeth-morris": {
@@ -4934,7 +4943,11 @@ export const family: Record<string, FamilyPerson> = {
       "vennie-m-creel",
       "retta-a-creel",
       "elbert-creel",
-      "edward-creel-jones"
+      "edward-creel-jones",
+      "david-percy-creel",
+      "austin-lee-creel",
+      "artis-tencel-creel",
+      "jessie-pauline-creel"
     ],
     "sources": [
       {
@@ -4972,6 +4985,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1910 U.S. census, Jones County, Beat 4, lines 65–70",
         "url": "/records/mainguy/creel-1910-jones-census.jpg"
+      },
+      {
+        "label": "1920 U.S. census, Jones County, Mississippi, ED 92, sheet 15A, lines 23–35",
+        "url": "https://archive.org/details/14thcensusofpopu881unit/page/n578/mode/1up"
+      },
+      {
+        "label": "View the 1920 census sheet",
+        "url": "/records/mainguy/creel-1920-jones-census.jpg"
       }
     ],
     "notes": [
@@ -4979,7 +5000,8 @@ export const family: Record<string, FamilyPerson> = {
       "The 1885 Erata school enumeration lists C. E. Creel, seventeen, with a guardian indicated but unnamed. Alexander Creel appears on the next line in a list grouped by surname initial. Their relationship remains unknown.",
       "In 1900 and 1910 Charles’s household reported both his parents born in Mississippi. The schedules place his son Ben, later recorded as Alva, with Charles and Hattie. Isaac and Catharine Creel lived near Charles’s future employer in 1870, but no record reviewed identifies them as his parents.",
       "Mississippi’s 1922 death index records him as Charlie E. Creel, certificate 14841.",
-      "The 1900 Jones County household includes Ben A., Vannie M. and Retta A. The enumerator recorded four children born to Hattie and three living. The 1910 household lists Alva, Retta, Elbert and Edward."
+      "The 1900 Jones County household includes Ben A., Vannie M. and Retta A. The enumerator recorded four children born to Hattie and three living. The 1910 household lists Alva, Retta, Elbert and Edward.",
+      "On January 13, 1920, Charley and Hattie were enumerated with six children in Beat 4 Southeast. Elbert and Edward appear again, followed by David, Austin, Artis and Jesse. The next household is Benjamin and Mahala with William, Alma and George."
     ]
   },
   "hattie-melinda-bonner": {
@@ -4996,7 +5018,11 @@ export const family: Record<string, FamilyPerson> = {
       "vennie-m-creel",
       "retta-a-creel",
       "elbert-creel",
-      "edward-creel-jones"
+      "edward-creel-jones",
+      "david-percy-creel",
+      "austin-lee-creel",
+      "artis-tencel-creel",
+      "jessie-pauline-creel"
     ],
     "sources": [
       {
@@ -5014,10 +5040,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1910 U.S. census, Jones County, Beat 4, lines 65–70",
         "url": "/records/mainguy/creel-1910-jones-census.jpg"
+      },
+      {
+        "label": "1920 U.S. census, Jones County, Mississippi, ED 92, sheet 15A, lines 23–35",
+        "url": "https://archive.org/details/14thcensusofpopu881unit/page/n578/mode/1up"
+      },
+      {
+        "label": "View the 1920 census sheet",
+        "url": "/records/mainguy/creel-1920-jones-census.jpg"
       }
     ],
     "notes": [
-      "The 1900 Jones County household includes Ben A., Vannie M. and Retta A. The enumerator recorded four children born to Hattie and three living. The 1910 household lists Alva, Retta, Elbert and Edward."
+      "The 1900 Jones County household includes Ben A., Vannie M. and Retta A. The enumerator recorded four children born to Hattie and three living. The 1910 household lists Alva, Retta, Elbert and Edward.",
+      "On January 13, 1920, Charley and Hattie were enumerated with six children in Beat 4 Southeast. Elbert and Edward appear again, followed by David, Austin, Artis and Jesse. The next household is Benjamin and Mahala with William, Alma and George."
     ]
   },
   "joseph-etheridge-johnson": {
@@ -7554,6 +7589,122 @@ export const family: Record<string, FamilyPerson> = {
         "label": "1910 U.S. census, Jones County, Beat 4, lines 65–70",
         "url": "/records/mainguy/creel-1910-jones-census.jpg"
       }
+    ]
+  },
+  "david-percy-creel": {
+    "name": "David Percy Creel",
+    "facts": [
+      "Born about 1911 in Mississippi."
+    ],
+    "parents": [
+      "charles-everett-creel",
+      "hattie-melinda-bonner"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1920 U.S. census, Jones County, Mississippi, ED 92, sheet 15A, lines 23–35",
+        "url": "https://archive.org/details/14thcensusofpopu881unit/page/n578/mode/1up"
+      },
+      {
+        "label": "View the 1920 census sheet",
+        "url": "/records/mainguy/creel-1920-jones-census.jpg"
+      },
+      {
+        "label": "FamilySearch compiled profile",
+        "url": "https://ancestors.familysearch.org/en/GQTF-H77"
+      }
+    ],
+    "notes": [
+      "The census records David P., age eight. The expanded name follows the compiled family profile."
+    ]
+  },
+  "austin-lee-creel": {
+    "name": "Austin Lee Creel",
+    "facts": [
+      "Born about 1913 in Mississippi."
+    ],
+    "parents": [
+      "charles-everett-creel",
+      "hattie-melinda-bonner"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1920 U.S. census, Jones County, Mississippi, ED 92, sheet 15A, lines 23–35",
+        "url": "https://archive.org/details/14thcensusofpopu881unit/page/n578/mode/1up"
+      },
+      {
+        "label": "View the 1920 census sheet",
+        "url": "/records/mainguy/creel-1920-jones-census.jpg"
+      },
+      {
+        "label": "FamilySearch compiled profile",
+        "url": "https://ancestors.familysearch.org/en/LX9V-T5P"
+      }
+    ],
+    "notes": [
+      "The census records Austin L., age six. The expanded name follows the compiled family profile."
+    ]
+  },
+  "artis-tencel-creel": {
+    "name": "Artis Tencel Creel",
+    "facts": [
+      "Born about 1916 in Mississippi."
+    ],
+    "parents": [
+      "charles-everett-creel",
+      "hattie-melinda-bonner"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1920 U.S. census, Jones County, Mississippi, ED 92, sheet 15A, lines 23–35",
+        "url": "https://archive.org/details/14thcensusofpopu881unit/page/n578/mode/1up"
+      },
+      {
+        "label": "View the 1920 census sheet",
+        "url": "/records/mainguy/creel-1920-jones-census.jpg"
+      },
+      {
+        "label": "FamilySearch compiled profile",
+        "url": "https://ancestors.familysearch.org/en/LTHC-HNP"
+      }
+    ],
+    "notes": [
+      "The census records Artis T., age three. The expanded name follows the compiled family profile."
+    ]
+  },
+  "jessie-pauline-creel": {
+    "name": "Jessie Pauline Creel",
+    "facts": [
+      "Born about 1918–1919 in Mississippi."
+    ],
+    "parents": [
+      "charles-everett-creel",
+      "hattie-melinda-bonner"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1920 U.S. census, Jones County, Mississippi, ED 92, sheet 15A, lines 23–35",
+        "url": "https://archive.org/details/14thcensusofpopu881unit/page/n578/mode/1up"
+      },
+      {
+        "label": "View the 1920 census sheet",
+        "url": "/records/mainguy/creel-1920-jones-census.jpg"
+      },
+      {
+        "label": "FamilySearch compiled profile",
+        "url": "https://ancestors.familysearch.org/en/GC5T-SQB"
+      }
+    ],
+    "notes": [
+      "The census records the youngest child as Jesse, daughter, age one. The expanded name follows the compiled family profile."
     ]
   }
 } as Record<string, FamilyPerson>;
