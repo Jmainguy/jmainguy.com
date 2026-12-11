@@ -7986,7 +7986,8 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "notes": [
       "The 1920 Cochran census lists Charles Horne, seven, as a ward in Hansel and Addie Lee’s household. The 1930 and 1940 censuses list him as a nephew. In 1950 the enumerator listed Charles’s daughter Louise as a niece in their home at 312 Ash Street.",
-      "Charles identified Addie Lee as his aunt on his draft card. Her maiden name and the precise family connection remain unresolved."
+      "Charles identified Addie Lee as his aunt on his draft card. Her maiden name and the precise family connection remain unresolved.",
+      "In 1930 Addie Lee took in laundry for private families in Cochran."
     ],
     "sources": [
       {
@@ -8008,6 +8009,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Charles Horne’s draft card naming Addie Lee as his aunt",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MN-HJPJ"
+      },
+      {
+        "label": "1930 Cochran census, sheet 5B",
+        "url": "https://archive.org/details/georgiacensus00reel340/page/n27/mode/1up"
       }
     ],
     "relatives": [
@@ -8026,7 +8031,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "children": [],
     "notes": [
-      "The 1920 Cochran census lists Charles Horne, seven, as a ward in Hansel and Addie Lee’s household. The 1930 and 1940 censuses list him as a nephew. In 1950 the enumerator listed Charles’s daughter Louise as a niece in their home at 312 Ash Street."
+      "The 1920 Cochran census lists Charles Horne, seven, as a ward in Hansel and Addie Lee’s household. The 1930 and 1940 censuses list him as a nephew. In 1950 the enumerator listed Charles’s daughter Louise as a niece in their home at 312 Ash Street.",
+      "In 1930 Hansel worked for the railroad in Cochran."
     ],
     "sources": [
       {
@@ -8044,6 +8050,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 Cochran census, sheet 13, lines 28–30",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Georgia/43290879-Georgia-088821/43290879-Georgia-088821-0014.jpg"
+      },
+      {
+        "label": "1930 Cochran census, sheet 5B",
+        "url": "https://archive.org/details/georgiacensus00reel340/page/n27/mode/1up"
       }
     ]
   },
@@ -8118,11 +8128,16 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 Cochran census, sheet 13, lines 28–30",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Georgia/43290879-Georgia-088821/43290879-Georgia-088821-0014.jpg"
+      },
+      {
+        "label": "1930 Cochran census, line 67",
+        "url": "https://archive.org/details/georgiacensus00reel340/page/n27/mode/1up"
       }
     ],
     "notes": [
       "Charles worked as a service station helper in 1950. The enumerator listed George Lewis, 35, born in Georgia, as his uncle. Charles’s own draft registration named Addie Lee Yopp as his aunt in Cochran, Georgia.",
-      "At seven Charles was recorded as a ward in the 1920 home of Hansel and Addie Lee Yopp. At seventeen and twenty-seven he was recorded as a nephew in their household. The census wording leaves the legal status of any guardianship open."
+      "At seven Charles was recorded as a ward in the 1920 home of Hansel and Addie Lee Yopp. At seventeen and twenty-seven he was recorded as a nephew in their household. The census wording leaves the legal status of any guardianship open.",
+      "In 1930, at seventeen, Charles worked as a helper in a Cochran barber shop. The census lists Georgia as the birthplace of Charles and both his parents."
     ],
     "relatives": [
       {
@@ -8303,11 +8318,16 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Florida death index, Wordis Jones",
         "url": "https://www.familysearch.org/ark:/61903/1:1:VVWL-78Z"
+      },
+      {
+        "label": "1920 Edison census, sheet 10B, lines 93–95",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRXM-S1V"
       }
     ],
     "notes": [
       "Sam Johnson and Betty Summerlin witnessed the June 23, 1925 marriage of Charlie Jones and Wordis Brown in Fort Pierce. Summerlin also signed the filing as clerk.",
-      "Calgene Jones’s obituary identifies Wordis as the stepmother who raised her. It names Arch Jones and Victoria Oneal as Calgene’s parents."
+      "Calgene Jones’s obituary identifies Wordis as the stepmother who raised her. It names Arch Jones and Victoria Oneal as Calgene’s parents.",
+      "The 1930 Fort Pierce census places Wordis and her daughter Arpha in Joseph and Cora Taylor’s household. Ten years earlier Joe and Cora Taylor lived with fourteen-year-old Wortise Taylor in Edison, Georgia. The names and ages across both households strongly support identifying Wortise as Wordis Brown. Her biological relationship to Joe remains uncertain."
     ],
     "relatives": [
       {
