@@ -5183,13 +5183,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Virginian passenger index, Robins, Ralph, age 10, May 8, 1909",
         "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/#:~:text=Robins%2C%20Ralph"
+      },
+      {
+        "label": "Library and Archives Canada, First World War personnel catalogue, item 600407",
+        "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=pffww&IdNumber=600407&ST=STAH"
+      },
+      {
+        "label": "1915 Ottawa directory, printed p. 771, right column",
+        "url": "https://archive.org/details/ottawadirec191500midiuoft/page/771/mode/1up"
       }
     ],
     "notes": [
       "In 1920 Ralph G. Robins lived in apartment 6 of the Vimy Apartments, 244 Charlotte Street, Ottawa. In 1921 he was listed in apartment 2 at 219 Waverley. Both directories identify him as a clerk in the Department of Soldiers’ Civil Re-establishment.",
       "The 1922 directory lists Ralph as a clerk at 50½ Carling Avenue. The 1923 street directory marks the apartment vacant. His next address remains unknown. A 1927 listing for a Finance Department clerk at 128 Pretoria Avenue gives the name Ralph W. Robins. The different middle initial leaves that identification open.",
       "The 1911 Brockville census index lists Ralph, age thirteen, with his parents and sisters. Its Welsh birthplace conflicts with his Huddersfield birth registration.",
-      "The passenger index records “Robins, Ralph” at age 10 on the Virginian’s May 8, 1909 arrival at Quebec. All five family entries refer to film T-4760, manifest page 010-00J."
+      "The passenger index records “Robins, Ralph” at age 10 on the Virginian’s May 8, 1909 arrival at Quebec. All five family entries refer to film T-4760, manifest page 010-00J.",
+      "Earlier family research cites an enlistment paper that reportedly names Ralph’s mother Louise at 138 Lewis Street in Ottawa. The 1915 city directory independently places his father Samuel and sister Gwendoline there. The original enlistment paper still needs verification, and Ralph’s unit and service history remain open."
     ]
   },
   "maud-louise-robins": {
