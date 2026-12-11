@@ -54,12 +54,13 @@ if (familyExplorer) {
   const parentConnector = familyExplorer.querySelector<HTMLElement>(".family-parent-connector")!;
   const escape = (value: string) => value.replace(/[&<>"']/g, (char) => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[char]!));
 
+  const marriageRecord = /^(?:Philadelphia )?marriage record with\b/i;
   const orderedFacts = (person: FamilyPerson) => [...person.facts].sort((left, right) => {
-    const rank = (fact: string) => fact.startsWith("Born") ? 0 : fact.startsWith("Married") ? 1 : fact.startsWith("Died") ? 2 : 3;
+    const rank = (fact: string) => fact.startsWith("Born") ? 0 : (fact.startsWith("Married") || marriageRecord.test(fact)) ? 1 : fact.startsWith("Died") ? 2 : 3;
     return rank(left) - rank(right);
   });
 
-  const isVital = (fact: string) => /^(born|birth|married|died|death|buried|baptized|baptised)\b|^\d{4}\s*[–—-]|^[A-Z][a-z]+ \d{1,2}, \d{4} (?:to|–)/i.test(fact);
+  const isVital = (fact: string) => marriageRecord.test(fact) || /^(born|birth|married|died|death|buried|baptized|baptised)\b|^\d{4}\s*[–—-]|^[A-Z][a-z]+ \d{1,2}, \d{4} (?:to|–)/i.test(fact);
   const entries = (person: FamilyPerson) => orderedFacts(person).flatMap(fact =>
     fact.split(/(?<=[.!?])(?<!\b[A-Z]\.)(?<!\bRev\.)(?<!\bSt\.)\s+(?=[A-Z][a-z]{2,}\b)/));
   const vitals = (person: FamilyPerson) => {
