@@ -3979,6 +3979,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "July 1958 Philadelphia telephone directory, image 319",
         "url": "https://www.loc.gov/resource/gdcmassbookdig.usteledirec08129/?sp=319"
+      },
+      {
+        "label": "Gussie’s Social Security record",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K9R-29ZX"
+      },
+      {
+        "label": "1920 Greenwood census, Christine and Joshua’s family",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:M6C5-NYD"
       }
     ],
     "parents": [
@@ -4003,7 +4011,8 @@ export const family: Record<string, FamilyPerson> = {
       "Dallas and Vivian’s Cumberland Street home was a two-story masonry rowhouse. Philadelphia estimates that it was built in 1915. The July 1958 directory lists “Williams Dalles Mrs” at the house, probably Vivian under her husband’s name.",
       "Philadelphia recorded a mortgage in both spouses’ names on April 26, 2000. The February 2006 entries bearing Vivian’s name record lenders releasing claims after her death.",
       "His signed draft card and the Philadelphia enlistment both use the spelling Dalles Williams. The Army lists the recruit as a private, serial number 33781026, with two years of high school. His spelling, birth year and birthplace make this a strong match. The enlistment gives no battalion, and no service record examined so far identifies his tank unit.",
-      "The family identifies Walter, Ronald and Herbert as Vivian’s sons from an earlier relationship. They lived with Vivian and Dallas in the 1950 census. Their biological father remains unidentified. The family identifies Dallas Jr. as the eldest child of Vivian and Dallas together."
+      "The family identifies Walter, Ronald and Herbert as Vivian’s sons from an earlier relationship. They lived with Vivian and Dallas in the 1950 census. Their biological father remains unidentified. The family identifies Dallas Jr. as the eldest child of Vivian and Dallas together.",
+      "Gussie Matthis Anderson may have been Dallas’s paternal half-sister. Her Social Security record names Dennis Williams as her father. Her maternal uncle Joshua lived in the same Philadelphia dwelling as Dallas’s family in 1930. No record examined identifies Gussie’s father by an address or age that would establish he was Dallas’s father."
     ],
     "relatives": [
       {
@@ -9588,11 +9597,20 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1940 Philadelphia census, Gordon Street, sheet 8B, lines 72–80",
         "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-862/m-t0627-03714-00176.jpg"
+      },
+      {
+        "label": "1920 Greenwood census, Christine and Joshua’s family",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:M6C5-NYD"
+      },
+      {
+        "label": "1930 Philadelphia census, adjoining Oxford Street households",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RCZ-78R"
       }
     ],
     "notes": [
       "Gussie’s Social Security record names Christine Matthis and Dennis Williams as her parents. It gives no address or age for Dennis that would establish whether he was the father of Dallas Williams Sr.",
-      "In 1940 Mattie, Christine, Gussie and Herman were recorded together at 2509 Gordon Street in Philadelphia."
+      "In 1940 Mattie, Christine, Gussie and Herman were recorded together at 2509 Gordon Street in Philadelphia.",
+      "Her mother Christine was Joshua Matthis’s sister. In 1930 Joshua and his wife Susie lived at 1223 West Oxford Street, in the same dwelling as Dallas Williams’s family. That connection supports further comparison of the two fathers named Dennis Williams."
     ]
   },
   "herman-matthis-philadelphia": {
