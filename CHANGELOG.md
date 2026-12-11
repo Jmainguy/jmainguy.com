@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.15](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.14...v1.15.15) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite Thelma’s census answers and Hazel’s Florida directory entries ([25fe99e](https://github.com/Jmainguy/jmainguy.com/commit/25fe99ec6987c6ff4cbbf402647e1ceb3f137725))
+
 ## [1.15.14](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.13...v1.15.14) (2026-12-11)
 
 
