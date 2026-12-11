@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.128](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.127...v1.15.128) (2026-12-11)
+
+
+### Bug Fixes
+
+* document three Maingy siblings in Ottawa directories ([83135fa](https://github.com/Jmainguy/jmainguy.com/commit/83135fa4c5e047f72943393f83249f032aba8a94))
+
 ## [1.15.127](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.126...v1.15.127) (2026-12-11)
 
 
