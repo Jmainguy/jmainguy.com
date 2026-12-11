@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.83](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.82...v1.15.83) (2026-12-11)
+
+
+### Bug Fixes
+
+* order the Clutton Attwood siblings by census age ([7b88196](https://github.com/Jmainguy/jmainguy.com/commit/7b88196518ed6253b5cc73a25554d89efd3ec992))
+
 ## [1.15.82](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.81...v1.15.82) (2026-12-11)
 
 
