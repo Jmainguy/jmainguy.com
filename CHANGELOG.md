@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.18](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.17...v1.15.18) (2026-12-11)
+
+
+### Bug Fixes
+
+* honor family-confirmed birth order in sibling lists ([8ec26f6](https://github.com/Jmainguy/jmainguy.com/commit/8ec26f63be699d3dfc8b766c5ae6ebcbb67dd9d4))
+
 ## [1.15.17](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.16...v1.15.17) (2026-12-11)
 
 
