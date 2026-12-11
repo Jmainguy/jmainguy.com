@@ -5091,7 +5091,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "Buddy Clanton lists this child under Henry Harmon Clanton and Ella Kelly in family 234.",
-      "The Berrien County marriage index identifies the groom as B.S. Johnson. The family history gives his first name as Belton."
+      "The Berrien County marriage index identifies the groom as B.S. Johnson. The family history gives his first name as Belton.",
+      "Buddy Clanton reports that Allene and Belton were buried in Fort Lauderdale. The cemetery is unidentified."
     ]
   },
   "perry-leland-clanton": {
@@ -5162,6 +5163,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Berrien County marriage index",
         "url": "https://www.georgiaprobaterecords.com/Marriage/SearchMarriages.aspx"
       }
+    ],
+    "notes": [
+      "Buddy Clanton reports a Fort Lauderdale burial for Belton and Allene, without naming a cemetery."
     ]
   },
   "hattie-e-coppage": {
@@ -5518,7 +5522,8 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
-      "Also called Billy. The 1940 census records him as 14."
+      "Also called Billy. The 1940 census records him as 14.",
+      "Entry 411 of Buddy Clanton’s family history pairs Billy Clanton with Audrey Austin. No independent marriage record has been identified."
     ]
   },
   "donald-hill-clanton": {
