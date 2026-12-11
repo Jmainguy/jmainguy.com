@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.48](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.47...v1.15.48) (2026-12-11)
+
+
+### Bug Fixes
+
+* identify the Johnson naval officer in his academy yearbook ([0f24292](https://github.com/Jmainguy/jmainguy.com/commit/0f242920770aeaa192e5ebc58aea6111996add2d))
+
 ## [1.15.47](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.46...v1.15.47) (2026-12-11)
 
 
