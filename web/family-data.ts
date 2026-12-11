@@ -1182,6 +1182,27 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "children": [
       "harry-layton-wimberly"
+    ],
+    "sources": [
+      {
+        "label": "1921 Ottawa household",
+        "url": "/records/mainguy/1921-canada-census-ottawa-mainguy.jpg"
+      },
+      {
+        "label": "Rouses Point border manifest, front",
+        "url": "/records/mainguy/1922-rouses-point-border-manifest-front.pdf"
+      },
+      {
+        "label": "Rouses Point border manifest, reverse",
+        "url": "/records/mainguy/1922-rouses-point-border-manifest-back.pdf"
+      },
+      {
+        "label": "Herbert’s railway landing entry, December 27, 1921",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89D9-43DP"
+      }
+    ],
+    "notes": [
+      "The 1921 census places Constance and Robert with their parents and their aunt Maud at 201 Waverley in Ottawa. The border manifest lists the five together on their way to Vineland, New Jersey. Their father’s landing entry dates the crossing at Rouses Point to December 27, 1921."
     ]
   },
   "julian-wimberly": {
@@ -1210,7 +1231,8 @@ export const family: Record<string, FamilyPerson> = {
       "Served in the U.S. Army Signal Corps in Europe during World War II and received the Bronze Star for his participation in the D-Day invasion.",
       "Founded R.S. Mainguy Electric after returning to Oakland Park in 1945 and owned the company until 1985.",
       "Lauderdale Memorial Park lists Robert S. Mainguy in section 41, Circle 2. Both dates match his birth and death dates.",
-      "Southern Bell listed Robert at 400 SW 2nd Street in August 1951. His March 1961 advertisement gave 699 NE 21st Street as the address of his electrical business."
+      "Southern Bell listed Robert at 400 SW 2nd Street in August 1951. His March 1961 advertisement gave 699 NE 21st Street as the address of his electrical business.",
+      "The 1921 census places Constance and Robert with their parents and their aunt Maud at 201 Waverley in Ottawa. The border manifest lists the five together on their way to Vineland, New Jersey. Their father’s landing entry dates the crossing at Rouses Point to December 27, 1921."
     ],
     "source": {
       "label": "Sun-Sentinel profile",
@@ -1240,6 +1262,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "The Voice, March 31, 1961, p. 24",
         "url": "/records/mainguy/voice-1961-03-31-page-24.pdf"
+      },
+      {
+        "label": "1921 Ottawa household",
+        "url": "/records/mainguy/1921-canada-census-ottawa-mainguy.jpg"
+      },
+      {
+        "label": "Rouses Point border manifest, front",
+        "url": "/records/mainguy/1922-rouses-point-border-manifest-front.pdf"
+      },
+      {
+        "label": "Rouses Point border manifest, reverse",
+        "url": "/records/mainguy/1922-rouses-point-border-manifest-back.pdf"
+      },
+      {
+        "label": "Herbert’s railway landing entry, December 27, 1921",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89D9-43DP"
       }
     ]
   },
@@ -5045,11 +5083,27 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Maud Robins, border entry",
         "url": "https://www.familysearch.org/ark:/61903/1:1:X2PL-JZ9"
+      },
+      {
+        "label": "1921 Ottawa household",
+        "url": "/records/mainguy/1921-canada-census-ottawa-mainguy.jpg"
+      },
+      {
+        "label": "Rouses Point border manifest, front",
+        "url": "/records/mainguy/1922-rouses-point-border-manifest-front.pdf"
+      },
+      {
+        "label": "Rouses Point border manifest, reverse",
+        "url": "/records/mainguy/1922-rouses-point-border-manifest-back.pdf"
+      },
+      {
+        "label": "Herbert’s railway landing entry, December 27, 1921",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89D9-43DP"
       }
     ],
     "notes": [
+      "In 1921 Maud lived at 201 Waverley in Ottawa with her sister Gwendoline, Herbert and their children Constance and Robert. All five appear together on the Rouses Point manifest for Vineland, New Jersey. Maud, nineteen, gave Hebden Bridge as her birthplace, paid her own fare and carried $75. Herbert’s landing entry dates the Rutland Railway crossing to December 27, 1921.",
       "In 1950 Charles T. Morrison and his English-born wife Maud L. lived at 402 SE 1st Street in Oakland Park with his stepson William Darch and William’s wife Roxie. Age, birthplace and proximity to Gwendoline strongly support identifying Maud as her sister. A New Jersey birth index lists William Darch on June 19, 1925. George William Darch remains a probable earlier husband.",
-      "Maud’s border entry gives Hebden Bridge in Yorkshire as her birthplace.",
       "Gwendoline’s household was at 349 SE 1st Street and Maud’s was at 402. Both addresses are on the same street. The census gives no distance between the houses."
     ]
   },
