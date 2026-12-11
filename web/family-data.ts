@@ -46,7 +46,8 @@ export const family: Record<string, FamilyPerson> = {
       "The New South Wales Colonial Secretary’s 1830 index lists William A. Maingy as a clerk. The reference is letter 30/7306 in bundle 4/2083.",
       "E. Deas Thomson’s June 1830 reference describes William’s year as a copying clerk in Sydney. In April 1833 Sir Charles Flint explained that the post had been abolished. A Downing Street introduction recommended William as a settler in Upper Canada.",
       "A July 1833 Guernsey letter recommends his brother Robert Alexander, a mining and civil engineer. That November William wrote from Brantford seeking work collecting bridge tolls. By 1848 the Montréal register listed William on the Legislative Council staff.",
-      "The Sydney Gazette announced their March 22, 1830 marriage by special licence. It identifies the minister as John McGarvie of the Scots’ Church at Portland Head. The exact wedding venue is uncertain."
+      "The Sydney Gazette announced their March 22, 1830 marriage by special licence. It identifies the minister as John McGarvie of the Scots’ Church at Portland Head. The exact wedding venue is uncertain.",
+      "A Sydney Supreme Court notice names Henry Douglass as the creditor seeking William’s examination for alleged insolvency. The December 13, 1830 order was issued two weeks before his daughter Euphemia was born. The Sydney Gazette printed notices in January and February 1831. The outcome remains unknown."
     ],
     "sources": [
       {
@@ -80,6 +81,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Sydney Gazette, March 25, 1830, p. 3",
         "url": "https://trove.nla.gov.au/newspaper/article/2194774"
+      },
+      {
+        "label": "Sydney Gazette, January 18, 1831, court notice",
+        "url": "https://trove.nla.gov.au/newspaper/article/2198527"
+      },
+      {
+        "label": "Sydney Gazette, February 3, 1831, notice to creditors",
+        "url": "https://trove.nla.gov.au/newspaper/article/2198851"
       }
     ]
   },
@@ -8921,6 +8930,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Governor Macquarie’s journal, January 5, 1821",
         "url": "https://www.mq.edu.au/macquarie-archive/lema/1821/1821jan.html"
+      },
+      {
+        "label": "St Philip’s, Sydney, burial entry 90263",
+        "url": "https://fellowshipfirstfleeters.org.au/cjsmee_database/sps_d_4.htm#:~:text=undersherriff"
       }
     ],
     "notes": [
@@ -8938,7 +8951,8 @@ export const family: Record<string, FamilyPerson> = {
       "The National Library of Scotland holds two issues of Gilbert’s Glasgow weekly together in Edinburgh: number 5, dated November 27, 1819, and number 10, dated January 1, 1820. Both credit G. M’Leod & Co. as printers. The library shelfmark is RB.l.290(15,16).",
       "On February 14, 1821, Mr Kennedy cited Gilbert’s five-year transportation sentence in the House of Commons during debate on the Scotch Juries Bill. Kennedy contrasted the penalties for a first conviction for seditious libel in Scotland and England. In a separate proceeding, Governor Brisbane confirmed Gilbert’s free pardon in a dispatch dated November 10, 1823.",
       "The Crown investigation names William Carse as Gilbert’s partner in G. McLeod and Company. William Roach’s history of the Glasgow press reports a usual print run of more than 1,000 copies a week. For the Christmas issue that drew prosecution, Gilbert acknowledged selling 200 copies before the remaining stock was held back.",
-      "Gilbert sailed on the Asia on September 3, 1820. Governor Lachlan Macquarie recorded the ship anchoring at Sydney on December 28. The prisoners landed on January 5, 1821. Macquarie described inspecting the men that morning before they were assigned work. Gilbert’s first assignment remains unknown."
+      "Gilbert sailed on the Asia on September 3, 1820. Governor Lachlan Macquarie recorded the ship anchoring at Sydney on December 28. The prisoners landed on January 5, 1821. Macquarie described inspecting the men that morning before they were assigned work. Gilbert’s first assignment remains unknown.",
+      "St Philip’s burial transcription identifies Gilbert by his occupation, under sheriff, and gives his age as 37. Entry 90263 records his burial on May 3, 1828. The entry leaves the grave location unspecified."
     ]
   },
   "catherine-mcleod-sydney": {
