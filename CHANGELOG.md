@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.15.110](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.109...v1.15.110) (2026-12-11)
+
+
+### Bug Fixes
+
+* link Fred Johnson directly to his Annapolis portrait ([4c5cb90](https://github.com/Jmainguy/jmainguy.com/commit/4c5cb90fccaab577308403c75ba2b269e1ef57a7))
+* show Henry Clanton’s marriages in recorded order ([c41e0c1](https://github.com/Jmainguy/jmainguy.com/commit/c41e0c16978cf6233b98657d6b216b4508975126))
+
 ## [1.15.109](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.108...v1.15.109) (2026-12-11)
 
 
