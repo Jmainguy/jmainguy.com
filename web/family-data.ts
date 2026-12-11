@@ -8623,7 +8623,23 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "spouses": [],
     "children": [],
+    "notes": [
+      "Brown Cemetery in Jones County lists Vennie M. Creel Graham, 1893–1949. Her name, county and approximate age fit Charles and Hattie’s daughter. The cemetery transcription gives no parents, so the identification remains probable.",
+      "A compiled family profile gives 1908 for a marriage to James Mathew Graham. The 1910 census lists a sixteen-year-old widowed daughter immediately below Edward in Charles’s household. Whether that daughter was Vannie and when Vannie married Graham remain open questions."
+    ],
     "sources": [
+      {
+        "label": "Brown Cemetery transcription, entry for Vennie M. Creel Graham",
+        "url": "https://genealogytrails.com/miss/jones/cemeteries/brown.html"
+      },
+      {
+        "label": "1910 Jones County census, Charles’s household",
+        "url": "/records/mainguy/creel-1910-jones-census.jpg"
+      },
+      {
+        "label": "Compiled profile of Vennie Martha Creel",
+        "url": "https://ancestors.familysearch.org/en/LTHH-TPC"
+      },
       {
         "label": "1900 U.S. census, Jones County, Beat 4, lines 82–86",
         "url": "/records/mainguy/creel-1900-jones-census.jpg"
