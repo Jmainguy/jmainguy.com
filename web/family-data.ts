@@ -3231,7 +3231,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "Ned’s 1930 death certificate names Joe Williams and Malinda as his parents and gives Saluda, South Carolina, as their birthplace.",
-      "Ned died July 11, 1930, in Greenwood Township. His death certificate describes him as a married farmer, names his wife Mariah and gives his birthplace as Saluda."
+      "Ned died July 11, 1930, in Greenwood Township. His death certificate describes him as a married farmer, names his wife Mariah and gives his birthplace as Saluda.",
+      "In June 1900 Ned rented the farm listed as number 172 in the Greenwood Township schedule. His eldest son at home, Wiley, aged nineteen, worked as a farm laborer."
     ]
   },
   "mariah-williams": {
@@ -3256,6 +3257,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Greenwood death certificate, July 1930",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6XL7-2NV"
+      },
+      {
+        "label": "Lucinda Wilson’s 1928 Greenwood death certificate",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6GVS-XH3"
       }
     ],
     "parents": [],
@@ -3276,7 +3281,8 @@ export const family: Record<string, FamilyPerson> = {
       "inez-williams"
     ],
     "notes": [
-      "Ned Williams’s 1930 Greenwood death certificate identifies Mariah as his wife."
+      "Ned Williams’s 1930 Greenwood death certificate identifies Mariah as his wife.",
+      "In the 1900 Greenwood census, Maria reported twelve children born and ten living. Ten children appear in the household. Later Greenwood death certificates name Vanmelle Williams and Lucinda Wilson as children of Ned and Maria or Mariah. Neither appears under that name in the 1900 household. Their identities among the children listed there remain unresolved."
     ]
   },
   "dennis-williams-sr-parent": {
@@ -5848,6 +5854,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "1900 Greenwood census, lines 59–70",
         "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
       }
+    ],
+    "notes": [
+      "In June 1900 Wiley worked as a farm laborer and lived with his parents on their rented farm in Greenwood Township."
     ]
   },
   "joseph-williams": {
@@ -5991,7 +6000,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1900 Greenwood census, lines 59–70",
         "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
+      },
+      {
+        "label": "Greenwood marriage application, March 23, 1917",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C91X-KQXH-Z"
+      },
+      {
+        "label": "Greenwood marriage return, March 25, 1917",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C91X-KQ6T-H"
+      },
+      {
+        "label": "Vanmelle Williams’s death certificate",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-XHR9-R7P"
       }
+    ],
+    "notes": [
+      "The 1900 census gives October 1896 as Vanderbilt’s birth month. A Greenwood marriage return records a Vanderbilt Williams marrying Fannie Bishop on March 25, 1917. The license gives his age as 22 and omits his parents. Two months later Ned reported the death of his married son Vanmelle, aged 19. Neither document identifies the census child as the groom or as Vanmelle."
     ]
   },
   "inez-williams": {
