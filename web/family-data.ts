@@ -7016,7 +7016,31 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1910 Philadelphia census",
         "url": "https://www.familysearch.org/ark:/61903/1:1:MG85-881"
+      },
+      {
+        "label": "Edward Smith’s marriage entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:Q28P-7TQJ"
+      },
+      {
+        "label": "Helen Smith’s Social Security entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K9R-B92Z"
+      },
+      {
+        "label": "Gertrude Smith’s Social Security entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K95-5MZR"
+      },
+      {
+        "label": "Lydia Smith’s Social Security entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K9J-XG9T"
+      },
+      {
+        "label": "Emma Smith’s Social Security entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6K38-DVJ3"
       }
+    ],
+    "notes": [
+      "The 1910 census places ten-year-old Georgana with her mother Martha and siblings Lydia and Edward. Her father is unidentified.",
+      "A marriage entry for Edward Smith and Social Security entries for Helen Catherine, Gertrude Viola, Lydia Cecelia and Emma Elizabeth Smith identify their parents as John Smith and Georgianna Lockman, with spelling variants. Whether their mother was the Georgana in Martha’s 1910 household is unresolved."
     ]
   },
   "alma-ree-creel": {
