@@ -4693,7 +4693,6 @@ export const family: Record<string, FamilyPerson> = {
       "The family identifies Deborah as Dallas Williams Jr.’s third wife. The marriage application that could confirm the number of prior marriages has yet to be located."
     ],
     "siblings": [
-      "laura-sister-of-deborah",
       "rufus-b-horne",
       "charles-younger-brother-of-deborah",
       "charles-r-horne-jr"
@@ -8890,10 +8889,15 @@ export const family: Record<string, FamilyPerson> = {
       "jb-lewis-cochran"
     ],
     "notes": [
+      "George gave his birth as December 25, 1914 in Cochran, Georgia, on his Oakland Park draft card. He named Mrs. Anna May Lewis as his contact. The card leaves her relationship blank.",
       "George lived with Charles and Corene Horne in 1950 and worked as a laborer in a junkyard. The census lists him as separated and as an uncle of the household head, Charles.",
       "The family identifies him as Rosa’s younger brother. George was five in the 1920 Cochran household and 35 in the 1950 Broward household."
     ],
     "sources": [
+      {
+        "label": "George Lewis, signed October 16, 1940 draft registration, Oakland Park",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDB-ZD1X"
+      },
       {
         "label": "1950 Broward census, sheet 29, lines 11–16",
         "url": "/records/horne/1950-broward-household.jpg"
@@ -10538,19 +10542,6 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Beverly Bradburn-Stern obituary, Atlanta Journal-Constitution",
         "url": "https://www.legacy.com/us/obituaries/atlanta/name/beverly-bradburn-stern-obituary?id=16566285"
       }
-    ]
-  },
-  "laura-sister-of-deborah": {
-    "name": "Laura",
-    "facts": [],
-    "parents": [],
-    "spouses": [],
-    "children": [],
-    "siblings": [
-      "deborah-williams"
-    ],
-    "notes": [
-      "Identified by the family as Deborah’s sibling. The shared parentage remains unverified."
     ]
   },
   "rufus-b-horne": {

@@ -161,11 +161,14 @@ if (familyExplorer) {
   };
   search.addEventListener('input', selectSearchResult);
   search.addEventListener('change', selectSearchResult);
-  window.addEventListener('popstate', () => renderFamily(family[location.hash.slice(1)] ? location.hash.slice(1) : familyStart, false));
-  window.addEventListener('hashchange', () => renderFamily(location.hash.slice(1), false));
-
-  const initialID = location.hash.slice(1);
-  renderFamily(family[initialID] ? initialID : familyStart, false);
+  const showFamilyFromHash = () => {
+    const requested = location.hash.slice(1);
+    const id = requested === "laura-sister-of-deborah" ? "laura-horne-cochran" : requested;
+    renderFamily(family[id] ? id : familyStart, false);
+  };
+  window.addEventListener('popstate', showFamilyFromHash);
+  window.addEventListener('hashchange', showFamilyFromHash);
+  showFamilyFromHash();
 }
 
 const articleImages = [...document.querySelectorAll<HTMLImageElement>(".prose-custom img")];
