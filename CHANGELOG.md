@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.15.57](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.56...v1.15.57) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the 1934 funeral report on Stewart and Cecil Johnson ([2036fe5](https://github.com/Jmainguy/jmainguy.com/commit/2036fe5ad8ca51acab2bd6a46c65dd53fcfd5605))
+* link both Creel households to their 1920 census sheet ([dc5f2ec](https://github.com/Jmainguy/jmainguy.com/commit/dc5f2ec4581916aad6a7e6066d4c1d085bb9383e))
+
 ## [1.15.56](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.55...v1.15.56) (2026-12-11)
 
 
