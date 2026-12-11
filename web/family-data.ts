@@ -1640,7 +1640,7 @@ export const family: Record<string, FamilyPerson> = {
       "The family tree records this child. An independent birth or death record has yet to be verified."
     ],
     "facts": [
-      "The family chart records birth and death in 1932. Both dates await independent confirmation."
+      "Born and died in 1932, according to the family chart. Both dates await independent confirmation."
     ],
     "parents": [
       "herbert-layton-mainguy",
@@ -1655,7 +1655,7 @@ export const family: Record<string, FamilyPerson> = {
       "The family tree records this child. An independent birth or death record has yet to be verified."
     ],
     "facts": [
-      "The family chart records birth and death in 1932. Both dates await independent confirmation."
+      "Born and died in 1932, according to the family chart. Both dates await independent confirmation."
     ],
     "parents": [
       "herbert-layton-mainguy",
