@@ -5480,7 +5480,14 @@ export const family: Record<string, FamilyPerson> = {
       "nancy-kittrell"
     ],
     "children": [
-      "dorothy-nan-johnson"
+      "dorothy-nan-johnson",
+      "john-henry-stewart-johnson",
+      "cecil-vernon-johnson",
+      "stanton-whittier-johnson",
+      "albert-lloyd-johnson",
+      "joseph-frederick-johnson",
+      "ruby-opal-johnson",
+      "marion-guy-johnson"
     ],
     "sources": [
       {
@@ -5517,7 +5524,14 @@ export const family: Record<string, FamilyPerson> = {
       "joseph-etheridge-johnson"
     ],
     "children": [
-      "dorothy-nan-johnson"
+      "dorothy-nan-johnson",
+      "john-henry-stewart-johnson",
+      "cecil-vernon-johnson",
+      "stanton-whittier-johnson",
+      "albert-lloyd-johnson",
+      "joseph-frederick-johnson",
+      "ruby-opal-johnson",
+      "marion-guy-johnson"
     ],
     "sources": [
       {
@@ -5532,6 +5546,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Johnson family photograph, Perry County",
         "url": "https://genealogytrails.com/miss/perry/johnson.html"
       }
+    ],
+    "notes": [
+      "Brett Johnson identifies Dorothy and four brothers in the front row. He tentatively identifies Bernard Wentworth, Marion Guy and William Clifford in the back row. The caption describes only some of Nancy’s children."
     ]
   },
   "jonathan-kittrell": {
@@ -9535,6 +9552,186 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The October death notice lists this child alongside Mrs. Joe Johnson among Jonathan’s survivors before separately mentioning the younger child of his second marriage. The name follows the newspaper."
+    ]
+  },
+  "john-henry-stewart-johnson": {
+    "name": "John Henry Stewart Johnson",
+    "facts": [],
+    "parents": [
+      "joseph-etheridge-johnson",
+      "nancy-kittrell"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Brett Johnson’s caption to the family photograph",
+        "url": "https://genealogytrails.com/miss/perry/johnson.html"
+      },
+      {
+        "label": "Kittrell family compilation, household of Joseph and Nancy",
+        "url": "https://www.genealogieonline.nl/en/genealogy-kittrell/I282788.php"
+      }
+    ],
+    "notes": [
+      "Brett Johnson identifies him beside Dorothy in the front row and names him among the brothers who attended the U.S. Naval Academy."
+    ]
+  },
+  "cecil-vernon-johnson": {
+    "name": "Cecil Vernon Johnson",
+    "facts": [
+      "Born in 1915. Died in 1975, according to the Kittrell family compilation."
+    ],
+    "parents": [
+      "joseph-etheridge-johnson",
+      "nancy-kittrell"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Brett Johnson’s caption to the family photograph",
+        "url": "https://genealogytrails.com/miss/perry/johnson.html"
+      },
+      {
+        "label": "Kittrell family compilation, household of Joseph and Nancy",
+        "url": "https://www.genealogieonline.nl/en/genealogy-kittrell/I282788.php"
+      }
+    ],
+    "notes": [
+      "The photograph caption identifies him beside Nancy and names him among the brothers who attended the U.S. Naval Academy."
+    ]
+  },
+  "stanton-whittier-johnson": {
+    "name": "Stanton Whittier Johnson",
+    "facts": [
+      "Born March 26, 1919.",
+      "Died July 20, 1979."
+    ],
+    "parents": [
+      "joseph-etheridge-johnson",
+      "nancy-kittrell"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Brett Johnson’s caption to the family photograph",
+        "url": "https://genealogytrails.com/miss/perry/johnson.html"
+      },
+      {
+        "label": "Kittrell family compilation, household of Joseph and Nancy",
+        "url": "https://www.genealogieonline.nl/en/genealogy-kittrell/I282788.php"
+      },
+      {
+        "label": "Sunset Cemetery transcription",
+        "url": "https://genealogytrails.com/miss/perry/cemeteries/sunset.htm"
+      }
+    ],
+    "notes": [
+      "Brett Johnson identifies him in the front row with his mother Nancy."
+    ]
+  },
+  "albert-lloyd-johnson": {
+    "name": "Albert Lloyd Johnson",
+    "facts": [],
+    "parents": [
+      "joseph-etheridge-johnson",
+      "nancy-kittrell"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Brett Johnson’s caption to the family photograph",
+        "url": "https://genealogytrails.com/miss/perry/johnson.html"
+      },
+      {
+        "label": "Kittrell family compilation, household of Joseph and Nancy",
+        "url": "https://www.genealogieonline.nl/en/genealogy-kittrell/I282788.php"
+      }
+    ],
+    "notes": [
+      "The photograph caption identifies Albert at the end of the front row. The family compilation lists him as A. L. Johnson."
+    ]
+  },
+  "joseph-frederick-johnson": {
+    "name": "Joseph Frederick Johnson",
+    "facts": [
+      "Born November 23, 1901.",
+      "Died June 30, 1934."
+    ],
+    "parents": [
+      "joseph-etheridge-johnson",
+      "nancy-kittrell"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Brett Johnson’s caption to the family photograph",
+        "url": "https://genealogytrails.com/miss/perry/johnson.html"
+      },
+      {
+        "label": "Kittrell family compilation, household of Joseph and Nancy",
+        "url": "https://www.genealogieonline.nl/en/genealogy-kittrell/I282788.php"
+      },
+      {
+        "label": "Sunset Cemetery transcription",
+        "url": "https://genealogytrails.com/miss/perry/cemeteries/sunset.htm"
+      }
+    ],
+    "notes": [
+      "Brett Johnson names Joseph among the brothers who attended the U.S. Naval Academy. Sunset Cemetery records him as a lieutenant."
+    ]
+  },
+  "ruby-opal-johnson": {
+    "name": "Ruby Opal Johnson",
+    "facts": [
+      "Born October 3, 1907.",
+      "Died December 19, 1916."
+    ],
+    "parents": [
+      "joseph-etheridge-johnson",
+      "nancy-kittrell"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Kittrell family compilation, household of Joseph and Nancy",
+        "url": "https://www.genealogieonline.nl/en/genealogy-kittrell/I282788.php"
+      },
+      {
+        "label": "Sunset Cemetery transcription",
+        "url": "https://genealogytrails.com/miss/perry/cemeteries/sunset.htm"
+      }
+    ],
+    "notes": [
+      "The Kittrell family compilation identifies Ruby as a daughter of Joseph and Nancy. Her dates follow the Sunset Cemetery transcription."
+    ]
+  },
+  "marion-guy-johnson": {
+    "name": "Marion Guy Johnson",
+    "facts": [],
+    "parents": [
+      "joseph-etheridge-johnson",
+      "nancy-kittrell"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Brett Johnson’s caption to the family photograph",
+        "url": "https://genealogytrails.com/miss/perry/johnson.html"
+      },
+      {
+        "label": "Kittrell family compilation, household of Joseph and Nancy",
+        "url": "https://www.genealogieonline.nl/en/genealogy-kittrell/I282788.php"
+      }
+    ],
+    "notes": [
+      "The Kittrell compilation lists Guy as a son. Brett Johnson tentatively identifies Marion Guy in the back row of the family photograph."
     ]
   }
 } as Record<string, FamilyPerson>;
