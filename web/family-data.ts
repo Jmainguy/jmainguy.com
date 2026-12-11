@@ -7965,7 +7965,8 @@ export const family: Record<string, FamilyPerson> = {
       "Corene and Charlie Jones made the down payment on their Larkdale home on December 20, 1965. Corene continued paying the mortgage after Charlie died. In 1979 the court awarded her $2,000 plus costs, secured by a lien on the property. Arpha and Osceola Chatman conveyed the home to Corene on June 17, 1980.",
       "In December 1980, Corene conveyed her interest in the Larkdale home to Charles R. Horne Jr.",
       "Corene reported completing ninth grade. In the 1950 census reference week she worked twelve hours doing paid housework in a private home. For the preceding calendar year, her supplemental answers recorded no weeks of paid work and no personal income.",
-      "On May 22, 1979, the court awarded Corene $356.50 in costs in addition to the $2,000 judgment concerning the Larkdale house."
+      "On May 22, 1979, the court awarded Corene $356.50 in costs in addition to the $2,000 judgment concerning the Larkdale house.",
+      "Leah identifies George Lewis, who lived with Corene in 1950, as a possible brother of her grandmother. The census lists him as an uncle of Charles Horne, the head of household. George’s relationship to Corene remains open."
     ],
     "knownChildCounts": {
       "charlie-jones-broward": 3
@@ -8042,6 +8043,30 @@ export const family: Record<string, FamilyPerson> = {
       }
     ]
   },
+  "george-lewis-broward": {
+    "name": "George Lewis",
+    "facts": [
+      "Born in Georgia. Aged 35 in the 1950 Broward County census."
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "George lived with Charles and Corene Horne in 1950 and worked as a laborer in a junkyard. The census lists him as separated and as an uncle of the household head, Charles."
+    ],
+    "sources": [
+      {
+        "label": "1950 Broward census, sheet 29, lines 11–16",
+        "url": "/records/horne/1950-broward-household.jpg"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "charles-robert-horne",
+        "relationship": "Head of household that listed George as his uncle"
+      }
+    ]
+  },
   "charles-robert-horne": {
     "name": "Charles Robert Horne",
     "facts": [
@@ -8099,6 +8124,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "id": "addie-lee-yopp",
         "relationship": "Aunt"
+      },
+      {
+        "id": "george-lewis-broward",
+        "relationship": "Listed as uncle in the 1950 census"
       }
     ]
   },
