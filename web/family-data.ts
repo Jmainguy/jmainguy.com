@@ -7952,13 +7952,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "December 1980 Broward deed, book 9292, page 99",
         "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/9292/99"
+      },
+      {
+        "label": "Broward order assessing costs, book 8229, page 87",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/8229/87"
       }
     ],
     "notes": [
       "The 1950 census identifies Georgia-born Corene as Charles’s wife. Her supplemental answers show she had lived in another house in Broward County a year earlier. The enumerator recorded Julia Mae, Charles R. Jr. and Rosevelt as children of Charles, the head of household. Their entries leave their mother unnamed.",
       "Jonathan confirms that Julia Mae and Rosevelt were children of Corene and Charles R. Horne, making them Deborah’s maternal half-siblings.",
       "Corene and Charlie Jones made the down payment on their Larkdale home on December 20, 1965. Corene continued paying the mortgage after Charlie died. In 1979 the court awarded her $2,000 plus costs, secured by a lien on the property. Arpha and Osceola Chatman conveyed the home to Corene on June 17, 1980.",
-      "In December 1980, Corene conveyed her interest in the Larkdale home to Charles R. Horne Jr."
+      "In December 1980, Corene conveyed her interest in the Larkdale home to Charles R. Horne Jr.",
+      "Corene reported completing ninth grade. In the 1950 census reference week she worked twelve hours doing paid housework in a private home. For the preceding calendar year, her supplemental answers recorded no weeks of paid work and no personal income.",
+      "On May 22, 1979, the court awarded Corene $356.50 in costs in addition to the $2,000 judgment concerning the Larkdale house."
     ],
     "knownChildCounts": {
       "charlie-jones-broward": 3
@@ -8225,10 +8231,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Social Security death index",
         "url": "https://www.familysearch.org/ark:/61903/1:1:JTD7-6ML"
+      },
+      {
+        "label": "1940 Cochran census, Yopp household",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/bleckley-county/ed/12-2A/m-t0627-00643-00035.jpg"
+      },
+      {
+        "label": "1950 Cochran census, household 152, lines 28–30",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Georgia/43290879-Georgia-088821/43290879-Georgia-088821-0014.jpg"
       }
     ],
     "notes": [
-      "Her Social Security record gives the surnames Lyons and Russ. Her Fort Lauderdale obituary names four surviving children, counts twelve grandchildren and reports seven surviving sisters and four surviving brothers. The children’s birth order remains unknown."
+      "Her Social Security record gives the surnames Lyons and Russ. Her Fort Lauderdale obituary names four surviving children, counts twelve grandchildren and reports seven surviving sisters and four surviving brothers. The children’s birth order remains unknown.",
+      "In 1950 Louise lived with Hansel and Addie Lee Yopp at 312 Ash Street in Cochran, Georgia. Ten years earlier her father Charles had lived with them at the same address. His draft card identifies Addie Lee as his aunt. The 1950 census records Addie Lee working twenty hours as a self-employed laundress in the reference week."
     ]
   },
   "verdelle-deloras-horne": {
