@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.38](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.37...v1.15.38) (2026-12-11)
+
+
+### Bug Fixes
+
+* link Maud and the Mainguy children to their shared railway manifest ([07a04ca](https://github.com/Jmainguy/jmainguy.com/commit/07a04ca54406b4b943bd6ce286efd7065b5c6cd5))
+
 ## [1.15.37](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.36...v1.15.37) (2026-12-11)
 
 
