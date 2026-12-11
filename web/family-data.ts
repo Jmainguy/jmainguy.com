@@ -3900,7 +3900,8 @@ export const family: Record<string, FamilyPerson> = {
       "The 1950 census gives his trade as presser in a coat factory. During the week covered by the employment questions he was looking for work.",
       "The 1940 census records school attendance at the time of the count and eighth grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia.",
       "Dallas and Vivian’s Cumberland Street home was a two-story masonry rowhouse. Philadelphia estimates that it was built in 1915. The July 1958 directory lists “Williams Dalles Mrs” at the house, probably Vivian under her husband’s name.",
-      "Philadelphia recorded a mortgage in both spouses’ names on April 26, 2000. The February 2006 entries bearing Vivian’s name record lenders releasing claims after her death."
+      "Philadelphia recorded a mortgage in both spouses’ names on April 26, 2000. The February 2006 entries bearing Vivian’s name record lenders releasing claims after her death.",
+      "His signed draft card and the Philadelphia enlistment both use the spelling Dalles Williams. The Army lists the recruit as a private, serial number 33781026, with two years of high school. His spelling, birth year and birthplace make this a strong match. The enlistment gives no battalion, and no service record examined so far identifies his tank unit."
     ]
   },
   "anna-belle-williams": {
