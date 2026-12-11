@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.31](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.30...v1.15.31) (2026-12-11)
+
+
+### Bug Fixes
+
+* restore three documented Lockman spouses and Martha’s burial record ([6c0c7ac](https://github.com/Jmainguy/jmainguy.com/commit/6c0c7ac2f37b07ecadd91068e5a377633a1104c1))
+
 ## [1.15.30](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.29...v1.15.30) (2026-12-11)
 
 
