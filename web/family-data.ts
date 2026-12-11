@@ -3394,6 +3394,7 @@ export const family: Record<string, FamilyPerson> = {
       "mariah-williams"
     ],
     "children": [
+      "jack-williams-cooper",
       "dennis-williams-sr-parent",
       "wiley-williams",
       "joseph-williams",
@@ -3410,6 +3411,30 @@ export const family: Record<string, FamilyPerson> = {
       "Ned’s 1930 death certificate names Joe Williams and Malinda as his parents and gives Saluda, South Carolina, as their birthplace.",
       "Ned died July 11, 1930, in Greenwood Township. His death certificate describes him as a married farmer, names his wife Mariah and gives his birthplace as Saluda.",
       "In June 1900 Ned rented the farm listed as number 172 in the Greenwood Township schedule. His eldest son at home, Wiley, aged nineteen, worked as a farm laborer."
+    ]
+  },
+  "jack-williams-cooper": {
+    "name": "Jack Williams",
+    "facts": [
+      "Born about 1879 in South Carolina, according to the 1880 census."
+    ],
+    "parents": [
+      "edward-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "On line 50 of the Cooper Township census, one-year-old Jack is listed as Ned Williams’s son. Ned’s wife Mariah appears on the preceding line. The names and ages support identifying this household with the later Greenwood family. Jack’s mother and his later whereabouts remain unconfirmed."
+    ],
+    "sources": [
+      {
+        "label": "1880 Cooper Township census, lines 48–50",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9YBZ-WGG"
+      },
+      {
+        "label": "Jack Williams’s census index entry",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:M6SC-534"
+      }
     ]
   },
   "mariah-williams": {
