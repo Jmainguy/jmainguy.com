@@ -8,6 +8,18 @@
       {
         "label": "Scottish Exchequer Rolls, October 26, 1548, printed page 448",
         "url": "https://archive.org/details/rotuliscaccariir18scot/page/448/mode/1up"
+      },
+      {
+        "label": "Privy Seal register, 1518 mill settlement, entry 3010",
+        "url": "https://archive.org/details/registrumsecret00scotgoog/page/470/mode/1up"
+      },
+      {
+        "label": "John takes possession, 1517, p. 595",
+        "url": "https://archive.org/details/exchequerrollsof14scot/page/595/mode/1up"
+      },
+      {
+        "label": "Andrew’s estate in wardship, 1515",
+        "url": "https://archive.org/details/registrumsecret00scotgoog/page/393/mode/2up"
       }
     ],
     "name": "John Anstruther of that Ilk",
@@ -15,7 +27,11 @@
       "Named Andrew as his eldest son in the 1532 settlement."
     ],
     "notes": [
-      "The October 30, 1532 settlement names Janet Borthwick as John’s stepmother. It grants forty acres to his eldest son Andrew and Andrew’s wife Margaret Abercromby. A Crown account dated October 26, 1548 expressly identifies the elder John as the grandfather of the younger John who took possession of the lands."
+      "The October 30, 1532 settlement names Janet Borthwick as John’s stepmother. It grants forty acres to his eldest son Andrew and Andrew’s wife Margaret Abercromby. A Crown account dated October 26, 1548 expressly identifies the elder John as the grandfather of the younger John who took possession of the lands.",
+      "John took possession of the lands on 12 July 1517. A grant two years earlier places the late Andrew Anstruther’s estate in Crown wardship. The sequence identifies Andrew as John’s likely predecessor. Their relationship remains uncertain. The 1518 mill settlement names John’s wife Margaret Douglas. Andrew’s mother remains unidentified."
+    ],
+    "spouses": [
+      "margaret-douglas-anstruther"
     ]
   },
   "margaret-crichton": {
@@ -239,6 +255,10 @@
       {
         "label": "The Huntington, London pamphlet recording the 1622 audience",
         "url": "https://www.huntington.org/collections/lib-433855"
+      },
+      {
+        "label": "John Taylor’s account of his visit to Doncaster",
+        "url": "https://www.gutenberg.org/files/28108/28108-h/28108-h.htm#:~:text=From%20York%20I%20rode%20to%20Doncaster"
       }
     ],
     "name": "Sir Robert Anstruther (ambassador)",
@@ -253,7 +273,8 @@
       "Negotiated in Denmark and Germany during the Thirty Years’ War."
     ],
     "notes": [
-      "On April 7, 1622, Sir Robert interpreted Count Schwarzenberg’s address to King James, rendering the ambassador’s German speech in English. The contemporary pamphlet identifies him as a gentleman of the king’s privy chamber."
+      "On April 7, 1622, Sir Robert interpreted Count Schwarzenberg’s address to King James, rendering the ambassador’s German speech in English. The contemporary pamphlet identifies him as a gentleman of the king’s privy chamber.",
+      "In October 1618 the traveller John Taylor spent two nights at the Swift household. He identified his host Sir Robert Swift, High Sheriff of Yorkshire, as the ambassador’s father-in-law and recalled that Anstruther paid to feed his horses."
     ]
   },
   "james-lumsden": {
@@ -2348,6 +2369,18 @@
     ],
     "notes": [
       "He held the title Viscount of Air during his marriage to Ursula. He became Earl of Dumfries in 1633, the year after she died."
+    ]
+  },
+  "margaret-douglas-anstruther": {
+    "name": "Margaret Douglas",
+    "sources": [
+      {
+        "label": "Privy Seal register, 1518 mill settlement, entry 3010",
+        "url": "https://archive.org/details/registrumsecret00scotgoog/page/470/mode/1up"
+      }
+    ],
+    "notes": [
+      "On 19 June 1518 she and her husband John received a joint settlement of the Anstruther mill, its watercourse, houses and three acres. The entry names no children."
     ]
   }
 }
