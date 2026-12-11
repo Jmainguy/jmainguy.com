@@ -4357,7 +4357,7 @@ export const family: Record<string, FamilyPerson> = {
     ]
   },
   "dallas-williams-son-of-jr": {
-    "name": "Dallas Williams",
+    "name": "Dallas Oakley",
     "facts": [],
     "parents": [
       "dallas-williams-jr"
@@ -4365,7 +4365,7 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [],
     "children": [],
     "notes": [
-      "Known to the family as Dallas Williams. The February 26, 2011 Philadelphia deed names the recipient Dallas Oakley and explicitly identifies him as Dallas Sr.’s grandson. The family identifies Dallas Jr. as his father. The city records a February 26, 2016 sale under Oakley for $5,000."
+      "The February 26, 2011 Philadelphia deed names the recipient Dallas Oakley and explicitly identifies him as Dallas Sr.’s grandson. The family identifies Dallas Jr. as his father. The city records a February 26, 2016 sale under Oakley for $5,000."
     ],
     "sources": [
       {
