@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.133](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.132...v1.15.133) (2026-12-11)
+
+
+### Bug Fixes
+
+* reconcile the Anstruther article with parliamentary records ([21db75e](https://github.com/Jmainguy/jmainguy.com/commit/21db75e2261f8ccc7f9b37521a70ead23f3975aa))
+
 ## [1.15.132](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.131...v1.15.132) (2026-12-11)
 
 
