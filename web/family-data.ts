@@ -2969,6 +2969,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Vivian’s Social Security record",
         "url": "https://www.familysearch.org/ark:/61903/1:1:6K9Y-9HFQ"
+      },
+      {
+        "label": "Herbert Lockman’s signed parental consent, August 16, 1923",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DRTS-GQ8"
+      },
+      {
+        "label": "1920 Philadelphia household, Herbert, Jennie and Bertha",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MFT4-YZP"
       }
     ],
     "parents": [
@@ -2979,25 +2987,42 @@ export const family: Record<string, FamilyPerson> = {
     "children": [
       "vivian-charlotte-lockman",
       "clifton-lockman"
+    ],
+    "notes": [
+      "The 1910 and 1920 Philadelphia censuses place Jennie and her sister Bertha in Herbert Lockman’s household. Vivian’s Social Security record identifies Jennie as her mother."
     ]
   },
   "bertha-lockman": {
     "name": "Bertha Lockman",
     "facts": [
-      "Born July 10, 1904 in Philadelphia according to her signed marriage application."
+      "Born July 10, 1904 in Philadelphia according to her signed marriage application.",
+      "Married Howard Smith on August 18, 1923 in Philadelphia."
     ],
     "sources": [
       {
         "label": "Bertha’s marriage application",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DRTS-R73"
+      },
+      {
+        "label": "Herbert Lockman’s signed parental consent, August 16, 1923",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DRTS-GQ8"
+      },
+      {
+        "label": "Signed marriage return, Philadelphia license 483280, image 413",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DRTS-RWV"
       }
     ],
     "parents": [
       "herbert-lockman",
       "blanche-little"
     ],
-    "spouses": [],
-    "children": []
+    "spouses": [
+      "howard-smith-philadelphia"
+    ],
+    "children": [],
+    "notes": [
+      "Herbert Lockman signed the consent for his nineteen-year-old daughter on August 16. Bertha named her mother as Blanche Little. Two days later the minister, T. J. Goodall, signed the marriage return."
+    ]
   },
   "herbert-lockman-jr": {
     "name": "Herbert Lockman Jr.",
@@ -3051,7 +3076,8 @@ export const family: Record<string, FamilyPerson> = {
     "facts": [
       "Born July 10, 1925. Social Security gives Philadelphia and the 1930 census gives New York.",
       "Married Dallas Williams in Philadelphia in 1949 (license 868079)",
-      "Lived at 3323 West Cumberland Street in Strawberry Mansion"
+      "Lived at 3323 West Cumberland Street in Strawberry Mansion",
+      "Died September 30, 2004."
     ],
     "sources": [
       {
@@ -3125,7 +3151,7 @@ export const family: Record<string, FamilyPerson> = {
       "ann-graham-williams"
     ],
     "notes": [
-      "The Philadelphia deed traces Vivian and Dallas’s joint ownership to November 8, 1957 and records her death on September 30, 2004.",
+      "The Philadelphia deed traces Vivian and Dallas’s joint ownership to November 8, 1957. Dallas’s 2006 deed identifies him as her surviving husband.",
       "Philadelphia’s 1949 bride and groom indexes pair Vivian Lockman with Dalles Williams under license 868079. In the 1950 census Vivian reported keeping house and living at the same North 13th Street address a year earlier. She had attended twelfth grade and reported that she had not completed it.",
       "The Guardian records Vivian speaking at the September 1967 Women Strike for Peace rally in Washington in support of her son Ronald.",
       "The Berkeley Barb quoted Vivian speaking outside the Presidio on November 12, 1967. The Lockman Defense Committee’s handbill announced that rally.",
@@ -8906,6 +8932,27 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Bath birth index, Frank Nathaniel Jones, Clutton, CLU/12/116",
         "url": "https://www.bathbmd.org.uk/birthsearch.php"
+      }
+    ]
+  },
+  "howard-smith-philadelphia": {
+    "name": "Howard Smith",
+    "facts": [
+      "Married Bertha Lockman on August 18, 1923 in Philadelphia."
+    ],
+    "parents": [],
+    "spouses": [
+      "bertha-lockman"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Signed marriage return, Philadelphia license 483280, image 413",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DRTS-RWV"
+      },
+      {
+        "label": "Bertha’s marriage application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DRTS-R73"
       }
     ]
   }
