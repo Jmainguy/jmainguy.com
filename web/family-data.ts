@@ -3620,7 +3620,8 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "The children appear here in the order recorded together in the 1910 Evans census. Alphonso was six, Elizabeth five and Susana three. Later records disagree about Alfonzo’s and Elizabeth’s birth dates, so their exact ages remain uncertain.",
       "The 1910 Evans census records Alexander and Philis in their first marriage, married seven years. Their children at home were Alphonso, six, Elizabeth, five, and Susana, three. Alfonzo’s 1922 application and Elizabeth’s 1924 application both describe their father as deceased.",
-      "Susana’s census entry and Sarah’s marriage application may refer to the same daughter. Their separate profiles preserve both names while that identification remains open."
+      "Susana’s census entry and Sarah’s marriage application may refer to the same daughter. Their separate profiles preserve both names while that identification remains open.",
+      "In the 1910 Evans district census, Alexander and Philis were each recorded as born in South Carolina. The same schedule gives South Carolina as the birthplace of each of their parents."
     ]
   },
   "philis-gaskin": {
@@ -3654,7 +3655,8 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "The children appear here in the order recorded together in the 1910 Evans census. Alphonso was six, Elizabeth five and Susana three. Later records disagree about Alfonzo’s and Elizabeth’s birth dates, so their exact ages remain uncertain.",
       "In Evans, Georgia, in 1910, Philis reported three children born and three living. The three at home were Alphonso, Elizabeth and Susana. The evidence leaves open whether Susana and the later Philadelphia bride Sarah were the same daughter.",
-      "In their Philadelphia marriage applications two years apart, Alfonzo and Elizabeth both reported that their mother lived in Florida."
+      "In their Philadelphia marriage applications two years apart, Alfonzo and Elizabeth both reported that their mother lived in Florida.",
+      "In the 1910 Evans district census, Alexander and Philis were each recorded as born in South Carolina. The same schedule gives South Carolina as the birthplace of each of their parents."
     ]
   },
   "elizabeth-gaskin": {
@@ -4525,7 +4527,8 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
-      "Buddy gives 1877 as her death year, which would put her age near 103. A death record has yet to confirm that year."
+      "Buddy gives 1877 as her death year, which would put her age near 103. A death record has yet to confirm that year.",
+      "Buddy Clanton’s family history identifies her parents as James Etheridge Jr. and Mary Williams and gives her birthplace as Currituck, North Carolina. These details come from the compiled genealogy and still need independent confirmation."
     ]
   },
   "samuel-bernard-clanton-sr.": {
@@ -7658,7 +7661,8 @@ export const family: Record<string, FamilyPerson> = {
     },
     "notes": [
       "A Broward judge found that Charlie and Corene made the down payment on their Larkdale home on December 20, 1965.",
-      "Sam Johnson and Betty Summerlin witnessed the June 23, 1925 marriage of Charlie Jones and Wordis Brown in Fort Pierce. Summerlin also signed the filing as clerk."
+      "Sam Johnson and Betty Summerlin witnessed the June 23, 1925 marriage of Charlie Jones and Wordis Brown in Fort Pierce. Summerlin also signed the filing as clerk.",
+      "The Florida death index lists Charlie Jones in Broward County in July 1966 under certificate 33276. The July 19 date comes from the court judgment."
     ]
   },
   "wordis-brown": {
@@ -8098,6 +8102,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "View the reunion report below Andrew White’s letter",
         "url": "/records/mcleod/1822-reunion-report.jpg"
+      },
+      {
+        "label": "NSW Colonial Secretary’s index, Gilbert Macleod, petitions no. 605",
+        "url": "https://colsec.records.nsw.gov.au/m/F36c_mch-mcw-08.htm"
       }
     ],
     "notes": [
@@ -8108,7 +8116,8 @@ export const family: Record<string, FamilyPerson> = {
       "On November 1, 1819, two days after his newspaper first appeared, Gilbert spoke at Clay-Knowes at the end of Glasgow’s Gallowgate. The Examiner names him among the speakers and describes reformers arriving from Calton and Bridgeton with music and banners.",
       "In court Gilbert acknowledged writing the Christmas Day paragraph about George Kinloch. He explained that he had relied on an inaccurate newspaper account and spoke of the death of a child. The report leaves the child’s identity and relationship to Helen unresolved.",
       "The 1894 Old Glasgow Exhibition catalogue dates the first issue of The Spirit of the Union to 30 October 1819 and credits G. M’Leod & Co. as printers. The next entry up the page describes a separate Glasgow paper, The Reformer.",
-      "Two printings preserve M’Culloch’s account of seeing Gilbert teach in Sydney. John Muir’s printing dates the letter October 12, 1821. The other gives October 21. Both preserve the testimony of the same correspondent."
+      "Two printings preserve M’Culloch’s account of seeing Gilbert teach in Sydney. John Muir’s printing dates the letter October 12, 1821. The other gives October 21. Both preserve the testimony of the same correspondent.",
+      "The New South Wales Colonial Secretary’s index records Gilbert seeking permission to establish another printing office in Sydney in February 1823. It also lists two petitions under Gilbert Macleod, dated January 26 and May 6, 1824, with replies on February 17 and May 27. The index leaves the subjects of those petitions open."
     ]
   },
   "catherine-mcleod-sydney": {
