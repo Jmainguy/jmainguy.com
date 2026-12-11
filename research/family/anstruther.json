@@ -2428,5 +2428,146 @@
         "url": "https://brotherscemetery.wordpress.com/2017/04/09/vault-no-110/"
       }
     ]
+  },
+  "pierre-43": {
+    "displayName": "Marie Falla Maingy",
+    "replaceFacts": [
+      "Born 11 March 1799 in St Peter Port, Guernsey.",
+      "Married 18 July 1832 at Castel."
+    ],
+    "notes": [
+      "The Mainguy chart gives 1882 as her year of death. The Le Mesurier family index places her death in Naples in 1887. Her death record would resolve the difference."
+    ],
+    "sources": [
+      {
+        "label": "Le Mesurier family index, p. 127",
+        "url": "https://www.guernsey-society.org.uk/acrobat/Le%20Mesurier%20Rough%20Index%20v5.pdf#page=127"
+      }
+    ]
+  },
+  "pierre-44": {
+    "displayName": "Abraham John Le Mesurier",
+    "replaceFacts": [
+      "Born 30 September 1783 in Guernsey.",
+      "Married 18 July 1832 at Castel.",
+      "Died 15 March 1857 at Castel."
+    ],
+    "notes": [
+      "The family index describes him as a bank manager and lists six children with Marie."
+    ],
+    "sources": [
+      {
+        "label": "Le Mesurier family index, p. 127",
+        "url": "https://www.guernsey-society.org.uk/acrobat/Le%20Mesurier%20Rough%20Index%20v5.pdf#page=127"
+      },
+      {
+        "label": "Le Mesurier family index, p. 152",
+        "url": "https://www.guernsey-society.org.uk/acrobat/Le%20Mesurier%20Rough%20Index%20v5.pdf#page=152"
+      },
+      {
+        "label": "Le Mesurier family index, p. 153",
+        "url": "https://www.guernsey-society.org.uk/acrobat/Le%20Mesurier%20Rough%20Index%20v5.pdf#page=153"
+      }
+    ]
+  },
+  "alfred-john-le-mesurier": {
+    "name": "Alfred John Le Mesurier",
+    "parents": [
+      "pierre-43",
+      "pierre-44"
+    ],
+    "facts": [
+      "Born 28 June 1834 in Guernsey."
+    ],
+    "sources": [
+      {
+        "label": "Le Mesurier family index, p. 152",
+        "url": "https://www.guernsey-society.org.uk/acrobat/Le%20Mesurier%20Rough%20Index%20v5.pdf#page=152"
+      }
+    ]
+  },
+  "ellen-le-mesurier": {
+    "name": "Ellen Le Mesurier",
+    "parents": [
+      "pierre-43",
+      "pierre-44"
+    ],
+    "facts": [
+      "Born 24 July 1835 in Guernsey."
+    ],
+    "sources": [
+      {
+        "label": "Le Mesurier family index, p. 153",
+        "url": "https://www.guernsey-society.org.uk/acrobat/Le%20Mesurier%20Rough%20Index%20v5.pdf#page=153"
+      }
+    ],
+    "notes": [
+      "Ellen was baptised at Castel on 27 July 1835. The index names William James Brown, Marie Falla Maingy and Susanne Maingy as her sponsors."
+    ]
+  },
+  "julie-le-mesurier": {
+    "name": "Julie Le Mesurier",
+    "parents": [
+      "pierre-43",
+      "pierre-44"
+    ],
+    "facts": [
+      "Born 6 April 1837 in Guernsey."
+    ],
+    "sources": [
+      {
+        "label": "Le Mesurier family index, p. 153",
+        "url": "https://www.guernsey-society.org.uk/acrobat/Le%20Mesurier%20Rough%20Index%20v5.pdf#page=153"
+      }
+    ]
+  },
+  "william-henry-le-mesurier": {
+    "name": "William Henry Le Mesurier",
+    "parents": [
+      "pierre-43",
+      "pierre-44"
+    ],
+    "facts": [
+      "Born 6 February 1839 in Guernsey."
+    ],
+    "sources": [
+      {
+        "label": "Le Mesurier family index, p. 152",
+        "url": "https://www.guernsey-society.org.uk/acrobat/Le%20Mesurier%20Rough%20Index%20v5.pdf#page=152"
+      }
+    ]
+  },
+  "henriette-louise-le-mesurier": {
+    "name": "Henriette Louise Le Mesurier",
+    "parents": [
+      "pierre-43",
+      "pierre-44"
+    ],
+    "facts": [
+      "Born 14 February 1843 in Guernsey."
+    ],
+    "sources": [
+      {
+        "label": "Le Mesurier family index, p. 153",
+        "url": "https://www.guernsey-society.org.uk/acrobat/Le%20Mesurier%20Rough%20Index%20v5.pdf#page=153"
+      }
+    ]
+  },
+  "emilie-le-mesurier": {
+    "name": "Emilie Le Mesurier",
+    "parents": [
+      "pierre-43",
+      "pierre-44"
+    ],
+    "facts": [],
+    "sources": [
+      {
+        "label": "Le Mesurier family index, p. 152",
+        "url": "https://www.guernsey-society.org.uk/acrobat/Le%20Mesurier%20Rough%20Index%20v5.pdf#page=152"
+      }
+    ],
+    "notes": [
+      "The index lists Emilie among the couple’s children. It dates her death in Rome to 1863 but prints a birth year of 1883. Her birth order remains unresolved."
+    ]
   }
 }
