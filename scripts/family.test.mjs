@@ -53,6 +53,11 @@ test('all relationships exist, are reciprocal, have no self links or ancestry cy
       assert.notEqual(sibling, id);
       assert.ok(family[sibling]?.siblings?.includes(id), `Missing reciprocal sibling for ${id}`);
     }
+    for (const relative of person.relatives ?? []) {
+      assert.ok(relative.relationship.trim());
+      assert.notEqual(relative.id, id);
+      assert.ok(family[relative.id]?.relatives?.some(other => other.id === id));
+    }
     visit(id);
   }
 });
@@ -62,7 +67,7 @@ test('every person is reachable from Jonathan’s profile', () => {
   const seen = new Set(), todo = [familyStart];
   while(todo.length) {
     const id=todo.pop(); if(seen.has(id))continue; seen.add(id);
-    todo.push(...family[id].parents,...family[id].spouses,...family[id].children,...(family[id].siblings ?? []));
+    todo.push(...family[id].parents,...family[id].spouses,...family[id].children,...(family[id].siblings ?? []),...(family[id].relatives ?? []).map(relative => relative.id));
   }
   assert.equal(seen.size,Object.keys(family).length);
   assert.ok(seen.has('henry-vasco-clanton'));

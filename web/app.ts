@@ -71,11 +71,14 @@ if (familyExplorer) {
   const notes = (person: FamilyPerson) => {
     const sources = [...(person.source ? [person.source] : []), ...(person.sources ?? [])];
     const text = [...entries(person).filter(fact => !isVital(fact)), ...(person.notes ?? [])];
+    const relatives = (person.relatives ?? []).map(({id, relationship}) =>
+      `<li>${escape(relationship)} · <a href="#${escape(id)}">${escape(family[id].name)}</a></li>`
+    ).join("");
     const portrait = person.portrait;
     const seen = new Set<string>();
     const links = sources.filter(source => !seen.has(source.url) && seen.add(source.url));
-    if (!text.length && !links.length && !portrait) return "";
-    return `<div class="family-notes">${portrait ? `<figure><a href="${escape(portrait.url)}"><img src="${escape(portrait.url)}" alt="${escape(portrait.caption)}" loading="lazy"></a><figcaption>${escape(portrait.caption)}</figcaption></figure>` : ""}${text.map(item => `<p>${escape(item)}</p>`).join("")}${links.length ? `<h3>Sources</h3><ul>${links.map(source => `<li><a href="${escape(source.url)}">${escape(source.label)} ↗</a></li>`).join("")}</ul>` : ""}</div>`;
+    if (!text.length && !links.length && !portrait && !relatives) return "";
+    return `<div class="family-notes">${portrait ? `<figure><a href="${escape(portrait.url)}"><img src="${escape(portrait.url)}" alt="${escape(portrait.caption)}" loading="lazy"></a><figcaption>${escape(portrait.caption)}</figcaption></figure>` : ""}${text.map(item => `<p>${escape(item)}</p>`).join("")}${relatives ? `<h3>Family connections</h3><ul>${relatives}</ul>` : ""}${links.length ? `<h3>Sources</h3><ul>${links.map(source => `<li><a href="${escape(source.url)}">${escape(source.label)} ↗</a></li>`).join("")}</ul>` : ""}</div>`;
   };
 
   const familySummary = (node: FamilyPerson) => {

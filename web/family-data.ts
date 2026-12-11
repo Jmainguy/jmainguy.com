@@ -4,6 +4,7 @@ export type FamilyPerson = {
   name: string;
   facts: string[];
   siblings?: string[];
+  relatives?: { id: string; relationship: string }[];
   portrait?: { url: string; caption: string };
   birthOrder?: number;
   knownChildCounts?: Record<string, number>;
@@ -7970,6 +7971,77 @@ export const family: Record<string, FamilyPerson> = {
       "charlie-jones-broward": 3
     }
   },
+  "addie-lee-yopp": {
+    "name": "Addie Lee Yopp",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "hansel-yopp"
+    ],
+    "children": [],
+    "notes": [
+      "The 1920 Cochran census lists Charles Horne, seven, as a ward in Hansel and Addie Lee’s household. The 1930 and 1940 censuses list him as a nephew. In 1950 the enumerator listed Charles’s daughter Louise as a niece in their home at 312 Ash Street.",
+      "Charles identified Addie Lee as his aunt on his draft card. Her maiden name and the precise family connection remain unresolved."
+    ],
+    "sources": [
+      {
+        "label": "1920 Cochran census, sheet 15B, lines 83–85",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GR6Z-LD"
+      },
+      {
+        "label": "1930 Bleckley County census, sheet 5B",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GR4G-QSL"
+      },
+      {
+        "label": "1940 Cochran census, sheet 3A, lines 10–12",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/bleckley-county/ed/12-2A/m-t0627-00643-00035.jpg"
+      },
+      {
+        "label": "1950 Cochran census, sheet 13, lines 28–30",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Georgia/43290879-Georgia-088821/43290879-Georgia-088821-0014.jpg"
+      },
+      {
+        "label": "Charles Horne’s draft card naming Addie Lee as his aunt",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MN-HJPJ"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "charles-robert-horne",
+        "relationship": "Nephew"
+      }
+    ]
+  },
+  "hansel-yopp": {
+    "name": "Hansel Yopp",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "addie-lee-yopp"
+    ],
+    "children": [],
+    "notes": [
+      "The 1920 Cochran census lists Charles Horne, seven, as a ward in Hansel and Addie Lee’s household. The 1930 and 1940 censuses list him as a nephew. In 1950 the enumerator listed Charles’s daughter Louise as a niece in their home at 312 Ash Street."
+    ],
+    "sources": [
+      {
+        "label": "1920 Cochran census, sheet 15B, lines 83–85",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GR6Z-LD"
+      },
+      {
+        "label": "1930 Bleckley County census, sheet 5B",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GR4G-QSL"
+      },
+      {
+        "label": "1940 Cochran census, sheet 3A, lines 10–12",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/bleckley-county/ed/12-2A/m-t0627-00643-00035.jpg"
+      },
+      {
+        "label": "1950 Cochran census, sheet 13, lines 28–30",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Georgia/43290879-Georgia-088821/43290879-Georgia-088821-0014.jpg"
+      }
+    ]
+  },
   "charles-robert-horne": {
     "name": "Charles Robert Horne",
     "facts": [
@@ -8001,10 +8073,33 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 Broward census, household 330 and supplemental line 12",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Florida/43290879-Florida-234524/43290879-Florida-234524-0030.jpg"
+      },
+      {
+        "label": "1920 Cochran census, sheet 15B, lines 83–85",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GR6Z-LD"
+      },
+      {
+        "label": "1930 Bleckley County census, sheet 5B",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GR4G-QSL"
+      },
+      {
+        "label": "1940 Cochran census, sheet 3A, lines 10–12",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/bleckley-county/ed/12-2A/m-t0627-00643-00035.jpg"
+      },
+      {
+        "label": "1950 Cochran census, sheet 13, lines 28–30",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Georgia/43290879-Georgia-088821/43290879-Georgia-088821-0014.jpg"
       }
     ],
     "notes": [
-      "Charles worked as a service station helper in 1950. The enumerator listed George Lewis, 35, born in Georgia, as his uncle. Charles’s own draft registration named Addie Lee Yopp as his aunt in Cochran, Georgia."
+      "Charles worked as a service station helper in 1950. The enumerator listed George Lewis, 35, born in Georgia, as his uncle. Charles’s own draft registration named Addie Lee Yopp as his aunt in Cochran, Georgia.",
+      "At seven Charles was recorded as a ward in the 1920 home of Hansel and Addie Lee Yopp. At seventeen and twenty-seven he was recorded as a nephew in their household. The census wording leaves the legal status of any guardianship open."
+    ],
+    "relatives": [
+      {
+        "id": "addie-lee-yopp",
+        "relationship": "Aunt"
+      }
     ]
   },
   "charlie-jones-broward": {
