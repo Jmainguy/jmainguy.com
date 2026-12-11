@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.6](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.5...v1.16.6) (2026-12-11)
+
+
+### Bug Fixes
+
+* list Lafayette under the parent named in the Greenwood census ([a3c6bc5](https://github.com/Jmainguy/jmainguy.com/commit/a3c6bc53e99272dcfc4efed5b6d95a09873d15df))
+
 ## [1.16.5](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.4...v1.16.5) (2026-12-11)
 
 
