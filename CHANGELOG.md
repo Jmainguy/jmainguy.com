@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.63](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.62...v1.15.63) (2026-12-11)
+
+
+### Bug Fixes
+
+* include William Anstruther’s documented second son ([a65ce4c](https://github.com/Jmainguy/jmainguy.com/commit/a65ce4cb6ee42d2dc1fc8cc035186f120d33e3d5))
+
 ## [1.15.62](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.61...v1.15.62) (2026-12-11)
 
 
