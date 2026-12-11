@@ -7431,9 +7431,9 @@ export const family: Record<string, FamilyPerson> = {
   "charles-r-horne-jr": {
     "name": "Charles R. Horne Jr.",
     "facts": [
-      "Born about 1947 in Florida (age 3 in the 1950 census).",
+      "Born in 1946 according to his Broward marriage licenses. The 1950 census gives Florida as his birthplace and his age as three.",
       "Divorced Lena Mae Horne in 1981.",
-      "Married Pamela Janeiro Sneed in 1987 and again in 1994."
+      "Married Pamela Janeiro Sneed in Broward County on December 14, 1987, and again on February 10, 1994."
     ],
     "parents": [
       "charles-robert-horne"
@@ -7478,7 +7478,7 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The 1986 Larkdale deed names Charles R. Horne Jr. as grantor and Rufus B. Horne and Livia A. Horne as grantees.",
-      "Broward marriage records identify the groom as Charles Robert Horne Jr., born in 1946. The 1989 divorce index gives no suffix; the parties and dates strongly fit Jr. and Pamela."
+      "The licenses give his full name as Charles Robert Horne Jr. A December 15, 1989 divorce entry names Charles R. Horne and Pamela. The names and timing strongly support identifying them as this couple."
     ]
   },
   "rosevelt-horne": {
