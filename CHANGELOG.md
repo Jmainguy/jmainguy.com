@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.16.20](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.19...v1.16.20) (2026-12-11)
+
+
+### Bug Fixes
+
+* identify every recorded spouse on family cards ([47557f1](https://github.com/Jmainguy/jmainguy.com/commit/47557f14efbb064093cc54316e9820b54ce08c9d))
+* label family partners consistently across households ([e533932](https://github.com/Jmainguy/jmainguy.com/commit/e53393255608728bb384eeebb5df592fec0e3fa5))
+
 ## [1.16.19](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.18...v1.16.19) (2026-12-11)
 
 
