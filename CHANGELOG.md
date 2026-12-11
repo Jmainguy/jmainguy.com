@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.10](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.9...v1.16.10) (2026-12-11)
+
+
+### Bug Fixes
+
+* explain the possible Williams half-sibling connection on both profiles ([ac8bc1b](https://github.com/Jmainguy/jmainguy.com/commit/ac8bc1b1c0b361597511655cf1c181507f72ac85))
+
 ## [1.16.9](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.8...v1.16.9) (2026-12-11)
 
 
