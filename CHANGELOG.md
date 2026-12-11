@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.114](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.113...v1.15.114) (2026-12-11)
+
+
+### Bug Fixes
+
+* show the documented aunt and nephew in the Cochran household ([8b138c7](https://github.com/Jmainguy/jmainguy.com/commit/8b138c7029d142f3d79580e13dc20438e010165a))
+
 ## [1.15.113](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.112...v1.15.113) (2026-12-11)
 
 
