@@ -4314,8 +4314,19 @@ export const family: Record<string, FamilyPerson> = {
       "henry-harmon-clanton",
       "annie-brantley"
     ],
-    "spouses": [],
-    "children": [],
+    "spouses": [
+      "pauline-harris-clanton"
+    ],
+    "children": [
+      "eugene-ernest-clanton",
+      "vonnie-harris-clanton",
+      "mary-lorene-clanton",
+      "doris-ann-clanton",
+      "paul-m-clanton-jr",
+      "ila-clanton",
+      "jack-melvin-clanton",
+      "inez-clanton"
+    ],
     "sources": [
       {
         "label": "Buddy Clanton, Descendants of John Clanton (2011)",
@@ -4324,6 +4335,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1940 census, Hahira district 92-19, sheet 3A",
         "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/lowndes-county/ed/92-19/m-t0627-00691-00678.jpg"
+      },
+      {
+        "label": "Inez obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/inez-clanton-sellars"
+      },
+      {
+        "label": "Doris obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/doris-clanton-giddens"
+      },
+      {
+        "label": "Vonnie obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
       }
     ],
     "notes": [
@@ -7723,6 +7746,343 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The census records the youngest child as Jesse, daughter, age one. The expanded name follows the compiled family profile."
+    ]
+  },
+  "pauline-harris-clanton": {
+    "name": "Pauline Harris Clanton",
+    "facts": [
+      "Born about 1893, from her age of 47 in the 1940 census."
+    ],
+    "parents": [],
+    "spouses": [
+      "paul-mathew-clanton"
+    ],
+    "children": [
+      "eugene-ernest-clanton",
+      "vonnie-harris-clanton",
+      "mary-lorene-clanton",
+      "doris-ann-clanton",
+      "paul-m-clanton-jr",
+      "ila-clanton",
+      "jack-melvin-clanton",
+      "inez-clanton"
+    ],
+    "sources": [
+      {
+        "label": "1940 census, Hahira district 92-19, sheet 3A",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/lowndes-county/ed/92-19/m-t0627-00691-00678.jpg"
+      },
+      {
+        "label": "Inez obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/inez-clanton-sellars"
+      },
+      {
+        "label": "Doris obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/doris-clanton-giddens"
+      },
+      {
+        "label": "Vonnie obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      }
+    ],
+    "notes": [
+      "Pauline lived on Boyett Road next to Vasco and Thelma Clanton in 1940. The obituaries of Inez, Doris and Vonnie identify her maiden surname as Harris."
+    ]
+  },
+  "eugene-ernest-clanton": {
+    "name": "Eugene Ernest Clanton",
+    "facts": [
+      "Born July 7, 1914."
+    ],
+    "parents": [
+      "paul-mathew-clanton",
+      "pauline-harris-clanton"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "1940 census, Hahira district 92-19, sheet 3A",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/lowndes-county/ed/92-19/m-t0627-00691-00678.jpg"
+      },
+      {
+        "label": "Inez obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/inez-clanton-sellars"
+      },
+      {
+        "label": "Doris obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/doris-clanton-giddens"
+      },
+      {
+        "label": "Vonnie obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      }
+    ],
+    "notes": [
+      "The compilation supplies his full name and birth date. Eugene was 25 in the 1940 household."
+    ]
+  },
+  "vonnie-harris-clanton": {
+    "name": "Vonnie Harris Clanton",
+    "facts": [
+      "Born December 26, 1915."
+    ],
+    "parents": [
+      "paul-mathew-clanton",
+      "pauline-harris-clanton"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "1940 census, Hahira district 92-19, sheet 3A",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/lowndes-county/ed/92-19/m-t0627-00691-00678.jpg"
+      },
+      {
+        "label": "Inez obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/inez-clanton-sellars"
+      },
+      {
+        "label": "Doris obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/doris-clanton-giddens"
+      },
+      {
+        "label": "Vonnie obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      }
+    ],
+    "notes": [
+      "He served in the U.S. Army during World War II and worked as a glass installer."
+    ]
+  },
+  "mary-lorene-clanton": {
+    "name": "Mary Lorene Clanton",
+    "facts": [
+      "Born November 21, 1917."
+    ],
+    "parents": [
+      "paul-mathew-clanton",
+      "pauline-harris-clanton"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "1940 census, Hahira district 92-19, sheet 3A",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/lowndes-county/ed/92-19/m-t0627-00691-00678.jpg"
+      },
+      {
+        "label": "Inez obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/inez-clanton-sellars"
+      },
+      {
+        "label": "Doris obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/doris-clanton-giddens"
+      },
+      {
+        "label": "Vonnie obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      }
+    ],
+    "notes": [
+      "Her siblings’ obituaries name her as Lorene Coppage. The family history reproduces her obituary."
+    ]
+  },
+  "doris-ann-clanton": {
+    "name": "Doris Ann Clanton",
+    "facts": [
+      "Born July 24, 1920."
+    ],
+    "parents": [
+      "paul-mathew-clanton",
+      "pauline-harris-clanton"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "1940 census, Hahira district 92-19, sheet 3A",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/lowndes-county/ed/92-19/m-t0627-00691-00678.jpg"
+      },
+      {
+        "label": "Inez obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/inez-clanton-sellars"
+      },
+      {
+        "label": "Doris obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/doris-clanton-giddens"
+      },
+      {
+        "label": "Vonnie obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      }
+    ],
+    "notes": [
+      "Her obituary names her former husband Carlton Giddens."
+    ]
+  },
+  "paul-m-clanton-jr": {
+    "name": "Paul M. Clanton Jr.",
+    "facts": [
+      "Born about 1922."
+    ],
+    "parents": [
+      "paul-mathew-clanton",
+      "pauline-harris-clanton"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "1940 census, Hahira district 92-19, sheet 3A",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/lowndes-county/ed/92-19/m-t0627-00691-00678.jpg"
+      },
+      {
+        "label": "Inez obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/inez-clanton-sellars"
+      },
+      {
+        "label": "Doris obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/doris-clanton-giddens"
+      },
+      {
+        "label": "Vonnie obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      }
+    ],
+    "notes": [
+      "The 1940 census lists Junior, age 17. Doris’s obituary names him as Paul M. Clanton Jr."
+    ]
+  },
+  "ila-clanton": {
+    "name": "Ila Clanton",
+    "facts": [
+      "Born December 20, 1924."
+    ],
+    "parents": [
+      "paul-mathew-clanton",
+      "pauline-harris-clanton"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "1940 census, Hahira district 92-19, sheet 3A",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/lowndes-county/ed/92-19/m-t0627-00691-00678.jpg"
+      },
+      {
+        "label": "Inez obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/inez-clanton-sellars"
+      },
+      {
+        "label": "Doris obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/doris-clanton-giddens"
+      },
+      {
+        "label": "Vonnie obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      }
+    ],
+    "notes": [
+      "Ila was 15 in the 1940 census and is named as Ila Garner in her sisters’ obituaries."
+    ]
+  },
+  "jack-melvin-clanton": {
+    "name": "Jack Melvin Clanton",
+    "facts": [
+      "Born March 12, 1929."
+    ],
+    "parents": [
+      "paul-mathew-clanton",
+      "pauline-harris-clanton"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "1940 census, Hahira district 92-19, sheet 3A",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/lowndes-county/ed/92-19/m-t0627-00691-00678.jpg"
+      },
+      {
+        "label": "Inez obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/inez-clanton-sellars"
+      },
+      {
+        "label": "Doris obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/doris-clanton-giddens"
+      },
+      {
+        "label": "Vonnie obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      }
+    ],
+    "notes": [
+      "Jack was 11 in the 1940 household. Inez’s and Doris’s obituaries identify his wife as Sheila."
+    ]
+  },
+  "inez-clanton": {
+    "name": "Inez Clanton",
+    "facts": [
+      "Born February 7, 1931."
+    ],
+    "parents": [
+      "paul-mathew-clanton",
+      "pauline-harris-clanton"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "1940 census, Hahira district 92-19, sheet 3A",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/lowndes-county/ed/92-19/m-t0627-00691-00678.jpg"
+      },
+      {
+        "label": "Inez obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/inez-clanton-sellars"
+      },
+      {
+        "label": "Doris obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/doris-clanton-giddens"
+      },
+      {
+        "label": "Vonnie obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      }
+    ],
+    "notes": [
+      "She worked in school nutrition for Lowndes County. Her obituary names her husband L.T. Sellars and their children Terry and Lori."
     ]
   }
 } as Record<string, FamilyPerson>;
