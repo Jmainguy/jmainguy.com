@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.91](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.90...v1.15.91) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the children reported in the Clanton family history ([cae7e02](https://github.com/Jmainguy/jmainguy.com/commit/cae7e02c372dffec0f051cfa6f3255259562c85b))
+
 ## [1.15.90](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.89...v1.15.90) (2026-12-11)
 
 
