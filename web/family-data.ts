@@ -3307,6 +3307,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Martha’s death record",
         "url": "https://www.familysearch.org/ark:/61903/1:1:JDRH-NB7"
+      },
+      {
+        "label": "1910 household",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MGZG-BHP"
       }
     ],
     "parents": [
@@ -3316,7 +3320,8 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [],
     "children": [],
     "notes": [
-      "Philadelphia death certificate index entry 26531 names Herbert and Blanche as her parents and gives December 5 as the burial date. The cemetery is indexed as Merion."
+      "Philadelphia death certificate index entry 26531 names Herbert and Blanche as her parents and gives December 5 as the burial date. The cemetery is indexed as Merion.",
+      "Martha’s 1912 death entry gives the family address as rear 1431 Bainbridge Street in Ward 30, indexed as Baimbridge. The 1910 census had recorded her parents and siblings in Ward 36."
     ]
   },
   "william-bass": {
@@ -3426,6 +3431,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1965 Philadelphia directory, Vivian C. Williams",
         "url": "https://www.loc.gov/resource/gdcmassbookdig.usteledirec08112/?sp=314"
+      },
+      {
+        "label": "1963 directory searchable text",
+        "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec08104/usteledirec08104.text.txt"
+      },
+      {
+        "label": "1964",
+        "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec08108/usteledirec08108.text.txt"
       }
     ],
     "parents": [
@@ -3460,7 +3473,10 @@ export const family: Record<string, FamilyPerson> = {
       "Vivian applied for Social Security in September 1943. The record lists Philadelphia as her residence and gives Vivian Charlotte Bass as another name, without dating her use of that surname.",
       "A photograph and KTVU news footage show Vivian embracing her son Ronald after his San Francisco court-martial on November 13, 1967. The photograph’s caption identifies his fiancée Lynette Polk at left.",
       "The August 1964 and 1965 Philadelphia telephone directories list her as Vivian C. Williams at 3323 West Cumberland Street. Dallas appears at the same address and telephone number in 1965.",
-      "The family identifies Walter, Ronald and Herbert as Vivian’s sons from an earlier relationship. They lived with Vivian and Dallas in the 1950 census. Their biological father remains unidentified. The family identifies Dallas Jr. as the eldest child of Vivian and Dallas together."
+      "The family identifies Walter, Ronald and Herbert as Vivian’s sons from an earlier relationship. They lived with Vivian and Dallas in the 1950 census. Their biological father remains unidentified. The family identifies Dallas Jr. as the eldest child of Vivian and Dallas together.",
+      "The 1963 and 1964 directories list Ronald Williams and Walter L. Williams at the Cumberland Street house with the same telephone number. The directory leaves Walter’s relationship to Ronald unstated.",
+      "On the 1950 census Vivian reported no paid work or personal income in 1949. The enumerator left the household income fields blank.",
+      "The 1950 census asked Vivian and her one-year-old son Dennis where they had lived one year earlier. Both answers place them at 1931 North 13th Street in Philadelphia by April 1949."
     ]
   },
   "clifton-lockman": {
@@ -3725,7 +3741,8 @@ export const family: Record<string, FamilyPerson> = {
       "Dennis and Elizabeth Gaskin signed their Philadelphia marriage application on February 7, 1924. Dennis named his parents as Edward and Mariah and described Edward as a farmer in South Carolina. The index reads Mariah’s maiden surname as Markin. The handwriting is also consistent with Martin.",
       "Dennis’s 1942 draft card gives his home as 1907 West Page Street in Philadelphia. He worked for Crucible Steel at Union Avenue and the Pennsylvania Railroad in Lansdowne. Dallas Williams later gave the same address and named the same contact, Elizabeth Williams.",
       "In 1950 Dennis and Elizabeth lived in Monroe Township, Gloucester County, New Jersey. The census location appears to read “off Blue Bell.” The enumerator recorded a home on three or more acres and marked “no” in the farm column. Will and Fannie Dudley were the next household enumerated. Ownership of the Williams home remains unknown.",
-      "When Dennis registered in 1942, his employer, Crucible Steel Casting Company in Lansdowne, was producing naval castings on three shifts. The 1910 directory places the company at the intersection Dennis later gave on his draft card. A photograph taken in 1905 shows the crossing and the factory beside it. Dennis’s own job and shift in 1942 remain unknown."
+      "When Dennis registered in 1942, his employer, Crucible Steel Casting Company in Lansdowne, was producing naval castings on three shifts. The 1910 directory places the company at the intersection Dennis later gave on his draft card. A photograph taken in 1905 shows the crossing and the factory beside it. Dennis’s own job and shift in 1942 remain unknown.",
+      "In April 1950 Dennis reported working 40 hours the previous week as a laborer in an iron ore foundry. The enumerator corrected the relationship of the youngest child, recorded as Debrah, to daughter."
     ],
     "sources": [
       {
@@ -3914,7 +3931,9 @@ export const family: Record<string, FamilyPerson> = {
       "When Elizabeth and Dennis applied for their marriage license on February 7, 1924, she lived at 1842 North 9th Street in Philadelphia. She gave Florida as her birthplace. In the 1940 Philadelphia census, a circled X beside Elizabeth’s name on line 58 identifies her as the household informant. That return gives South Carolina as her birthplace. Her birth state remains uncertain.",
       "Elizabeth told the 1950 census enumerator that she had lived in the same Monroe Township house a year earlier, placing her there by April 1949.",
       "In 1950 Dennis and Elizabeth lived in Monroe Township, Gloucester County, New Jersey. The census location appears to read “off Blue Bell.” The enumerator recorded a home on three or more acres and marked “no” in the farm column. Will and Fannie Dudley were the next household enumerated. Ownership of the Williams home remains unknown.",
-      "In 1940 Elizabeth reported that she and the six children then at home had lived elsewhere in Philadelphia in 1935. The 1940 census gives fifth grade as her highest grade completed. The 1950 census gives eighth grade. The reason for the difference is unknown."
+      "In 1940 Elizabeth reported that she and the six children then at home had lived elsewhere in Philadelphia in 1935. The 1940 census gives fifth grade as her highest grade completed. The 1950 census gives eighth grade. The reason for the difference is unknown.",
+      "John Edwards, who headed the household in 1930, was a 52-year-old widower. His line on sheet 3B gives South Carolina as his birthplace and the birthplace of both parents.",
+      "Elizabeth was keeping house during the April 1950 census reference week. Her answers about 1949 show 26 weeks and a wage entry alongside marked “None” boxes. The corrections leave her exact earnings uncertain."
     ]
   },
   "alfonzo-gaskin": {
@@ -4007,6 +4026,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1920 Greenwood census, Christine and Joshua’s family",
         "url": "https://www.familysearch.org/ark:/61903/1:1:M6C5-NYD"
+      },
+      {
+        "label": "1961 directory text",
+        "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec08096/usteledirec08096.text.txt"
+      },
+      {
+        "label": "1962 directory text",
+        "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec08102/usteledirec08102.text.txt"
+      },
+      {
+        "label": "School history and building image",
+        "url": "https://centralhs.philasd.org/about-central-high-school/about-us/"
+      },
+      {
+        "label": "Alumni archive, page 5",
+        "url": "https://www.philasd.org/centralhs/wp-content/uploads/sites/235/2017/11/AACHS_Fall_2017-_Journal.pdf#page=5"
       }
     ],
     "parents": [
@@ -4032,7 +4067,9 @@ export const family: Record<string, FamilyPerson> = {
       "Philadelphia recorded a mortgage in both spouses’ names on April 26, 2000. The February 2006 entries bearing Vivian’s name record lenders releasing claims after her death.",
       "His signed draft card and the Philadelphia enlistment both use the spelling Dalles Williams. The Army lists the recruit as a private, serial number 33781026, with two years of high school. His spelling, birth year and birthplace make this a strong match. The enlistment gives no battalion, and no service record examined so far identifies his tank unit.",
       "The family identifies Walter, Ronald and Herbert as Vivian’s sons from an earlier relationship. They lived with Vivian and Dallas in the 1950 census. Their biological father remains unidentified. The family identifies Dallas Jr. as the eldest child of Vivian and Dallas together.",
-      "Gussie Matthis Anderson may have been Dallas’s paternal half-sister. Her Social Security record names Dennis Williams as her father. Her maternal uncle Joshua lived in the same Philadelphia dwelling as Dallas’s family in 1930. No record examined identifies Gussie’s father by an address or age that would establish he was Dallas’s father."
+      "Gussie Matthis Anderson may have been Dallas’s paternal half-sister. Her Social Security record names Dennis Williams as her father. Her maternal uncle Joshua lived in the same Philadelphia dwelling as Dallas’s family in 1930. No record examined identifies Gussie’s father by an address or age that would establish he was Dallas’s father.",
+      "The 1961 Philadelphia directory lists Dallas Williams at 3323 West Cumberland Street. In 1962 Ronald Williams appears there with the same telephone number. Both directories also list a Dallas Williams on North Hirst Street. Neither uses a generational suffix at the Cumberland address.",
+      "When Dallas attended Benjamin Franklin High School, it occupied the former Central High School building at Broad and Green streets. Central’s illustrated school history includes a photograph of that building."
     ],
     "relatives": [
       {
@@ -4429,6 +4466,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Verhonda’s obituary",
         "url": "https://www.legacy.com/us/obituaries/name/verhonda-williams-obituary?id=62608640"
       }
+    ],
+    "notes": [
+      "The 1950 census asked Vivian and her one-year-old son Dennis where they had lived one year earlier. Both answers place them at 1931 North 13th Street in Philadelphia by April 1949."
     ]
   },
   "jennifer-williams-buttram": {
@@ -4526,6 +4566,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "NYU, pamphlet collection, box 118, folder 1",
         "url": "https://findingaids.library.nyu.edu/tamwag/pe_043/contents/aspace_ref2812/#:~:text=Lockman%2C%20Pvt."
+      },
+      {
+        "label": "Contemporary article",
+        "url": "https://content.time.com/time/subscriber/article/0,33009,844148,00.html"
       }
     ],
     "parents": [
@@ -4538,7 +4582,8 @@ export const family: Record<string, FamilyPerson> = {
       "Photographs from the September 1967 convention at Columbia University show Ronald wearing his Philadelphia name badge and speaking at the microphone.",
       "The October 2, 1967 Militant described Ronald as a founding member of the national Du Bois Clubs, active in Philadelphia, and reported his election as honorary chairman.",
       "In May 1968 Vivian accepted a certificate honoring Ronald at a Berkeley rally. The Cedar Rapids Gazette identified her by name in its report the next day.",
-      "In October 1967 the W.E.B. Du Bois Clubs of America published Ronald’s pamphlet My Fight Is in the Ghettos of Philadelphia – Not in Vietnam! Columbia University digitized its cover. NYU holds two copies."
+      "In October 1967 the W.E.B. Du Bois Clubs of America published Ronald’s pamphlet My Fight Is in the Ghettos of Philadelphia – Not in Vietnam! Columbia University digitized its cover. NYU holds two copies.",
+      "Ronald told TIME that he was born and raised in Philadelphia. The November 1967 article gave his age as 23, placing his birth around 1943–44. The age in the 1950 household census points to about 1945."
     ],
     "relatives": [
       {
