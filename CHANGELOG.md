@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.27](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.26...v1.16.27) (2026-12-11)
+
+
+### Bug Fixes
+
+* use Folson for Rosa and clarify Willie’s birth record ([fca91ea](https://github.com/Jmainguy/jmainguy.com/commit/fca91eaac9c5b2fba654e8ac039c66f43ddcd343))
+
 ## [1.16.26](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.25...v1.16.26) (2026-12-11)
 
 
