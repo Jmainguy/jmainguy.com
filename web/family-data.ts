@@ -3541,7 +3541,8 @@ export const family: Record<string, FamilyPerson> = {
       "vanderbilt-williams",
       "inez-williams",
       "lucinda-wilson-greenwood",
-      "vanmelle-williams"
+      "vanmelle-williams",
+      "lafayette-williams-greenwood"
     ],
     "notes": [
       "In 1910 Edward’s wife was recorded as Annie B. Both reported thirty years of marriage. John H., Edward Jr., Vanderbilt, Inez, Benjamin and Michael correspond to children in the 1900 household of Ned and Maria. The 1910 entry also names Dennis, age six. Several children’s ages differ between records. Whether Annie B. and Maria were the same woman remains uncertain.",
@@ -3594,6 +3595,27 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "His father Ned named Maria Martin as his mother. The certificate describes Vanmelle as a married farm laborer and records burial at Mt. Zion on May 25. His wife’s name and the proposed identification with Vanderbilt Williams remain unresolved."
+    ]
+  },
+  "lafayette-williams-greenwood": {
+    "name": "Lafayette Williams",
+    "facts": [
+      "Born about 1901 in South Carolina, according to the 1920 census."
+    ],
+    "parents": [
+      "edward-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1920 Greenwood Township census, sheet 9A, lines 1–3",
+        "url": "https://archive.org/details/14thcensusofpopu1694unit/page/n110/mode/1up"
+      }
+    ],
+    "notes": [
+      "In January 1920 Lafayette, eighteen, worked as a farm laborer and lived with Ned and Mariah Williams. The census identifies him as Ned’s son and Mariah as Ned’s wife. It leaves Lafayette’s mother unnamed.",
+      "Dennis Williams was born around the same time. Their names have not been found together in a record, and whether these entries represent one man or two remains unresolved."
     ]
   },
   "jack-williams-cooper": {
