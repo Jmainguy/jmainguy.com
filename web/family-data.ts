@@ -3092,6 +3092,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "KPIX catalog, Vietnam Commencement, May 17, 1968",
         "url": "https://library.sfsu.edu/bata-db/vietnam-commencement"
+      },
+      {
+        "label": "August 1967 Philadelphia telephone directory, Library of Congress",
+        "url": "https://www.loc.gov/item/usteledirec08183/"
       }
     ],
     "parents": [
@@ -3116,7 +3120,8 @@ export const family: Record<string, FamilyPerson> = {
       "Philadelphia’s 1949 bride and groom indexes pair Vivian Lockman with Dalles Williams under license 868079. In the 1950 census Vivian reported keeping house and living at the same North 13th Street address a year earlier. She had attended twelfth grade and reported that she had not completed it.",
       "The Guardian records Vivian speaking at the September 1967 Women Strike for Peace rally in Washington in support of her son Ronald.",
       "The Berkeley Barb quoted Vivian speaking outside the Presidio on November 12, 1967. The Lockman Defense Committee’s handbill announced that rally.",
-      "In May 1968 Vivian accepted a certificate honoring Ronald at a Berkeley rally. The Cedar Rapids Gazette identified her by name in its report the next day."
+      "In May 1968 Vivian accepted a certificate honoring Ronald at a Berkeley rally. The Cedar Rapids Gazette identified her by name in its report the next day.",
+      "The August 1967 Philadelphia directory lists Dallas Williams and Ronald Williams at the family’s 3323 West Cumberland Street address with the same telephone number. The Dallas listing gives no generational suffix."
     ]
   },
   "clifton-lockman": {
@@ -3568,7 +3573,7 @@ export const family: Record<string, FamilyPerson> = {
   "dallas-williams-jr": {
     "name": "Dallas Williams Jr.",
     "facts": [
-      "Born about 1948 in Pennsylvania according to the 1950 census."
+      "Born January 17, 1948, according to the family. The 1950 census records his age as two and his birthplace as Pennsylvania."
     ],
     "sources": [
       {
@@ -3582,6 +3587,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "U.S. Labor Department annual reports, filing number 501498",
         "url": "https://olmsapps.dol.gov/olpdr/#Union%20Reports/Yearly%20Data%20Download/"
+      },
+      {
+        "label": "United States Mint agreement, Article 1, Philadelphia bargaining local (PDF page 11)",
+        "url": "https://www.afge.org/globalassets/documents/cbas/c157-mint-contract-sep-29-2010.pdf#page=11"
       }
     ],
     "parents": [
@@ -3598,7 +3607,9 @@ export const family: Record<string, FamilyPerson> = {
       "leah-williams"
     ],
     "notes": [
-      "Philadelphia Mint Local 1023 named Dallas Williams as second vice president in its 2001, 2002, 2003 and 2004 federal filings. The reports omit the generational suffix. The family identifies the Mint employee as Dallas Jr."
+      "Philadelphia Mint Local 1023 named Dallas Williams as second vice president in its 2001, 2002, 2003 and 2004 federal filings. The reports omit the generational suffix. The family identifies the Mint employee as Dallas Jr.",
+      "The 1950 census places Dallas Jr. with Dallas and Vivian at 1931 North 13th Street in Philadelphia. His sister Verhonda’s funeral notice later named him as Dallas Williams II.",
+      "The family identifies his Mint occupation as machinist. The federal reports record his union office. Under filing number 501498, the four LM-3 report identifiers are 134617 (2001), 182839 (2002), 215131 (2003) and 240811 (2004)."
     ]
   },
   "dallas-williams-son-of-jr": {
