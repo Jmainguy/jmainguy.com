@@ -7582,6 +7582,10 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "sources": [
       {
+        "label": "1836 New South Wales Government Gazette, case 24, printed page 754",
+        "url": "https://gazette.slv.vic.gov.au/images/1836/N/general/242.pdf#page=10"
+      },
+      {
         "label": "Examiner, 11 March 1821, “Case of Oppression”",
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/The_Examiner_1821-03-11-_Iss_688_%28IA_sim_examiner-a-weekly-paper-on-politics-literature-music_1821-03-11_688%29.pdf#page=14"
       },
@@ -7681,7 +7685,7 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "Gilbert received a royal free pardon in 1823. He worked for the Sydney Gazette before becoming under sheriff. His indexed obituary reports that he died May 1, 1828, aged 37.",
       "Thomas M’Culloch wrote home that he often saw Gilbert in Sydney, identified him as the former printer of the Spirit of the Union and described him working as a schoolmaster.",
-      "The October 1837 New South Wales Government Gazette lists Gilbert McLeod as the original donee of 100 acres at Stockrington. The May 2 decision names Edward Biddulph as grantee.",
+      "The government promised Gilbert 100 acres in Stockrington on May 26, 1827. In 1836 the land commissioners listed John Wesgate as the claimant in case 24 and Edward Biddulph as his opponent. The October 1837 title-deeds table gives the outcome under the same case number. It names Gilbert as the original recipient of the promise and Biddulph as grantee following the decision of May 2, 1837.",
       "Gilbert’s lawyer Henry Cockburn later credited the case with prompting his own study of Scottish sedition trials. He also wrote about the selection of juries in the Edinburgh Review.",
       "On November 1, 1819, two days after his newspaper first appeared, Gilbert spoke at Clay-Knowes at the end of Glasgow’s Gallowgate. The Examiner names him among the speakers and describes reformers arriving from Calton and Bridgeton with music and banners.",
       "In court Gilbert acknowledged writing the Christmas Day paragraph about George Kinloch. He explained that he had relied on an inaccurate newspaper account and spoke of the death of a child. The report leaves the child’s identity and relationship to Helen unresolved.",
