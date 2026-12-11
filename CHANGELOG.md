@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.25](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.24...v1.16.25) (2026-12-11)
+
+
+### Bug Fixes
+
+* unify Laura Horne profiles and cite George’s registration ([ca28734](https://github.com/Jmainguy/jmainguy.com/commit/ca28734cee3016c6295fb147b8a1c501bb26a21d))
+
 ## [1.16.24](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.23...v1.16.24) (2026-12-11)
 
 
