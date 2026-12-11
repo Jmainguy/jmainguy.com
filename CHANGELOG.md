@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.28](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.27...v1.15.28) (2026-12-11)
+
+
+### Bug Fixes
+
+* document three Williams siblings in Social Security and death records ([d932a38](https://github.com/Jmainguy/jmainguy.com/commit/d932a385d6441b904b5438ce4eaf8118696420d0))
+
 ## [1.15.27](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.26...v1.15.27) (2026-12-11)
 
 
