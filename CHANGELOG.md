@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.41](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.40...v1.15.41) (2026-12-11)
+
+
+### Bug Fixes
+
+* order family members by recorded British dates and infant registrations ([c5c90a4](https://github.com/Jmainguy/jmainguy.com/commit/c5c90a4003f18c3b1cd248fed3262d82bd24ac14))
+
 ## [1.15.40](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.39...v1.15.40) (2026-12-11)
 
 
