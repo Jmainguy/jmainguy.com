@@ -102,13 +102,14 @@ if (familyExplorer) {
     const onlyPartner = keys.length === 1 && keys[0] && !keys[0].includes("|") ? keys[0] : "";
     const member = `<div class="family-member family-member--primary"><span>Selected</span><h2>${escape(node.name)}</h2>${vitals(node)}</div>`;
     const linkBar = '<div class="family-marriage" aria-hidden="true"><span></span></div>';
-    focus.innerHTML = `<div class="family-couple">${member}${onlyPartner ? linkBar + personCard(onlyPartner, "Partner", "family-member family-member--spouse") : ""}</div>`;
+    const partnerLabel = (key: string) => node.spouses.includes(key) ? "Spouse" : "Partner";
+    focus.innerHTML = `<div class="family-couple">${member}${onlyPartner ? linkBar + personCard(onlyPartner, partnerLabel(onlyPartner), "family-member family-member--spouse") : ""}</div>`;
     parents.innerHTML = orderedParents(node).map(parent => personCard(parent, "Parent", "family-person--parent")).join("");
     children.innerHTML = [...groups].map(([other, ids]) => {
       const partners = other.split("|").filter(Boolean);
       const title = `Children of ${[id, ...partners].map(key => escape(family[key].name)).join(" and ")}`;
       const couple = partners.length && !onlyPartner
-        ? `<div class="family-union"><strong>${escape(node.name)}</strong>${linkBar}${partners.map(key => personCard(key, "Partner", "family-union-partner")).join("")}</div>` : "";
+        ? `<div class="family-union"><strong>${escape(node.name)}</strong>${linkBar}${partners.map(key => personCard(key, partnerLabel(key), "family-union-partner")).join("")}</div>` : "";
       const additional = (node.knownChildCounts?.[other] ?? 0) - ids.length;
       const partialOrder = ids.length > 1 && !ids.every(child => family[child].birthOrder !== undefined);
       const unknownDates = partialOrder && ids.some(child => !Number.isFinite(birthKey(family[child])));
