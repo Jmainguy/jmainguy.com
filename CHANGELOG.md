@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.1...v1.16.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Bertha Lockman and Anna Belle Williams in their application records ([8eeb0ea](https://github.com/Jmainguy/jmainguy.com/commit/8eeb0eaf0955ba579a1df1aded1c431249314add))
+
 ## [1.16.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.0...v1.16.1) (2026-12-11)
 
 
