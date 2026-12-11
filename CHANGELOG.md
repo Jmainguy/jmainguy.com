@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.15.111](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.110...v1.15.111) (2026-12-11)
+
+
+### Bug Fixes
+
+* place Louisa’s Ottawa death and burial with her vital dates ([acefdc3](https://github.com/Jmainguy/jmainguy.com/commit/acefdc373c6ca0803232e1e49fe5becd7f02e6a9))
+* show James’s death and Louisa’s baptism in their profile cards ([e20dacb](https://github.com/Jmainguy/jmainguy.com/commit/e20dacbb25e986c9f76d4d821801229f1c065eef))
+
 ## [1.15.110](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.109...v1.15.110) (2026-12-11)
 
 
