@@ -167,11 +167,21 @@
       {
         "label": "Swift pedigree",
         "url": "https://archive.org/details/McGillLibrary-hssl_visitation-yorkshire_CS437Y4A2-19990/page/576/mode/1up"
+      },
+      {
+        "label": "The Complete Peerage, vol. IV, p. 499",
+        "url": "https://en.wikisource.org/wiki/Page:The_Complete_Peerage_Ed_2_Vol_4.djvu/517"
       }
     ],
     "name": "Ursula Barnham",
     "parents": [
       "stephen-barnham"
+    ],
+    "spouses": [
+      "william-crichton-dumfries"
+    ],
+    "facts": [
+      "Died 28 May 1632 in Doncaster. Buried in Rotherham."
     ]
   },
   "robert-swift": {
@@ -183,6 +193,7 @@
     ],
     "name": "Sir Robert Swift of Rotherham",
     "spouses": [
+      "bridget-hastings",
       "ursula-barnham"
     ]
   },
@@ -195,6 +206,14 @@
       {
         "label": "Doncaster register",
         "url": "https://archive.org/details/yorkshiremarriag03blag/page/43/mode/1up"
+      },
+      {
+        "label": "Marie Rider’s oral will, 23 October 1631",
+        "url": "https://familyrecords.awh.durham.ac.uk/nei/NEI_raine1858.htm#:~:text=Marie%20Rider"
+      },
+      {
+        "label": "Wheatley estate deeds, 1637 and 1650",
+        "url": "https://www.st-andrews.ac.uk/history/ssne/item.php?id=1472"
       }
     ],
     "name": "Mary Swift",
@@ -203,7 +222,8 @@
       "ursula-barnham"
     ],
     "notes": [
-      "The visitation pedigree and later marriage and estate records support this identification."
+      "The Doncaster register records her marriage to Sir Robert Anstruther on 22 April 1617. The 1612 pedigree gives Sir Robert Swift two daughters named Mary. It identifies Bridget Hastings’s daughter as Robert Ryther’s wife. That identification and the later marriage and estate records strongly support Ursula Barnham as Lady Anstruther’s mother.",
+      "A 1637 covenant names Mary and her husband together. In 1650, as his widow, she held Wheatley Manor for life."
     ]
   },
   "robert-ambassador": {
@@ -2271,6 +2291,63 @@
         "label": "Priaulx Library, Town Church entries and John Rivoire’s letter",
         "url": "https://www.priaulxlibrary.co.uk/articles/article/july-8-1761-john-william-guinea"
       }
+    ]
+  },
+  "bridget-hastings": {
+    "name": "Bridget Hastings",
+    "sources": [
+      {
+        "label": "Swift pedigree",
+        "url": "https://archive.org/details/McGillLibrary-hssl_visitation-yorkshire_CS437Y4A2-19990/page/576/mode/1up"
+      }
+    ]
+  },
+  "marie-swift-rider": {
+    "name": "Mary Swift (Marie Rider)",
+    "parents": [
+      "robert-swift",
+      "bridget-hastings"
+    ],
+    "spouses": [
+      "robert-ryther"
+    ],
+    "sources": [
+      {
+        "label": "Swift pedigree",
+        "url": "https://archive.org/details/McGillLibrary-hssl_visitation-yorkshire_CS437Y4A2-19990/page/576/mode/1up"
+      },
+      {
+        "label": "Marie Rider’s oral will, 23 October 1631",
+        "url": "https://familyrecords.awh.durham.ac.uk/nei/NEI_raine1858.htm#:~:text=Marie%20Rider"
+      }
+    ],
+    "notes": [
+      "Her oral will identifies her father and her husband. She left Elizabeth Hill her hat and apron and gave the remainder of her estate to Francis Gresham."
+    ]
+  },
+  "robert-ryther": {
+    "name": "Robert Ryther (Rider)",
+    "sources": [
+      {
+        "label": "Swift pedigree",
+        "url": "https://archive.org/details/McGillLibrary-hssl_visitation-yorkshire_CS437Y4A2-19990/page/576/mode/1up"
+      },
+      {
+        "label": "Marie Rider’s oral will, 23 October 1631",
+        "url": "https://familyrecords.awh.durham.ac.uk/nei/NEI_raine1858.htm#:~:text=Marie%20Rider"
+      }
+    ]
+  },
+  "william-crichton-dumfries": {
+    "name": "William Crichton, 1st Earl of Dumfries",
+    "sources": [
+      {
+        "label": "The Complete Peerage, vol. IV, p. 499",
+        "url": "https://en.wikisource.org/wiki/Page:The_Complete_Peerage_Ed_2_Vol_4.djvu/517"
+      }
+    ],
+    "notes": [
+      "He held the title Viscount of Air during his marriage to Ursula. He became Earl of Dumfries in 1633, the year after she died."
     ]
   }
 }
