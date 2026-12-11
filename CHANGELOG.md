@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.27](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.26...v1.15.27) (2026-12-11)
+
+
+### Bug Fixes
+
+* identify the Penarth birth entries and distinguish the two Samuels ([fc31d98](https://github.com/Jmainguy/jmainguy.com/commit/fc31d98068712a577d3161b1ee2c0cfa6d25e901))
+
 ## [1.15.26](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.25...v1.15.26) (2026-12-11)
 
 
