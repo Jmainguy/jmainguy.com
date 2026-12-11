@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.21](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.20...v1.15.21) (2026-12-11)
+
+
+### Bug Fixes
+
+* link the Hargrove deed and access agreement to both grantees ([5e607a2](https://github.com/Jmainguy/jmainguy.com/commit/5e607a265eb28d2c8008460a06bc7cdeb409e5e9))
+
 ## [1.15.20](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.19...v1.15.20) (2026-12-11)
 
 
