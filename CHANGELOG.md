@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.5](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.4...v1.15.5) (2026-12-11)
+
+
+### Bug Fixes
+
+* include the children named in the original Creel census households ([f188614](https://github.com/Jmainguy/jmainguy.com/commit/f1886148d53befc979e9fc18d383962e8cdae525))
+
 ## [1.15.4](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.3...v1.15.4) (2026-12-11)
 
 
