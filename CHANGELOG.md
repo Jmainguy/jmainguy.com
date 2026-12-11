@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.15](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.14...v1.16.15) (2026-12-11)
+
+
+### Bug Fixes
+
+* add Scottish marriage, estate and diplomatic records ([61c69d8](https://github.com/Jmainguy/jmainguy.com/commit/61c69d828f1073d4e19bddd999a58a34f17df4aa))
+
 ## [1.16.14](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.13...v1.16.14) (2026-12-11)
 
 
