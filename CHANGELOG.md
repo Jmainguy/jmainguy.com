@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.26](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.25...v1.15.26) (2026-12-11)
+
+
+### Bug Fixes
+
+* document competing birth records for the Robins grandparents ([0942081](https://github.com/Jmainguy/jmainguy.com/commit/09420816384a52598036722040df055d3a1551f4))
+
 ## [1.15.25](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.24...v1.15.25) (2026-12-11)
 
 
