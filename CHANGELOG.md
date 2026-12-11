@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.19](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.18...v1.16.19) (2026-12-11)
+
+
+### Bug Fixes
+
+* mirror the cited Le Mesurier family register pages ([c209fd0](https://github.com/Jmainguy/jmainguy.com/commit/c209fd01b670782d9bbdbbc4116bd69588ea7c58))
+
 ## [1.16.18](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.17...v1.16.18) (2026-12-11)
 
 
