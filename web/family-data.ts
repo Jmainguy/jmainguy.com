@@ -5932,13 +5932,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "South Petherton marriage register transcription, January 1830",
         "url": "https://www.southpethertoninformation.org.uk/marriages-1812-1837/"
+      },
+      {
+        "label": "Roundwell Street Chapel baptisms, 1809 entry for Elizabeth, daughter of John and Anna Wale",
+        "url": "https://www.southpethertoninformation.org.uk/baptisms/"
       }
     ],
     "notes": [
       "The Cathays Cemetery memorial records her death on April 25, 1879, aged 72.",
       "In 1871 James and Elizabeth lived at the Old Custom House on East Canal Wharf in Cardiff. James later died there. The probate calendar describes him as deputy shipping master.",
       "An Elizabeth Wale witnessed Fanny Wale’s marriage to Samuel Hallett at South Petherton on January 28, 1830. The entry leaves open whether the witness was James’s future wife and whether the women were sisters.",
-      "The 1871 census lists William J. Bowen, thirteen, born in Cardiff, as James’s grandson in their Custom House household. A matching Cardiff birth registration names him William James Bowen and gives his mother’s maiden surname as Robins."
+      "The 1871 census lists William J. Bowen, thirteen, born in Cardiff, as James’s grandson in their Custom House household. A matching Cardiff birth registration names him William James Bowen and gives his mother’s maiden surname as Robins.",
+      "A Roundwell Street Chapel transcription in South Petherton names an Elizabeth born January 12, 1809 and baptized February 5, daughter of John and Anna Wale. Her age and birthplace fit the later Cardiff housekeeper. The 1835 marriage gives no parents, so the identity of the bride with this child remains open."
     ]
   },
   "martha-robins": {
