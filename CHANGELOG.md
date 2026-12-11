@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.80](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.79...v1.15.80) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the Williams household on West Oxford Street ([e81437a](https://github.com/Jmainguy/jmainguy.com/commit/e81437ac28f190de6dcf9eb6606c3fa5a7ad490d))
+
 ## [1.15.79](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.78...v1.15.79) (2026-12-11)
 
 
