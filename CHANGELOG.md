@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.17](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.16...v1.15.17) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite Louisa Robins’s Minnedosa passenger index row ([cf4219a](https://github.com/Jmainguy/jmainguy.com/commit/cf4219a1be514d6f305ea8917026049a9ccf3e88))
+
 ## [1.15.16](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.15...v1.15.16) (2026-12-11)
 
 
