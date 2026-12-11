@@ -8370,6 +8370,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 Cochran census, Laura Gordon and Laura Horne, lines 10–11",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Georgia/43290879-Georgia-088821/43290879-Georgia-088821-0037.jpg"
+      },
+      {
+        "label": "1940 Cochran census, Sutton household, sheet 13B, lines 58–62",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/bleckley-county/ed/12-2A/m-t0627-00643-00056.jpg"
       }
     ],
     "notes": [
@@ -8380,7 +8384,9 @@ export const family: Record<string, FamilyPerson> = {
       "In December 1980, Corene conveyed her interest in the Larkdale home to Charles R. Horne Jr.",
       "Corene reported completing ninth grade. In the 1950 census reference week she worked twelve hours doing paid housework in a private home. For the preceding calendar year, her supplemental answers recorded no weeks of paid work and no personal income.",
       "On May 22, 1979, the court awarded Corene $356.50 in costs in addition to the $2,000 judgment concerning the Larkdale house.",
-      "The family identifies Rosa Lewis Folsom as Corene’s mother and Rosa’s brother George as Corene’s uncle. In 1930 eight-year-old Corene Folsom lived with Lee and Laura Gordon as a granddaughter of the household head. Rosa’s death certificate names her parents. Corene’s relationship to Rosa is reconstructed from the census, the Lewis and Folsom records, and family testimony."
+      "The family identifies Rosa Lewis Folsom as Corene’s mother and Rosa’s brother George as Corene’s uncle. In 1930 eight-year-old Corene Folsom lived with Lee and Laura Gordon as a granddaughter of the household head. Rosa’s death certificate names her parents. Corene’s relationship to Rosa is reconstructed from the census, the Lewis and Folsom records, and family testimony.",
+      "Florida death index entry 12600 gives her birth and death dates. The original death certificate has yet to be examined for her parents’ names.",
+      "In 1940 Cora Fordson, 17, boarded with Riley and Rosa Sutton at 209 Jackson Street in Cochran and reported living in rural Twiggs County in 1935. The age and location fit Corene. Charles lived at 312 Ash Street when their census entries were taken."
     ],
     "knownChildCounts": {
       "charlie-jones-broward": 3
@@ -8434,18 +8440,168 @@ export const family: Record<string, FamilyPerson> = {
       "Listed as a public-school teacher in the 1920 census. Her husband Willie gave her name as Rosa Lewis on their son’s death certificate. Her own certificate records Rosia Folsom."
     ]
   },
+  "john-henry-lewis-houston": {
+    "name": "John Henry Lewis",
+    "facts": [
+      "Born in Houston County, Georgia, according to son Boston’s death certificate."
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "boston-lewis"
+    ],
+    "sources": [
+      {
+        "label": "1922 death certificate of Boston Lewis",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/148107"
+      }
+    ],
+    "notes": [
+      "Willie Lewis of Cochran supplied the family information in 1922."
+    ]
+  },
+  "mary-lewis-houston": {
+    "name": "Mary Lewis",
+    "facts": [
+      "Born in Houston County, Georgia, according to son Boston’s death certificate."
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "boston-lewis"
+    ],
+    "sources": [
+      {
+        "label": "1922 death certificate of Boston Lewis",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/148107"
+      }
+    ],
+    "notes": [
+      "Willie Lewis of Cochran supplied the family information in 1922."
+    ]
+  },
+  "henry-lewis-pulaski": {
+    "name": "Henry Lewis",
+    "facts": [
+      "Listed as a son in the 1910 Pulaski County census."
+    ],
+    "parents": [
+      "boston-lewis",
+      "laura-franklin-lewis-gordon"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1910 Pulaski County census, district 386, sheet 6B, household 102, lines 94–98",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RV2-C2L"
+      }
+    ],
+    "notes": [
+      "His age implies birth about 1904. The Henry heading the next household in 1920 has no stated relationship to Boston."
+    ]
+  },
+  "lucius-lewis-cochran": {
+    "name": "Lucius Lewis",
+    "facts": [
+      "Aged 18 in the 1920 Cochran census."
+    ],
+    "parents": [
+      "boston-lewis",
+      "laura-franklin-lewis-gordon"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1910 Pulaski County census, district 386, sheet 6B, household 102, lines 94–98",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RV2-C2L"
+      },
+      {
+        "label": "1920 Cochran census, Boston and Laura Lewis with their children, lines 32–39",
+        "url": "https://archive.org/download/14thcensusofpopu236unit/page/n999.jpg"
+      }
+    ],
+    "notes": [
+      "The 1910 index implies birth about 1908. The two ages disagree."
+    ]
+  },
+  "sallie-lewis-golden": {
+    "name": "Sallie Lewis Golden",
+    "facts": [
+      "Died June 13, 1927 in Bleckley County, Georgia."
+    ],
+    "parents": [
+      "boston-lewis",
+      "laura-franklin-lewis-gordon"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1920 Cochran census, Boston and Laura Lewis with their children, lines 32–39",
+        "url": "https://archive.org/download/14thcensusofpopu236unit/page/n999.jpg"
+      },
+      {
+        "label": "1927 Georgia death certificate of Sallie Golden",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/336366"
+      }
+    ],
+    "notes": [
+      "In 1920 Sallie was listed after Rosa, aged 14. Her death certificate gives age 24 and names Boston Lewis and Laura Higdon. Rosa’s certificate calls her mother Laura Franklin. The sisters’ birth order and Laura’s surname history remain uncertain."
+    ]
+  },
+  "james-lewis-cochran": {
+    "name": "James Lewis",
+    "facts": [
+      "Aged 12 in the 1920 Cochran census."
+    ],
+    "parents": [
+      "boston-lewis",
+      "laura-franklin-lewis-gordon"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1920 Cochran census, Boston and Laura Lewis with their children, lines 32–39",
+        "url": "https://archive.org/download/14thcensusofpopu236unit/page/n999.jpg"
+      }
+    ],
+    "notes": []
+  },
+  "jb-lewis-cochran": {
+    "name": "J.B. Lewis",
+    "facts": [],
+    "parents": [
+      "george-lewis-broward"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [],
+    "notes": [
+      "Deborah Horne Williams identified J.B. as George Lewis’s son and remembered him attending school with her sisters Louise and Laura in Georgia. His full given names remain unknown."
+    ]
+  },
   "boston-lewis": {
     "name": "Boston Lewis",
     "facts": [
       "Died December 13, 1922 in Bleckley County, Georgia."
     ],
-    "parents": [],
+    "parents": [
+      "john-henry-lewis-houston",
+      "mary-lewis-houston"
+    ],
     "spouses": [
       "laura-franklin-lewis-gordon"
     ],
     "children": [
-      "rosa-lewis-folsom",
+      "henry-lewis-pulaski",
       "willie-lewis-cochran",
+      "lucius-lewis-cochran",
+      "rosa-lewis-folsom",
+      "sallie-lewis-golden",
+      "james-lewis-cochran",
       "george-lewis-broward"
     ],
     "sources": [
@@ -8460,7 +8616,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1925 death certificate of Rosia Folsom",
         "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/249102"
+      },
+      {
+        "label": "1910 Pulaski County census, district 386, sheet 6B, household 102, lines 94–98",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RV2-C2L"
+      },
+      {
+        "label": "1927 Georgia death certificate of Sallie Golden",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/336366"
       }
+    ],
+    "notes": [
+      "The 1910 census lists Henry, Willie and Lucius. Laura reported five children born and three living. The 1920 household lists William, Lucius, Rosa, Sallie, James and George. The ages and Laura’s 1910 count conflict with later records. The names of the two children reported deceased and the complete birth order remain unknown."
     ]
   },
   "laura-franklin-lewis-gordon": {
@@ -8474,8 +8641,12 @@ export const family: Record<string, FamilyPerson> = {
       "lee-gordon-cochran"
     ],
     "children": [
-      "rosa-lewis-folsom",
+      "henry-lewis-pulaski",
       "willie-lewis-cochran",
+      "lucius-lewis-cochran",
+      "rosa-lewis-folsom",
+      "sallie-lewis-golden",
+      "james-lewis-cochran",
       "george-lewis-broward"
     ],
     "sources": [
@@ -8498,10 +8669,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 Cochran census, Laura Gordon and Laura Horne, lines 10–11",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Georgia/43290879-Georgia-088821/43290879-Georgia-088821-0037.jpg"
+      },
+      {
+        "label": "1910 Pulaski County census, district 386, sheet 6B, household 102, lines 94–98",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RV2-C2L"
+      },
+      {
+        "label": "1927 Georgia death certificate of Sallie Golden",
+        "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/336366"
       }
     ],
     "notes": [
-      "The family identifies Boston’s widow as Lee Gordon’s wife. The two census households and the Folsom grandchildren support this identification. The date of her marriage to Lee remains unknown. In 1950 Laura Gordon, 68, lived with seven-year-old Laura Horne, recorded as her granddaughter. The family reconstruction places one additional generation between them."
+      "The family identifies Boston’s widow as Lee Gordon’s wife. The two census households and the Folsom grandchildren support this identification. The date of her marriage to Lee remains unknown. In 1950 Laura Gordon, 68, lived with seven-year-old Laura Horne, recorded as her granddaughter. The family reconstruction places one additional generation between them.",
+      "The 1910 census lists Henry, Willie and Lucius. Laura reported five children born and three living. The 1920 household lists William, Lucius, Rosa, Sallie, James and George. The ages and Laura’s 1910 count conflict with later records. The names of the two children reported deceased and the complete birth order remain unknown."
     ]
   },
   "lee-gordon-cochran": {
@@ -8522,7 +8702,7 @@ export const family: Record<string, FamilyPerson> = {
     ]
   },
   "willie-lewis-cochran": {
-    "name": "Willie Lewis",
+    "name": "William (Willie) Lewis",
     "facts": [
       "Aged 19 in the 1920 Cochran census."
     ],
@@ -8536,6 +8716,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1920 Cochran census, Boston and Laura Lewis with their children, lines 32–39",
         "url": "https://archive.org/download/14thcensusofpopu236unit/page/n999.jpg"
+      },
+      {
+        "label": "1910 Pulaski County census, district 386, sheet 6B, household 102, lines 94–98",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RV2-C2L"
       }
     ],
     "notes": [
@@ -8702,7 +8886,9 @@ export const family: Record<string, FamilyPerson> = {
       "laura-franklin-lewis-gordon"
     ],
     "spouses": [],
-    "children": [],
+    "children": [
+      "jb-lewis-cochran"
+    ],
     "notes": [
       "George lived with Charles and Corene Horne in 1950 and worked as a laborer in a junkyard. The census lists him as separated and as an uncle of the household head, Charles.",
       "The family identifies him as Rosa’s younger brother. George was five in the 1920 Cochran household and 35 in the 1950 Broward household."
