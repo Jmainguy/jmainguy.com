@@ -4332,6 +4332,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "View the 1950 Broward census, household 330, lines 11–16",
         "url": "/records/horne/1950-broward-household.jpg"
+      },
+      {
+        "label": "1972 Plantation High yearbook, Trebleaires chorus, viewer image 283, photo B",
+        "url": "https://www.myheritage.com/research/record-10568-34536147/plantation-high-school"
+      },
+      {
+        "label": "1973 Plantation High yearbook, sophomore portrait, printed page 180, viewer image 184",
+        "url": "https://www.myheritage.com/research/record-10568-34537204/plantation-high-school"
+      },
+      {
+        "label": "1974 Plantation High yearbook, junior portrait, viewer image 207",
+        "url": "https://www.myheritage.com/research/record-10568-34538126/plantation-high-school"
       }
     ],
     "parents": [
@@ -4348,7 +4360,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The family identifies Charlie Jones as her father. The Broward judgment records that he and Corene had three children and leaves their names unstated.",
-      "Plantation High School’s 1972 and 1973 yearbook indexes list Deborah under Horne. The indexed image sequences are 89 and 283 for 1972 and 184 for 1973. Her family recognized her in a portrait result. The available caption does not identify a specific student activity.",
+      "The 1972 Plantation High yearbook names Deborah Horne in the caption for the Trebleaires chorus (image 283, photo B). Jonathan identifies her as third from the left in the second row from the bottom. The caption lists singers alphabetically.",
+      "The 1973 sophomore roster shows Deborah fourth in her row on printed page 180. In the 1974 junior roster her name is printed Debra Horne. Shirley Horman and Bev Howe flank her in both portraits.",
       "Her family identifies Laura and Bernie as her siblings and identifies Bernie as Rufus B. Horne, whose name appears on the 1986 Larkdale deed. That deed does not specify his parents.",
       "The family remembers two brothers named Charles. The older brother fits Charles R. Horne Jr., who appears with Julia Mae and Rosevelt in the 1950 household of Charles R. Horne and Corene. The census identifies all three as children of Charles R. Horne without naming their mother. The younger brother’s full recorded name is unknown.",
       "Louise’s 2004 obituary counted seven surviving sisters and four surviving brothers. It leaves their names and shared parents unspecified. That count describes Louise’s siblings.",
