@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.32](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.31...v1.15.32) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the Gaskins in Evans, Philadelphia and Florida ([8134f37](https://github.com/Jmainguy/jmainguy.com/commit/8134f377839a1366e6c6380bf1f990d7346ed52f))
+
 ## [1.15.31](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.30...v1.15.31) (2026-12-11)
 
 
