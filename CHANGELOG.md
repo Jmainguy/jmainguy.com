@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.129](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.128...v1.15.129) (2026-12-11)
+
+
+### Bug Fixes
+
+* link the Sydney burial and court notices to the family ([f280eb4](https://github.com/Jmainguy/jmainguy.com/commit/f280eb4fa0941f55c201cec0ecfda1185c1614e6))
+
 ## [1.15.128](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.127...v1.15.128) (2026-12-11)
 
 
