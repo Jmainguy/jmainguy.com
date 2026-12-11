@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.65](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.64...v1.15.65) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Dallas Williams Jr’s work and union office ([e56e522](https://github.com/Jmainguy/jmainguy.com/commit/e56e522e65c32094493f3c550dc00f1493497fb4))
+
 ## [1.15.64](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.63...v1.15.64) (2026-12-11)
 
 
