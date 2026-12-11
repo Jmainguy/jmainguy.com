@@ -4359,6 +4359,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "KPIX catalog, Vietnam Commencement, May 17, 1968",
         "url": "https://library.sfsu.edu/bata-db/vietnam-commencement"
+      },
+      {
+        "label": "Columbia University, original pamphlet cover",
+        "url": "https://online-exhibitions.library.columbia.edu/exhibits/show/global-revolutions/item/11687"
+      },
+      {
+        "label": "NYU, pamphlet collection, box 118, folder 1",
+        "url": "https://findingaids.library.nyu.edu/tamwag/pe_043/contents/aspace_ref2812/#:~:text=Lockman%2C%20Pvt."
       }
     ],
     "parents": [
@@ -4370,7 +4378,8 @@ export const family: Record<string, FamilyPerson> = {
       "A November 1967 newsletter reported that Ronald’s brother Walter spoke at a New York rally supporting Ronald.",
       "Photographs from the September 1967 convention at Columbia University show Ronald wearing his Philadelphia name badge and speaking at the microphone.",
       "The October 2, 1967 Militant described Ronald as a founding member of the national Du Bois Clubs, active in Philadelphia, and reported his election as honorary chairman.",
-      "In May 1968 Vivian accepted a certificate honoring Ronald at a Berkeley rally. The Cedar Rapids Gazette identified her by name in its report the next day."
+      "In May 1968 Vivian accepted a certificate honoring Ronald at a Berkeley rally. The Cedar Rapids Gazette identified her by name in its report the next day.",
+      "In October 1967 the W.E.B. Du Bois Clubs of America published Ronald’s pamphlet My Fight Is in the Ghettos of Philadelphia – Not in Vietnam! Columbia University digitized its cover. NYU holds two copies."
     ]
   },
   "deborah-williams": {
