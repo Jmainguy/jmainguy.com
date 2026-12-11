@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.31](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.30...v1.16.31) (2026-12-11)
+
+
+### Bug Fixes
+
+* record Charlie Jones’s family-confirmed name and birth date ([d4e185a](https://github.com/Jmainguy/jmainguy.com/commit/d4e185a144c1fbf2ab74bc6c030f38a9bd52175b))
+
 ## [1.16.30](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.29...v1.16.30) (2026-12-11)
 
 
