@@ -6908,13 +6908,35 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Henry Cockburn, Examination of the Trials for Sedition, vol. II, pp. 219–222",
         "url": "https://archive.org/details/anexaminationtr00cockgoog/page/219/mode/2up"
+      },
+      {
+        "label": "The Examiner, November 7, 1819, Glasgow meeting report",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/The_Examiner_1819-11-07-_Iss_619_%28IA_sim_examiner-a-weekly-paper-on-politics-literature-music_1819-11-07_619%29.pdf#page=7"
+      },
+      {
+        "label": "Edinburgh Magazine, February 1820, printed page 178",
+        "url": "/records/mcleod/1820-edinburgh-magazine-178.jpg"
+      },
+      {
+        "label": "Edinburgh Magazine, February 1820, printed page 179",
+        "url": "/records/mcleod/1820-edinburgh-magazine-179.jpg"
+      },
+      {
+        "label": "Edinburgh Magazine, March 1820, printed page 281",
+        "url": "/records/mcleod/1820-edinburgh-magazine-281.jpg"
+      },
+      {
+        "label": "Edinburgh Magazine, March 1820, printed page 282",
+        "url": "/records/mcleod/1820-edinburgh-magazine-282.jpg"
       }
     ],
     "notes": [
       "Gilbert received a royal free pardon in 1823. He worked for the Sydney Gazette before becoming under sheriff. His indexed obituary reports that he died May 1, 1828, aged 37.",
       "Thomas M’Culloch wrote home that he often saw Gilbert in Sydney, identified him as the former printer of the Spirit of the Union and described him working as a schoolmaster.",
       "The October 1837 New South Wales Government Gazette lists Gilbert McLeod as the original donee of 100 acres at Stockrington. The May 2 decision names Edward Biddulph as grantee.",
-      "Gilbert’s lawyer Henry Cockburn later credited the case with prompting his own study of Scottish sedition trials. He also wrote about the selection of juries in the Edinburgh Review."
+      "Gilbert’s lawyer Henry Cockburn later credited the case with prompting his own study of Scottish sedition trials. He also wrote about the selection of juries in the Edinburgh Review.",
+      "On November 1, 1819, two days after his newspaper first appeared, Gilbert spoke at Clay-Knowes at the end of Glasgow’s Gallowgate. The Examiner names him among the speakers and describes reformers arriving from Calton and Bridgeton with music and banners.",
+      "In court Gilbert acknowledged writing the Christmas Day paragraph about George Kinloch. He explained that he had relied on an inaccurate newspaper account and spoke of the death of a child. The report leaves the child’s identity and relationship to Helen unresolved."
     ]
   },
   "catherine-mcleod-sydney": {
