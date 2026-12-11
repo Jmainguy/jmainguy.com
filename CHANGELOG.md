@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.15.36](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.35...v1.15.36) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the census birthplace evidence for Ned and Maria’s parents ([0db4e8d](https://github.com/Jmainguy/jmainguy.com/commit/0db4e8d403199fd8e2fb7849a444506a83ef079e))
+* document Vivian Lockman’s childhood households and recorded names ([756673c](https://github.com/Jmainguy/jmainguy.com/commit/756673cdf2b8ff0fb74973c2aaf4f25f564d6e87))
+
 ## [1.15.35](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.34...v1.15.35) (2026-12-11)
 
 
