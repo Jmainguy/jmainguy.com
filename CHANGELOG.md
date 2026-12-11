@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.32](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.31...v1.16.32) (2026-12-11)
+
+
+### Bug Fixes
+
+* record family estimate of Deborah Horne’s birth year ([442c0f7](https://github.com/Jmainguy/jmainguy.com/commit/442c0f7eb1832f78a67ed0da17c39906ebe9f9bc))
+
 ## [1.16.31](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.30...v1.16.31) (2026-12-11)
 
 
