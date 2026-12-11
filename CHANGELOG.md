@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.82](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.81...v1.15.82) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Gwendoline’s federal appointments in Ottawa ([e53f72f](https://github.com/Jmainguy/jmainguy.com/commit/e53f72f9f803a19310360ad4b1ff65e9135e522b))
+
 ## [1.15.81](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.80...v1.15.81) (2026-12-11)
 
 
