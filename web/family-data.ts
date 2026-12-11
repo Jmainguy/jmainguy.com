@@ -950,8 +950,12 @@ export const family: Record<string, FamilyPerson> = {
         "url": "/records/robins/ottawa-1914-page-768.jpg"
       },
       {
-        "label": "1915 Ottawa directory, Robins entries, p. 770",
-        "url": "https://archive.org/details/ottawadirec191500midiuoft/page/770/mode/2up"
+        "label": "1915 Ottawa directory, printed p. 771, right column",
+        "url": "https://archive.org/details/ottawadirec191500midiuoft/page/771/mode/1up"
+      },
+      {
+        "label": "View the 1915 directory page for Gwendoline and Samuel",
+        "url": "/records/robins/ottawa-1915-page-771.jpg"
       }
     ],
     "notes": [
@@ -4982,8 +4986,12 @@ export const family: Record<string, FamilyPerson> = {
         "url": "/records/robins/ottawa-1914-page-768.jpg"
       },
       {
-        "label": "1915 Ottawa directory, Robins entries, p. 770",
-        "url": "https://archive.org/details/ottawadirec191500midiuoft/page/770/mode/2up"
+        "label": "1915 Ottawa directory, printed p. 771, right column",
+        "url": "https://archive.org/details/ottawadirec191500midiuoft/page/771/mode/1up"
+      },
+      {
+        "label": "View the 1915 directory page for Gwendoline and Samuel",
+        "url": "/records/robins/ottawa-1915-page-771.jpg"
       }
     ],
     "notes": [
