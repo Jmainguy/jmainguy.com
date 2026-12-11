@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.21](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.20...v1.16.21) (2026-12-11)
+
+
+### Bug Fixes
+
+* identify Dallas Oakley by his recorded surname ([b23cab6](https://github.com/Jmainguy/jmainguy.com/commit/b23cab6ea8c2f61962b88d802502b762729eeb1f))
+
 ## [1.16.20](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.19...v1.16.20) (2026-12-11)
 
 
