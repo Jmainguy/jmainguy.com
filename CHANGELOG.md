@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.44](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.43...v1.15.44) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the catalogue for Gilbert McLeod's first issue ([07ab806](https://github.com/Jmainguy/jmainguy.com/commit/07ab80641795922783585b8d7fec0869dcf182e6))
+
 ## [1.15.43](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.42...v1.15.43) (2026-12-11)
 
 
