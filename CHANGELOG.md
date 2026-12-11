@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.7](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.6...v1.15.7) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the Sydney census on Helen and Catherine McLeod’s profiles ([2d3b74f](https://github.com/Jmainguy/jmainguy.com/commit/2d3b74fc5fca2843015ed1d0fa237fb19acf42ce))
+
 ## [1.15.6](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.5...v1.15.6) (2026-12-11)
 
 
