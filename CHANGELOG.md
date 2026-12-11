@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.117](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.116...v1.15.117) (2026-12-11)
+
+
+### Bug Fixes
+
+* identify George Lewis in the Horne household ([4e707b4](https://github.com/Jmainguy/jmainguy.com/commit/4e707b413929674e1e19fe8a96095ed59ab97bdb))
+
 ## [1.15.116](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.115...v1.15.116) (2026-12-11)
 
 
