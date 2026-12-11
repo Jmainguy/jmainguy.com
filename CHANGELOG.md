@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.16.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.0...v1.16.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the Cumberland Street listings under Vivian’s own name ([8c2c779](https://github.com/Jmainguy/jmainguy.com/commit/8c2c7790a74b7f6e2fca32baa453f1380c08a447))
+* distinguish Dalles Williams’s enlistment from his unidentified unit ([a503c32](https://github.com/Jmainguy/jmainguy.com/commit/a503c320dca4d46264df47e908c9d172d3de89ff))
+* link Ronald Lockman’s own pamphlet to his profile ([8384052](https://github.com/Jmainguy/jmainguy.com/commit/8384052dc9b68588f4f9586bf47c08284634a095))
+
 ## [1.16.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.137...v1.16.0) (2026-12-11)
 
 
