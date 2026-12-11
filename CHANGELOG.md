@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.106](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.105...v1.15.106) (2026-12-11)
+
+
+### Bug Fixes
+
+* account for Hattie Bonner’s unnamed child in the tree ([5cdb4e8](https://github.com/Jmainguy/jmainguy.com/commit/5cdb4e899fb0c22409a968703e6bd6bff5b9f80e))
+
 ## [1.15.105](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.104...v1.15.105) (2026-12-11)
 
 
