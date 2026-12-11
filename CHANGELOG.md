@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.39](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.38...v1.15.39) (2026-12-11)
+
+
+### Bug Fixes
+
+* correct Ralph Robins’s Ottawa directory chronology ([8cbbfa8](https://github.com/Jmainguy/jmainguy.com/commit/8cbbfa87ffd37aab5d854f13f4d23a0828ad2c59))
+
 ## [1.15.38](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.37...v1.15.38) (2026-12-11)
 
 
