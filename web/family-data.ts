@@ -6014,8 +6014,12 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "Hattie’s birthplace differs across three Jones County census returns. In 1900 the enumerator recorded Mississippi for Hattie and both her parents. In 1910 the enumerator recorded Alabama for all three, and listed Alabama as the mother’s birthplace for each of the four children at home. In 1920 Hattie’s entry again gives Mississippi. Her birthplace remains unresolved.",
       "The 1900 Jones County household includes Ben A., Vannie M. and Retta A. The enumerator recorded four children born to Hattie and three living. The 1910 household lists Alva, Retta, Elbert and Edward.",
-      "On January 13, 1920, Charley and Hattie were enumerated with six children in Beat 4 Southeast. Elbert and Edward appear again, followed by David, Austin, Artis and Jesse. The next household is Benjamin and Mahala with William, Alma and George."
-    ]
+      "On January 13, 1920, Charley and Hattie were enumerated with six children in Beat 4 Southeast. Elbert and Edward appear again, followed by David, Austin, Artis and Jesse. The next household is Benjamin and Mahala with William, Alma and George.",
+      "One of Hattie’s children had died by the 1900 census. That return names her three living children, Ben, Vannie and Retta. Six younger children appear in later returns. Together these records account for at least ten children born to Hattie. The 1900 count gives neither the deceased child’s name nor the father’s identity."
+    ],
+    "knownChildCounts": {
+      "": 1
+    }
   },
   "joseph-etheridge-johnson": {
     "name": "Joseph Etheridge Johnson",
