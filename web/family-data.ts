@@ -8383,7 +8383,7 @@ export const family: Record<string, FamilyPerson> = {
       "In December 1980, Corene conveyed her interest in the Larkdale home to Charles R. Horne Jr.",
       "Corene reported completing ninth grade. In the 1950 census reference week she worked twelve hours doing paid housework in a private home. For the preceding calendar year, her supplemental answers recorded no weeks of paid work and no personal income.",
       "On May 22, 1979, the court awarded Corene $356.50 in costs in addition to the $2,000 judgment concerning the Larkdale house.",
-      "The family identifies Rosa Lewis Folsom as Corene’s mother and Rosa’s brother George as Corene’s uncle. In 1930 eight-year-old Corene Folsom lived with Lee and Laura Gordon as a granddaughter of the household head. Rosa’s death certificate names her parents. Corene’s relationship to Rosa is reconstructed from the census, the Lewis and Folsom records, and family testimony.",
+      "The family identifies Rosa Lewis Folson as Corene’s mother and Rosa’s brother George as Corene’s uncle. In 1930 eight-year-old Corene Folsom lived with Lee and Laura Gordon as a granddaughter of the household head. Rosa’s death certificate names her parents. Corene’s relationship to Rosa is reconstructed from the census, the Lewis and Folsom records, and family testimony.",
       "Florida death index entry 12600 gives her birth and death dates. The original death certificate has yet to be examined for her parents’ names.",
       "In 1940 Cora Fordson, 17, boarded with Riley and Rosa Sutton at 209 Jackson Street in Cochran and reported living in rural Twiggs County in 1935. The age and location fit Corene. Charles lived at 312 Ash Street when their census entries were taken."
     ],
@@ -8402,7 +8402,7 @@ export const family: Record<string, FamilyPerson> = {
     ]
   },
   "rosa-lewis-folsom": {
-    "name": "Rosa Lewis Folsom",
+    "name": "Rosa Lewis Folson",
     "facts": [
       "Born May 22, 1904 according to her death certificate. Recorded as 16 in the 1920 Cochran census. Died May 22, 1925 in Bleckley County, Georgia."
     ],
@@ -8743,6 +8743,9 @@ export const family: Record<string, FamilyPerson> = {
     "children": [
       "corene-folston-horne",
       "willie-bee-folson"
+    ],
+    "notes": [
+      "On Willie Bee’s death certificate, box 6 gives the child’s birth date as September 19, 1924. Boxes 10 and 11 name his father as Willie Mc Folson and give the father’s birthplace as Pulaski County, Georgia. The certificate gives no birth date for the father."
     ],
     "sources": [
       {
