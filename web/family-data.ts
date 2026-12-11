@@ -3416,6 +3416,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "July 1958 Philadelphia telephone directory, image 319",
         "url": "https://www.loc.gov/resource/gdcmassbookdig.usteledirec08129/?sp=319"
+      },
+      {
+        "label": "1964 Philadelphia directory, Vivian C. Williams",
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.usteledirec08108/?sp=313"
+      },
+      {
+        "label": "1965 Philadelphia directory, Vivian C. Williams",
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.usteledirec08112/?sp=314"
       }
     ],
     "parents": [
@@ -3448,7 +3456,8 @@ export const family: Record<string, FamilyPerson> = {
       "Dallas and Vivian’s Cumberland Street home was a two-story masonry rowhouse. Philadelphia estimates that it was built in 1915. The July 1958 directory lists “Williams Dalles Mrs” at the house, probably Vivian under her husband’s name.",
       "Philadelphia recorded a mortgage in both spouses’ names on April 26, 2000. The February 2006 entries bearing Vivian’s name record lenders releasing claims after her death.",
       "Vivian applied for Social Security in September 1943. The record lists Philadelphia as her residence and gives Vivian Charlotte Bass as another name, without dating her use of that surname.",
-      "A photograph and KTVU news footage show Vivian embracing her son Ronald after his San Francisco court-martial on November 13, 1967. The photograph’s caption identifies his fiancée Lynette Polk at left."
+      "A photograph and KTVU news footage show Vivian embracing her son Ronald after his San Francisco court-martial on November 13, 1967. The photograph’s caption identifies his fiancée Lynette Polk at left.",
+      "The August 1964 and 1965 Philadelphia telephone directories list her as Vivian C. Williams at 3323 West Cumberland Street. Dallas appears at the same address and telephone number in 1965."
     ]
   },
   "clifton-lockman": {
