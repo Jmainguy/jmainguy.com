@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.99](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.98...v1.15.99) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Gaskin census and McLeod archival findings ([a9b0b49](https://github.com/Jmainguy/jmainguy.com/commit/a9b0b49dc2e6859a1a4f5a2466c4c8ce567fbfaf))
+
 ## [1.15.98](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.97...v1.15.98) (2026-12-11)
 
 
