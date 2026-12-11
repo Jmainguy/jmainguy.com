@@ -7087,7 +7087,7 @@ export const family: Record<string, FamilyPerson> = {
   "moses-purnell-attwood": {
     "name": "Moses Purnell Attwood",
     "facts": [
-      "Baptized April 6, 1845 in Clutton."
+      "Born about 1845, based on his age of six in the 1851 Clutton census. Baptized April 6, 1845 in Clutton."
     ],
     "parents": [
       "john-attwood-clutton",
@@ -7157,7 +7157,7 @@ export const family: Record<string, FamilyPerson> = {
   "elizabeth-attwood-clutton": {
     "name": "Elizabeth Attwood",
     "facts": [
-      "Recorded aged fourteen in the 1851 Clutton household."
+      "Born about 1837, based on her age of fourteen in the 1851 Clutton census."
     ],
     "parents": [
       "john-attwood-clutton"
