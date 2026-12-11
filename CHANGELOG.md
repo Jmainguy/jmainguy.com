@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.66](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.65...v1.15.66) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the candidate Wale baptism without assigning parents ([2dc8691](https://github.com/Jmainguy/jmainguy.com/commit/2dc8691f8cf83ade123a14df9bab6aa76a50cd45))
+
 ## [1.15.65](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.64...v1.15.65) (2026-12-11)
 
 
