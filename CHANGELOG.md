@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.74](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.73...v1.15.74) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite colonial correspondence for Helen and William Maingy ([15a74c4](https://github.com/Jmainguy/jmainguy.com/commit/15a74c410259b568baf87d6dcb63b749b0ee064c))
+
 ## [1.15.73](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.72...v1.15.73) (2026-12-11)
 
 
