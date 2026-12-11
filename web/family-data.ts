@@ -10000,6 +10000,10 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "sources": [
       {
+        "label": "1932 Naval Academy Lucky Bag, Stewart’s portrait and biography, printed page 78",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Lucky_Bag_%28IA_luckybag1932unse%29.pdf#page=94"
+      },
+      {
         "label": "Brett Johnson’s caption to the family photograph",
         "url": "https://genealogytrails.com/miss/perry/johnson.html"
       },
@@ -10021,6 +10025,7 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
+      "The 1932 Naval Academy yearbook pairs his portrait with his full name and hometown of Richton, Mississippi. His classmates called him Hiram and Webfoot. He spent a year at Marion Institute before entering Annapolis.",
       "Brett Johnson identifies him beside Dorothy in the front row and names him among the brothers who attended the U.S. Naval Academy.",
       "The 1910 enumerator recorded him as Stewart, age one, on line 62.",
       "The Biloxi Daily Herald identified him as an ensign in its August 10, 1934 account of his brother Fred’s funeral."
