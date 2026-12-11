@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.131](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.130...v1.15.131) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Sir Robert Anstruther’s Darien subscription and parliamentary record ([b1b0c52](https://github.com/Jmainguy/jmainguy.com/commit/b1b0c5296c28392dc76440bd2c357d99c52e1ce8))
+
 ## [1.15.130](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.129...v1.15.130) (2026-12-11)
 
 
