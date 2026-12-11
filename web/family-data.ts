@@ -4074,7 +4074,8 @@ export const family: Record<string, FamilyPerson> = {
       "The 1950 census places Dallas Jr. with Dallas and Vivian at 1931 North 13th Street in Philadelphia. His sister Verhonda’s funeral notice later named him as Dallas Williams II.",
       "The family identifies his Mint occupation as machinist. The federal reports record his union office. Under filing number 501498, the four LM-3 report identifiers are 134617 (2001), 182839 (2002), 215131 (2003) and 240811 (2004).",
       "The family also remembers Dallas working for a furniture manufacturer and studying the Bible in preparation for ministry. The employer, school and dates remain unidentified, and ordination has yet to be documented.",
-      "The four annual filings document his appearances as an officer. The records leave his exact term dates open. Local 1023’s 1979 constitution assigned the second vice president the chair when both the president and first vice president were absent."
+      "The four annual filings document his appearances as an officer. The records leave his exact term dates open. Local 1023’s 1979 constitution assigned the second vice president the chair when both the president and first vice president were absent.",
+      "Local 1023’s constitution assigned its second vice president to preside when the president and first vice president were absent. The local’s federal filings reported 231 members in 2001, 210 in 2002 and 181 in both 2003 and 2004, the years Dallas held the office."
     ]
   },
   "dallas-williams-son-of-jr": {
@@ -5440,6 +5441,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1914 departmental staff return, printed p. 162",
         "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Report_of_the_Department_of_Indian_Affairs_for_the_year_ended_31st_March%2C_1914._%28IA_1915v50i23p27_1133%29.pdf#page=194"
+      },
+      {
+        "label": "Toronto directory, 1931, alphabetical entry",
+        "url": "https://archive.org/details/torontocitydirectory1931/page/n1353/mode/1up"
+      },
+      {
+        "label": "Toronto directory, 1931, Castle View Avenue",
+        "url": "https://archive.org/details/torontocitydirectory1931/page/n1861/mode/1up"
       }
     ],
     "notes": [
@@ -5451,7 +5460,8 @@ export const family: Record<string, FamilyPerson> = {
       "The 1911 census index places Samuel on line 10 of household 42 in Brockville with Louisa and their three children. It gives his birthplace as Wales and his immigration year as 1909.",
       "In 1913 the Ottawa directory lists Samuel lodging at 9 Westminster Apartments while working as private secretary to the superintendent general of Indian Affairs. In 1914 both the street and alphabetical directories place him at 138 Lewis Street, where Gwendoline also appears. The 1915 directory repeats their shared address.",
       "The passenger index records “Robins, S.J.” at age 39 on the Virginian’s May 8, 1909 arrival at Quebec. All five family entries refer to film T-4760, manifest page 010-00J.",
-      "The 1913 directory places the Department of Indian Affairs in Ottawa’s Eastern Block, where Samuel served as William James Roche’s private secretary. Herbert’s sister Gertrude worked for Finance in the same building. Samuel’s recorded annual salary rose from $1,650 in April 1914 to $1,700 in 1915, $1,750 in 1916 and $1,850 in 1918."
+      "The 1913 directory places the Department of Indian Affairs in Ottawa’s Eastern Block, where Samuel served as William James Roche’s private secretary. Herbert’s sister Gertrude worked for Finance in the same building. Samuel’s recorded annual salary rose from $1,650 in April 1914 to $1,700 in 1915, $1,750 in 1916 and $1,850 in 1918.",
+      "A possible later record appears in Toronto. The 1931 directory lists Major S. J. Robins at 23 Castle View Avenue and names Samuel J. Robins as managing director of the Hotel Association of Ontario. His name and rank fit Gwendoline’s father. The Toronto entries give no family relationship that establishes the identification."
     ],
     "portrait": {
       "url": "/records/mainguy/rev-samuel-john-robins.jpg",
@@ -6582,9 +6592,25 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1851 South Petherton census, Cornhill",
         "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
+      },
+      {
+        "label": "GRO birth index, Yeovil, March quarter 1850, 10/583",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      },
+      {
+        "label": "Friends of Cathays Cemetery, section M–N/K memorials",
+        "url": "https://cathayscemetery.coffeecup.com/inscriptions_mnk.html"
+      },
+      {
+        "label": "Cardiff death index, September quarter 1869, volume 11a, page 128",
+        "url": "https://www.freebmd.org.uk/cgi/search.pl?vol=11a&pgno=128&type=Deaths&start=1869&sq=3&end=1869&eq=3"
       }
     ],
-    "birthOrder": 8
+    "birthOrder": 8,
+    "notes": [
+      "The March 1850 Yeovil birth index gives Wale as Susan’s mother’s maiden surname (volume 10, page 583). A separate 1849 entry for a Susan Robins gives Cole.",
+      "James and Elizabeth’s memorial in Cathays Cemetery also names Susan Robins, who died August 24, 1869. The Cardiff death index gives her age as 19, consistent with the 1850 birth. The published memorial transcription gives 29 and leaves her relationship unstated. The identification with their daughter is probable."
+    ]
   },
   "john-robins-dock-clerk": {
     "name": "John Robins",
