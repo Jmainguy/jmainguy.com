@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.67](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.66...v1.15.67) (2026-12-11)
+
+
+### Bug Fixes
+
+* explain the competing 1811 James Robins identification ([217accb](https://github.com/Jmainguy/jmainguy.com/commit/217accb69557aa207a30f336599d0ad4c03c868e))
+
 ## [1.15.66](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.65...v1.15.66) (2026-12-11)
 
 
