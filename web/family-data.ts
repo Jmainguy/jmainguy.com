@@ -6630,6 +6630,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1841 census, James the baker on Butt Lane with Elizabeth",
         "url": "https://www.freecen.org.uk/search_records/62cbc025f493fd10796b1ec0"
+      },
+      {
+        "label": "Chilthorne Domer baptism, August 2, 1812",
+        "url": "https://www.freereg.org.uk/search_records/68504c51865574058a43a22f"
+      },
+      {
+        "label": "1861 East Coker census, smith and wheelwright",
+        "url": "https://www.freecen.org.uk/search_records/5904a15be9379091b196f091"
+      },
+      {
+        "label": "1871 East Coker census, separate Robbins household",
+        "url": "https://www.freecen.org.uk/search_records/5904b5bfe9379091b1b48571"
       }
     ],
     "notes": [
@@ -6637,7 +6649,9 @@ export const family: Record<string, FamilyPerson> = {
       "In 1841 the enumerator recorded Martha Robins, aged 70, immediately before James the baker and his family on Butt Lane. John Robins of South Petherton had married Martha How in Martock in 1794. Their son James, baptized in 1806, was buried in 1807. No record found identifies the baker as another son of this couple. The recurring name Howe and the nearby household leave a possible family connection open.",
       "In 1871 James and Elizabeth lived at the Old Custom House on East Canal Wharf in Cardiff. James later died there. The probate calendar describes him as deputy shipping master.",
       "The 1871 census lists William J. Bowen, thirteen, born in Cardiff, as James’s grandson in their Custom House household. A matching Cardiff birth registration names him William James Bowen and gives his mother’s maiden surname as Robins.",
-      "James and Mary Robins had a son James baptized in 1808. The parish buried a child of that name with those parents in May 1809. The chapel records another James baptized to James and Mary in September 1811. In 1841 another James, a shoemaker aged 30, lived on South Street two dwellings from Mary, William and Grenilda Robins. William was also a shoemaker. Their ages, occupations and addresses make the South Street man a stronger match for the baptism than the baker on Butt Lane. No record yet identifies a sibling of the baker."
+      "James and Mary Robins had a son James baptized in 1808. The parish buried a child of that name with those parents in May 1809. The chapel records another James baptized to James and Mary in September 1811. In 1841 another James, a shoemaker aged 30, lived on South Street two dwellings from Mary, William and Grenilda Robins. William was also a shoemaker. Their ages, occupations and addresses make the South Street man a stronger match for the baptism than the baker on Butt Lane. No record yet identifies a sibling of the baker.",
+      "James gave ages of 28 in 1841, 38 in 1851 and 58 in 1871. If all three were exact, he was born between June 7, 1812, and March 30, 1813. His age at death was reported as 60 in the civil index and 61 on the family memorial. Both readings place his birth later than the September 1811 baptism.",
+      "An August 1812 baptism at Chilthorne Domer names William and Mary Robbins as parents. A smith and wheelwright in East Coker gave Chilthorne as his birthplace in two censuses. In 1871 he was living with his wife Mary while James the former baker was in Cardiff with Elizabeth. The baptism fits the East Coker man better."
     ],
     "relatives": [
       {
