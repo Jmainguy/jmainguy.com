@@ -8404,7 +8404,7 @@ export const family: Record<string, FamilyPerson> = {
   "rosa-lewis-folsom": {
     "name": "Rosa Lewis Folsom",
     "facts": [
-      "Born May 22, 1904. Died May 22, 1925 in Bleckley County, Georgia."
+      "Born May 22, 1904 according to her death certificate. Recorded as 16 in the 1920 Cochran census. Died May 22, 1925 in Bleckley County, Georgia."
     ],
     "parents": [
       "boston-lewis",
@@ -8482,7 +8482,7 @@ export const family: Record<string, FamilyPerson> = {
   "henry-lewis-pulaski": {
     "name": "Henry Lewis",
     "facts": [
-      "Listed as a son in the 1910 Pulaski County census."
+      "Born about 1904 according to the 1910 Pulaski County census index (about age 6)."
     ],
     "parents": [
       "boston-lewis",
@@ -8503,7 +8503,7 @@ export const family: Record<string, FamilyPerson> = {
   "lucius-lewis-cochran": {
     "name": "Lucius Lewis",
     "facts": [
-      "Aged 18 in the 1920 Cochran census."
+      "Born about 1902 based on his recorded age of 18 in the 1920 Cochran census. The 1910 Pulaski index puts Lucius at about 2."
     ],
     "parents": [
       "boston-lewis",
@@ -8528,7 +8528,7 @@ export const family: Record<string, FamilyPerson> = {
   "sallie-lewis-golden": {
     "name": "Sallie Lewis Golden",
     "facts": [
-      "Died June 13, 1927 in Bleckley County, Georgia."
+      "Born about 1906 based on her recorded age of 14 in the 1920 Cochran census. Died June 13, 1927 in Bleckley County, Georgia, aged 24 according to her death certificate."
     ],
     "parents": [
       "boston-lewis",
@@ -8553,7 +8553,7 @@ export const family: Record<string, FamilyPerson> = {
   "james-lewis-cochran": {
     "name": "James Lewis",
     "facts": [
-      "Aged 12 in the 1920 Cochran census."
+      "Born about 1908 based on his recorded age of 12 in the 1920 Cochran census."
     ],
     "parents": [
       "boston-lewis",
@@ -8632,7 +8632,7 @@ export const family: Record<string, FamilyPerson> = {
   "laura-franklin-lewis-gordon": {
     "name": "Laura Franklin Lewis Gordon",
     "facts": [
-      "Recorded as Laura Lewis, 44, in 1920 and Laura Gordon, 54, in 1930."
+      "Born about 1876 based on the 1920 and 1930 censuses. Recorded as Laura Lewis, 44, in 1920, Laura Gordon, 54, in 1930, and Laura Gordon, 68, in 1950. The last age suggests birth about 1882."
     ],
     "parents": [],
     "spouses": [
@@ -8703,7 +8703,7 @@ export const family: Record<string, FamilyPerson> = {
   "willie-lewis-cochran": {
     "name": "William (Willie) Lewis",
     "facts": [
-      "Aged 19 in the 1920 Cochran census."
+      "Born about 1901 based on his recorded age of 19 in the 1920 Cochran census. The 1910 Pulaski index puts Willie at about 4."
     ],
     "parents": [
       "boston-lewis",
@@ -8776,7 +8776,7 @@ export const family: Record<string, FamilyPerson> = {
   "laura-horne-cochran": {
     "name": "Laura Horne",
     "facts": [
-      "Lived with Laura Gordon in Cochran in 1950."
+      "Born about 1943 in Georgia based on the 1950 Cochran census, which records her as 7 in Laura Gordon’s household."
     ],
     "parents": [
       "charles-robert-horne",
@@ -8878,7 +8878,7 @@ export const family: Record<string, FamilyPerson> = {
   "george-lewis-broward": {
     "name": "George Lewis",
     "facts": [
-      "Born in Georgia. Aged 35 in the 1950 Broward County census."
+      "Born December 25, 1914 in Cochran, Georgia, according to his draft card. Recorded as 5 in the 1920 Cochran census and 35 in Broward County in 1950."
     ],
     "parents": [
       "boston-lewis",
