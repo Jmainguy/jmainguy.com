@@ -3706,7 +3706,8 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "Dennis and Elizabeth Gaskin signed their Philadelphia marriage application on February 7, 1924. Dennis named his parents as Edward and Mariah and described Edward as a farmer in South Carolina. The index reads Mariah’s maiden surname as Markin. The handwriting is also consistent with Martin.",
       "Dennis’s 1942 draft card gives his home as 1907 West Page Street in Philadelphia. He worked for Crucible Steel at Union Avenue and the Pennsylvania Railroad in Lansdowne. Dallas Williams later gave the same address and named the same contact, Elizabeth Williams.",
-      "In 1950 Dennis and Elizabeth lived in Monroe Township, Gloucester County, New Jersey. The census location appears to read “off Blue Bell.” The enumerator recorded a home on three or more acres and marked “no” in the farm column. Will and Fannie Dudley were the next household enumerated. Ownership of the Williams home remains unknown."
+      "In 1950 Dennis and Elizabeth lived in Monroe Township, Gloucester County, New Jersey. The census location appears to read “off Blue Bell.” The enumerator recorded a home on three or more acres and marked “no” in the farm column. Will and Fannie Dudley were the next household enumerated. Ownership of the Williams home remains unknown.",
+      "When Dennis registered in 1942, his employer, Crucible Steel Casting Company in Lansdowne, was producing naval castings on three shifts. The 1910 directory places the company at the intersection Dennis later gave on his draft card. A photograph taken in 1905 shows the crossing and the factory beside it. Dennis’s own job and shift in 1942 remain unknown."
     ],
     "sources": [
       {
@@ -3728,6 +3729,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 Monroe Township census, sheet 20, Williams and Dudley households, lines 22–29",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-New_Jersey/43290879-New_Jersey-161324/43290879-New_Jersey-161324-0021.jpg"
+      },
+      {
+        "label": "Union Avenue railroad crossing, photographed February 7, 1905",
+        "url": "https://www.mediahistoricarchives.org/classic/items/show/3856"
+      },
+      {
+        "label": "1910 Lansdowne directory, printed p. 19",
+        "url": "https://delawarecountyhistory.com/lansdowneborough/documents/DirectoryofLansdowneEastLansdowneandVicinity1910.pdf#page=20"
+      },
+      {
+        "label": "U.S. Tax Court findings on Crucible Steel’s 1942 operations",
+        "url": "https://openjurist.org/9/tc/523/crucible-steel-casting-co-v-secretary-of-navy-4706632"
       }
     ],
     "parents": [
