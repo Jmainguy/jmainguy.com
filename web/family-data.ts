@@ -9712,11 +9712,16 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "View the Richton household on the original schedule",
         "url": "/records/johnson/1910-richton.jpg"
+      },
+      {
+        "label": "Fred Johnson’s Naval Academy memorial, including the Biloxi Daily Herald funeral report, August 10, 1934, p. 5",
+        "url": "https://usnamemorialhall.org/honorees/lt-joseph-f-johnson-usn/"
       }
     ],
     "notes": [
       "Brett Johnson identifies him beside Dorothy in the front row and names him among the brothers who attended the U.S. Naval Academy.",
-      "The 1910 enumerator recorded him as Stewart, age one, on line 62."
+      "The 1910 enumerator recorded him as Stewart, age one, on line 62.",
+      "The Biloxi Daily Herald identified him as an ensign in its August 10, 1934 account of his brother Fred’s funeral."
     ]
   },
   "cecil-vernon-johnson": {
@@ -9738,10 +9743,15 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Kittrell family compilation, household of Joseph and Nancy",
         "url": "https://www.genealogieonline.nl/en/genealogy-kittrell/I282788.php"
+      },
+      {
+        "label": "Fred Johnson’s Naval Academy memorial, including the Biloxi Daily Herald funeral report, August 10, 1934, p. 5",
+        "url": "https://usnamemorialhall.org/honorees/lt-joseph-f-johnson-usn/"
       }
     ],
     "notes": [
-      "The photograph caption identifies him beside Nancy and names him among the brothers who attended the U.S. Naval Academy."
+      "The photograph caption identifies him beside Nancy and names him among the brothers who attended the U.S. Naval Academy.",
+      "The Biloxi Daily Herald identified him as a midshipman in its August 10, 1934 account of his brother Fred’s funeral."
     ]
   },
   "stanton-whittier-johnson": {
