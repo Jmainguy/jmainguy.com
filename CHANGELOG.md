@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.77](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.76...v1.15.77) (2026-12-11)
+
+
+### Bug Fixes
+
+* distinguish names in the Greenwood census households ([2148025](https://github.com/Jmainguy/jmainguy.com/commit/2148025e50bacb7f5daee67a36f846f38b0d4ad9))
+
 ## [1.15.76](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.75...v1.15.76) (2026-12-11)
 
 
