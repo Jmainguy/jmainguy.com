@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.73](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.72...v1.15.73) (2026-12-11)
+
+
+### Bug Fixes
+
+* connect the two Stockrington land claim notices ([c898c90](https://github.com/Jmainguy/jmainguy.com/commit/c898c906919071b67dbb3156239a03b354f5f093))
+
 ## [1.15.72](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.71...v1.15.72) (2026-12-11)
 
 
