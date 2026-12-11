@@ -936,6 +936,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1914 Ottawa directory, departmental listings",
         "url": "https://archive.org/details/ottawadirec191400midiuoft/mode/2up?q=%22Swamp%22"
+      },
+      {
+        "label": "1911 Brockville household",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QV9R-PBHT"
       }
     ],
     "notes": [
@@ -944,7 +948,8 @@ export const family: Record<string, FamilyPerson> = {
       "Recorded as Maingay, Herbert and Gwendoline bought Lot 8A in Chesapeake Terrace in March 1925 and sold it back to George and Elizabeth Janssen in February 1926. Their 1930 census address was a rented home at 1221 Forest Road, Sparrows Point.",
       "The 1917 and 1918 Ottawa directories list Gwendoline L. R. Robins, clerk, with her father Samuel at the Westminster Apartments. The 1918 entry gives apartment 12, 150 Metcalfe Street.",
       "Her sister Maud’s household appears on a callback sheet at 402 SE 1st Street, near Gwendoline’s home at 349 on the same street.",
-      "In Ottawa, Herbert and Gwendoline worked in the Railway and Swamp Lands Branch, listed at the Blackburn Building. Herbert’s sister Gertrude worked in Finance, listed at the East Block on Parliament Hill."
+      "In Ottawa, Herbert and Gwendoline worked in the Railway and Swamp Lands Branch, listed at the Blackburn Building. Herbert’s sister Gertrude worked in Finance, listed at the East Block on Parliament Hill.",
+      "The 1911 census lists Gwendoline, age sixteen, with her parents, Ralph and Maud in Brockville, before her first federal appointment in Ottawa."
     ]
   },
   "helen-mcleod-mainguy": {
@@ -4942,6 +4947,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Brockville Museum walking guide, stop 18",
         "url": "https://brockvillemuseum.com/wp-content/uploads/2023/09/65ea58_8cea3c8e26d7430c98b244a17b71790a.pdf#page=2"
+      },
+      {
+        "label": "1911 Brockville household",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QV9R-PBHT"
       }
     ],
     "notes": [
@@ -4949,7 +4958,8 @@ export const family: Record<string, FamilyPerson> = {
       "The Morrisburg Leader of March 30, 1911 reported that Samuel resigned his Brockville Baptist pastorate after a disagreement in the congregation. Many parishioners attended his service at Victoria Hall the preceding Sunday. Several Sunday school teachers resigned, and pupils left with them. The newspaper did not identify the issue in dispute.",
       "The 1913 Ottawa directory identifies Samuel as private secretary to William James Roche, superintendent general of Indian Affairs. The federal roster dates Samuel’s appointment to January 28, 1913.",
       "The 1917 and 1918 Ottawa directories list Gwendoline L. R. Robins, clerk, with her father Samuel at the Westminster Apartments. The 1918 entry gives apartment 12, 150 Metcalfe Street.",
-      "The 1911 Brockville directory names Samuel as pastor of First Baptist Church at Court House Square and Pine Street and lists his home at 124 Pine Street. The church building, at 5 Pine Street, dates to 1878–1879."
+      "The 1911 Brockville directory names Samuel as pastor of First Baptist Church at Court House Square and Pine Street and lists his home at 124 Pine Street. The church building, at 5 Pine Street, dates to 1878–1879.",
+      "The 1911 census index places Samuel on line 10 of household 42 in Brockville with Louisa and their three children. It gives his birthplace as Wales and his immigration year as 1909."
     ],
     "portrait": {
       "url": "/records/mainguy/rev-samuel-john-robins.jpg",
@@ -5086,11 +5096,16 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1927 directory, Ralph W. Robins, printed page 599",
         "url": "https://archive.org/details/opl-1927-OttawaCityDirectory/page/n590/mode/1up"
+      },
+      {
+        "label": "1911 Brockville household",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QV9R-PBHT"
       }
     ],
     "notes": [
       "In 1920 Ralph G. Robins lived in apartment 6 of the Vimy Apartments, 244 Charlotte Street, Ottawa. In 1921 he was listed in apartment 2 at 219 Waverley. Both directories identify him as a clerk in the Department of Soldiers’ Civil Re-establishment.",
-      "The 1922 directory lists Ralph as a clerk at 50½ Carling Avenue. The 1923 street directory marks the apartment vacant. His next address remains unknown. A 1927 listing for a Finance Department clerk at 128 Pretoria Avenue gives the name Ralph W. Robins. The different middle initial leaves that identification open."
+      "The 1922 directory lists Ralph as a clerk at 50½ Carling Avenue. The 1923 street directory marks the apartment vacant. His next address remains unknown. A 1927 listing for a Finance Department clerk at 128 Pretoria Avenue gives the name Ralph W. Robins. The different middle initial leaves that identification open.",
+      "The 1911 Brockville census index lists Ralph, age thirteen, with his parents and sisters. Its Welsh birthplace conflicts with his Huddersfield birth registration."
     ]
   },
   "maud-louise-robins": {
@@ -5152,12 +5167,17 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Herbert’s railway landing entry, December 27, 1921",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89D9-43DP"
+      },
+      {
+        "label": "1911 Brockville household",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QV9R-PBHT"
       }
     ],
     "notes": [
       "In 1921 Maud lived at 201 Waverley in Ottawa with her sister Gwendoline, Herbert and their children Constance and Robert. All five appear together on the Rouses Point manifest for Vineland, New Jersey. Maud, nineteen, gave Hebden Bridge as her birthplace, paid her own fare and carried $75. Herbert’s landing entry dates the Rutland Railway crossing to December 27, 1921.",
       "In 1950 Charles T. Morrison and his English-born wife Maud L. lived at 402 SE 1st Street in Oakland Park with his stepson William Darch and William’s wife Roxie. Age, birthplace and proximity to Gwendoline strongly support identifying Maud as her sister. A New Jersey birth index lists William Darch on June 19, 1925. George William Darch remains a probable earlier husband.",
-      "Gwendoline’s household was at 349 SE 1st Street and Maud’s was at 402. Both addresses are on the same street. The census gives no distance between the houses."
+      "Gwendoline’s household was at 349 SE 1st Street and Maud’s was at 402. Both addresses are on the same street. The census gives no distance between the houses.",
+      "The 1911 Brockville census index lists Maud, age nine, with her parents, Gwendoline and Ralph. Its Welsh birthplace conflicts with her English birth registration."
     ]
   },
   "claude-ray-creel": {
