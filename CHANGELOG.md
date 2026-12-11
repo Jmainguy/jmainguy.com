@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.122](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.121...v1.15.122) (2026-12-11)
+
+
+### Bug Fixes
+
+* add the Bowen grandson in the Cardiff census ([4660ca9](https://github.com/Jmainguy/jmainguy.com/commit/4660ca9429f49fe6f0e2f7318d105c7457134942))
+
 ## [1.15.121](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.120...v1.15.121) (2026-12-11)
 
 
