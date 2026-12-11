@@ -3582,6 +3582,7 @@ export const family: Record<string, FamilyPerson> = {
       "susana-gaskin-1910"
     ],
     "notes": [
+      "The children appear here in the order recorded together in the 1910 Evans census. Alphonso was six, Elizabeth five and Susana three. Later records disagree about Alfonzo’s and Elizabeth’s birth dates, so their exact ages remain uncertain.",
       "The 1910 Evans census records Alexander and Philis in their first marriage, married seven years. Their children at home were Alphonso, six, Elizabeth, five, and Susana, three. Alfonzo’s 1922 application and Elizabeth’s 1924 application both describe their father as deceased.",
       "Susana’s census entry and Sarah’s marriage application may refer to the same daughter. Their separate profiles preserve both names while that identification remains open."
     ]
@@ -3615,11 +3616,13 @@ export const family: Record<string, FamilyPerson> = {
       "susana-gaskin-1910"
     ],
     "notes": [
+      "The children appear here in the order recorded together in the 1910 Evans census. Alphonso was six, Elizabeth five and Susana three. Later records disagree about Alfonzo’s and Elizabeth’s birth dates, so their exact ages remain uncertain.",
       "In Evans, Georgia, in 1910, Philis reported three children born and three living. The three at home were Alphonso, Elizabeth and Susana. The evidence leaves open whether Susana and the later Philadelphia bride Sarah were the same daughter.",
       "In their Philadelphia marriage applications two years apart, Alfonzo and Elizabeth both reported that their mother lived in Florida."
     ]
   },
   "elizabeth-gaskin": {
+    "birthOrder": 2,
     "name": "Elizabeth Gaskin",
     "facts": [
       "Born April 27, 1902 in Florida according to her signed marriage application. The 1910 census reports South Carolina.",
@@ -3678,6 +3681,7 @@ export const family: Record<string, FamilyPerson> = {
     ]
   },
   "alfonzo-gaskin": {
+    "birthOrder": 1,
     "name": "Alfonzo Gaskin",
     "facts": [
       "His draft card gives February 22, 1903 in Greenwood, South Carolina. His marriage application appears to give June 26, 1900."
@@ -10314,6 +10318,7 @@ export const family: Record<string, FamilyPerson> = {
     ]
   },
   "susana-gaskin-1910": {
+    "birthOrder": 3,
     "name": "Susana Gaskin",
     "facts": [
       "Born about 1906–07 in South Carolina according to the 1910 census."
