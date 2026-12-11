@@ -3795,7 +3795,9 @@ export const family: Record<string, FamilyPerson> = {
       "The 1910 Evans census records Alexander and Philis in their first marriage, married seven years. Their children at home were Alphonso, six, Elizabeth, five, and Susana, three. Alfonzo’s 1922 application and Elizabeth’s 1924 application both describe their father as deceased.",
       "Susana’s census entry and Sarah’s marriage application may refer to the same daughter. Their separate profiles preserve both names while that identification remains open.",
       "In the 1910 Evans district census, Alexander and Philis were each recorded as born in South Carolina. The same schedule gives South Carolina as the birthplace of each of their parents.",
-      "Alfonzo’s 1922 marriage application gives South Carolina as the birthplace of both parents. On Elizabeth’s 1924 application the father’s birthplace appears to read Florida and the mother’s entry repeats it. Both children placed their mother’s residence in Florida when they applied."
+      "Alfonzo’s 1922 marriage application gives South Carolina as the birthplace of both parents. On Elizabeth’s 1924 application the father’s birthplace appears to read Florida and the mother’s entry repeats it. Both children placed their mother’s residence in Florida when they applied.",
+      "The 1910 census listed two farmers in this household. Alexander operated rented farm 132 on his own account. His lodger, Abbie Settler, operated rented farm 133.",
+      "On line 15 of the Evans census, the enumerator recorded that Alexander spoke English and entered “no” for both reading and writing."
     ]
   },
   "philis-gaskin": {
@@ -3831,7 +3833,8 @@ export const family: Record<string, FamilyPerson> = {
       "In Evans, Georgia, in 1910, Philis reported three children born and three living. The three at home were Alphonso, Elizabeth and Susana. The evidence leaves open whether Susana and the later Philadelphia bride Sarah were the same daughter.",
       "In their Philadelphia marriage applications two years apart, Alfonzo and Elizabeth both reported that their mother lived in Florida.",
       "In the 1910 Evans district census, Alexander and Philis were each recorded as born in South Carolina. The same schedule gives South Carolina as the birthplace of each of their parents.",
-      "Alfonzo’s 1922 marriage application gives South Carolina as the birthplace of both parents. On Elizabeth’s 1924 application the father’s birthplace appears to read Florida and the mother’s entry repeats it. Both children placed their mother’s residence in Florida when they applied."
+      "Alfonzo’s 1922 marriage application gives South Carolina as the birthplace of both parents. On Elizabeth’s 1924 application the father’s birthplace appears to read Florida and the mother’s entry repeats it. Both children placed their mother’s residence in Florida when they applied.",
+      "On line 16 of the 1910 Evans census, the enumerator recorded that Philis spoke English and entered “no” for both reading and writing. The occupation column reads “None.”"
     ]
   },
   "elizabeth-gaskin": {
