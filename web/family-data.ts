@@ -10833,6 +10833,10 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "sources": [
       {
+        "label": "Fred’s portrait in the 1924 Naval Academy Lucky Bag, printed page 62, right column",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Lucky_Bag_%28IA_luckybag1924unse%29.pdf#page=72"
+      },
+      {
         "label": "Brett Johnson’s caption to the family photograph",
         "url": "https://genealogytrails.com/miss/perry/johnson.html"
       },
