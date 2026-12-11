@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.76](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.75...v1.15.76) (2026-12-11)
+
+
+### Bug Fixes
+
+* include Jack Williams from the Cooper Township census ([b3689fb](https://github.com/Jmainguy/jmainguy.com/commit/b3689fbc7acd3e40b738df2177fa2db1fd8dc5e2))
+
 ## [1.15.75](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.74...v1.15.75) (2026-12-11)
 
 
