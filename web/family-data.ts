@@ -1408,7 +1408,7 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "At eleven Hazel lived with her parents and brothers on Boyett Road near Hahira. In 1948 and 1949 she and her father shared a Fort Lauderdale address.",
       "Florida’s July 24, 1974 filing for Cypress Electric Co. lists Holden as president, director and registered agent and Hazel as secretary and director.",
-      "The Fort Lauderdale telephone directories list Vasco and Hazel at 93 Dr Kennedy Homes in 1948 and at 920 SW 17th Street in 1949. Neither entry names Thelma."
+      "The August 1948 Fort Lauderdale telephone directory lists H. V. and Hazel at 93 Dr Kennedy Homes. By the December 1948 edition, both are listed at 920 SW 17th Street. The August 1949 edition repeats that address. Thelma does not appear in these entries."
     ],
     "sources": [
       {
@@ -1434,6 +1434,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "View the 1940 Boyett Road census, households 34 and 35",
         "url": "/records/clanton/1940-boyett-road.jpg"
+      },
+      {
+        "label": "Fort Lauderdale telephone directories, searchable edition text",
+        "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec06906/usteledirec06906.text.txt"
       }
     ]
   },
@@ -4429,16 +4433,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "View the 1940 Boyett Road census, households 34 and 35",
         "url": "/records/clanton/1940-boyett-road.jpg"
+      },
+      {
+        "label": "Fort Lauderdale telephone directories, searchable edition text",
+        "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec06906/usteledirec06906.text.txt"
       }
     ],
     "notes": [
       "Recorded as H. Vascoe Clanton in 1940. His reported age was 43. Buddy’s genealogy gives 1898 as his birth year.",
       "On April 8, 1940, Thelma reported that Vasco sharecropped near Hahira. The family rented its Boyett Road home for $2 a month. The owner of the fields is unknown.",
-      "Fort Lauderdale directories list H. V. and Hazel at 93 Dr Kennedy Homes in 1948 and at 920 SW 17th Street in 1949.",
       "A 1964 service-award photograph identifies Henry V. Clanton in Broward County Port Authority maintenance. The caption gives no age or relatives to establish that the employee was Vasco.",
       "The Clanton genealogy identifies Allene Clanton as Vasco’s sister. The Berrien marriage register independently records her marriage to B.S. Johnson on December 26, 1909. That entry gives no parents or siblings.",
       "Family research identifies Leland Clanton as Vasco’s brother. Berrien County recorded Leland’s marriage to Hattie E. Coppage on June 25, 1916. The marriage index establishes the couple; it gives no sibling relationship.",
-      "The Fort Lauderdale telephone directories list Vasco and Hazel at 93 Dr Kennedy Homes in 1948 and at 920 SW 17th Street in 1949. Neither entry names Thelma."
+      "The August 1948 Fort Lauderdale telephone directory lists H. V. and Hazel at 93 Dr Kennedy Homes. By the December 1948 edition, both are listed at 920 SW 17th Street. The August 1949 edition repeats that address. Thelma does not appear in these entries."
     ]
   },
   "bura-jones-clanton": {
