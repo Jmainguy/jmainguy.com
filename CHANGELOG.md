@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.47](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.46...v1.15.47) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Dorothy Johnson’s siblings from family records ([5d7a87b](https://github.com/Jmainguy/jmainguy.com/commit/5d7a87b91a89b949f0914a76a1a19d4d4f19aee5))
+
 ## [1.15.46](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.45...v1.15.46) (2026-12-11)
 
 
