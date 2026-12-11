@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.29](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.28...v1.15.29) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the Williams children in Philadelphia and Monroe Township ([df5c8c2](https://github.com/Jmainguy/jmainguy.com/commit/df5c8c214d07256c7aaf01a31e2506ac0014ab6f))
+
 ## [1.15.28](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.27...v1.15.28) (2026-12-11)
 
 
