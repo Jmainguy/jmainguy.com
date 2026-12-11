@@ -9014,7 +9014,8 @@ export const family: Record<string, FamilyPerson> = {
   "charlie-jones-broward": {
     "name": "Charlie Jones",
     "facts": [
-      "Married Wordis Brown in Fort Pierce in 1925. Lived with Corene from 1957 until his death in July 1966, according to the court findings.",
+      "Born probably in Georgia. His daughter Arpha’s 1930 census entry gives Georgia as her father’s birthplace. His birth year remains unknown.",
+      "Married Wordis Brown on June 23, 1925 in Fort Pierce, Florida.",
       "Died July 19, 1966, according to the Broward court judgment."
     ],
     "parents": [],
@@ -9046,6 +9047,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1979 Broward judgment, Corene Horne v. Arpha Chatman",
         "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/8182/600"
+      },
+      {
+        "label": "1930 Fort Pierce census, ED 56-2, sheet 10A, household 186",
+        "url": "https://archive.org/download/15thcensus332unit/page/n559.jpg"
+      },
+      {
+        "label": "1910 Calhoun County census, possible childhood household, line 37",
+        "url": "https://archive.org/download/13thcensus1910po175unit/page/n721.jpg"
+      },
+      {
+        "label": "1920 Calhoun County census, possible childhood household, line 87",
+        "url": "https://archive.org/download/14thcensusofpopu239unit/page/n1036.jpg"
+      },
+      {
+        "label": "Florida Supreme Court discussion of the separate marriage age affidavit",
+        "url": "https://law.justia.com/cases/florida/supreme-court/1935/120-fla-836.html"
       }
     ],
     "knownChildCounts": {
@@ -9054,7 +9071,9 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "A Broward judge found that Charlie and Corene made the down payment on their Larkdale home on December 20, 1965.",
       "Sam Johnson and Betty Summerlin witnessed the June 23, 1925 marriage of Charlie Jones and Wordis Brown in Fort Pierce. Summerlin also signed the filing as clerk.",
-      "The Florida death index lists Charlie Jones in Broward County in July 1966 under certificate 33276. The July 19 date comes from the court judgment."
+      "The Florida death index lists Charlie Jones in Broward County in July 1966 under certificate 33276. The July 19 date comes from the court judgment.",
+      "The 1925 license and marriage return, page 268, establish the wedding date. The groom’s age has not been found. Florida required a separate signed age affidavit; a surviving copy for this couple has yet to be located. The 1979 court judgment places Charlie and Corene together from 1957 until his death.",
+      "In Calhoun County, Georgia, Wheeler and Marguerite Jones had a son Charlie recorded as six in 1910 and thirteen in 1920. Wordis lived in the county in 1920. No record yet connects that boy to the groom in Fort Pierce."
     ]
   },
   "calgene-jones": {
