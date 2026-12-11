@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.2...v1.16.3) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Lockman occupations and Elizabeth Gaskin’s census entries ([351b926](https://github.com/Jmainguy/jmainguy.com/commit/351b92616b79724c2fc7815063ce0701fd4af3e3))
+
 ## [1.16.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.1...v1.16.2) (2026-12-11)
 
 
