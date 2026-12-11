@@ -974,7 +974,8 @@
       "Married Helen McLeod in New South Wales in 1830."
     ],
     "notes": [
-      "The family identifies William with Mr Maingy, a passenger from Europe aboard the Wave who arrived in Hobart on November 1, 1828. In March 1829 the Alice’s departure register paired Mr Mingay with Thomas Cumming. The Sydney Gazette records their arrival from Hobart on April 6. Neither ledger spells out William’s given names."
+      "The family identifies William with Mr Maingy, a passenger from Europe aboard the Wave who arrived in Hobart on November 1, 1828. In March 1829 the Alice’s departure register paired Mr Mingay with Thomas Cumming. The Sydney Gazette records their arrival from Hobart on April 6. Neither ledger spells out William’s given names.",
+      "His father’s will recorded lifetime advances of £280 to William Anstruther. It gives no dates or purpose for the payments."
     ]
   },
   "colonel-child-philip": {
@@ -1089,6 +1090,80 @@
       {
         "label": "Nicholas Maingy of Les Roquettes, will and codicil, PROB 11/1711/156",
         "url": "https://discovery.nationalarchives.gov.uk/details/r/D178443"
+      }
+    ]
+  },
+  "pierre-103": {
+    "notes": [
+      "Her aunt Mary’s will identifies Martha as the wife of William James Le Febvre. Martha had lent £650 to her father, Peter Nicholas Maingy. Mary directed her estate to repay Martha or her heirs."
+    ],
+    "sources": [
+      {
+        "label": "Peter Nicholas Maingy’s will",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D124998"
+      },
+      {
+        "label": "Mary Maingy, registered will, PROB 11/2012/311",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D103801"
+      }
+    ]
+  },
+  "pierre-110": {
+    "notes": [
+      "Her aunt Mary named Margaret as her residuary beneficiary. The London probate of February 12, 1845 identifies her as Margaret Corfe."
+    ],
+    "sources": [
+      {
+        "label": "Peter Nicholas Maingy’s will",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D124998"
+      },
+      {
+        "label": "Mary Maingy, registered will, PROB 11/2012/311",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D103801"
+      }
+    ]
+  },
+  "pierre-107": {
+    "notes": [
+      "Peter Nicholas called Edwin his late son and recorded £610 advanced during Edwin’s lifetime. His will excluded Edwin’s descendants from his personal estate."
+    ],
+    "sources": [
+      {
+        "label": "Peter Nicholas Maingy’s will",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D124998"
+      }
+    ]
+  },
+  "pierre-112": {
+    "notes": [
+      "His father’s will recorded lifetime advances of £414 to Robert Alexander."
+    ],
+    "sources": [
+      {
+        "label": "Peter Nicholas Maingy’s will",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D124998"
+      }
+    ]
+  },
+  "pierre-115": {
+    "notes": [
+      "Peter Nicholas named Jane among his children in his will, proved in London on June 1, 1848."
+    ],
+    "sources": [
+      {
+        "label": "Peter Nicholas Maingy’s will",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D124998"
+      }
+    ]
+  },
+  "pierre-117": {
+    "notes": [
+      "Peter Nicholas named Marianne among his children in his will, proved in London on June 1, 1848."
+    ],
+    "sources": [
+      {
+        "label": "Peter Nicholas Maingy’s will",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D124998"
       }
     ]
   }
