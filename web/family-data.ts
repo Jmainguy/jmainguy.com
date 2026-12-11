@@ -4869,6 +4869,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Benjamin Alva Creel’s family profile",
         "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      },
+      {
+        "label": "1930 federal census, roll 1151, image 426",
+        "url": "https://archive.org/details/15thcensus1151unit/page/n426/mode/1up"
+      },
+      {
+        "label": "1930 census image, Jones County, sheet 1B, family 18",
+        "url": "/records/creel/1930-alva-mahala-household.jpg"
       }
     ],
     "notes": [
@@ -4949,11 +4957,21 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "View the 1920 census sheet",
         "url": "/records/mainguy/creel-1920-jones-census.jpg"
+      },
+      {
+        "label": "1930 federal census, roll 1151, image 426",
+        "url": "https://archive.org/details/15thcensus1151unit/page/n426/mode/1up"
+      },
+      {
+        "label": "1930 census image, Jones County, sheet 1B, family 18",
+        "url": "/records/creel/1930-alva-mahala-household.jpg"
       }
     ],
     "notes": [
       "The 1900 Jones County household includes Ben A., Vannie M. and Retta A. The enumerator recorded four children born to Hattie and three living. The 1910 household lists Alva, Retta, Elbert and Edward.",
-      "On January 13, 1920, Charley and Hattie were enumerated with six children in Beat 4 Southeast. Elbert and Edward appear again, followed by David, Austin, Artis and Jesse. The next household is Benjamin and Mahala with William, Alma and George."
+      "On January 13, 1920, Charley and Hattie were enumerated with six children in Beat 4 Southeast. Elbert and Edward appear again, followed by David, Austin, Artis and Jesse. The next household is Benjamin and Mahala with William, Alma and George.",
+      "In the 1930 Jones County census, Alva B. Creel was 37 and Mahala was 38. Their household includes daughters Alma Ree and Grace. Claude Ray appears as a son on line 85.",
+      "The 1900 census records his birth as April 1892. The compiled family profile gives April 17, 1893."
     ]
   },
   "mahala-elizabeth-morris": {
@@ -4979,13 +4997,25 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Benjamin Alva Creel’s family profile",
         "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      },
+      {
+        "label": "1930 federal census, roll 1151, image 426",
+        "url": "https://archive.org/details/15thcensus1151unit/page/n426/mode/1up"
+      },
+      {
+        "label": "1930 census image, Jones County, sheet 1B, family 18",
+        "url": "/records/creel/1930-alva-mahala-household.jpg"
       }
+    ],
+    "notes": [
+      "In the 1930 Jones County census, Alva B. Creel was 37 and Mahala was 38. Their household includes daughters Alma Ree and Grace. Claude Ray appears as a son on line 85."
     ]
   },
   "charles-everett-creel": {
     "name": "Charles Everett Creel",
     "facts": [
-      "Ovett Cemetery gives February 9, 1868 to September 2, 1922. The 1900 census gives January 1872, while his 1910 age supports 1868."
+      "Ovett Cemetery gives February 9, 1868 to September 2, 1922. The 1900 census gives January 1872, while his 1910 age supports 1868.",
+      "Married about 1891, estimated from nine years of marriage in the 1900 census and nineteen in 1910."
     ],
     "parents": [],
     "spouses": [
@@ -5046,6 +5076,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "View the 1920 census sheet",
         "url": "/records/mainguy/creel-1920-jones-census.jpg"
+      },
+      {
+        "label": "1880 federal census, C. E. Creel in the Smith household",
+        "url": "/records/creel/1880-smith-household.jpg"
+      },
+      {
+        "label": "1880 state return, C. E. Creel’s entry",
+        "url": "/records/creel/1880-creel-state-return.jpg"
+      },
+      {
+        "label": "1880 state return, the three Smith children",
+        "url": "/records/creel/1880-smith-state-return.jpg"
       }
     ],
     "notes": [
@@ -5054,13 +5096,15 @@ export const family: Record<string, FamilyPerson> = {
       "In 1900 and 1910 Charles’s household reported both his parents born in Mississippi. The schedules place his son Ben, later recorded as Alva, with Charles and Hattie. Isaac and Catharine Creel lived near Charles’s future employer in 1870, but no record reviewed identifies them as his parents.",
       "Mississippi’s 1922 death index records him as Charlie E. Creel, certificate 14841.",
       "The 1900 Jones County household includes Ben A., Vannie M. and Retta A. The enumerator recorded four children born to Hattie and three living. The 1910 household lists Alva, Retta, Elbert and Edward.",
-      "On January 13, 1920, Charley and Hattie were enumerated with six children in Beat 4 Southeast. Elbert and Edward appear again, followed by David, Austin, Artis and Jesse. The next household is Benjamin and Mahala with William, Alma and George."
+      "On January 13, 1920, Charley and Hattie were enumerated with six children in Beat 4 Southeast. Elbert and Edward appear again, followed by David, Austin, Artis and Jesse. The next household is Benjamin and Mahala with William, Alma and George.",
+      "The boy’s initials, Mississippi birthplace and ages in 1880 and 1885 fit Charles’s age of 42 in 1910. The 1900 census gives a later birth year, so the childhood identification is probable. The state enumerator named W. J. Smith as parent for three Smith girls and marked C. E. Creel as an orphan. Smith’s household therefore supplies evidence of employment, while Charles’s parents remain unidentified."
     ]
   },
   "hattie-melinda-bonner": {
     "name": "Hattie Melinda Bonner",
     "facts": [
-      "December 10, 1878 to May 12, 1922. Buried in Ovett Cemetery."
+      "December 10, 1878 to May 12, 1922. Buried in Ovett Cemetery.",
+      "Married about 1891, estimated from nine years of marriage in the 1900 census and nineteen in 1910."
     ],
     "parents": [],
     "spouses": [
@@ -5835,6 +5879,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Alma Ree Creel family profile",
         "url": "https://ancestors.familysearch.org/en/LTHC-33J"
+      },
+      {
+        "label": "1930 census image, Jones County, sheet 1B, family 18",
+        "url": "/records/creel/1930-alva-mahala-household.jpg"
       }
     ]
   },
@@ -5861,6 +5909,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Claude Ray Creel obituary",
         "url": "https://www.legacy.com/us/obituaries/nwfdailynews/name/claude-creel-obituary?id=24423223"
+      },
+      {
+        "label": "1930 census image, Jones County, sheet 1B, family 18",
+        "url": "/records/creel/1930-alva-mahala-household.jpg"
       }
     ]
   },
