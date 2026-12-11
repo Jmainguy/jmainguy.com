@@ -4927,6 +4927,251 @@ export const family: Record<string, FamilyPerson> = {
       "Buddy Clanton’s family history lists ten children for Artimeus and Mary Ann: Henry Harmon, Mary, John Franklin, Susan, Ellen, James Adams, Samuel P., Daniel, Ida and George Washington. Seven of these children appear together in Arthur and Mary Ann’s 1860 Madison County household. The relationships come from the family history. The census records household membership and supplies the relative ages used here. Daniel, Ida and George Washington are reported as born after that census."
     ]
   },
+  "johnny-clanton": {
+    "name": "Johnny Clanton",
+    "facts": [
+      "Died in childhood, according to the Clanton family history."
+    ],
+    "parents": [
+      "henry-harmon-clanton",
+      "annie-brantley"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      }
+    ],
+    "notes": [
+      "Buddy Clanton lists this child under Henry Harmon Clanton and Annie Brantley in family 234."
+    ]
+  },
+  "talley-clanton": {
+    "name": "Talley Clanton",
+    "facts": [
+      "Died in childhood, according to the Clanton family history."
+    ],
+    "parents": [
+      "henry-harmon-clanton",
+      "annie-brantley"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      }
+    ],
+    "notes": [
+      "Buddy Clanton lists this child under Henry Harmon Clanton and Annie Brantley in family 234."
+    ]
+  },
+  "thomas-jefferson-clanton": {
+    "name": "Thomas Jefferson Clanton",
+    "facts": [
+      "Born in 1874, according to the Clanton family history."
+    ],
+    "parents": [
+      "henry-harmon-clanton",
+      "annie-brantley"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      }
+    ],
+    "notes": [
+      "Buddy Clanton lists this child under Henry Harmon Clanton and Annie Brantley in family 234."
+    ]
+  },
+  "mary-virginia-clanton": {
+    "name": "Mary Virginia Clanton",
+    "facts": [
+      "Born in 1876, according to the Clanton family history."
+    ],
+    "parents": [
+      "henry-harmon-clanton",
+      "annie-brantley"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      }
+    ],
+    "notes": [
+      "Buddy Clanton lists this child under Henry Harmon Clanton and Annie Brantley in family 234."
+    ]
+  },
+  "georgia-ann-clanton": {
+    "name": "Georgia Ann Clanton",
+    "facts": [
+      "Born in 1879, according to the Clanton family history."
+    ],
+    "parents": [
+      "henry-harmon-clanton",
+      "annie-brantley"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      }
+    ],
+    "notes": [
+      "Buddy Clanton lists this child under Henry Harmon Clanton and Annie Brantley in family 234."
+    ]
+  },
+  "essie-clanton": {
+    "name": "Essie Clanton",
+    "facts": [
+      "Born in 1891, according to the Clanton family history."
+    ],
+    "parents": [
+      "henry-harmon-clanton",
+      "ella-kelly"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      }
+    ],
+    "notes": [
+      "Buddy Clanton lists this child under Henry Harmon Clanton and Ella Kelly in family 234."
+    ]
+  },
+  "allene-clanton": {
+    "name": "Allene Clanton",
+    "facts": [
+      "Born in 1892, according to the Clanton family history."
+    ],
+    "parents": [
+      "henry-harmon-clanton",
+      "ella-kelly"
+    ],
+    "spouses": [
+      "belton-johnson"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Berrien County marriage index",
+        "url": "https://www.georgiaprobaterecords.com/Marriage/SearchMarriages.aspx"
+      }
+    ],
+    "notes": [
+      "Buddy Clanton lists this child under Henry Harmon Clanton and Ella Kelly in family 234.",
+      "The Berrien County marriage index identifies the groom as B.S. Johnson. The family history gives his first name as Belton."
+    ]
+  },
+  "perry-leland-clanton": {
+    "name": "Perry Leland Clanton",
+    "facts": [
+      "Born in 1894, according to the Clanton family history."
+    ],
+    "parents": [
+      "henry-harmon-clanton",
+      "ella-kelly"
+    ],
+    "spouses": [
+      "hattie-e-coppage"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Berrien County marriage index",
+        "url": "https://vault.georgiaarchives.org/digital/collection/countyfilm/id/190075"
+      }
+    ],
+    "notes": [
+      "Buddy Clanton lists this child under Henry Harmon Clanton and Ella Kelly in family 234.",
+      "The county index lists the groom as Leland Clanton."
+    ]
+  },
+  "ora-belle-clanton": {
+    "name": "Ora Belle Clanton",
+    "facts": [
+      "Born in 1901, according to the Clanton family history."
+    ],
+    "parents": [
+      "henry-harmon-clanton",
+      "ella-kelly"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      }
+    ],
+    "notes": [
+      "Buddy Clanton lists this child under Henry Harmon Clanton and Ella Kelly in family 234."
+    ]
+  },
+  "belton-johnson": {
+    "name": "Belton Johnson",
+    "facts": [
+      "Married Allene Clanton on December 26, 1909 in Berrien County, Georgia."
+    ],
+    "parents": [],
+    "spouses": [
+      "allene-clanton"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Berrien County marriage index",
+        "url": "https://www.georgiaprobaterecords.com/Marriage/SearchMarriages.aspx"
+      }
+    ]
+  },
+  "hattie-e-coppage": {
+    "name": "Hattie E. Coppage",
+    "facts": [
+      "Married Perry Leland Clanton on June 25, 1916 in Berrien County, Georgia."
+    ],
+    "parents": [],
+    "spouses": [
+      "perry-leland-clanton"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Berrien County marriage index",
+        "url": "https://vault.georgiaarchives.org/digital/collection/countyfilm/id/190075"
+      }
+    ]
+  },
   "henry-harmon-clanton": {
     "name": "Henry Harmon Clanton",
     "facts": [
@@ -4945,7 +5190,16 @@ export const family: Record<string, FamilyPerson> = {
       "paul-mathew-clanton",
       "henry-vasco-clanton",
       "bura-jones-clanton",
-      "dewey-clanton"
+      "dewey-clanton",
+      "johnny-clanton",
+      "talley-clanton",
+      "thomas-jefferson-clanton",
+      "mary-virginia-clanton",
+      "georgia-ann-clanton",
+      "essie-clanton",
+      "allene-clanton",
+      "perry-leland-clanton",
+      "ora-belle-clanton"
     ],
     "sources": [
       {
@@ -4975,7 +5229,11 @@ export const family: Record<string, FamilyPerson> = {
     "children": [
       "henry-vasco-clanton",
       "bura-jones-clanton",
-      "dewey-clanton"
+      "dewey-clanton",
+      "essie-clanton",
+      "allene-clanton",
+      "perry-leland-clanton",
+      "ora-belle-clanton"
     ],
     "sources": [
       {
@@ -4994,7 +5252,12 @@ export const family: Record<string, FamilyPerson> = {
       "henry-harmon-clanton"
     ],
     "children": [
-      "paul-mathew-clanton"
+      "paul-mathew-clanton",
+      "johnny-clanton",
+      "talley-clanton",
+      "thomas-jefferson-clanton",
+      "mary-virginia-clanton",
+      "georgia-ann-clanton"
     ],
     "sources": [
       {
