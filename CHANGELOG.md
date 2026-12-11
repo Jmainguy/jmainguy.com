@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.33](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.32...v1.16.33) (2026-12-11)
+
+
+### Bug Fixes
+
+* document birth evidence for Deborah’s father ([f2997fa](https://github.com/Jmainguy/jmainguy.com/commit/f2997fa403e99c77ebc103d2962e43a9808289b5))
+
 ## [1.16.32](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.31...v1.16.32) (2026-12-11)
 
 
