@@ -4075,7 +4075,7 @@ export const family: Record<string, FamilyPerson> = {
       "The family identifies his Mint occupation as machinist. The federal reports record his union office. Under filing number 501498, the four LM-3 report identifiers are 134617 (2001), 182839 (2002), 215131 (2003) and 240811 (2004).",
       "The family also remembers Dallas working for a furniture manufacturer and studying the Bible in preparation for ministry. The employer, school and dates remain unidentified, and ordination has yet to be documented.",
       "The four annual filings document his appearances as an officer. The records leave his exact term dates open. Local 1023’s 1979 constitution assigned the second vice president the chair when both the president and first vice president were absent.",
-      "Local 1023’s constitution assigned its second vice president to preside when the president and first vice president were absent. The local’s federal filings reported 231 members in 2001, 210 in 2002 and 181 in both 2003 and 2004, the years Dallas held the office."
+      "The same filings reported 231 union members in 2001, 210 in 2002 and 181 in both 2003 and 2004."
     ]
   },
   "dallas-williams-son-of-jr": {
