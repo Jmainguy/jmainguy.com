@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.26](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.25...v1.16.26) (2026-12-11)
+
+
+### Bug Fixes
+
+* show census ages on Lewis and Horne family cards ([9a948be](https://github.com/Jmainguy/jmainguy.com/commit/9a948beba3da405f9a07f9be4926c7576700277a))
+
 ## [1.16.25](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.24...v1.16.25) (2026-12-11)
 
 
