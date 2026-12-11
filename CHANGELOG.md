@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.126](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.125...v1.15.126) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Gilbert McLeod’s printing partnership and arrival ([80e360b](https://github.com/Jmainguy/jmainguy.com/commit/80e360bc69cddc408ad4312e93ef9b665f9c298b))
+
 ## [1.15.125](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.124...v1.15.125) (2026-12-11)
 
 
