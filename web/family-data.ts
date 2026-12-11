@@ -5543,10 +5543,14 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "parents": [],
     "spouses": [
-      "catherine-breland"
+      "catherine-breland",
+      "avera-wife-of-jonathan-kittrell"
     ],
     "children": [
-      "nancy-kittrell"
+      "nancy-kittrell",
+      "charles-l-kittrell",
+      "mrs-syl-turner-kittrell",
+      "mrs-j-p-turner-kittrell"
     ],
     "sources": [
       {
@@ -5572,13 +5576,26 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Mutual Rights Cemetery, Greene County (Genealogy Trails)",
         "url": "https://www.genealogytrails.com/miss/greene/cemeteries/mutualrights.html"
+      },
+      {
+        "label": "Greene County Herald, October 18, 1912, death notice on page 4",
+        "url": "/records/kittrell/1912-10-18.jpg"
+      },
+      {
+        "label": "Greene County Herald, November 1, 1912, funeral account on page 5",
+        "url": "/records/kittrell/1912-11-01.jpg"
       }
     ],
     "notes": [
       "In 1850 seven-year-old Jonathan lived with Rubin Kittrell, born in South Carolina, and Mary, born in Georgia.",
       "The 1850 schedule continues household 26 on a second page. William, 10, Jonathan, 7, Elizabeth, 5, and Mary, 2, were all born in Mississippi. The schedule records household membership without specifying relationships.",
-      "The Mutual Rights Cemetery transcriptions in Greene County give the birth and death dates."
-    ]
+      "The Mutual Rights Cemetery transcriptions in Greene County give the birth and death dates.",
+      "The minister who preached Jonathan’s funeral reported eight children with Catherine Breland and three with his second wife, Miss Avera. The earlier death notice names C. L. Kittrell and three married daughters, then mentions one surviving child of the second marriage. The two accounts differ on how many children of the first marriage survived."
+    ],
+    "knownChildCounts": {
+      "catherine-breland": 8,
+      "avera-wife-of-jonathan-kittrell": 3
+    }
   },
   "catherine-breland": {
     "name": "Matilda Catherine Breland",
@@ -5592,7 +5609,10 @@ export const family: Record<string, FamilyPerson> = {
       "jonathan-kittrell"
     ],
     "children": [
-      "nancy-kittrell"
+      "nancy-kittrell",
+      "charles-l-kittrell",
+      "mrs-syl-turner-kittrell",
+      "mrs-j-p-turner-kittrell"
     ],
     "sources": [
       {
@@ -5610,13 +5630,24 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Mutual Rights Cemetery, Greene County (Genealogy Trails)",
         "url": "https://www.genealogytrails.com/miss/greene/cemeteries/mutualrights.html"
+      },
+      {
+        "label": "Greene County Herald, October 18, 1912, death notice on page 4",
+        "url": "/records/kittrell/1912-10-18.jpg"
+      },
+      {
+        "label": "Greene County Herald, November 1, 1912, funeral account on page 5",
+        "url": "/records/kittrell/1912-11-01.jpg"
       }
     ],
     "notes": [
       "In 1850 three-year-old Catherine lived with Samuel and Annis Breland in Greene County, Mississippi.",
       "The Greene County schedule lists Samuel, 33, born in South Carolina, and Annis, born in Mississippi. Elizabeth Breland, 58, born in South Carolina, lived in the next household. These entries leave their kinship unstated.",
       "The Mutual Rights Cemetery transcriptions in Greene County give the birth and death dates."
-    ]
+    ],
+    "knownChildCounts": {
+      "jonathan-kittrell": 8
+    }
   },
   "james-robins-baker": {
     "name": "James Robins",
@@ -9410,6 +9441,100 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Verhonda’s obituary",
         "url": "https://www.legacy.com/us/obituaries/name/verhonda-williams-obituary?id=62608640"
       }
+    ]
+  },
+  "avera-wife-of-jonathan-kittrell": {
+    "name": "Miss Avera",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "jonathan-kittrell"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Greene County Herald, October 18, 1912, death notice on page 4",
+        "url": "/records/kittrell/1912-10-18.jpg"
+      },
+      {
+        "label": "Greene County Herald, November 1, 1912, funeral account on page 5",
+        "url": "/records/kittrell/1912-11-01.jpg"
+      }
+    ],
+    "notes": [
+      "The funeral account identifies Jonathan Kittrell’s second wife by her maiden surname. The October notice identifies her as Tom Avera’s sister."
+    ],
+    "knownChildCounts": {
+      "jonathan-kittrell": 3
+    }
+  },
+  "charles-l-kittrell": {
+    "name": "C. L. Kittrell",
+    "facts": [],
+    "parents": [
+      "jonathan-kittrell",
+      "catherine-breland"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Greene County Herald, October 18, 1912, death notice on page 4",
+        "url": "/records/kittrell/1912-10-18.jpg"
+      },
+      {
+        "label": "Greene County Herald, November 1, 1912, funeral account on page 5",
+        "url": "/records/kittrell/1912-11-01.jpg"
+      }
+    ],
+    "notes": [
+      "The October death notice lists this child alongside Mrs. Joe Johnson among Jonathan’s survivors before separately mentioning the younger child of his second marriage. The name follows the newspaper."
+    ]
+  },
+  "mrs-syl-turner-kittrell": {
+    "name": "Mrs. Syl Turner",
+    "facts": [],
+    "parents": [
+      "jonathan-kittrell",
+      "catherine-breland"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Greene County Herald, October 18, 1912, death notice on page 4",
+        "url": "/records/kittrell/1912-10-18.jpg"
+      },
+      {
+        "label": "Greene County Herald, November 1, 1912, funeral account on page 5",
+        "url": "/records/kittrell/1912-11-01.jpg"
+      }
+    ],
+    "notes": [
+      "The October death notice lists this child alongside Mrs. Joe Johnson among Jonathan’s survivors before separately mentioning the younger child of his second marriage. The name follows the newspaper."
+    ]
+  },
+  "mrs-j-p-turner-kittrell": {
+    "name": "Mrs. J. P. Turner",
+    "facts": [],
+    "parents": [
+      "jonathan-kittrell",
+      "catherine-breland"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Greene County Herald, October 18, 1912, death notice on page 4",
+        "url": "/records/kittrell/1912-10-18.jpg"
+      },
+      {
+        "label": "Greene County Herald, November 1, 1912, funeral account on page 5",
+        "url": "/records/kittrell/1912-11-01.jpg"
+      }
+    ],
+    "notes": [
+      "The October death notice lists this child alongside Mrs. Joe Johnson among Jonathan’s survivors before separately mentioning the younger child of his second marriage. The name follows the newspaper."
     ]
   }
 } as Record<string, FamilyPerson>;
