@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.69](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.68...v1.15.69) (2026-12-11)
+
+
+### Bug Fixes
+
+* explain the evidence for Clifton Lockman’s parentage ([150249d](https://github.com/Jmainguy/jmainguy.com/commit/150249d76e316292f8acfd8d9c42f73926451383))
+
 ## [1.15.68](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.67...v1.15.68) (2026-12-11)
 
 
