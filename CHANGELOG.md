@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.5](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.4...v1.16.5) (2026-12-11)
+
+
+### Bug Fixes
+
+* list the Greenwood children identified by their death certificates ([9304f4d](https://github.com/Jmainguy/jmainguy.com/commit/9304f4d702577447ab897f4ad7b89c38f153ae57))
+
 ## [1.16.4](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.3...v1.16.4) (2026-12-11)
 
 
