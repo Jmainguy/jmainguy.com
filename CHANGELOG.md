@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.132](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.131...v1.15.132) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the limits of the Rivoire family identification ([7f3b8e2](https://github.com/Jmainguy/jmainguy.com/commit/7f3b8e297ae5c722a0f1a6ed751d5d17c17c33c5))
+
 ## [1.15.131](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.130...v1.15.131) (2026-12-11)
 
 
