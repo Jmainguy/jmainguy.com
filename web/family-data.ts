@@ -3180,7 +3180,8 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "The 1910 census records Blanche as Herbert’s wife. On his 1914 marriage application to Nannie Lewis, Herbert reported no prior marriage. The records agree on Herbert and Blanche’s household, while their civil marriage remains unresolved.",
       "Herbert, Nannie and Herbert’s granddaughter Vivian lived at 2310 North Camac Street in 1940. Herbert’s 1942 draft card still gives that address and names Nannie as his contact.",
-      "Herbert reported monthly rent of $20 for the North Camac Street house in the 1940 census."
+      "Herbert reported monthly rent of $20 for the North Camac Street house in the 1940 census.",
+      "The 1940 census gave Herbert’s occupation as porter in a rug factory. He was seeking work when the census was taken and reported no paid work in 1939."
     ]
   },
   "blanche-little": {
@@ -3803,7 +3804,8 @@ export const family: Record<string, FamilyPerson> = {
       "In 1930, five-year-old Dallas lived with Dennis and Elizabeth Williams at 1223 West Oxford Street in Philadelphia. Their census household spans two sheets. John Edwards was the head, and Phylis Gaskin, a 43-year-old widow, was listed as his cousin. The census leaves Phylis’s relationship to Elizabeth unspecified.",
       "When Elizabeth and Dennis applied for their marriage license on February 7, 1924, she lived at 1842 North 9th Street in Philadelphia. She gave Florida as her birthplace. In the 1940 Philadelphia census, a circled X beside Elizabeth’s name on line 58 identifies her as the household informant. That return gives South Carolina as her birthplace. Her birth state remains uncertain.",
       "Elizabeth told the 1950 census enumerator that she had lived in the same Monroe Township house a year earlier, placing her there by April 1949.",
-      "In 1950 Dennis and Elizabeth lived in Monroe Township, Gloucester County, New Jersey. The census location appears to read “off Blue Bell.” The enumerator recorded a home on three or more acres and marked “no” in the farm column. Will and Fannie Dudley were the next household enumerated. Ownership of the Williams home remains unknown."
+      "In 1950 Dennis and Elizabeth lived in Monroe Township, Gloucester County, New Jersey. The census location appears to read “off Blue Bell.” The enumerator recorded a home on three or more acres and marked “no” in the farm column. Will and Fannie Dudley were the next household enumerated. Ownership of the Williams home remains unknown.",
+      "In 1940 Elizabeth reported that she and the six children then at home had lived elsewhere in Philadelphia in 1935. The 1940 census gives fifth grade as her highest grade completed. The 1950 census gives eighth grade. The reason for the difference is unknown."
     ]
   },
   "alfonzo-gaskin": {
@@ -9172,7 +9174,8 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
-      "Herbert, Nannie and Herbert’s granddaughter Vivian lived at 2310 North Camac Street in 1940. Herbert’s 1942 draft card still gives that address and names Nannie as his contact."
+      "Herbert, Nannie and Herbert’s granddaughter Vivian lived at 2310 North Camac Street in 1940. Herbert’s 1942 draft card still gives that address and names Nannie as his contact.",
+      "In 1940 Nannie worked as a shipping clerk in a religious goods factory. The census recorded 44 hours in the preceding week and $800 in wages for 52 weeks of work in 1939."
     ]
   },
   "thomas-lewis-nannie": {
