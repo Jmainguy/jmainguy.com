@@ -6329,7 +6329,7 @@ export const family: Record<string, FamilyPerson> = {
   "sarah-gaskin": {
     "name": "Sarah Gaskin",
     "facts": [
-      "Reported her birth as February 3, 1904 in Philadelphia."
+      "Born February 3, 1904, in Philadelphia according to her signed marriage application."
     ],
     "parents": [
       "alexander-gaskin"
@@ -7763,7 +7763,7 @@ export const family: Record<string, FamilyPerson> = {
   "herman-matthis-philadelphia": {
     "name": "Herman Matthis",
     "facts": [
-      "On his October 24, 1946 draft card Herman gave his Philadelphia birth date as October 24, 1928 and named Christine Matthis as his mother."
+      "Born October 24, 1928, in Philadelphia according to his signed 1946 draft card, which names Christine Matthis as his mother."
     ],
     "parents": [
       "christine-matthis"

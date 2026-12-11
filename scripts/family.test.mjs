@@ -92,7 +92,7 @@ test('compact vertical siblings and multiple marriages are interpreted correctly
 
 test('children appear once per parent and only with their own recorded co-parent', async () => {
   const result = await build({entryPoints:['web/family-households.ts'],bundle:true,write:false,platform:'node',format:'esm'});
-  const { households } = await import(`data:text/javascript;base64,${Buffer.from(result.outputFiles[0].text).toString('base64')}`);
+  const { households, birthKey } = await import(`data:text/javascript;base64,${Buffer.from(result.outputFiles[0].text).toString('base64')}`);
   for (const [id, person] of Object.entries(family)) {
     const groups = households(id, family);
     assert.deepEqual([...groups.values()].flat().sort(), [...person.children].sort(), id);
@@ -100,6 +100,10 @@ test('children appear once per parent and only with their own recorded co-parent
       for (const child of children) assert.equal(family[child].parents.filter(p => p !== id).sort().join('|'), other);
     }
   }
+  assert.equal(birthKey({facts:['Born 23 Mar 1892']}), 18920323);
+  assert.equal(birthKey(family['george-howe-robins']), 18490000);
+  assert.equal(birthKey(family['balcaskie-child-jean']), 17400000);
+  assert.equal(birthKey(family['gertrude-mainguy']), 18780709);
   const charlie = households('charlie-jones-broward', family);
   assert.deepEqual(charlie.get('wordis-brown'), ['leola-arpha-jones']);
   assert.deepEqual(charlie.get('corene-folston-horne'), ['deborah-williams']);
