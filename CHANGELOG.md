@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.92](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.91...v1.15.92) (2026-12-11)
+
+
+### Bug Fixes
+
+* include the six Clanton siblings documented in Madison County ([ea37d58](https://github.com/Jmainguy/jmainguy.com/commit/ea37d580053f392d47fcc5f00e34889fb3509318))
+
 ## [1.15.91](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.90...v1.15.91) (2026-12-11)
 
 
