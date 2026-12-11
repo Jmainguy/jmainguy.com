@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.97](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.96...v1.15.97) (2026-12-11)
+
+
+### Bug Fixes
+
+* identify the Brockville hall where Samuel Robins preached ([f1d5051](https://github.com/Jmainguy/jmainguy.com/commit/f1d5051ee3b598536761e02b241d61e37fc17e70))
+
 ## [1.15.96](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.95...v1.15.96) (2026-12-11)
 
 
