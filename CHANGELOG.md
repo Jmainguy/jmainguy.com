@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.71](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.70...v1.15.71) (2026-12-11)
+
+
+### Bug Fixes
+
+* show dated marriage entries on family cards ([efc67e1](https://github.com/Jmainguy/jmainguy.com/commit/efc67e12c2f54d24074f89b793ae4bead2f06f0d))
+
 ## [1.15.70](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.69...v1.15.70) (2026-12-11)
 
 
