@@ -6194,11 +6194,15 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1930 Philadelphia census, dwelling 56",
         "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RCZ-78R"
+      },
+      {
+        "label": "Delaware marriage certificate, Wilmington, May 8, 1946",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PY9-Y53"
       }
     ],
     "notes": [
-      "Sarah named Alexander and Rose. Her possible identification with Susana, aged three in Alexander and Philis’s 1910 household, remains unresolved.",
-      "Sarah named Alexander as her deceased father and Rose as her mother in Florida. Her given name, age and reported birthplace differ from the 1910 entry for Susana. In 1930 Joshua and Susie’s family occupied the same Philadelphia dwelling as Elizabeth’s family, with separate household numbers."
+      "Sarah named Alexander as her deceased father and Rose as her mother in Florida. Her given name, age and reported birthplace differ from the 1910 entry for Susana. In 1930 Joshua and Susie’s family occupied the same Philadelphia dwelling as Elizabeth’s family, with separate household numbers.",
+      "Joyce’s 1946 marriage certificate gives Florida as her mother’s birthplace. Sarah’s own 1925 application gives Philadelphia, while the 1930 census gives South Carolina."
     ]
   },
   "william-s-creel": {
@@ -7424,7 +7428,7 @@ export const family: Record<string, FamilyPerson> = {
   "eugenia-barbra-mathis": {
     "name": "Eugenia Barbra Mathis",
     "facts": [
-      "The Social Security record names Joshua Mathis and Susie Gaskin as her parents."
+      "Born April 6, 1929, in Philadelphia."
     ],
     "parents": [
       "joshua-matthis",
@@ -7437,24 +7441,37 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Social Security record",
         "url": "https://www.familysearch.org/ark:/61903/1:1:6K9G-RRKL"
       }
+    ],
+    "notes": [
+      "Her Social Security record also names her as Eugenia Neal and identifies her parents as Joshua Mathis and Susie Gaskin."
     ]
   },
   "joyce-patrica-brand": {
-    "name": "Joyce Patrica Brand",
+    "name": "Joyce Patricia Mathis",
     "facts": [
-      "The Social Security record names Joshua Mathis and Susie Gaskin as her parents."
+      "Born in Philadelphia according to her marriage certificate.",
+      "Married James L. Brand on May 8, 1946, in Wilmington, Delaware."
     ],
     "parents": [
       "joshua-matthis",
       "sarah-gaskin"
     ],
-    "spouses": [],
+    "spouses": [
+      "james-l-brand"
+    ],
     "children": [],
     "sources": [
       {
         "label": "Social Security record",
         "url": "https://www.familysearch.org/ark:/61903/1:1:6K9J-DV1G"
+      },
+      {
+        "label": "Delaware marriage certificate, Wilmington, May 8, 1946",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PY9-Y53"
       }
+    ],
+    "notes": [
+      "Her Social Security entry is indexed as Joyce Patrica Brand and names Joshua Mathis and Susie Gaskin as her parents. On her marriage certificate Joyce gave South Carolina as her father’s birthplace and Florida as her mother’s."
     ]
   },
   "christine-matthis": {
@@ -9029,6 +9046,23 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Philadelphia marriage entry for William Lockman and Christine Tilghman",
         "url": "https://www.familysearch.org/ark:/61903/1:1:Q28P-TXPB"
+      }
+    ]
+  },
+  "james-l-brand": {
+    "name": "James L. Brand",
+    "parents": [],
+    "spouses": [
+      "joyce-patrica-brand"
+    ],
+    "children": [],
+    "facts": [
+      "Married Joyce Patricia Mathis on May 8, 1946, in Wilmington, Delaware."
+    ],
+    "sources": [
+      {
+        "label": "Delaware marriage certificate, Wilmington, May 8, 1946",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PY9-Y53"
       }
     ]
   }
