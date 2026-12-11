@@ -3042,7 +3042,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "martha-lockman": {
     "name": "Martha Lockman",
-    "facts": [],
+    "facts": [
+      "Died in infancy on December 2, 1912, in Philadelphia."
+    ],
     "sources": [
       {
         "label": "Martha’s death record",
@@ -3054,7 +3056,10 @@ export const family: Record<string, FamilyPerson> = {
       "blanche-little"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "Philadelphia death certificate index entry 26531 names Herbert and Blanche as her parents and gives December 5 as the burial date. The cemetery is indexed as Merion."
+    ]
   },
   "william-bass": {
     "name": "William Bass",
@@ -6001,48 +6006,60 @@ export const family: Record<string, FamilyPerson> = {
   },
   "lydia-lockman": {
     "name": "Lydia Lockman",
-    "facts": [],
+    "facts": [
+      "Philadelphia marriage record with William Brown, dated November 16, 1925."
+    ],
     "parents": [
       "george-lockman",
       "martha-winters"
     ],
-    "spouses": [],
+    "spouses": [
+      "william-brown-lydia"
+    ],
     "children": [],
     "sources": [
       {
-        "label": "Philadelphia marriage record naming both parents",
+        "label": "Philadelphia marriage entry for Lydia Lockman and William Brown",
         "url": "https://www.familysearch.org/ark:/61903/1:1:Q2ZM-9YCK"
       }
     ]
   },
   "edward-lockman": {
     "name": "Edward Lockman",
-    "facts": [],
+    "facts": [
+      "Philadelphia marriage record with Beatrice Harris, dated September 15, 1926."
+    ],
     "parents": [
       "george-lockman",
       "martha-winters"
     ],
-    "spouses": [],
+    "spouses": [
+      "beatrice-harris"
+    ],
     "children": [],
     "sources": [
       {
-        "label": "Philadelphia marriage record naming both parents",
+        "label": "Philadelphia marriage entry for Edward Lockman and Beatrice Harris",
         "url": "https://www.familysearch.org/ark:/61903/1:1:Q2ZM-WMSC"
       }
     ]
   },
   "william-lockman": {
     "name": "William Lockman",
-    "facts": [],
+    "facts": [
+      "Philadelphia marriage record with Christine Tilghman, dated May 27, 1938."
+    ],
     "parents": [
       "george-lockman",
       "martha-winters"
     ],
-    "spouses": [],
+    "spouses": [
+      "christine-tilghman"
+    ],
     "children": [],
     "sources": [
       {
-        "label": "Philadelphia marriage record naming both parents",
+        "label": "Philadelphia marriage entry for William Lockman and Christine Tilghman",
         "url": "https://www.familysearch.org/ark:/61903/1:1:Q28P-TXPB"
       }
     ]
@@ -8953,6 +8970,57 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Bertha’s marriage application",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DRTS-R73"
+      }
+    ]
+  },
+  "william-brown-lydia": {
+    "name": "William Brown",
+    "facts": [
+      "Philadelphia marriage record with Lydia Lockman, dated November 16, 1925."
+    ],
+    "parents": [],
+    "spouses": [
+      "lydia-lockman"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Philadelphia marriage entry for Lydia Lockman and William Brown",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:Q2ZM-9YCK"
+      }
+    ]
+  },
+  "beatrice-harris": {
+    "name": "Beatrice Harris",
+    "facts": [
+      "Philadelphia marriage record with Edward Lockman, dated September 15, 1926."
+    ],
+    "parents": [],
+    "spouses": [
+      "edward-lockman"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Philadelphia marriage entry for Edward Lockman and Beatrice Harris",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:Q2ZM-WMSC"
+      }
+    ]
+  },
+  "christine-tilghman": {
+    "name": "Christine Tilghman",
+    "facts": [
+      "Philadelphia marriage record with William Lockman, dated May 27, 1938."
+    ],
+    "parents": [],
+    "spouses": [
+      "william-lockman"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Philadelphia marriage entry for William Lockman and Christine Tilghman",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:Q28P-TXPB"
       }
     ]
   }
