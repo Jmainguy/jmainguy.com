@@ -8856,6 +8856,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "House of Commons debate, February 14, 1821, column 673",
         "url": "https://api.parliament.uk/historic-hansard/commons/1821/feb/14/scotch-juries-bill"
+      },
+      {
+        "label": "Crown Office investigation, AD14/20/174",
+        "url": "https://www.scottishindexes.com/adentry.aspx?adid=820174"
+      },
+      {
+        "label": "William Roach on the weekly’s circulation, printed pp. 315–316",
+        "url": "https://theses.gla.ac.uk/1212/1/1970roachphd.pdf#page=342"
+      },
+      {
+        "label": "Governor Macquarie’s journal, December 28, 1820",
+        "url": "https://www.mq.edu.au/macquarie-archive/lema/1820/1820dec.html"
+      },
+      {
+        "label": "Governor Macquarie’s journal, January 5, 1821",
+        "url": "https://www.mq.edu.au/macquarie-archive/lema/1821/1821jan.html"
       }
     ],
     "notes": [
@@ -8871,7 +8887,9 @@ export const family: Record<string, FamilyPerson> = {
       "The jury convicted Gilbert of sedition and unanimously recommended mercy on grounds of character. His lawyers challenged the court’s authority to transport him. The contemporary court account supports a five-year sentence. Later transcriptions of transportation register HO 11/3, page 380, disagree on its length.",
       "Gilbert’s Glasgow weekly was printed at William Carse’s office at 127 Trongate. Carse’s imprint survives on another sheet from that address. His July 1820 Bonnymuir report names Thomas M’Culloch, the stocking-weaver whose later letter describes seeing Gilbert in Sydney.",
       "The National Library of Scotland holds two issues of Gilbert’s Glasgow weekly together in Edinburgh: number 5, dated November 27, 1819, and number 10, dated January 1, 1820. Both credit G. M’Leod & Co. as printers. The library shelfmark is RB.l.290(15,16).",
-      "On February 14, 1821, Mr Kennedy cited Gilbert’s five-year transportation sentence in the House of Commons during debate on the Scotch Juries Bill. Kennedy contrasted the penalties for a first conviction for seditious libel in Scotland and England. In a separate proceeding, Governor Brisbane confirmed Gilbert’s free pardon in a dispatch dated November 10, 1823."
+      "On February 14, 1821, Mr Kennedy cited Gilbert’s five-year transportation sentence in the House of Commons during debate on the Scotch Juries Bill. Kennedy contrasted the penalties for a first conviction for seditious libel in Scotland and England. In a separate proceeding, Governor Brisbane confirmed Gilbert’s free pardon in a dispatch dated November 10, 1823.",
+      "The Crown investigation names William Carse as Gilbert’s partner in G. McLeod and Company. William Roach’s history of the Glasgow press reports a usual print run of more than 1,000 copies a week. For the Christmas issue that drew prosecution, Gilbert acknowledged selling 200 copies before the remaining stock was held back.",
+      "Gilbert sailed on the Asia on September 3, 1820. Governor Lachlan Macquarie recorded the ship anchoring at Sydney on December 28. The prisoners landed on January 5, 1821. Macquarie described inspecting the men that morning before they were assigned work. Gilbert’s first assignment remains unknown."
     ]
   },
   "catherine-mcleod-sydney": {
