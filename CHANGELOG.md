@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.11](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.10...v1.16.11) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the Gaskin household in the 1910 Evans census ([12108c5](https://github.com/Jmainguy/jmainguy.com/commit/12108c55e56b230c32bc2b206738151fc609cec8))
+
 ## [1.16.10](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.9...v1.16.10) (2026-12-11)
 
 
