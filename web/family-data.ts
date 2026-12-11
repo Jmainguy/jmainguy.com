@@ -3515,7 +3515,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "Dennis and Elizabeth Gaskin signed their Philadelphia marriage application on February 7, 1924. Dennis named his parents as Edward and Mariah and described Edward as a farmer in South Carolina. The index reads Mariah’s maiden surname as Markin. The handwriting is also consistent with Martin.",
-      "Dennis’s 1942 draft card gives his home as 1907 West Page Street in Philadelphia. He worked for Crucible Steel at Union Avenue and the Pennsylvania Railroad in Lansdowne. Dallas Williams later gave the same address and named the same contact, Elizabeth Williams."
+      "Dennis’s 1942 draft card gives his home as 1907 West Page Street in Philadelphia. He worked for Crucible Steel at Union Avenue and the Pennsylvania Railroad in Lansdowne. Dallas Williams later gave the same address and named the same contact, Elizabeth Williams.",
+      "In 1950 Dennis and Elizabeth lived in Monroe Township, Gloucester County, New Jersey. The census location appears to read “off Blue Bell.” The enumerator recorded a home on three or more acres and marked “no” in the farm column. Will and Fannie Dudley were the next household enumerated. Ownership of the Williams home remains unknown."
     ],
     "sources": [
       {
@@ -3533,6 +3534,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Dennis and Elizabeth’s marriage application",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DR9N-N6"
+      },
+      {
+        "label": "1950 Monroe Township census, sheet 20, Williams and Dudley households, lines 22–29",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-New_Jersey/43290879-New_Jersey-161324/43290879-New_Jersey-161324-0021.jpg"
       }
     ],
     "parents": [
@@ -3677,7 +3682,8 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "In 1930, five-year-old Dallas lived with Dennis and Elizabeth Williams at 1223 West Oxford Street in Philadelphia. Their census household spans two sheets. John Edwards was the head, and Phylis Gaskin, a 43-year-old widow, was listed as his cousin. The census leaves Phylis’s relationship to Elizabeth unspecified.",
       "When Elizabeth and Dennis applied for their marriage license on February 7, 1924, she lived at 1842 North 9th Street in Philadelphia. She gave Florida as her birthplace. In the 1940 Philadelphia census, a circled X beside Elizabeth’s name on line 58 identifies her as the household informant. That return gives South Carolina as her birthplace. Her birth state remains uncertain.",
-      "Elizabeth told the 1950 census enumerator that she had lived in the same Monroe Township house a year earlier, placing her there by April 1949."
+      "Elizabeth told the 1950 census enumerator that she had lived in the same Monroe Township house a year earlier, placing her there by April 1949.",
+      "In 1950 Dennis and Elizabeth lived in Monroe Township, Gloucester County, New Jersey. The census location appears to read “off Blue Bell.” The enumerator recorded a home on three or more acres and marked “no” in the farm column. Will and Fannie Dudley were the next household enumerated. Ownership of the Williams home remains unknown."
     ]
   },
   "alfonzo-gaskin": {
@@ -3877,7 +3883,8 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "The family identifies Ramona Williams as Ramona Hargrove. The 1950 census places daughter Remona in Dennis and Elizabeth’s household beside Will and Fannie Dudley. In July 1972 Fannie, by then widowed, conveyed 9.22 acres to Frederick Hargrove and his wife Ramona for a stated $1. The 1995 Arbours agreement granted access over adjoining land. A county index search through December 1, 2026 found no subsequent sale of their tract.",
       "The 1940 census records school attendance at the time of the count and fourth grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia.",
-      "Recorded as Remona in 1950, she was twenty and looking for work in Monroe Township."
+      "Recorded as Remona in 1950, she was twenty and looking for work in Monroe Township.",
+      "Frederick and Ramona’s 9.22 acres came from the northeastern part of the Dudleys’ tract. The 1995 access agreement identifies the Hargrove property as block 11001, lot 13, and Fannie Dudley’s adjoining property as lot 14."
     ]
   },
   "carl-benny-williams": {
@@ -8038,6 +8045,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "1995 access agreement, book 2596, page 62 (first three pages)",
         "url": "/records/hargrove/1995-access-easement.pdf"
       }
+    ],
+    "notes": [
+      "Frederick and Ramona’s 9.22 acres came from the northeastern part of the Dudleys’ tract. The 1995 access agreement identifies the Hargrove property as block 11001, lot 13, and Fannie Dudley’s adjoining property as lot 14."
     ]
   },
   "joshua-matthis": {
