@@ -21,6 +21,7 @@ export const family: Record<string, FamilyPerson> = {
     "name": "William Anstruther Maingy",
     "facts": [
       "Born 1807 in Guernsey",
+      "Married Helen McLeod on March 22, 1830, in New South Wales.",
       "Died 1886 in Canada"
     ],
     "parents": [],
@@ -86,7 +87,7 @@ export const family: Record<string, FamilyPerson> = {
     "name": "Helen McLeod",
     "facts": [
       "Born 1813 in Glasgow (family chart). Her census age supports the approximate year. Her birthplace awaits independent confirmation.",
-      "Married 1830 in Australia",
+      "Married William Anstruther Maingy on March 22, 1830, in New South Wales.",
       "Died 1892 in Ottawa, Canada"
     ],
     "parents": [
@@ -8712,7 +8713,8 @@ export const family: Record<string, FamilyPerson> = {
   "gilbert-mcleod": {
     "name": "Gilbert McLeod",
     "facts": [
-      "Glasgow printer and editor of The Spirit of the Union. Convicted of sedition in 1820 and transported aboard the Asia. Later a Sydney schoolmaster and under sheriff."
+      "Glasgow printer and editor of The Spirit of the Union. Convicted of sedition in 1820 and transported aboard the Asia. Later a Sydney schoolmaster and under sheriff.",
+      "Died May 1, 1828, aged 37, according to the indexed Sydney Gazette obituary."
     ],
     "parents": [],
     "spouses": [
@@ -8849,7 +8851,7 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
-      "Gilbert received a royal free pardon in 1823. He worked for the Sydney Gazette before becoming under sheriff. His indexed obituary reports that he died May 1, 1828, aged 37.",
+      "Gilbert received a royal free pardon in 1823. He worked for the Sydney Gazette before becoming under sheriff.",
       "Thomas M’Culloch wrote home that he often saw Gilbert in Sydney, identified him as the former printer of the Spirit of the Union and described him working as a schoolmaster.",
       "The government promised Gilbert 100 acres in Stockrington on May 26, 1827. In 1836 the land commissioners listed John Wesgate as the claimant in case 24 and Edward Biddulph as his opponent. The October 1837 title-deeds table gives the outcome under the same case number. It names Gilbert as the original recipient of the promise and Biddulph as grantee following the decision of May 2, 1837.",
       "Gilbert’s lawyer Henry Cockburn later credited the case with prompting his own study of Scottish sedition trials. He also wrote about the selection of juries in the Edinburgh Review.",
