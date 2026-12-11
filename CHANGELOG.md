@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.127](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.126...v1.15.127) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Helen Maingy’s children in two baptism registers ([9e53ed1](https://github.com/Jmainguy/jmainguy.com/commit/9e53ed1acb68f491ae999441d8045ab7efde62e6))
+
 ## [1.15.126](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.125...v1.15.126) (2026-12-11)
 
 
