@@ -3339,6 +3339,9 @@ export const family: Record<string, FamilyPerson> = {
       "elizabeth-gaskin",
       "alfonzo-gaskin",
       "sarah-gaskin"
+    ],
+    "notes": [
+      "The 1910 Evans census records Alexander and Philis in their first marriage, married seven years. Their children at home were Alphonso, six, Elizabeth, five, and Susana, three. Alfonzo’s 1922 application and Elizabeth’s 1924 application both describe their father as deceased."
     ]
   },
   "philis-gaskin": {
@@ -3369,7 +3372,8 @@ export const family: Record<string, FamilyPerson> = {
       "alfonzo-gaskin"
     ],
     "notes": [
-      "In Evans, Georgia, in 1910, Philis reported three children born and three living. The three at home were Alphonso, Elizabeth and Susana. The evidence leaves open whether Susana and the later Philadelphia bride Sarah were the same daughter."
+      "In Evans, Georgia, in 1910, Philis reported three children born and three living. The three at home were Alphonso, Elizabeth and Susana. The evidence leaves open whether Susana and the later Philadelphia bride Sarah were the same daughter.",
+      "In their Philadelphia marriage applications two years apart, Alfonzo and Elizabeth both reported that their mother lived in Florida."
     ]
   },
   "elizabeth-gaskin": {
@@ -3432,7 +3436,11 @@ export const family: Record<string, FamilyPerson> = {
       "philis-gaskin"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "On November 6, 1922, Alfonzo and Clairnell Owens applied to marry in Philadelphia. A cabinetmaker living at 2360 North Van Pelt Street, he named his parents as Alek and Philis. He reported his father deceased and his mother living in Florida.",
+      "In 1942 he registered as Alfonso at 2318 Olive Street in Philadelphia. He named Clara Gaskin at the same address and Halpern & Sons as his employer. The card gives Greenwood, South Carolina, in a field that accepts either a town or a county."
+    ]
   },
   "dallas-williams-sr": {
     "name": "Dallas Williams Sr.",
