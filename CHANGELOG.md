@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.130](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.129...v1.15.130) (2026-12-11)
+
+
+### Bug Fixes
+
+* restore the Le Feuvre children to the Southampton family ([ee0f2b3](https://github.com/Jmainguy/jmainguy.com/commit/ee0f2b31c60f203bb2a951e242c79ef0b54b50cc))
+
 ## [1.15.129](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.128...v1.15.129) (2026-12-11)
 
 
