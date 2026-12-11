@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.115](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.114...v1.15.115) (2026-12-11)
+
+
+### Bug Fixes
+
+* distinguish Wordis Brown’s daughter and stepdaughter ([c53b28b](https://github.com/Jmainguy/jmainguy.com/commit/c53b28b5c1e20fc8435d865aafedcc298d7578e1))
+
 ## [1.15.114](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.113...v1.15.114) (2026-12-11)
 
 
