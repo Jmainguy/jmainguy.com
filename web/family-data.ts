@@ -5644,12 +5644,17 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Cadw, Cardiff Old Custom House, listed building 14064",
         "url": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14064&lang=en"
+      },
+      {
+        "label": "GRO birth index, William James Bowen, Cardiff, September quarter 1857, 11a/243",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
       }
     ],
     "notes": [
       "Died December 10, 1873 at the Cardiff Custom House. His son Samuel proved the will at Llandaff on January 27, 1874.",
       "In 1841 the enumerator recorded Martha Robins, aged 70, immediately before James the baker and his family on Butt Lane. John Robins of South Petherton had married Martha How in Martock in 1794. Their son James, baptized in 1806, was buried in 1807. No record found identifies the baker as another son of this couple. The recurring name Howe and the nearby household leave a possible family connection open.",
-      "In 1871 James and Elizabeth lived at the Old Custom House on East Canal Wharf in Cardiff. James later died there. The probate calendar describes him as deputy shipping master."
+      "In 1871 James and Elizabeth lived at the Old Custom House on East Canal Wharf in Cardiff. James later died there. The probate calendar describes him as deputy shipping master.",
+      "The 1871 census lists William J. Bowen, thirteen, born in Cardiff, as James’s grandson in their Custom House household. A matching Cardiff birth registration names him William James Bowen and gives his mother’s maiden surname as Robins."
     ]
   },
   "elizabeth-wale": {
@@ -5704,7 +5709,8 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "The Cathays Cemetery memorial records her death on April 25, 1879, aged 72.",
       "In 1871 James and Elizabeth lived at the Old Custom House on East Canal Wharf in Cardiff. James later died there. The probate calendar describes him as deputy shipping master.",
-      "An Elizabeth Wale witnessed Fanny Wale’s marriage to Samuel Hallett at South Petherton on January 28, 1830. The entry leaves open whether the witness was James’s future wife and whether the women were sisters."
+      "An Elizabeth Wale witnessed Fanny Wale’s marriage to Samuel Hallett at South Petherton on January 28, 1830. The entry leaves open whether the witness was James’s future wife and whether the women were sisters.",
+      "The 1871 census lists William J. Bowen, thirteen, born in Cardiff, as James’s grandson in their Custom House household. A matching Cardiff birth registration names him William James Bowen and gives his mother’s maiden surname as Robins."
     ]
   },
   "martha-robins": {
@@ -5735,10 +5741,23 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1841 census, Butt Lane household",
         "url": "https://www.freecen.org.uk/search_records/62cbc025f493fd10796b1ec0/james-robins-1841-somerset-south-petherton-1813-"
+      },
+      {
+        "label": "1871 census, East Wharf Custom House",
+        "url": "https://www.freecen.org.uk/search_records/66db9a07b18f7c4a25cf8bc0/james-robins-1871-glamorgan-morgannwg-cardiff-1813-"
+      },
+      {
+        "label": "GRO birth index, William James Bowen, Cardiff, September quarter 1857, 11a/243",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      },
+      {
+        "label": "Cardiff marriage index, June quarter 1855, volume 11a, page 338",
+        "url": "https://www.freebmd.org.uk/cgi/search.pl?vol=11a&pgno=338&type=Marriages&start=1855&sq=2&end=1855&eq=2"
       }
     ],
     "notes": [
-      "The parish transcription names James and Elizabeth Robins as her parents and describes James as a baker. The 1841 census records her at age 5 in their Butt Lane household."
+      "The parish transcription names James and Elizabeth Robins as her parents and describes James as a baker. The 1841 census records her at age 5 in their Butt Lane household.",
+      "Martha Robins and John Bowen appear on the same Cardiff marriage-index page in 1855. In 1871 her parents had a grandson, William J. Bowen, living with them. His birth index gives Robins as his mother’s maiden surname. These records point to Martha as his probable mother, but neither index names her as his parent."
     ]
   },
   "mary-robins": {
