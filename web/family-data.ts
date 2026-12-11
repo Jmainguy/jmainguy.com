@@ -7422,7 +7422,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Signed Philadelphia marriage application, license 516704",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-D1P9-WSP"
+      },
+      {
+        "label": "1940 Philadelphia census, Gordon Street, sheet 8B, lines 72–80",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-862/m-t0627-03714-00176.jpg"
       }
+    ],
+    "notes": [
+      "In 1940 Mattie, Christine, Gussie and Herman were recorded together at 2509 Gordon Street in Philadelphia."
     ]
   },
   "eugenia-barbra-mathis": {
@@ -7496,7 +7503,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Philadelphia, 1930 census",
         "url": "https://www.familysearch.org/ark:/61903/1:1:XH7X-P9R"
+      },
+      {
+        "label": "1940 Philadelphia census, Gordon Street, sheet 8B, lines 72–80",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-862/m-t0627-03714-00176.jpg"
       }
+    ],
+    "notes": [
+      "In 1940 Mattie, Christine, Gussie and Herman were recorded together at 2509 Gordon Street in Philadelphia."
     ]
   },
   "timothy-matthis": {
@@ -7524,18 +7538,38 @@ export const family: Record<string, FamilyPerson> = {
   "gussie-matthis": {
     "name": "Gussie Matthis Anderson",
     "facts": [
-      "Her Social Security record gives April 12, 1927 in Philadelphia and names Christine Matthis and Dennis Williams as her parents. It gives too little identifying information to establish that Dennis was the father of Dalles Williams Sr."
+      "Born April 12, 1927, in Philadelphia.",
+      "Married Leon Anderson in Philadelphia in 1950.",
+      "Died October 11, 1993."
     ],
     "parents": [
       "christine-matthis"
     ],
-    "spouses": [],
+    "spouses": [
+      "leon-anderson-philadelphia"
+    ],
     "children": [],
     "sources": [
       {
         "label": "Gussie’s Social Security record",
         "url": "https://www.familysearch.org/ark:/61903/1:1:6K9R-29ZX"
+      },
+      {
+        "label": "Philadelphia marriage index, 1950, license 882310",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:JV49-T96"
+      },
+      {
+        "label": "1950 Philadelphia census, Leon and Gussie Anderson",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6XBP-NDZF"
+      },
+      {
+        "label": "1940 Philadelphia census, Gordon Street, sheet 8B, lines 72–80",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-862/m-t0627-03714-00176.jpg"
       }
+    ],
+    "notes": [
+      "Gussie’s Social Security record names Christine Matthis and Dennis Williams as her parents. It gives no address or age for Dennis that would establish whether he was the father of Dallas Williams Sr.",
+      "In 1940 Mattie, Christine, Gussie and Herman were recorded together at 2509 Gordon Street in Philadelphia."
     ]
   },
   "herman-matthis-philadelphia": {
@@ -7552,7 +7586,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Herman’s signed draft registration",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHF-ZLRZ"
+      },
+      {
+        "label": "1940 Philadelphia census, Gordon Street, sheet 8B, lines 72–80",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-862/m-t0627-03714-00176.jpg"
       }
+    ],
+    "notes": [
+      "In 1940 Mattie, Christine, Gussie and Herman were recorded together at 2509 Gordon Street in Philadelphia."
     ]
   },
   "karen-creel": {
@@ -9063,6 +9104,27 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Delaware marriage certificate, Wilmington, May 8, 1946",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PY9-Y53"
+      }
+    ]
+  },
+  "leon-anderson-philadelphia": {
+    "name": "Leon Anderson",
+    "facts": [
+      "Married Gussie Matthis in Philadelphia in 1950."
+    ],
+    "parents": [],
+    "spouses": [
+      "gussie-matthis"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Philadelphia marriage index, 1950, license 882310",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:JV49-T96"
+      },
+      {
+        "label": "1950 Philadelphia census, Leon and Gussie Anderson",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6XBP-NDZF"
       }
     ]
   }
