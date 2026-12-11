@@ -6378,14 +6378,20 @@ export const family: Record<string, FamilyPerson> = {
   "louise-horne": {
     "name": "Louise Horne",
     "facts": [
-      "Born in Cochran, Georgia, in 1941. Her Social Security record also gives the surnames Lyons and Russ."
+      "Born January 18, 1941 in Cochran, Georgia.",
+      "Died October 20, 2004."
     ],
     "parents": [
       "charles-robert-horne",
       "corene-folston-horne"
     ],
     "spouses": [],
-    "children": [],
+    "children": [
+      "anthony-freeman",
+      "cynthia-baker",
+      "mary-milligan",
+      "martha-adams"
+    ],
     "sources": [
       {
         "label": "Louise",
@@ -6394,7 +6400,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Verdelle",
         "url": "https://www.familysearch.org/ark:/61903/1:1:6KS5-HKY5"
+      },
+      {
+        "label": "South Florida Sun-Sentinel, October 28, 2004, obituary index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QKRH-JT2L"
+      },
+      {
+        "label": "Louise Horne’s obituary transcription",
+        "url": "https://www.mesaieux.com/genealogy/louise_horne"
+      },
+      {
+        "label": "Social Security death index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:JTD7-6ML"
       }
+    ],
+    "notes": [
+      "Her Social Security record gives the surnames Lyons and Russ. Her Fort Lauderdale obituary names four surviving children, counts twelve grandchildren and reports seven surviving sisters and four surviving brothers. The children’s birth order remains unknown."
     ]
   },
   "verdelle-deloras-horne": {
@@ -7307,6 +7328,74 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "Identified by the family as Deborah’s sibling. The shared parentage remains unverified."
+    ]
+  },
+  "anthony-freeman": {
+    "name": "Anthony Freeman",
+    "facts": [
+      "Named among Louise Horne’s surviving children in her October 2004 obituary."
+    ],
+    "parents": [
+      "louise-horne"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "South Florida Sun-Sentinel, October 28, 2004, obituary index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QKRH-JT2L"
+      }
+    ]
+  },
+  "cynthia-baker": {
+    "name": "Cynthia Baker",
+    "facts": [
+      "Named among Louise Horne’s surviving children in her October 2004 obituary."
+    ],
+    "parents": [
+      "louise-horne"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "South Florida Sun-Sentinel, October 28, 2004, obituary index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QKRH-JT2L"
+      }
+    ]
+  },
+  "mary-milligan": {
+    "name": "Mary Milligan",
+    "facts": [
+      "Named among Louise Horne’s surviving children in her October 2004 obituary."
+    ],
+    "parents": [
+      "louise-horne"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "South Florida Sun-Sentinel, October 28, 2004, obituary index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QKRH-JT2L"
+      }
+    ]
+  },
+  "martha-adams": {
+    "name": "Martha Adams",
+    "facts": [
+      "Named among Louise Horne’s surviving children in her October 2004 obituary."
+    ],
+    "parents": [
+      "louise-horne"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "South Florida Sun-Sentinel, October 28, 2004, obituary index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QKRH-JT2L"
+      }
     ]
   }
 } as Record<string, FamilyPerson>;
