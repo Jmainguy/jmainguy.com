@@ -3264,6 +3264,14 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RZD-6QM"
       },
       {
+        "label": "Photograph of Vivian Williams embracing her son Ronald Lockman at the San Francisco Presidio, November 1967",
+        "url": "https://www.gettyimages.co.uk/detail/news-photo/emotional-moment-san-francisco-pvt-ronald-lockmans-face-is-news-photo/515099174"
+      },
+      {
+        "label": "Lockman Defense Committee flyer announcing the November 12 rally and November 13 court-martial",
+        "url": "https://www.crmvet.org/docs/671112_gi_draft_presidio.pdf"
+      },
+      {
         "label": "Film of Vivian with Ronald, 1967",
         "url": "https://diva.sfsu.edu/collections/sfbatv/bundles/241909"
       },
@@ -4166,6 +4174,14 @@ export const family: Record<string, FamilyPerson> = {
       "Born about 1945 in Pennsylvania according to the 1950 census."
     ],
     "sources": [
+      {
+        "label": "Photograph of Vivian Williams embracing her son Ronald Lockman at the San Francisco Presidio, November 1967",
+        "url": "https://www.gettyimages.co.uk/detail/news-photo/emotional-moment-san-francisco-pvt-ronald-lockmans-face-is-news-photo/515099174"
+      },
+      {
+        "label": "Lockman Defense Committee flyer announcing the November 12 rally and November 13 court-martial",
+        "url": "https://www.crmvet.org/docs/671112_gi_draft_presidio.pdf"
+      },
       {
         "label": "Film of Vivian with Ronald, 1967",
         "url": "https://diva.sfsu.edu/collections/sfbatv/bundles/241909"
