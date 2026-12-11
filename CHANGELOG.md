@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.84](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.83...v1.15.84) (2026-12-11)
+
+
+### Bug Fixes
+
+* show the Gaskin siblings in their 1910 census order ([672bd23](https://github.com/Jmainguy/jmainguy.com/commit/672bd233e4b0426a07455056d69671298e0ea0f3))
+
 ## [1.15.83](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.82...v1.15.83) (2026-12-11)
 
 
