@@ -3282,7 +3282,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "Ned Williams’s 1930 Greenwood death certificate identifies Mariah as his wife.",
-      "In the 1900 Greenwood census, Maria reported twelve children born and ten living. Ten children appear in the household. Later Greenwood death certificates name Vanmelle Williams and Lucinda Wilson as children of Ned and Maria or Mariah. Neither appears under that name in the 1900 household. Their identities among the children listed there remain unresolved."
+      "In the 1900 Greenwood census, Maria reported twelve children born and ten living. Ten children appear in the household. Later Greenwood death certificates name Vanmelle Williams and Lucinda Wilson as children of Ned and Maria or Mariah. Neither appears under that name in the 1900 household. Their identities among the children listed there remain unresolved.",
+      "The 1900 Greenwood schedule records both of Maria’s parents as born in South Carolina. It leaves their names and birthplaces within the state unknown."
     ]
   },
   "dennis-williams-sr-parent": {
@@ -7272,7 +7273,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1930 Greenwood death certificate, no. 12269",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6XL7-2NV"
+      },
+      {
+        "label": "1880 census, Cooper Township, Ned and Maria Williams",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9YBZ-WGG"
+      },
+      {
+        "label": "1900 Greenwood census",
+        "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
       }
+    ],
+    "notes": [
+      "In Cooper Township in 1880 and Greenwood Township in 1900, the census recorded South Carolina as the birthplace of both of Ned’s parents. The more specific place, Saluda, comes from the informant on Ned’s 1930 death certificate."
     ]
   },
   "malinda-mother-of-ned": {
@@ -7289,7 +7301,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1930 Greenwood death certificate, no. 12269",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6XL7-2NV"
+      },
+      {
+        "label": "1880 census, Cooper Township, Ned and Maria Williams",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9YBZ-WGG"
+      },
+      {
+        "label": "1900 Greenwood census",
+        "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
       }
+    ],
+    "notes": [
+      "In Cooper Township in 1880 and Greenwood Township in 1900, the census recorded South Carolina as the birthplace of both of Ned’s parents. The more specific place, Saluda, comes from the informant on Ned’s 1930 death certificate."
     ]
   },
   "jane-watkin-robins": {
