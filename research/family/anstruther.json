@@ -20,6 +20,10 @@
       {
         "label": "Andrew’s estate in wardship, 1515",
         "url": "https://archive.org/details/registrumsecret00scotgoog/page/393/mode/2up"
+      },
+      {
+        "label": "Printed Great Seal II, search for Cristiane Spens, entry 1578",
+        "url": "https://archive.org/details/registrummagnisi02scot/mode/1up?q=%22CRISTIANE+SPENS%22"
       }
     ],
     "name": "John Anstruther of that Ilk",
@@ -28,7 +32,8 @@
     ],
     "notes": [
       "The October 30, 1532 settlement names Janet Borthwick as John’s stepmother. It grants forty acres to his eldest son Andrew and Andrew’s wife Margaret Abercromby. A Crown account dated October 26, 1548 expressly identifies the elder John as the grandfather of the younger John who took possession of the lands.",
-      "John took possession of the lands on 12 July 1517. A grant two years earlier places the late Andrew Anstruther’s estate in Crown wardship. The sequence identifies Andrew as John’s likely predecessor. Their relationship remains uncertain. The 1518 mill settlement names John’s wife Margaret Douglas. Andrew’s mother remains unidentified."
+      "John took possession of the lands on 12 July 1517. A grant two years earlier places the late Andrew Anstruther’s estate in Crown wardship. The sequence identifies Andrew as John’s likely predecessor. Their relationship remains uncertain. The 1518 mill settlement names John’s wife Margaret Douglas. Andrew’s mother remains unidentified.",
+      "An earlier Great Seal settlement, dated February 20, 1483/84, names Andrew Anstruther and his wife Christian Spens. It provides for their lawful children without naming any. It leaves John’s parentage open."
     ],
     "spouses": [
       "margaret-douglas-anstruther"
@@ -1064,7 +1069,8 @@
       "colonel-william-anstruther"
     ],
     "notes": [
-      "Her father’s 1804 letter survives in a typescript. Her mother’s identity remains open."
+      "Her father’s 1804 letter survives in a typescript. Her mother’s identity remains open.",
+      "St Andrews catalogues an 1895 family note dating Euphemia’s marriage to Peter Nicholas to 1803. The catalogue places it at St Peter Port. Her father’s letter of October 26, 1804 survives as a typescript. The wedding day and witnesses await a parish entry."
     ]
   },
   "pierre-32": {
@@ -1108,6 +1114,14 @@
       {
         "label": "View the William ownership entry",
         "url": "/records/mainguy/1800-william-register.png"
+      },
+      {
+        "label": "Unity entry",
+        "url": "https://www.1812privateers.org/Guernsey.pdf#page=323"
+      },
+      {
+        "label": "Dispatch entry",
+        "url": "https://www.1812privateers.org/Guernsey.pdf#page=98"
       }
     ],
     "notes": [
@@ -1117,7 +1131,8 @@
       "The June 17, 1811 letter of marque for the Rose lists six owners, including Peter N. Maingy, Peter Maingy the Elder and Nicholas Maingy. Philip Vibert was master. On October 25, 1813, USS Congress captured the Rose on the voyage from Guernsey to Guadeloupe.",
       "Sarre’s shipping register lists Peter Maingy senior and junior among the owners of the 116-ton Guernsey lugger Tartar. In March 1804 the Tartar captured the French privateer Jeune Henri. The ownership entry identifies the investors. It does not place either Peter aboard.",
       "The July 6, 1813 declaration for the schooner Echo names Peter Maingy, Peter Nicholas Maingy and Nicholas Maingy among its owners and outfitters. James Pearce was its commander.",
-      "The 1800 Lloyd’s Register entry for the American-built brig William names J. Torode as master and Maingy & Son as owner. The entry identifies the firm without naming the partners individually."
+      "The 1800 Lloyd’s Register entry for the American-built brig William names J. Torode as master and Maingy & Son as owner. The entry identifies the firm without naming the partners individually.",
+      "Guernsey letters of marque name Peter Nicholas among the owners of the cutter Unity in 1803 and the schooner Dispatch in 1804. Unity was registered at Fowey as 3/1796 and transferred to Guernsey on January 1, 1799. Dispatch was a 99-ton schooner commanded by Peter Sauvary. Neither entry places Peter’s son William aboard."
     ]
   },
   "william-anstruther-maingy": {
@@ -1417,6 +1432,22 @@
       {
         "label": "Guernsey Gazette auction notice, May 18, 1793, with English translation",
         "url": "https://www.priaulxlibrary.co.uk/articles/article/week-june-two-centuries-ago-or-thereabouts"
+      },
+      {
+        "label": "Search the 1805 shipowners’ register for P.Maingy",
+        "url": "https://archive.org/details/HECROSS1805/mode/1up?q=Maingy"
+      },
+      {
+        "label": "Sarre’s Enterprize entries",
+        "url": "https://www.1812privateers.org/Guernsey.pdf#page=117"
+      },
+      {
+        "label": "Read the 1805 register page, sixth William entry",
+        "url": "https://archive.org/details/HECROSU1805/page/n570/mode/1up"
+      },
+      {
+        "label": "1803 register, search for Torode",
+        "url": "https://archive.org/details/HECROSU1803/mode/1up?q=Torode"
       }
     ],
     "siblings": [
@@ -1427,7 +1458,9 @@
       "Sarre’s shipping register lists Peter Maingy senior and junior among the owners of the 116-ton Guernsey lugger Tartar. In March 1804 the Tartar captured the French privateer Jeune Henri. The ownership entry identifies the investors. It does not place either Peter aboard.",
       "The July 6, 1813 declaration for the schooner Echo names Peter Maingy, Peter Nicholas Maingy and Nicholas Maingy among its owners and outfitters. James Pearce was its commander.",
       "The 1800 Lloyd’s Register entry for the American-built brig William names J. Torode as master and Maingy & Son as owner. The entry identifies the firm without naming the partners individually.",
-      "In May 1793 Maingy & Dunière advertised an auction at their Bordage warehouse of 20 barrels of sugar and 50 sacks of coffee from Port-au-Prince. The cargo had been taken from the Indispensable by the 110-ton Tartar. The commission names Peter Maingy, Louis Dunière and Bonamy Dobrée as owners and Peter Le Lacheur as commander. It gives Peter Maingy’s name without an age or family relationship; the identification with the elder Peter is probable."
+      "In May 1793 Maingy & Dunière advertised an auction at their Bordage warehouse of 20 barrels of sugar and 50 sacks of coffee from Port-au-Prince. The cargo had been taken from the Indispensable by the 110-ton Tartar. The commission names Peter Maingy, Louis Dunière and Bonamy Dobrée as owners and Peter Le Lacheur as commander. It gives Peter Maingy’s name without an age or family relationship; the identification with the elder Peter is probable.",
+      "The 1805 shipowners’ register lists P. Maingy as owner of Enterprize, a 72-ton Plymouth-built sloop, with Barton as master. The initial leaves the individual owner uncertain.",
+      "The 1803 and 1805 registers list J. Torode and P. Maingy for the American-built brig William. The reported tonnage differs by two tons. The ownership entries leave Peter’s full name and share unspecified."
     ]
   },
   "pierre-13": {
@@ -2604,6 +2637,50 @@
     ],
     "notes": [
       "The index lists Emilie among the couple’s children. It dates her death in Rome to 1863 but prints a birth year of 1883. Her birth order remains unresolved."
+    ]
+  },
+  "pierre-40": {
+    "facts": [
+      "Born in Guernsey in June 1776 according to two family compilations.",
+      "Died in 1865. Accounts differ on the place."
+    ],
+    "notes": [
+      "The Broun–Sewell compilation gives July 31, 1794 for Anne’s marriage to William Broun in Guernsey and January 28, 1865 for her burial at Castel. The Mainguy chart gives Perth as her place of death. Her baptism and burial entries would clarify these accounts. The identification of Marie Rivoire as her mother rests on compiled family trees.",
+      "A pedigree reproduced during Anne’s lifetime calls her Nancy, daughter of Colonel Peter Maingy of Guernsey. It names her sons William, Peter-Nicolas and Richard M’Bryde. Peter-Nicolas became colonial secretary at Swan River.",
+      "The Francis Towne catalogue calls her father the Reverend Peter Maingy and cites the family genealogy. The cataloguers considered Anne and her sisters Mary and Judith as possible makers of a sketchbook signed Miss Maingey. The artist remains unidentified."
+    ],
+    "sources": [
+      {
+        "label": "Broun family record",
+        "url": "https://atkinsgenealogy.au/Broun_Sewell-o/p1.htm"
+      },
+      {
+        "label": "Australian Dictionary of Biography",
+        "url": "https://adb.anu.edu.au/biography/broun-peter-nicholas-1833"
+      },
+      {
+        "label": "Read the pedigree, scan p. 10",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/British-American_association_and_Nova-Scotia_baronets_%28IA_britishamericana00brit%29.pdf#page=10"
+      },
+      {
+        "label": "Catalogue and linked drawings",
+        "url": "https://www.francistowne.ac.uk/collection/essays/miss-maingey"
+      }
+    ]
+  },
+  "pierre-49": {
+    "notes": [
+      "The inscription transcribed for vault 60 identifies Judith Maingy as the wife of John Carey of Frogmore and dates her death to March 6, 1809. Weathering led the transcriber to rely on an earlier reading. The inscription leaves her mother unnamed."
+    ],
+    "sources": [
+      {
+        "label": "Vault inscription and photographs",
+        "url": "https://brotherscemetery.wordpress.com/2026/10/11/vault-no-60/"
+      },
+      {
+        "label": "Carey settlement",
+        "url": "https://www.priaulxlibrary.co.uk/node/359"
+      }
     ]
   }
 }

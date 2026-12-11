@@ -9226,6 +9226,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Research article, printed p. 2",
         "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/352281936/DavidsonAllinsonSLHSJ2020De_Provincialising1820TheWest.pdf#page=3"
+      },
+      {
+        "label": "Read all five printed pages in the author’s edition",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Poems_and_songs%2C_humorous_and_satirical_%28IA_poemssongshumoro00rodg%29.pdf#page=45"
+      },
+      {
+        "label": "Read the four lines in the introductory note",
+        "url": "https://en.wikisource.org/wiki/The_Book_of_Scottish_Song/Adown_winding_Nith"
+      },
+      {
+        "label": "Biographical sketch, printed p. viii",
+        "url": "https://deriv.nls.uk/dcn23/1275/8861/127588613.23.pdf#page=14"
+      },
+      {
+        "label": "Cockburn, printed pp. 210–212",
+        "url": "https://archive.org/details/anexaminationtr00cockgoog/page/211/mode/1up"
       }
     ],
     "notes": [
@@ -9247,7 +9263,9 @@ export const family: Record<string, FamilyPerson> = {
       "St Philip’s burial transcription identifies Gilbert by his occupation, under sheriff, and gives his age as 37. Entry 90263 records his burial on May 3, 1828. The entry leaves the grave location unspecified.",
       "While under indictment, Gilbert complained about a newspaper account of his case. The Edinburgh Magazine reported that editor William Watson was fined £5 and compositor Alexander Murray received a month in Edinburgh jail. The magazine dates the ruling to February 28, 1820. Henry Cockburn gives February 23. Cockburn called the paper the Edinburgh Correspondent. A later bibliography gives its revived title as the New Correspondent.",
       "Cockburn, who represented Gilbert in the contempt proceeding, described him as “quiet and gentle.” He wrote that trial counsel John Peter Grant had intended to supervise a published account of the sedition trial. A friend writing to the Examiner in 1821 said Grant defended Gilbert without charge and later sought a reduction in his sentence.",
-      "A study of the Scottish reform movement reports that Gilbert and Alexander Rodger advertised a successor to The Spirit of the Union called The Scottish Patriot. The authors give the old weekly’s price as threepence and the proposed price as sevenpence with the newspaper stamp. They report that the new paper never appeared."
+      "A study of the Scottish reform movement reports that Gilbert and Alexander Rodger advertised a successor to The Spirit of the Union called The Scottish Patriot. The authors give the old weekly’s price as threepence and the proposed price as sevenpence with the newspaper stamp. They report that the new paper never appeared.",
+      "Alexander Rodger contributed a political song about cleaning out Geordie’s byre before Gilbert brought him into the newspaper office, according to the biographical sketch of Rodger. The Book of Scottish Song preserves four opening lines. Rodger’s own edition prints the longer text.",
+      "In Henry Cockburn’s later account of the trial, the Crown argued that political agitators stirred up discontent. John Peter Grant, assisted by James Ivory, argued that a loyal subject could voice public grievances. Cockburn missed the jury hearing and summarized the opposing arguments afterward."
     ]
   },
   "catherine-mcleod-sydney": {
