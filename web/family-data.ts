@@ -817,6 +817,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Miami Daily News, July 13, 1936, “Broward Highway Death Is Queried”",
         "url": "https://21stbattalion.ca/photosmn/mainguy_hl-obit.jpg"
+      },
+      {
+        "label": "1921 Ottawa household",
+        "url": "/records/mainguy/1921-canada-census-ottawa-mainguy.jpg"
+      },
+      {
+        "label": "Rouses Point border manifest, front",
+        "url": "/records/mainguy/1922-rouses-point-border-manifest-front.pdf"
+      },
+      {
+        "label": "Rouses Point border manifest, reverse",
+        "url": "/records/mainguy/1922-rouses-point-border-manifest-back.pdf"
+      },
+      {
+        "label": "Herbert’s railway landing entry, December 27, 1921",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89D9-43DP"
       }
     ],
     "facts": [
@@ -847,7 +863,8 @@ export const family: Record<string, FamilyPerson> = {
       "Recorded as Maingay, Herbert and Gwendoline bought Lot 8A in Chesapeake Terrace in March 1925 and sold it back to George and Elizabeth Janssen in February 1926. Their 1930 census address was a rented home at 1221 Forest Road, Sparrows Point.",
       "The 1920 Ottawa directory lists Herbert at 22 Euclid Avenue, working as a clerk in the Department of the Interior’s Water Power Branch.",
       "In Ottawa, Herbert and Gwendoline worked in the Railway and Swamp Lands Branch, listed at the Blackburn Building. Herbert’s sister Gertrude worked in Finance, listed at the East Block on Parliament Hill.",
-      "Herbert’s July 1936 death notice names Gwendoline as his widow and lists six surviving children: Robert, Constance, Phyllis, Dorothy, Holden and Layton. The family chart also records William Anstruther and Florence Gwen, whose reported births and deaths in 1932 await independent confirmation."
+      "Herbert’s July 1936 death notice names Gwendoline as his widow and lists six surviving children: Robert, Constance, Phyllis, Dorothy, Holden and Layton. The family chart also records William Anstruther and Florence Gwen, whose reported births and deaths in 1932 await independent confirmation.",
+      "Herbert crossed at Rouses Point on the Rutland Railway on December 27, 1921. The manifest lists him with Gwendoline, their children Constance and Robert, and Gwendoline’s sister Maud, all bound for Vineland, New Jersey. The January 1922 stamp was added later."
     ]
   },
   "gwendolyn-louise-robins": {
