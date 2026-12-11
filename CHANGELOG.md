@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.95](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.94...v1.15.95) (2026-12-11)
+
+
+### Bug Fixes
+
+* trace the Williams household on Cumberland Street ([9527627](https://github.com/Jmainguy/jmainguy.com/commit/9527627a86cd277ebf0faef0f01ebe24e86dfb15))
+
 ## [1.15.94](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.93...v1.15.94) (2026-12-11)
 
 
