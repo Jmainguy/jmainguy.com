@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.15.109](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.108...v1.15.109) (2026-12-11)
+
+
+### Bug Fixes
+
+* distinguish the two Georgianna Lockman identifications ([afae231](https://github.com/Jmainguy/jmainguy.com/commit/afae2317403481820f22a83bc8dae8eabc085d95))
+* identify Susanne Pinaux in the Guernsey property records ([615fa36](https://github.com/Jmainguy/jmainguy.com/commit/615fa36d74076e0fe522c304cb7e69a703ad7f26))
+* restore nine Clanton children under their documented households ([b220309](https://github.com/Jmainguy/jmainguy.com/commit/b22030989c730f4c17f1ec59f24472b020da8d7c))
+
 ## [1.15.108](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.107...v1.15.108) (2026-12-11)
 
 
