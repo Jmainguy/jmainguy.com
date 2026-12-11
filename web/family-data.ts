@@ -4347,7 +4347,8 @@ export const family: Record<string, FamilyPerson> = {
       "Plantation High’s 1975 yearbook lists Deborah Horne and Rufus Horne on the Graduation Committee. Deborah’s entry also lists Powder Puff.",
       "Jonathan confirms that Julia Mae and Rosevelt were children of Corene and Charles R. Horne, making them Deborah’s maternal half-siblings.",
       "The 1975 yearbook caption on viewer image 311 names Debra Horne among three seniors in Powder Puff photo A on image 310. The family has questioned the resemblance. Her position in the photograph remains uncertain.",
-      "The family places her marriage to Dallas Williams Jr. in Philadelphia. The date and license number are unverified. Philadelphia license 868079 belongs to Dallas’s parents, Dallas Williams and Vivian Lockman."
+      "The family places her marriage to Dallas Williams Jr. in Philadelphia. The date and license number are unverified. Philadelphia license 868079 belongs to Dallas’s parents, Dallas Williams and Vivian Lockman.",
+      "The family identifies Deborah as Dallas Williams Jr.’s third wife. The marriage application that could confirm the number of prior marriages has yet to be located."
     ],
     "siblings": [
       "laura-sister-of-deborah",
@@ -5418,6 +5419,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Ottawa’s East Block in 1913, Library of Congress photograph",
         "url": "https://www.loc.gov/item/2019630060/"
+      },
+      {
+        "label": "1913 directory, cabinet listing",
+        "url": "https://archive.org/details/ottawadirec191300midiuoft/mode/2up?q=%22William+James+Roche%22"
+      },
+      {
+        "label": "1918 roster, printed p. 134",
+        "url": "https://archive.org/details/1919v54i9p30_1445/page/134/mode/1up"
+      },
+      {
+        "label": "1916 roster, printed p. 420",
+        "url": "https://archive.org/details/1917v52i19p30_1294/page/420/mode/1up"
+      },
+      {
+        "label": "1914 departmental staff return, printed p. 162",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Report_of_the_Department_of_Indian_Affairs_for_the_year_ended_31st_March%2C_1914._%28IA_1915v50i23p27_1133%29.pdf#page=194"
       }
     ],
     "notes": [
@@ -5428,7 +5445,8 @@ export const family: Record<string, FamilyPerson> = {
       "The 1911 Brockville directory names Samuel as pastor of First Baptist Church at Court House Square and Pine Street and lists his home at 124 Pine Street. The church building, at 5 Pine Street, dates to 1878–1879.",
       "The 1911 census index places Samuel on line 10 of household 42 in Brockville with Louisa and their three children. It gives his birthplace as Wales and his immigration year as 1909.",
       "In 1913 the Ottawa directory lists Samuel lodging at 9 Westminster Apartments while working as private secretary to the superintendent general of Indian Affairs. In 1914 both the street and alphabetical directories place him at 138 Lewis Street, where Gwendoline also appears. The 1915 directory repeats their shared address.",
-      "The passenger index records “Robins, S.J.” at age 39 on the Virginian’s May 8, 1909 arrival at Quebec. All five family entries refer to film T-4760, manifest page 010-00J."
+      "The passenger index records “Robins, S.J.” at age 39 on the Virginian’s May 8, 1909 arrival at Quebec. All five family entries refer to film T-4760, manifest page 010-00J.",
+      "The 1913 directory places the Department of Indian Affairs in Ottawa’s Eastern Block, where Samuel served as William James Roche’s private secretary. Herbert’s sister Gertrude worked for Finance in the same building. Samuel’s recorded annual salary rose from $1,650 in April 1914 to $1,700 in 1915, $1,750 in 1916 and $1,850 in 1918."
     ],
     "portrait": {
       "url": "/records/mainguy/rev-samuel-john-robins.jpg",
