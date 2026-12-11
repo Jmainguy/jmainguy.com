@@ -3459,7 +3459,8 @@ export const family: Record<string, FamilyPerson> = {
       "Philadelphia recorded a mortgage in both spouses’ names on April 26, 2000. The February 2006 entries bearing Vivian’s name record lenders releasing claims after her death.",
       "Vivian applied for Social Security in September 1943. The record lists Philadelphia as her residence and gives Vivian Charlotte Bass as another name, without dating her use of that surname.",
       "A photograph and KTVU news footage show Vivian embracing her son Ronald after his San Francisco court-martial on November 13, 1967. The photograph’s caption identifies his fiancée Lynette Polk at left.",
-      "The August 1964 and 1965 Philadelphia telephone directories list her as Vivian C. Williams at 3323 West Cumberland Street. Dallas appears at the same address and telephone number in 1965."
+      "The August 1964 and 1965 Philadelphia telephone directories list her as Vivian C. Williams at 3323 West Cumberland Street. Dallas appears at the same address and telephone number in 1965.",
+      "The family identifies Walter, Ronald and Herbert as Vivian’s sons from an earlier relationship. They lived with Vivian and Dallas in the 1950 census. Their biological father remains unidentified. The family identifies Dallas Jr. as the eldest child of Vivian and Dallas together."
     ]
   },
   "clifton-lockman": {
@@ -3913,7 +3914,22 @@ export const family: Record<string, FamilyPerson> = {
       "The 1940 census records school attendance at the time of the count and eighth grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia.",
       "Dallas and Vivian’s Cumberland Street home was a two-story masonry rowhouse. Philadelphia estimates that it was built in 1915. The July 1958 directory lists “Williams Dalles Mrs” at the house, probably Vivian under her husband’s name.",
       "Philadelphia recorded a mortgage in both spouses’ names on April 26, 2000. The February 2006 entries bearing Vivian’s name record lenders releasing claims after her death.",
-      "His signed draft card and the Philadelphia enlistment both use the spelling Dalles Williams. The Army lists the recruit as a private, serial number 33781026, with two years of high school. His spelling, birth year and birthplace make this a strong match. The enlistment gives no battalion, and no service record examined so far identifies his tank unit."
+      "His signed draft card and the Philadelphia enlistment both use the spelling Dalles Williams. The Army lists the recruit as a private, serial number 33781026, with two years of high school. His spelling, birth year and birthplace make this a strong match. The enlistment gives no battalion, and no service record examined so far identifies his tank unit.",
+      "The family identifies Walter, Ronald and Herbert as Vivian’s sons from an earlier relationship. They lived with Vivian and Dallas in the 1950 census. Their biological father remains unidentified. The family identifies Dallas Jr. as the eldest child of Vivian and Dallas together."
+    ],
+    "relatives": [
+      {
+        "id": "walter-thomas-lockman",
+        "relationship": "Stepson"
+      },
+      {
+        "id": "ronald-lockman",
+        "relationship": "Stepson"
+      },
+      {
+        "id": "herbert-vivians-son",
+        "relationship": "Stepson"
+      }
     ]
   },
   "anna-belle-williams": {
@@ -4242,7 +4258,14 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [],
     "children": [],
     "notes": [
-      "A November 1967 newsletter reported that Ronald’s brother Walter spoke at a New York rally supporting Ronald."
+      "A November 1967 newsletter reported that Ronald’s brother Walter spoke at a New York rally supporting Ronald.",
+      "Walter’s Social Security record names Vivian C. Lockman and Dallas Williams. The family identifies Dallas as Walter’s stepfather."
+    ],
+    "relatives": [
+      {
+        "id": "dallas-williams-sr",
+        "relationship": "Stepfather"
+      }
     ]
   },
   "herbert-vivians-son": {
@@ -4260,6 +4283,12 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 Philadelphia census, ED 51-1375, sheet 7, household 80, lines 17–24",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "dallas-williams-sr",
+        "relationship": "Stepfather"
       }
     ]
   },
@@ -4393,6 +4422,12 @@ export const family: Record<string, FamilyPerson> = {
       "The October 2, 1967 Militant described Ronald as a founding member of the national Du Bois Clubs, active in Philadelphia, and reported his election as honorary chairman.",
       "In May 1968 Vivian accepted a certificate honoring Ronald at a Berkeley rally. The Cedar Rapids Gazette identified her by name in its report the next day.",
       "In October 1967 the W.E.B. Du Bois Clubs of America published Ronald’s pamphlet My Fight Is in the Ghettos of Philadelphia – Not in Vietnam! Columbia University digitized its cover. NYU holds two copies."
+    ],
+    "relatives": [
+      {
+        "id": "dallas-williams-sr",
+        "relationship": "Stepfather"
+      }
     ]
   },
   "deborah-williams": {
