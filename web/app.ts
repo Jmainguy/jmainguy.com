@@ -1,7 +1,7 @@
 import { family, familyStart, type FamilyPerson } from "./family-data";
 import { orderedParents } from "./family-parent-layout";
 
-import { birthKey, households } from './family-households';
+import { birthKey, households, orderByBirth } from './family-households';
 const root = document.documentElement;
 const themeButton = document.querySelector<HTMLButtonElement>("[data-theme-toggle]");
 const storedTheme = localStorage.getItem("theme");
@@ -123,7 +123,7 @@ if (familyExplorer) {
     const siblings = new Set([...(node.siblings ?? []), ...node.parents.flatMap(parent => family[parent].children)]);
     siblings.delete(id);
     siblingSection.hidden = !siblings.size;
-    siblingSection.innerHTML = siblings.size ? `<h2>Siblings</h2><ul class="family-sibling-list">${[...siblings].sort((a,b) => birthKey(family[a])-birthKey(family[b])).map(key => {
+    siblingSection.innerHTML = siblings.size ? `<h2>Siblings</h2><ul class="family-sibling-list">${orderByBirth([...siblings], family).map(key => {
       const shared = node.parents.filter(parent => family[key].parents.includes(parent));
       const label = shared.length ? `Through ${shared.map(parent => escape(family[parent].name)).join(" and ")}` : "Family identification";
       return `<li><button type="button" data-family-id="${escape(key)}">${escape(family[key].name)}</button><small>${label}</small></li>`;

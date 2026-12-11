@@ -13,6 +13,13 @@ export function birthKey(person: FamilyPerson): number {
   return Infinity;
 }
 
+export function orderByBirth(ids: string[], tree: Record<string, FamilyPerson>): string[] {
+  if (ids.every(id => tree[id].birthOrder !== undefined)) {
+    return ids.sort((a, b) => tree[a].birthOrder! - tree[b].birthOrder!);
+  }
+  return ids.sort((a, b) => birthKey(tree[a]) - birthKey(tree[b]));
+}
+
 export function households(id: string, tree: Record<string, FamilyPerson>) {
   const person = tree[id];
   const groups = new Map<string, string[]>();
@@ -24,11 +31,7 @@ export function households(id: string, tree: Record<string, FamilyPerson>) {
     groups.get(other)!.push(child);
   }
   for (const group of groups.values()) {
-    if (group.every(child => tree[child].birthOrder !== undefined)) {
-      group.sort((a,b) => tree[a].birthOrder! - tree[b].birthOrder!);
-    } else {
-      group.sort((a,b) => birthKey(tree[a]) - birthKey(tree[b]));
-    }
+    orderByBirth(group, tree);
   }
   return groups;
 }
