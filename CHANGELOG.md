@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.12](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.11...v1.16.12) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Ned and Mariah in the Cooper Township census ([d38b925](https://github.com/Jmainguy/jmainguy.com/commit/d38b9257b79f6ad139878cbba1620dc371af84e3))
+
 ## [1.16.11](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.10...v1.16.11) (2026-12-11)
 
 
