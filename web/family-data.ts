@@ -4880,7 +4880,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Benjamin Alva Creel’s family profile",
         "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      },
+      {
+        "label": "1900 U.S. census, Jones County, Beat 4, lines 82–86",
+        "url": "/records/mainguy/creel-1900-jones-census.jpg"
+      },
+      {
+        "label": "1910 U.S. census, Jones County, Beat 4, lines 65–70",
+        "url": "/records/mainguy/creel-1910-jones-census.jpg"
       }
+    ],
+    "notes": [
+      "The 1900 Jones County household includes Ben A., Vannie M. and Retta A. The enumerator recorded four children born to Hattie and three living. The 1910 household lists Alva, Retta, Elbert and Edward."
     ]
   },
   "mahala-elizabeth-morris": {
@@ -4919,7 +4930,11 @@ export const family: Record<string, FamilyPerson> = {
       "hattie-melinda-bonner"
     ],
     "children": [
-      "benjamin-alva-creel"
+      "benjamin-alva-creel",
+      "vennie-m-creel",
+      "retta-a-creel",
+      "elbert-creel",
+      "edward-creel-jones"
     ],
     "sources": [
       {
@@ -4949,13 +4964,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Mississippi death index, 1922",
         "url": "/records/creel/1922-death-index.jpg"
+      },
+      {
+        "label": "1900 U.S. census, Jones County, Beat 4, lines 82–86",
+        "url": "/records/mainguy/creel-1900-jones-census.jpg"
+      },
+      {
+        "label": "1910 U.S. census, Jones County, Beat 4, lines 65–70",
+        "url": "/records/mainguy/creel-1910-jones-census.jpg"
       }
     ],
     "notes": [
       "The 1880 Mississippi state enumeration calls twelve-year-old C. E. Creel an orphan and field hand. The federal census lists him as a hired boy with W. J. Smith. Neither record names his parents.",
       "The 1885 Erata school enumeration lists C. E. Creel, seventeen, with a guardian indicated but unnamed. Alexander Creel appears on the next line in a list grouped by surname initial. Their relationship remains unknown.",
       "In 1900 and 1910 Charles’s household reported both his parents born in Mississippi. The schedules place his son Ben, later recorded as Alva, with Charles and Hattie. Isaac and Catharine Creel lived near Charles’s future employer in 1870, but no record reviewed identifies them as his parents.",
-      "Mississippi’s 1922 death index records him as Charlie E. Creel, certificate 14841."
+      "Mississippi’s 1922 death index records him as Charlie E. Creel, certificate 14841.",
+      "The 1900 Jones County household includes Ben A., Vannie M. and Retta A. The enumerator recorded four children born to Hattie and three living. The 1910 household lists Alva, Retta, Elbert and Edward."
     ]
   },
   "hattie-melinda-bonner": {
@@ -4968,7 +4992,11 @@ export const family: Record<string, FamilyPerson> = {
       "charles-everett-creel"
     ],
     "children": [
-      "benjamin-alva-creel"
+      "benjamin-alva-creel",
+      "vennie-m-creel",
+      "retta-a-creel",
+      "elbert-creel",
+      "edward-creel-jones"
     ],
     "sources": [
       {
@@ -4978,7 +5006,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Benjamin Alva Creel’s family profile",
         "url": "https://ancestors.familysearch.org/en/M43W-JVX"
+      },
+      {
+        "label": "1900 U.S. census, Jones County, Beat 4, lines 82–86",
+        "url": "/records/mainguy/creel-1900-jones-census.jpg"
+      },
+      {
+        "label": "1910 U.S. census, Jones County, Beat 4, lines 65–70",
+        "url": "/records/mainguy/creel-1910-jones-census.jpg"
       }
+    ],
+    "notes": [
+      "The 1900 Jones County household includes Ben A., Vannie M. and Retta A. The enumerator recorded four children born to Hattie and three living. The 1910 household lists Alva, Retta, Elbert and Edward."
     ]
   },
   "joseph-etheridge-johnson": {
@@ -7435,6 +7474,85 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "South Florida Sun-Sentinel, October 28, 2004, obituary index",
         "url": "https://www.familysearch.org/ark:/61903/1:1:QKRH-JT2L"
+      }
+    ]
+  },
+  "vennie-m-creel": {
+    "name": "Vennie M. Creel",
+    "facts": [
+      "Born January 1894 in Mississippi according to the 1900 census, which spells her name Vannie M."
+    ],
+    "parents": [
+      "charles-everett-creel",
+      "hattie-melinda-bonner"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1900 U.S. census, Jones County, Beat 4, lines 82–86",
+        "url": "/records/mainguy/creel-1900-jones-census.jpg"
+      }
+    ]
+  },
+  "retta-a-creel": {
+    "name": "Retta A. Creel",
+    "facts": [
+      "Born October 1895 in Mississippi according to the 1900 census. Listed as Retta, age fourteen, in 1910."
+    ],
+    "parents": [
+      "charles-everett-creel",
+      "hattie-melinda-bonner"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1900 U.S. census, Jones County, Beat 4, lines 82–86",
+        "url": "/records/mainguy/creel-1900-jones-census.jpg"
+      },
+      {
+        "label": "1910 U.S. census, Jones County, Beat 4, lines 65–70",
+        "url": "/records/mainguy/creel-1910-jones-census.jpg"
+      }
+    ],
+    "notes": [
+      "The 1910 return records her between Alva and Elbert."
+    ]
+  },
+  "elbert-creel": {
+    "name": "Elbert Creel",
+    "facts": [
+      "Born about 1903 in Mississippi. Listed as a seven-year-old son in 1910."
+    ],
+    "parents": [
+      "charles-everett-creel",
+      "hattie-melinda-bonner"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1910 U.S. census, Jones County, Beat 4, lines 65–70",
+        "url": "/records/mainguy/creel-1910-jones-census.jpg"
+      }
+    ]
+  },
+  "edward-creel-jones": {
+    "name": "Edward Creel",
+    "facts": [
+      "Born about 1905 in Mississippi. Listed as a five-year-old son in 1910."
+    ],
+    "parents": [
+      "charles-everett-creel",
+      "hattie-melinda-bonner"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1910 U.S. census, Jones County, Beat 4, lines 65–70",
+        "url": "/records/mainguy/creel-1910-jones-census.jpg"
       }
     ]
   }
