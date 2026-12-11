@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.42](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.41...v1.15.42) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the Somerset baptisms for Martha and Mary Robins ([b342c1d](https://github.com/Jmainguy/jmainguy.com/commit/b342c1de57575e4dc058e02565ae4e7de3b9babb))
+
 ## [1.15.41](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.40...v1.15.41) (2026-12-11)
 
 
