@@ -2640,10 +2640,6 @@
     ]
   },
   "pierre-40": {
-    "facts": [
-      "Born in Guernsey in June 1776 according to two family compilations.",
-      "Died in 1865. Accounts differ on the place."
-    ],
     "notes": [
       "The Broun–Sewell compilation gives July 31, 1794 for Anne’s marriage to William Broun in Guernsey and January 28, 1865 for her burial at Castel. The Mainguy chart gives Perth as her place of death. Her baptism and burial entries would clarify these accounts. The identification of Marie Rivoire as her mother rests on compiled family trees.",
       "A pedigree reproduced during Anne’s lifetime calls her Nancy, daughter of Colonel Peter Maingy of Guernsey. It names her sons William, Peter-Nicolas and Richard M’Bryde. Peter-Nicolas became colonial secretary at Swan River.",
@@ -2666,6 +2662,10 @@
         "label": "Catalogue and linked drawings",
         "url": "https://www.francistowne.ac.uk/collection/essays/miss-maingey"
       }
+    ],
+    "replaceFacts": [
+      "Born in Guernsey in June 1776 according to two family compilations.",
+      "Died in 1865. Accounts differ on the place."
     ]
   },
   "pierre-49": {
