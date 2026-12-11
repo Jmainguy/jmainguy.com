@@ -6638,6 +6638,12 @@ export const family: Record<string, FamilyPerson> = {
       "In 1871 James and Elizabeth lived at the Old Custom House on East Canal Wharf in Cardiff. James later died there. The probate calendar describes him as deputy shipping master.",
       "The 1871 census lists William J. Bowen, thirteen, born in Cardiff, as James’s grandson in their Custom House household. A matching Cardiff birth registration names him William James Bowen and gives his mother’s maiden surname as Robins.",
       "James and Mary Robins had a son James baptized in 1808. The parish buried a child of that name with those parents in May 1809. The chapel records another James baptized to James and Mary in September 1811. In 1841 another James, a shoemaker aged 30, lived on South Street two dwellings from Mary, William and Grenilda Robins. William was also a shoemaker. Their ages, occupations and addresses make the South Street man a stronger match for the baptism than the baker on Butt Lane. No record yet identifies a sibling of the baker."
+    ],
+    "relatives": [
+      {
+        "id": "william-james-bowen",
+        "relationship": "Grandson"
+      }
     ]
   },
   "elizabeth-wale": {
@@ -6699,6 +6705,44 @@ export const family: Record<string, FamilyPerson> = {
       "An Elizabeth Wale witnessed Fanny Wale’s marriage to Samuel Hallett at South Petherton on January 28, 1830. The entry leaves open whether the witness was James’s future wife and whether the women were sisters.",
       "The 1871 census lists William J. Bowen, thirteen, born in Cardiff, as James’s grandson in their Custom House household. A matching Cardiff birth registration names him William James Bowen and gives his mother’s maiden surname as Robins.",
       "A Roundwell Street Chapel transcription in South Petherton names an Elizabeth born January 12, 1809 and baptized February 5, daughter of John and Anna Wale. Her age and birthplace fit the later Cardiff housekeeper. The 1835 marriage gives no parents, so the identity of the bride with this child remains open."
+    ],
+    "relatives": [
+      {
+        "id": "william-james-bowen",
+        "relationship": "Grandson"
+      }
+    ]
+  },
+  "william-james-bowen": {
+    "name": "William James Bowen",
+    "facts": [
+      "Birth registered in Cardiff in the September quarter of 1857."
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1871 census, East Wharf Custom House",
+        "url": "https://www.freecen.org.uk/search_records/66db9a07b18f7c4a25cf8bc0/james-robins-1871-glamorgan-morgannwg-cardiff-1813-"
+      },
+      {
+        "label": "GRO birth index, William James Bowen, Cardiff, September quarter 1857, 11a/243",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      }
+    ],
+    "notes": [
+      "In the 1871 census, thirteen-year-old William lived at the East Wharf Custom House with James and Elizabeth Robins. The enumerator described him as James’s grandson. William’s birth index gives Robins as his mother’s maiden surname. Martha Robins is his probable mother. The index does not give her first name."
+    ],
+    "relatives": [
+      {
+        "id": "james-robins-baker",
+        "relationship": "Grandfather"
+      },
+      {
+        "id": "elizabeth-wale",
+        "relationship": "Grandmother"
+      }
     ]
   },
   "martha-robins": {
