@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.7](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.6...v1.16.7) (2026-12-11)
+
+
+### Bug Fixes
+
+* identify Sarah Gaskin’s mother from her signed application ([4ae8b29](https://github.com/Jmainguy/jmainguy.com/commit/4ae8b29fb06cb6536493a0293d050a81667133b8))
+
 ## [1.16.6](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.5...v1.16.6) (2026-12-11)
 
 
