@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.118](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.117...v1.15.118) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Louise Horne’s last residence ([96ce183](https://github.com/Jmainguy/jmainguy.com/commit/96ce183c3d922551696dfa99850d5781e233c974))
+
 ## [1.15.117](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.116...v1.15.117) (2026-12-11)
 
 
