@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.93](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.92...v1.15.93) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the Larkdale judgment and family deed ([042ce66](https://github.com/Jmainguy/jmainguy.com/commit/042ce66c3334fb5fd45217618a73a3e281a4fdd0))
+
 ## [1.15.92](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.91...v1.15.92) (2026-12-11)
 
 
