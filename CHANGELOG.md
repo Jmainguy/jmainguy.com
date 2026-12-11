@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.30](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.29...v1.15.30) (2026-12-11)
+
+
+### Bug Fixes
+
+* link Bertha Lockman and Howard Smith through their marriage return ([5f0500e](https://github.com/Jmainguy/jmainguy.com/commit/5f0500ef6bb3c51616ecd61c801620d605b19092))
+
 ## [1.15.29](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.28...v1.15.29) (2026-12-11)
 
 
