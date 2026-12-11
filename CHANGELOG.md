@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.120](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.119...v1.15.120) (2026-12-11)
+
+
+### Bug Fixes
+
+* distinguish the Ottawa wedding address and parish register ([0d6331f](https://github.com/Jmainguy/jmainguy.com/commit/0d6331f221ad8af41c4da0880a625298349511c5))
+
 ## [1.15.119](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.118...v1.15.119) (2026-12-11)
 
 
