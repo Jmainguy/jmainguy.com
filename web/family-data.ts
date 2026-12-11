@@ -3713,6 +3713,8 @@ export const family: Record<string, FamilyPerson> = {
       "deborah-williams-aunt"
     ],
     "notes": [
+      "The 1930 census index includes an infant under the name Edmore Williams in the John Edwards household. The entry leaves the infant’s relationship to Elizabeth unresolved.",
+      "In 1940 Elizabeth headed the household at 1907 Page Street in Philadelphia. She reported monthly rent of $25. Her six children at home were Dallas, Anna Belle, Phillip, Ramona, Carl and Angeline.",
       "In 1930, five-year-old Dallas lived with Dennis and Elizabeth Williams at 1223 West Oxford Street in Philadelphia. Their census household spans two sheets. John Edwards was the head, and Phylis Gaskin, a 43-year-old widow, was listed as his cousin. The census leaves Phylis’s relationship to Elizabeth unspecified.",
       "When Elizabeth and Dennis applied for their marriage license on February 7, 1924, she lived at 1842 North 9th Street in Philadelphia. She gave Florida as her birthplace. In the 1940 Philadelphia census, a circled X beside Elizabeth’s name on line 58 identifies her as the household informant. That return gives South Carolina as her birthplace. Her birth state remains uncertain.",
       "Elizabeth told the 1950 census enumerator that she had lived in the same Monroe Township house a year earlier, placing her there by April 1949.",
