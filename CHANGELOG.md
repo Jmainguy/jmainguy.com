@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.4](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.3...v1.16.4) (2026-12-11)
+
+
+### Bug Fixes
+
+* show the stepfamily connections for Vivian’s older sons ([367f204](https://github.com/Jmainguy/jmainguy.com/commit/367f20487a374bb0b762598e37ce99ef1a29dc42))
+
 ## [1.16.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.2...v1.16.3) (2026-12-11)
 
 
