@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.24](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.23...v1.16.24) (2026-12-11)
+
+
+### Bug Fixes
+
+* complete documented Cochran Lewis family relationships ([20d38eb](https://github.com/Jmainguy/jmainguy.com/commit/20d38eb0fa78eb79f5b78c5618d608fce1ce44d3))
+
 ## [1.16.23](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.22...v1.16.23) (2026-12-11)
 
 
