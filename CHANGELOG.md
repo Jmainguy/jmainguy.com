@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.87](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.86...v1.15.87) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite Stewart Johnson’s Naval Academy portrait and biography ([a509e6b](https://github.com/Jmainguy/jmainguy.com/commit/a509e6b8873064102432bb52832eb98009a474d1))
+
 ## [1.15.86](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.85...v1.15.86) (2026-12-11)
 
 
