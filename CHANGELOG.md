@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.33](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.32...v1.15.33) (2026-12-11)
+
+
+### Bug Fixes
+
+* connect Joyce Mathis to James Brand through their marriage certificate ([71f9c23](https://github.com/Jmainguy/jmainguy.com/commit/71f9c23135b29f7a3cfd0de481d62d23b9ee1635))
+
 ## [1.15.32](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.31...v1.15.32) (2026-12-11)
 
 
