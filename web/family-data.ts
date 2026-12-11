@@ -891,13 +891,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1918 Ottawa directory",
         "url": "https://archive.org/details/opl-1918-OttawaCityDirectory"
+      },
+      {
+        "label": "1950 callback sheet, lines 20–23",
+        "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-223031%2F43290879-Florida-223031-0016.jpg/full/full/0/default.jpg"
       }
     ],
     "notes": [
       "The 1950 census records her as Gwendolyn Harriss, a South Wales-born widow at 349 SE 1st Street in Oakland Park. Her daughter Dorothy and son-in-law William Hasenauer lived with her. Herbert and Alice Mainguy formed a separate household at the same address.",
       "In 1921 Gwendoline and Herbert lived at 201 Waverley in Ottawa with Constance, Robert and Gwendoline’s sister Maud. All five headed for Vineland, New Jersey. Herbert’s railway entry gives December 27, 1921 at Rouses Point. The family manifest carries a January 1922 stamp. Later, Herbert and Gwendoline bought a Chesapeake Terrace lot in Maryland in 1925 and sold it back in 1926. By 1930 they were renting at 1221 Forest Road in Sparrows Point.",
       "Recorded as Maingay, Herbert and Gwendoline bought Lot 8A in Chesapeake Terrace in March 1925 and sold it back to George and Elizabeth Janssen in February 1926. Their 1930 census address was a rented home at 1221 Forest Road, Sparrows Point.",
-      "The 1917 and 1918 Ottawa directories list Gwendoline L. R. Robins, clerk, with her father Samuel at the Westminster Apartments. The 1918 entry gives apartment 12, 150 Metcalfe Street."
+      "The 1917 and 1918 Ottawa directories list Gwendoline L. R. Robins, clerk, with her father Samuel at the Westminster Apartments. The 1918 entry gives apartment 12, 150 Metcalfe Street.",
+      "Her sister Maud’s household appears on a callback sheet at 402 SE 1st Street, near Gwendoline’s home at 349 on the same street."
     ]
   },
   "helen-mcleod-mainguy": {
@@ -4784,8 +4789,12 @@ export const family: Record<string, FamilyPerson> = {
       "samuel-john-robins",
       "louisa-martha-attwood"
     ],
-    "spouses": [],
-    "children": [],
+    "spouses": [
+      "charles-t-morrison"
+    ],
+    "children": [
+      "william-j-darch"
+    ],
     "sources": [
       {
         "label": "General Register Office birth index",
@@ -4818,7 +4827,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "In 1950 Charles T. Morrison and his English-born wife Maud L. lived at 402 SE 1st Street in Oakland Park with his stepson William Darch and William’s wife Roxie. Age, birthplace and proximity to Gwendoline strongly support identifying Maud as her sister. A New Jersey birth index lists William Darch on June 19, 1925. George William Darch remains a probable earlier husband.",
-      "Maud’s border entry gives Hebden Bridge in Yorkshire as her birthplace."
+      "Maud’s border entry gives Hebden Bridge in Yorkshire as her birthplace.",
+      "Gwendoline’s household was at 349 SE 1st Street and Maud’s was at 402. Both addresses are on the same street. The census gives no distance between the houses."
     ]
   },
   "claude-ray-creel": {
@@ -8351,6 +8361,80 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Vonnie obituary, McLane Funeral Services",
         "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
       }
+    ]
+  },
+  "charles-t-morrison": {
+    "name": "Charles T. Morrison",
+    "facts": [
+      "Born about 1902–1903 in Iowa, from his age of 47 in 1950."
+    ],
+    "parents": [],
+    "spouses": [
+      "maud-louise-robins"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "1950 callback sheet, lines 20–23",
+        "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-223031%2F43290879-Florida-223031-0016.jpg/full/full/0/default.jpg"
+      }
+    ],
+    "notes": [
+      "The census names Maud L. as his wife and William Darch as his stepson. The household lived at 402 SE 1st Street in Oakland Park."
+    ]
+  },
+  "william-j-darch": {
+    "name": "William J. Darch",
+    "facts": [
+      "Born June 19, 1925 in Cumberland County, New Jersey.",
+      "Died April 26, 1996 according to the Social Security death index."
+    ],
+    "parents": [
+      "maud-louise-robins"
+    ],
+    "spouses": [
+      "roxie-n-darch"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "1950 callback sheet, lines 20–23",
+        "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-223031%2F43290879-Florida-223031-0016.jpg/full/full/0/default.jpg"
+      },
+      {
+        "label": "Original state birth index, reel 77, image 17, lower part of page",
+        "url": "https://archive.org/details/New_Jersey_Geographic_Birth_Index_-_reel_77_-_1925-1929/page/n17/mode/1up"
+      },
+      {
+        "label": "Darch family compilation",
+        "url": "https://www.dickglover.co.uk/e5094.html#p2881"
+      },
+      {
+        "label": "Social Security death-index transcription",
+        "url": "https://www.locateancestors.com/darch/"
+      }
+    ],
+    "notes": [
+      "The 1950 census identifies William as Charles Morrison’s stepson. His age and New Jersey birthplace agree with the birth index. The Darch family genealogy independently names Maude as his mother. His father’s identification as George William Darch remains probable.",
+      "The Social Security entry gives Canton, Georgia, as his last residence."
+    ]
+  },
+  "roxie-n-darch": {
+    "name": "Roxie N. Darch",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "william-j-darch"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "1950 callback sheet, lines 20–23",
+        "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-223031%2F43290879-Florida-223031-0016.jpg/full/full/0/default.jpg"
+      }
+    ],
+    "notes": [
+      "In the 1950 census Roxie follows William Darch in Charles Morrison’s household. The enumerator identified her as Charles’s stepdaughter-in-law."
     ]
   }
 } as Record<string, FamilyPerson>;
