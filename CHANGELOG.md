@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.16](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.15...v1.15.16) (2026-12-11)
+
+
+### Bug Fixes
+
+* date the Clanton address change to the December 1948 directory ([ac680a7](https://github.com/Jmainguy/jmainguy.com/commit/ac680a74815c9bc1f484ab88df87bf9cc63d5526))
+
 ## [1.15.15](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.14...v1.15.15) (2026-12-11)
 
 
