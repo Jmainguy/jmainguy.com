@@ -4328,11 +4328,17 @@ export const family: Record<string, FamilyPerson> = {
   },
   "nehemiah-joel-williams": {
     "name": "Nehemiah Joel Williams",
-    "facts": [],
+    "facts": [
+      "Born in Philadelphia, Pennsylvania"
+    ],
     "sources": [
       {
         "label": "Nehemiah’s thesis dedication",
         "url": "https://trace.tennessee.edu/server/api/core/bitstreams/6e4818a1-3a45-44cc-bee1-a3ef51a5f52b/content#page=3"
+      },
+      {
+        "label": "Nehemiah’s thesis, biographical note on printed page 113",
+        "url": "https://trace.tennessee.edu/server/api/core/bitstreams/6e4818a1-3a45-44cc-bee1-a3ef51a5f52b/content#page=130"
       }
     ],
     "parents": [
@@ -4340,7 +4346,10 @@ export const family: Record<string, FamilyPerson> = {
       "deborah-williams"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "Nehemiah grew up in Sicklerville, New Jersey, where he spent evenings watching the night sky. He earned bachelor’s degrees in biblical studies at Philadelphia Biblical University and mechanical engineering at Temple University. At the University of Tennessee Space Institute, he studied rocket propulsion for single-stage-to-orbit vehicles."
+    ]
   },
   "jeremiah-joshua-williams": {
     "name": "Jeremiah Joshua Williams",
@@ -7519,12 +7528,17 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "June 1980 warranty deed, Broward book 8963, page 549",
         "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/8963/549"
+      },
+      {
+        "label": "December 1980 Broward deed, book 9292, page 99",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/9292/99"
       }
     ],
     "notes": [
       "The 1950 census identifies Georgia-born Corene as Charles’s wife. Her supplemental answers show she had lived in another house in Broward County a year earlier. The enumerator recorded Julia Mae, Charles R. Jr. and Rosevelt as children of Charles, the head of household. Their entries leave their mother unnamed.",
       "Jonathan confirms that Julia Mae and Rosevelt were children of Corene and Charles R. Horne, making them Deborah’s maternal half-siblings.",
-      "Corene and Charlie Jones made the down payment on their Larkdale home on December 20, 1965. Corene continued paying the mortgage after Charlie died. In 1979 the court awarded her $2,000 plus costs, secured by a lien on the property. Arpha and Osceola Chatman conveyed the home to Corene on June 17, 1980."
+      "Corene and Charlie Jones made the down payment on their Larkdale home on December 20, 1965. Corene continued paying the mortgage after Charlie died. In 1979 the court awarded her $2,000 plus costs, secured by a lien on the property. Arpha and Osceola Chatman conveyed the home to Corene on June 17, 1980.",
+      "In December 1980, Corene conveyed her interest in the Larkdale home to Charles R. Horne Jr."
     ],
     "knownChildCounts": {
       "charlie-jones-broward": 3
@@ -7606,7 +7620,8 @@ export const family: Record<string, FamilyPerson> = {
       "corene-folston-horne": 3
     },
     "notes": [
-      "A Broward judge found that Charlie and Corene made the down payment on their Larkdale home on December 20, 1965."
+      "A Broward judge found that Charlie and Corene made the down payment on their Larkdale home on December 20, 1965.",
+      "Sam Johnson and Betty Summerlin witnessed the June 23, 1925 marriage of Charlie Jones and Wordis Brown in Fort Pierce. Summerlin also signed the filing as clerk."
     ]
   },
   "wordis-brown": {
@@ -7636,6 +7651,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Death entry",
         "url": "https://www.familysearch.org/ark:/61903/1:1:VV86-P66"
       }
+    ],
+    "notes": [
+      "Sam Johnson and Betty Summerlin witnessed the June 23, 1925 marriage of Charlie Jones and Wordis Brown in Fort Pierce. Summerlin also signed the filing as clerk."
     ]
   },
   "leola-arpha-jones": {
@@ -7890,6 +7908,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1989 Florida divorce index",
         "url": "https://www.familysearch.org/ark:/61903/1:1:VK4L-D9K"
+      },
+      {
+        "label": "December 1980 Broward deed, book 9292, page 99",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/9292/99"
       }
     ],
     "siblings": [
@@ -7897,7 +7919,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The 1986 Larkdale deed names Charles R. Horne Jr. as grantor and Rufus B. Horne and Livia A. Horne as grantees.",
-      "The licenses give his full name as Charles Robert Horne Jr. A December 15, 1989 divorce entry names Charles R. Horne and Pamela. The names and timing strongly support identifying them as this couple."
+      "The licenses give his full name as Charles Robert Horne Jr. A December 15, 1989 divorce entry names Charles R. Horne and Pamela. The names and timing strongly support identifying them as this couple.",
+      "In December 1980, Corene conveyed her interest in the Larkdale home to Charles R. Horne Jr."
     ]
   },
   "rosevelt-horne": {
