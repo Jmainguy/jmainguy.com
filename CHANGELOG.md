@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.102](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.101...v1.15.102) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite Ottawa civil service and Guernsey shipping records ([b50746a](https://github.com/Jmainguy/jmainguy.com/commit/b50746aaa38baa485c8e9cfe8dfba10bea85b92a))
+
 ## [1.15.101](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.100...v1.15.101) (2026-12-11)
 
 
