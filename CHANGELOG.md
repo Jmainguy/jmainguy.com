@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.9](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.8...v1.16.9) (2026-12-11)
+
+
+### Bug Fixes
+
+* clarify the place and informant on Lucinda Wilson’s death record ([f57a1ce](https://github.com/Jmainguy/jmainguy.com/commit/f57a1cebdc797c12ed1be839258d591de3ad4496))
+
 ## [1.16.8](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.7...v1.16.8) (2026-12-11)
 
 
