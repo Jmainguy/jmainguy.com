@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.25](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.24...v1.15.25) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the household record for Rosa and Elizabeth Attwood ([610ad84](https://github.com/Jmainguy/jmainguy.com/commit/610ad845f6419c00c322747ea10b3ce9a15e75c0))
+
 ## [1.15.24](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.23...v1.15.24) (2026-12-11)
 
 
