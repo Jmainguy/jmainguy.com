@@ -8316,6 +8316,7 @@ export const family: Record<string, FamilyPerson> = {
       "Born October 2, 1922. Died February 6, 1981 in Broward County."
     ],
     "parents": [
+      "willie-mc-folson",
       "rosa-lewis-folsom"
     ],
     "spouses": [
@@ -8372,6 +8373,7 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
+      "The family identifies Willie Mc Folson as Corene’s father. Willie named Rosa Lewis as the mother of their son Willie Bee, and Rosa’s death certificate names Willie as her husband. Corene’s paternity is inferred from these records and the Gordon household.",
       "The 1950 census identifies Georgia-born Corene as Charles’s wife. Her supplemental answers show she had lived in another house in Broward County a year earlier. The enumerator recorded Julia Mae, Charles R. Jr. and Rosevelt as children of Charles, the head of household. Their entries leave their mother unnamed.",
       "Jonathan confirms that Julia Mae and Rosevelt were children of Corene and Charles R. Horne, making them Deborah’s maternal half-siblings.",
       "Corene and Charlie Jones made the down payment on their Larkdale home on December 20, 1965. Corene continued paying the mortgage after Charlie died. In 1979 the court awarded her $2,000 plus costs, secured by a lien on the property. Arpha and Osceola Chatman conveyed the home to Corene on June 17, 1980.",
@@ -8556,6 +8558,7 @@ export const family: Record<string, FamilyPerson> = {
       "rosa-lewis-folsom"
     ],
     "children": [
+      "corene-folston-horne",
       "willie-bee-folson"
     ],
     "sources": [
