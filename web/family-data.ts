@@ -3277,7 +3277,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "children": [],
     "notes": [
-      "Herbert Lockman signed the consent for his nineteen-year-old daughter on August 16. Bertha named her mother as Blanche Little. Two days later the minister, T. J. Goodall, signed the marriage return."
+      "Herbert Lockman signed the consent for his nineteen-year-old daughter on August 16. Bertha named her mother as Blanche Little. Two days later the minister, T. J. Goodall, signed the marriage return.",
+      "On the 1923 application Bertha described her work as housework and her father’s occupation as helper. She gave Philadelphia as the birthplace of both parents."
     ]
   },
   "herbert-lockman-jr": {
@@ -3941,7 +3942,8 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "notes": [
       "Anna Belle applied for Social Security in June 1942 at age sixteen. Her record gives Philadelphia as her birthplace and residence and names her parents as Dennis Williams and Elizabeth Gashin.",
-      "The 1940 census records school attendance at the time of the count and seventh grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia."
+      "The 1940 census records school attendance at the time of the count and seventh grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia.",
+      "Anna Belle applied for Social Security in June 1942 at age sixteen while living in Philadelphia. The entry lists Anna Belle Williams and Anna B Williams. The index title uses Anna Gaillari, a surname whose connection to her remains unresolved."
     ]
   },
   "phillip-williams": {
