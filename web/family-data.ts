@@ -3451,7 +3451,8 @@ export const family: Record<string, FamilyPerson> = {
   "anna-belle-williams": {
     "name": "Anna Belle Williams",
     "facts": [
-      "Born October 6, 1925"
+      "Born October 6, 1925 in Philadelphia.",
+      "Died December 1993."
     ],
     "sources": [
       {
@@ -3468,12 +3469,16 @@ export const family: Record<string, FamilyPerson> = {
       "elizabeth-gaskin"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "Anna Belle applied for Social Security in June 1942 at age sixteen. Her record gives Philadelphia as her birthplace and residence and names her parents as Dennis Williams and Elizabeth Gashin."
+    ]
   },
   "phillip-williams": {
     "name": "Phillip Williams",
     "facts": [
-      "Born June 1, 1928"
+      "Born June 1, 1928.",
+      "Died January 10, 2004."
     ],
     "sources": [
       {
@@ -3490,7 +3495,10 @@ export const family: Record<string, FamilyPerson> = {
       "elizabeth-gaskin"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "Phillip’s Social Security record names his parents as Dennis Williams and Elizabeth Gaston. In the 1940 Philadelphia census he appears as Philip in Elizabeth’s household with his brother Dallas."
+    ]
   },
   "ramona-williams": {
     "name": "Ramona Williams",
@@ -3534,7 +3542,8 @@ export const family: Record<string, FamilyPerson> = {
   "carl-benny-williams": {
     "name": "Carl Benny Williams",
     "facts": [
-      "Born June 28, 1931"
+      "Born June 28, 1931.",
+      "Died January 11, 1999, in Camden, New Jersey."
     ],
     "sources": [
       {
@@ -3544,6 +3553,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Social Security application and claims record",
         "url": "https://www.familysearch.org/ark:/61903/1:1:6K9L-FVMB"
+      },
+      {
+        "label": "New Jersey death index, 1999, scan 172, state file 19990000585",
+        "url": "https://archive.org/details/NJ_Death_Index_1999_T-Z/page/n171/mode/1up"
       }
     ],
     "parents": [
@@ -3551,7 +3564,10 @@ export const family: Record<string, FamilyPerson> = {
       "elizabeth-gaskin"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "Carl’s Social Security record names his parents as Dennies Williams and Elizabeth Gaskin. His birth and death dates match New Jersey death-index entry 19990000585, which records Camden City."
+    ]
   },
   "angeline-williams": {
     "name": "Angeline Williams",
