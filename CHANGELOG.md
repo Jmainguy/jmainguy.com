@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.2...v1.15.3) (2026-12-11)
+
+
+### Bug Fixes
+
+* include Louise Horne’s four children named in her obituary ([2ec8899](https://github.com/Jmainguy/jmainguy.com/commit/2ec8899f8f3047f515bad47dfb5b2d5990f924ad))
+
 ## [1.15.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.1...v1.15.2) (2026-12-10)
 
 
