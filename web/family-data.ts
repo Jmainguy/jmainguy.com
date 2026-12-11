@@ -1407,7 +1407,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "At eleven Hazel lived with her parents and brothers on Boyett Road near Hahira. In 1948 and 1949 she and her father shared a Fort Lauderdale address.",
-      "Florida’s July 24, 1974 filing for Cypress Electric Co. lists Holden as president, director and registered agent and Hazel as secretary and director."
+      "Florida’s July 24, 1974 filing for Cypress Electric Co. lists Holden as president, director and registered agent and Hazel as secretary and director.",
+      "The Fort Lauderdale telephone directories list Vasco and Hazel at 93 Dr Kennedy Homes in 1948 and at 920 SW 17th Street in 1949. Neither entry names Thelma."
     ],
     "sources": [
       {
@@ -1429,6 +1430,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Florida Division of Corporations, document 455993 (transcription)",
         "url": "/records/mainguy/cypress-electric-455993.txt"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ]
   },
@@ -4363,6 +4368,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Vonnie obituary, McLane Funeral Services",
         "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ],
     "notes": [
@@ -4416,6 +4425,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Berrien County marriage book, C index, entry for page 34",
         "url": "https://vault.georgiaarchives.org/digital/collection/countyfilm/id/190075"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ],
     "notes": [
@@ -4424,7 +4437,8 @@ export const family: Record<string, FamilyPerson> = {
       "Fort Lauderdale directories list H. V. and Hazel at 93 Dr Kennedy Homes in 1948 and at 920 SW 17th Street in 1949.",
       "A 1964 service-award photograph identifies Henry V. Clanton in Broward County Port Authority maintenance. The caption gives no age or relatives to establish that the employee was Vasco.",
       "The Clanton genealogy identifies Allene Clanton as Vasco’s sister. The Berrien marriage register independently records her marriage to B.S. Johnson on December 26, 1909. That entry gives no parents or siblings.",
-      "Family research identifies Leland Clanton as Vasco’s brother. Berrien County recorded Leland’s marriage to Hattie E. Coppage on June 25, 1916. The marriage index establishes the couple; it gives no sibling relationship."
+      "Family research identifies Leland Clanton as Vasco’s brother. Berrien County recorded Leland’s marriage to Hattie E. Coppage on June 25, 1916. The marriage index establishes the couple; it gives no sibling relationship.",
+      "The Fort Lauderdale telephone directories list Vasco and Hazel at 93 Dr Kennedy Homes in 1948 and at 920 SW 17th Street in 1949. Neither entry names Thelma."
     ]
   },
   "bura-jones-clanton": {
@@ -4497,13 +4511,24 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1930 Cecil household",
         "url": "https://archive.org/details/georgiacensus00reel349/page/n338/mode/1up"
+      },
+      {
+        "label": "Mary Brady Odom obituary",
+        "url": "https://www.legacy.com/us/obituaries/name/mary-odom-obituary?id=58404384"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ],
     "notes": [
       "Buddy’s genealogy spells her maiden surname Livington. The marriage date and maiden spelling await confirmation.",
       "Thelma gave her age as 36 and her birthplace as Georgia in the 1940 census. A possible match in the 1910 New River household is Telma, daughter of William D. and Rebecca Livingston.",
       "If the New River identification is correct, her siblings included Henry C., Audrey and Hillman. Henry’s later household also identifies John C. and Ruth as siblings.",
-      "Thelma supplied the family’s 1940 census answers on Boyett Road. She reported living on a Lowndes County farm in 1935 and completing one year of high school. In 1940 the family rented their house for two dollars a month. Vasco worked as a sharecropper. Billie, Hazel and Hill were at home."
+      "Thelma supplied the family’s 1940 census answers on Boyett Road. She reported living on a Lowndes County farm in 1935 and completing one year of high school. In 1940 the family rented their house for two dollars a month. Vasco worked as a sharecropper. Billie, Hazel and Hill were at home.",
+      "The circled X beside Thelma on line 22 identifies her as the person who answered the census questions. She reported housework in 1940 and zero weeks of paid work in 1939.",
+      "The Clanton family history reports a Fort Lauderdale burial. Her cemetery and grave have yet to be identified.",
+      "The obituary of Mary Brady Odom identifies her mother as Ruth Livingston Brady. This establishes the Livingston spelling in Ruth’s family. The proposed identification of Ruth as Thelma’s sister still depends on linking the New River schoolgirl to the married Thelma."
     ]
   },
   "billie-clanton": {
@@ -4525,6 +4550,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1940 census, Hahira district 92-19, sheet 3A",
         "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/lowndes-county/ed/92-19/m-t0627-00691-00678.jpg"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ],
     "notes": [
@@ -4550,6 +4579,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1940 census, Hahira district 92-19, sheet 3A",
         "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/lowndes-county/ed/92-19/m-t0627-00691-00678.jpg"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ],
     "notes": [
@@ -7856,6 +7889,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Vonnie obituary, McLane Funeral Services",
         "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ],
     "notes": [
