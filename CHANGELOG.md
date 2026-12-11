@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.30](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.29...v1.16.30) (2026-12-11)
+
+
+### Bug Fixes
+
+* record Patricia and Charlie with their family-identified parents ([87f0ff0](https://github.com/Jmainguy/jmainguy.com/commit/87f0ff0db75cfa3073412db76e0ed8ddbfb93f14))
+
 ## [1.16.29](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.28...v1.16.29) (2026-12-11)
 
 
