@@ -105,10 +105,19 @@ export const family: Record<string, FamilyPerson> = {
       "peter-sydney-mainguy"
     ],
     "notes": [
+      "In November 1828, Catherine McLeod, 40, and her daughter, recorded as Ellen, 15, lived on Prince Street in Sydney. The census gives the Mary Anne and 1822 as the ship and year of arrival for both.",
       "Governor Darling promised 320 acres at Mulbring as Helen’s marriage portion on April 17, 1830. The 1839 notice lists trustees for Helen. It does not establish that she lived on the land.",
       "The Sydney Gazette announced their March 22, 1830 marriage by special licence. It identifies the minister as John McGarvie of the Scots’ Church at Portland Head. The exact wedding venue is uncertain."
     ],
     "sources": [
+      {
+        "label": "1828 New South Wales census, McLeod entries and arrival details",
+        "url": "https://sydlivmus.flowpaper.com/1828CensusLentoPop4of6NRS1272SZ981/#page=156"
+      },
+      {
+        "label": "Facing census page, Prince Street address",
+        "url": "https://sydlivmus.flowpaper.com/1828CensusLentoPop4of6NRS1272SZ981/#page=157"
+      },
       {
         "label": "1839 Government Gazette, p. 91, entry 37",
         "url": "https://trove.nla.gov.au/newspaper/article/230382578/12580813"
@@ -6712,6 +6721,14 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "sources": [
       {
+        "label": "1828 New South Wales census, McLeod entries and arrival details",
+        "url": "https://sydlivmus.flowpaper.com/1828CensusLentoPop4of6NRS1272SZ981/#page=156"
+      },
+      {
+        "label": "Facing census page, Prince Street address",
+        "url": "https://sydlivmus.flowpaper.com/1828CensusLentoPop4of6NRS1272SZ981/#page=157"
+      },
+      {
         "label": "Examiner, 11 March 1821, “Case of Oppression”",
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/The_Examiner_1821-03-11-_Iss_688_%28IA_sim_examiner-a-weekly-paper-on-politics-literature-music_1821-03-11_688%29.pdf#page=14"
       },
@@ -6733,6 +6750,7 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
+      "In November 1828, Catherine McLeod, 40, and her daughter, recorded as Ellen, 15, lived on Prince Street in Sydney. The census gives the Mary Anne and 1822 as the ship and year of arrival for both.",
       "An April 1829 Sydney newspaper identified the deceased Catherine as Gilbert’s widow. Her burial place and birth surname remain unknown.",
       "A Glasgow broadside reports that Mrs M’Leod and her family had joined her husband. Its April date conflicts with the Mary Ann’s recorded arrival in Sydney on May 20, 1822. The paragraph leaves the children unnamed."
     ]
