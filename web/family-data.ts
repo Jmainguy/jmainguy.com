@@ -3619,6 +3619,14 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "sources": [
       {
+        "label": "1930 Philadelphia census, sheet 3B, household 74 begins on line 98",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RCZ-78B"
+      },
+      {
+        "label": "1930 Philadelphia census, sheet 4A, household 74 continued",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RCZ-78R"
+      },
+      {
         "label": "1940 Philadelphia census, Elizabeth on line 58",
         "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-998/m-t0627-03718-00592.jpg"
       },
@@ -3656,6 +3664,7 @@ export const family: Record<string, FamilyPerson> = {
       "deborah-williams-aunt"
     ],
     "notes": [
+      "In 1930, five-year-old Dallas lived with Dennis and Elizabeth Williams at 1223 West Oxford Street in Philadelphia. Their census household spans two sheets. John Edwards was the head, and Phylis Gaskin, a 43-year-old widow, was listed as his cousin. The census leaves Phylis’s relationship to Elizabeth unspecified.",
       "When Elizabeth and Dennis applied for their marriage license on February 7, 1924, she lived at 1842 North 9th Street in Philadelphia. She gave Florida as her birthplace. In the 1940 Philadelphia census, a circled X beside Elizabeth’s name on line 58 identifies her as the household informant. That return gives South Carolina as her birthplace. Her birth state remains uncertain.",
       "Elizabeth told the 1950 census enumerator that she had lived in the same Monroe Township house a year earlier, placing her there by April 1949."
     ]
@@ -3694,6 +3703,14 @@ export const family: Record<string, FamilyPerson> = {
       "An Army enlistment filed under Dalles Williams in Philadelphia on May 15, 1943 matches his birth year and birthplace."
     ],
     "sources": [
+      {
+        "label": "1930 Philadelphia census, sheet 3B, household 74 begins on line 98",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RCZ-78B"
+      },
+      {
+        "label": "1930 Philadelphia census, sheet 4A, household 74 continued",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RCZ-78R"
+      },
       {
         "label": "Dalles’s signed draft card",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHW-HG1Y"
@@ -3738,6 +3755,7 @@ export const family: Record<string, FamilyPerson> = {
       "ann-graham-williams"
     ],
     "notes": [
+      "In 1930, five-year-old Dallas lived with Dennis and Elizabeth Williams at 1223 West Oxford Street in Philadelphia. Their census household spans two sheets. John Edwards was the head, and Phylis Gaskin, a 43-year-old widow, was listed as his cousin. The census leaves Phylis’s relationship to Elizabeth unspecified.",
       "A 2011 deed identifies Dallas Oakley as his grandson and records Dallas Sr. appearing before the notary on February 26. The 2006 transfer had been to himself as Vivian’s surviving husband.",
       "The 1950 census gives his trade as presser in a coat factory. During the week covered by the employment questions he was looking for work.",
       "The 1940 census records school attendance at the time of the count and eighth grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia."
