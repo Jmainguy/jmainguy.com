@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.88](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.87...v1.15.88) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite Cecil Johnson’s account of his three brothers at Annapolis ([7195812](https://github.com/Jmainguy/jmainguy.com/commit/719581270944ed94f751fb6d4ad74ce4186590c6))
+
 ## [1.15.87](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.86...v1.15.87) (2026-12-11)
 
 
