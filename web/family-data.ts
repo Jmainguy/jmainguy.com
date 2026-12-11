@@ -6191,7 +6191,8 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
-      "In 1861 a seventeen-year-old Aaron Attwood, born in Clutton, boarded in Writhlington and worked as a coal miner."
+      "In 1861 a seventeen-year-old Aaron Attwood, born in Clutton, boarded in Writhlington and worked as a coal miner.",
+      "Aaron retired from insurance work and lived at 1 Daisy Road, Robertson Road, Bristol. His widow Sarah Ann received probate on March 31, 1920. His effects were valued at £270."
     ]
   },
   "sarah-ann-boyer": {
@@ -6218,6 +6219,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Bristol death index",
         "url": "https://www.freebmd.org.uk/cgi/information.pl?r=179213180:4899"
       }
+    ],
+    "notes": [
+      "Sarah Ann lived at 702 Stapleton Road, Bristol. Her son Frank Stanley received probate on August 9, 1939. Her effects amounted to £46 10s."
     ]
   },
   "john-attwood-clutton": {
@@ -6330,7 +6334,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Moses's baptism transcription",
         "url": "https://www.freereg.org.uk/search_records/604261ddf493fd7629db84f1/moses-purnell-atwood-baptism-somerset-clutton-1845-04-06"
+      },
+      {
+        "label": "1861 Warminster census, Pound Street, schedule 28",
+        "url": "https://www.freecen.org.uk/search_records/65e8c78ef493fd12cc9bb1c5/moses-p-attwood-1861-wiltshire-warminster-1846-"
       }
+    ],
+    "notes": [
+      "In 1861 Moses worked as an errand boy and boarded with George and Martha Jones on Pound Street in Warminster."
     ]
   },
   "martha-attwood": {
@@ -6342,8 +6353,12 @@ export const family: Record<string, FamilyPerson> = {
       "john-attwood-clutton",
       "martha-hopkins"
     ],
-    "spouses": [],
-    "children": [],
+    "spouses": [
+      "george-n-jones-warminster"
+    ],
+    "children": [
+      "frank-nathaniel-jones"
+    ],
     "sources": [
       {
         "label": "GRO historic birth index",
@@ -6356,7 +6371,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1851 household",
         "url": "https://www.freecen.org.uk/search_records/697c8627b18f7c1f725fe5e3/aaron-attwood-1851-somerset-clutton-1843-"
+      },
+      {
+        "label": "1861 Warminster census, Pound Street, schedule 28",
+        "url": "https://www.freecen.org.uk/search_records/65e8c78ef493fd12cc9bb1c5/moses-p-attwood-1861-wiltshire-warminster-1846-"
+      },
+      {
+        "label": "Bath birth index, Frank Nathaniel Jones, Clutton, CLU/12/116",
+        "url": "https://www.bathbmd.org.uk/birthsearch.php"
       }
+    ],
+    "notes": [
+      "The 1861 census records Martha J. Jones with her husband George and infant son Frank. Frank’s birth index gives Attwood as his mother’s maiden surname. Her age, the Clutton connection and Moses P. Attwood boarding with the family strongly support identifying her as Moses’s sister."
     ]
   },
   "elizabeth-attwood-clutton": {
@@ -6434,7 +6460,7 @@ export const family: Record<string, FamilyPerson> = {
   "frank-stanley-attwood": {
     "name": "Frank Stanley Attwood",
     "facts": [
-      "Birth registered in 1888. Railway clerk named in his mother’s probate grant."
+      "Birth registered in Chepstow in the June quarter of 1888. Died December 3, 1952."
     ],
     "parents": [
       "aaron-purnell-attwood",
@@ -6444,21 +6470,24 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "sources": [
       {
-        "label": "Bristol baptism index",
-        "url": "https://www.familysearch.org/ark:/61903/1:1:XT31-SNR"
-      },
-      {
-        "label": "Ottawa death registration index",
-        "url": "https://www.familysearch.org/ark:/61903/1:1:J6VJ-XF7"
-      },
-      {
         "label": "Gloucestershire birth index",
         "url": "https://ww3.gloucestershire.gov.uk/grsi/BirthSearch.aspx"
       },
       {
         "label": "1901 household transcription",
         "url": "https://www.freecen.org.uk/search_records/678dd3dcb18f7c451e467851/aaron-atwood-1901-gloucestershire-bristol-1843-"
+      },
+      {
+        "label": "Sarah Ann Attwood’s probate, 1939",
+        "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/61cd0122-1ee5-434c-a96c-6325d2db40a3/file:content/000139_attwood_1939.pdf"
+      },
+      {
+        "label": "Frank Stanley Attwood’s probate, 1953, printed page 246",
+        "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/7de88d9a-ec1c-47c5-87b6-cb416d129e0e/file:content/000247_attwell_1953.pdf"
       }
+    ],
+    "notes": [
+      "The 1939 probate calendar names Frank, a railway clerk, in his mother’s grant. His own entry gives the same address, 702 Stapleton Road, Bristol. On February 2, 1953, Lloyds Bank received administration with his will."
     ]
   },
   "corene-folston-horne": {
@@ -8726,6 +8755,53 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1989 Florida divorce index",
         "url": "https://www.familysearch.org/ark:/61903/1:1:VK4L-D9K"
+      }
+    ]
+  },
+  "george-n-jones-warminster": {
+    "name": "George N. Jones",
+    "facts": [
+      "Born about 1836–37 in Bristol."
+    ],
+    "parents": [],
+    "spouses": [
+      "martha-attwood"
+    ],
+    "children": [
+      "frank-nathaniel-jones"
+    ],
+    "notes": [
+      "The 1861 Warminster census records George as a blacksmith, aged 24."
+    ],
+    "sources": [
+      {
+        "label": "1861 Warminster census, Pound Street, schedule 28",
+        "url": "https://www.freecen.org.uk/search_records/65e8c78ef493fd12cc9bb1c5/moses-p-attwood-1861-wiltshire-warminster-1846-"
+      }
+    ]
+  },
+  "frank-nathaniel-jones": {
+    "name": "Frank Nathaniel Jones",
+    "facts": [
+      "Birth registered in Clutton in 1860."
+    ],
+    "parents": [
+      "george-n-jones-warminster",
+      "martha-attwood"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "The 1861 Warminster census records Frank as eleven months old. His birth registration gives his mother’s maiden surname as Attwood."
+    ],
+    "sources": [
+      {
+        "label": "1861 Warminster census, Pound Street, schedule 28",
+        "url": "https://www.freecen.org.uk/search_records/65e8c78ef493fd12cc9bb1c5/moses-p-attwood-1861-wiltshire-warminster-1846-"
+      },
+      {
+        "label": "Bath birth index, Frank Nathaniel Jones, Clutton, CLU/12/116",
+        "url": "https://www.bathbmd.org.uk/birthsearch.php"
       }
     ]
   }
