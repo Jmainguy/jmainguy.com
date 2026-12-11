@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.9](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.8...v1.15.9) (2026-12-11)
+
+
+### Bug Fixes
+
+* qualify Helen McLeod’s chart-reported birthplace ([56405bc](https://github.com/Jmainguy/jmainguy.com/commit/56405bc2c97674e62a3f5531b36cdeabac205845))
+
 ## [1.15.8](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.7...v1.15.8) (2026-12-11)
 
 
