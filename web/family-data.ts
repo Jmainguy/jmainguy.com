@@ -3460,6 +3460,7 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "Ned Williams’s 1930 Greenwood death certificate identifies Mariah as his wife.",
       "In the 1900 Greenwood census, Maria reported twelve children born and ten living. Ten children appear in the household. Later Greenwood death certificates name Vanmelle Williams and Lucinda Wilson as children of Ned and Maria or Mariah. Neither appears under that name in the 1900 household. Their identities among the children listed there remain unresolved.",
+      "Ned supplied the information for Vanmelle’s 1917 death certificate. It describes his son as a married farm laborer, born November 16, 1897, who died May 23, 1917. The burial entry gives Mt. Zion, May 25. Lucinda Wilson’s 1928 certificate names Ned and Mariah as her parents, lists her occupation as domestic and gives her burial place as Mt. Tabor Church. Neither certificate gives a street address for the burial place.",
       "The 1900 Greenwood schedule records both of Maria’s parents as born in South Carolina. It leaves their names and birthplaces within the state unknown."
     ]
   },
