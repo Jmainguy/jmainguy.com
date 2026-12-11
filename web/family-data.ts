@@ -7358,6 +7358,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Edinburgh Magazine, March 1820, printed page 282",
         "url": "/records/mcleod/1820-edinburgh-magazine-282.jpg"
+      },
+      {
+        "label": "Old Glasgow Exhibition catalogue, item 2674 (PDF page 429)",
+        "url": "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/old_g_asgow_exhibition_1894.pdf#page=429"
       }
     ],
     "notes": [
@@ -7366,7 +7370,8 @@ export const family: Record<string, FamilyPerson> = {
       "The October 1837 New South Wales Government Gazette lists Gilbert McLeod as the original donee of 100 acres at Stockrington. The May 2 decision names Edward Biddulph as grantee.",
       "Gilbert’s lawyer Henry Cockburn later credited the case with prompting his own study of Scottish sedition trials. He also wrote about the selection of juries in the Edinburgh Review.",
       "On November 1, 1819, two days after his newspaper first appeared, Gilbert spoke at Clay-Knowes at the end of Glasgow’s Gallowgate. The Examiner names him among the speakers and describes reformers arriving from Calton and Bridgeton with music and banners.",
-      "In court Gilbert acknowledged writing the Christmas Day paragraph about George Kinloch. He explained that he had relied on an inaccurate newspaper account and spoke of the death of a child. The report leaves the child’s identity and relationship to Helen unresolved."
+      "In court Gilbert acknowledged writing the Christmas Day paragraph about George Kinloch. He explained that he had relied on an inaccurate newspaper account and spoke of the death of a child. The report leaves the child’s identity and relationship to Helen unresolved.",
+      "The 1894 Old Glasgow Exhibition catalogue dates the first issue of The Spirit of the Union to 30 October 1819 and credits G. M’Leod & Co. as printers. The next entry up the page describes a separate Glasgow paper, The Reformer."
     ]
   },
   "catherine-mcleod-sydney": {
