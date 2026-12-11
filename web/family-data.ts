@@ -838,6 +838,7 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "facts": [
       "Born October 14, 1888 in Ottawa, Ontario",
+      "Married Gwendoline Lillian Rosina Robins on August 2, 1915, at 138 Lewis Street, Ottawa.",
       "Died July 9, 1936 in Fort Lauderdale, Florida"
     ],
     "parents": [
@@ -858,7 +859,7 @@ export const family: Record<string, FamilyPerson> = {
       "florence-gwen-mainguy"
     ],
     "notes": [
-      "Herbert enlisted in November 1914. His commission in the 8th Canadian Mounted Rifles took effect three days after his August 2, 1915 marriage to Gwendoline at Saint George’s in Ottawa. The 1921 census records him as a draughtsman. The 1930 census places him at the Sparrows Point steel plant as a stationary engineer, and the 1935 Florida census records him as a bookkeeper.",
+      "Herbert enlisted in November 1914. His commission in the 8th Canadian Mounted Rifles took effect three days after his marriage to Gwendoline in Ottawa. The 1921 census records him as a draughtsman. The 1930 census places him at the Sparrows Point steel plant as a stationary engineer, and the 1935 Florida census records him as a bookkeeper.",
       "The Anglican Diocese of Ottawa archivist located Herbert’s 1888 baptism at Saint George’s under Maingy. The 1915 marriage entry at the same church uses Mainguy (Parish Register 81, page 136).",
       "Herbert was buried at Evergreen Cemetery in Fort Lauderdale on July 11, 1936, two days after his death.",
       "Recorded as Maingay, Herbert and Gwendoline bought Lot 8A in Chesapeake Terrace in March 1925 and sold it back to George and Elizabeth Janssen in February 1926. Their 1930 census address was a rented home at 1221 Forest Road, Sparrows Point.",
@@ -874,7 +875,7 @@ export const family: Record<string, FamilyPerson> = {
       "Born May 10, 1895, in Cadoxton, Glamorgan. Federal civil service sorter in Ottawa.",
       "Birth registered in Cardiff, Wales, June quarter 1895 (11a, page 469).",
       "Arrived at Quebec aboard the Virginian on May 8, 1909.",
-      "Married Herbert Layton Mainguy in Ottawa in 1915."
+      "Married Herbert Layton Mainguy on August 2, 1915, at 138 Lewis Street, Ottawa."
     ],
     "parents": [
       "samuel-john-robins",
