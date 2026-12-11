@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.22](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.21...v1.16.22) (2026-12-11)
+
+
+### Bug Fixes
+
+* connect Corene Horne to the Cochran Lewis family ([b46addb](https://github.com/Jmainguy/jmainguy.com/commit/b46addbd35cf559e8a23da236f223baaa8b3bf3e))
+
 ## [1.16.21](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.20...v1.16.21) (2026-12-11)
 
 
