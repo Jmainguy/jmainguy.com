@@ -5660,6 +5660,9 @@ export const family: Record<string, FamilyPerson> = {
         "label": "Samuel John’s baptism",
         "url": "https://www.familysearch.org/ark:/61903/1:1:FM92-YTL"
       }
+    ],
+    "notes": [
+      "A Margaret Perkins was registered in Bridgend and Cowbridge in the March quarter of 1846 (volume 26, page 346), with Rees as her mother’s maiden surname. The date and district fit John Robins’s wife, but the records reviewed do not identify her as that child."
     ]
   },
   "mary-elizabeth-robins": {
@@ -6218,10 +6221,32 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Bristol death index",
         "url": "https://www.freebmd.org.uk/cgi/information.pl?r=179213180:4899"
+      },
+      {
+        "label": "1901 household transcription",
+        "url": "https://www.freecen.org.uk/search_records/678dd3dcb18f7c451e467851/aaron-atwood-1901-gloucestershire-bristol-1843-"
+      },
+      {
+        "label": "GRO historical birth index, Bradford Union, 1845",
+        "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      },
+      {
+        "label": "Wiltshire local birth index, BOANW/3/266 and BOASE/3/335",
+        "url": "https://www.wiltshirebmd.org.uk/birthsearch.php"
+      },
+      {
+        "label": "1891 Monmouthshire census, Aaron and Sarah Ann’s household",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:4K94-RT2"
+      },
+      {
+        "label": "1891 census, Sarah Ann and Henry Bollen in Blaenavon",
+        "url": "https://www.freecen.org.uk/search_records/6b06046b566cf6767f04ba24/sarah-ann-bollen-1891-monmouthshire-sir-fynwy-llanover-1845-"
       }
     ],
     "notes": [
-      "Sarah Ann lived at 702 Stapleton Road, Bristol. Her son Frank Stanley received probate on August 9, 1939. Her effects amounted to £46 10s."
+      "Sarah Ann lived at 702 Stapleton Road, Bristol. Her son Frank Stanley received probate on August 9, 1939. Her effects amounted to £46 10s.",
+      "In the 1901 census Sarah gave Bradford, Wiltshire, as her birthplace. She lived on Daisy Road in Bristol with Aaron, an insurance agent, and their son Frank, born in Lydney.",
+      "Two girls named Sarah Ann Bowyer were registered in Bradford Union in 1845. The March-quarter entry gives the mother’s maiden surname as Sims (volume 8, page 282), and the June-quarter entry gives Silk (volume 8, page 277). In 1891 Aaron Attwood’s wife and Henry Bollen’s wife were recorded in separate households. The records leave open which birth belongs to Gwendoline’s grandmother."
     ]
   },
   "john-attwood-clutton": {
