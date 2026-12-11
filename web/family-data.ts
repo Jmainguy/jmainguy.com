@@ -3619,6 +3619,14 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "sources": [
       {
+        "label": "1940 Philadelphia census, Elizabeth on line 58",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-998/m-t0627-03718-00592.jpg"
+      },
+      {
+        "label": "1910 Evans census, Elizabeth with Alexander and Philis",
+        "url": "https://archive.org/details/13thcensus1910po181unit/page/n592/mode/1up"
+      },
+      {
         "label": "Dennis and Elizabeth’s marriage application",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DR9N-N6"
       },
@@ -3648,6 +3656,7 @@ export const family: Record<string, FamilyPerson> = {
       "deborah-williams-aunt"
     ],
     "notes": [
+      "When Elizabeth and Dennis applied for their marriage license on February 7, 1924, she lived at 1842 North 9th Street in Philadelphia. She gave Florida as her birthplace. In the 1940 Philadelphia census, a circled X beside Elizabeth’s name on line 58 identifies her as the household informant. That return gives South Carolina as her birthplace. Her birth state remains uncertain.",
       "Elizabeth told the 1950 census enumerator that she had lived in the same Monroe Township house a year earlier, placing her there by April 1949."
     ]
   },
