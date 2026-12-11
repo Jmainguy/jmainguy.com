@@ -4616,6 +4616,7 @@ export const family: Record<string, FamilyPerson> = {
   },
   "deborah-williams": {
     "name": "Deborah Williams",
+    "birthOrder": 1,
     "facts": [
       "Born Deborah Horne in Florida according to her family."
     ],
@@ -4686,7 +4687,7 @@ export const family: Record<string, FamilyPerson> = {
       "The 1972 Plantation High yearbook names Deborah Horne in the caption for the Trebleaires chorus (image 283, photo B). Jonathan identifies her as third from the left in the second row from the bottom. The caption lists singers alphabetically.",
       "The 1973 sophomore roster shows Deborah fourth in her row on printed page 180. In the 1974 junior roster her name is printed Debra Horne. Shirley Horman and Bev Howe flank her in both portraits.",
       "Her family identifies Laura and Bernie as her siblings and identifies Bernie as Rufus B. Horne, whose name appears on the 1986 Larkdale deed. That deed does not specify his parents.",
-      "The family remembers two brothers named Charles. The older brother fits Charles R. Horne Jr., who appears with Julia Mae and Rosevelt in the 1950 household of Charles R. Horne and Corene. The census identifies all three as children of Charles R. Horne without naming their mother. The family believes Deborah’s two younger siblings used Jones. Their recorded surnames remain unverified.",
+      "The family remembers two brothers named Charles. The older brother fits Charles R. Horne Jr., who appears with Julia Mae and Rosevelt in the 1950 household of Charles R. Horne and Corene. The census identifies all three as children of Charles R. Horne without naming their mother. Her younger brother was Charlie Jones. The family also recalls that another younger sibling used Jones.",
       "Louise’s 2004 obituary counted seven surviving sisters and four surviving brothers. It leaves their names and shared parents unspecified. That count describes Louise’s siblings.",
       "Plantation High’s 1975 yearbook lists Deborah Horne and Rufus Horne on the Graduation Committee. Deborah’s entry also lists Powder Puff. The Westside Gazette reported that her class held commencement on June 4, 1975, at Dania Jai-Alai.",
       "Jonathan confirms that Julia Mae and Rosevelt were children of Corene and Charles R. Horne, making them Deborah’s maternal half-siblings.",
@@ -10598,8 +10599,11 @@ export const family: Record<string, FamilyPerson> = {
     ]
   },
   "charles-younger-brother-of-deborah": {
-    "name": "Charlie (Deborah’s younger brother)",
-    "facts": [],
+    "name": "Charlie Jones",
+    "birthOrder": 2,
+    "facts": [
+      "Born March 1, 1959."
+    ],
     "parents": [
       "charlie-jones-broward",
       "corene-folston-horne"
@@ -10610,7 +10614,7 @@ export const family: Record<string, FamilyPerson> = {
       "deborah-williams"
     ],
     "notes": [
-      "The family identifies Charlie as Deborah’s younger brother and as the son of Charlie Jones and Corene. The family believes he used Jones. His full recorded name and dates remain unverified. Charles R. Horne Jr., son of Charles R. Horne and Corene, was their older maternal half-brother."
+      "The family identifies Charlie as Deborah’s younger brother and as the son of Charlie Jones and Corene. The family confirms his identification as Charlie Jones, born March 1, 1959. Charles R. Horne Jr., son of Charles R. Horne and Corene, was their older maternal half-brother."
     ]
   },
   "anthony-freeman": {
