@@ -13916,15 +13916,32 @@
   "alexander-hay-lawfield": {
     "name": "Lord Alexander Hay of Lawfield",
     "facts": [],
-    "parents": [],
+    "parents": [
+      "john-hay-first-marquess"
+    ],
     "spouses": [],
     "children": [
       "catherine-hay"
+    ],
+    "notes": [
+      "The 1681 disposition identifies Lord Alexander Hay of Spott as the marquess’s son. Council papers connect Alexander of Lawfield to the Spott estate."
     ],
     "sources": [
       {
         "label": "Marriage contract NRAS4/12",
         "url": "https://catalogue.nrscotland.gov.uk/nrasregister/details.aspx?reference=NRAS4%2F12"
+      },
+      {
+        "label": "Read Clara’s letter in the footnotes",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Letters_from_Lady_Margaret_Burnet%2C_to_John%2C_Duke_of_Lauderdale_%28IA_b22013374%29.pdf#page=91"
+      },
+      {
+        "label": "Council papers",
+        "url": "https://spcr.ac.uk/nrs-pc12-1704-1705-box-7-inventories-of-miscellaneous-boxes/"
+      },
+      {
+        "label": "1681 disposition listing",
+        "url": "https://manuscripts.nls.uk/subjects/408?filter_fields%5B%5D=primary_type&filter_values%5B%5D=archival_object&page=8"
       }
     ]
   },
@@ -14722,6 +14739,723 @@
       {
         "label": "April 5, 1783 request for his two sons, printed page 14",
         "url": "https://electricscotland.com/history/america/amerimanuscript34greauoft.pdf#page=506"
+      }
+    ]
+  },
+  "john-hay-first-marquess": {
+    "name": "John Hay, first Marquess of Tweeddale",
+    "facts": [],
+    "parents": [
+      "john-hay-first-earl",
+      "jean-seton"
+    ],
+    "spouses": [],
+    "children": [
+      "alexander-hay-lawfield"
+    ],
+    "notes": [
+      "In his autobiography John places his birth at Yester in 1626. His mother died eight days later."
+    ],
+    "sources": [
+      {
+        "label": "Childhood, p. 65",
+        "url": "https://deriv.nls.uk/dcn23/1271/7983/127179830.23.pdf#page=76"
+      },
+      {
+        "label": "Courtship, p. 67",
+        "url": "https://deriv.nls.uk/dcn23/1271/7983/127179830.23.pdf#page=78"
+      },
+      {
+        "label": "Marriage and household, p. 75",
+        "url": "https://deriv.nls.uk/dcn23/1271/7983/127179830.23.pdf#page=86"
+      },
+      {
+        "label": "Biographical entry",
+        "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography%2C_1885-1900/Hay%2C_John_%281626-1697%29"
+      }
+    ]
+  },
+  "john-hay-first-earl": {
+    "name": "John Hay, first Earl of Tweeddale",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "jean-seton"
+    ],
+    "children": [
+      "john-hay-first-marquess"
+    ],
+    "sources": [
+      {
+        "label": "Childhood, p. 65",
+        "url": "https://deriv.nls.uk/dcn23/1271/7983/127179830.23.pdf#page=76"
+      },
+      {
+        "label": "Courtship, p. 67",
+        "url": "https://deriv.nls.uk/dcn23/1271/7983/127179830.23.pdf#page=78"
+      },
+      {
+        "label": "Marriage and household, p. 75",
+        "url": "https://deriv.nls.uk/dcn23/1271/7983/127179830.23.pdf#page=86"
+      },
+      {
+        "label": "Biographical entry",
+        "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography%2C_1885-1900/Hay%2C_John_%281626-1697%29"
+      }
+    ]
+  },
+  "jean-seton": {
+    "name": "Jean Seton",
+    "facts": [],
+    "parents": [
+      "alexander-seton-dunfermline"
+    ],
+    "spouses": [
+      "john-hay-first-earl"
+    ],
+    "children": [
+      "john-hay-first-marquess"
+    ],
+    "sources": [
+      {
+        "label": "Childhood, p. 65",
+        "url": "https://deriv.nls.uk/dcn23/1271/7983/127179830.23.pdf#page=76"
+      },
+      {
+        "label": "Courtship, p. 67",
+        "url": "https://deriv.nls.uk/dcn23/1271/7983/127179830.23.pdf#page=78"
+      },
+      {
+        "label": "Marriage and household, p. 75",
+        "url": "https://deriv.nls.uk/dcn23/1271/7983/127179830.23.pdf#page=86"
+      },
+      {
+        "label": "Biographical entry",
+        "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography%2C_1885-1900/Hay%2C_John_%281626-1697%29"
+      }
+    ]
+  },
+  "alexander-seton-dunfermline": {
+    "name": "Alexander Seton, Earl of Dunfermline",
+    "facts": [],
+    "parents": [
+      "george-lord-seton",
+      "isobel-hamilton-sanq"
+    ],
+    "spouses": [],
+    "children": [
+      "jean-seton"
+    ],
+    "notes": [
+      "Alexander appears with his father and four siblings in the 1572 family portrait. In 1603 he wrote to King James about the young Prince Charles."
+    ],
+    "sources": [
+      {
+        "label": "Original in colour",
+        "url": "https://www.nationalgalleries.org/art-and-artists/5289"
+      },
+      {
+        "label": "Gallery’s identification of the sitters",
+        "url": "https://www.nationalgalleries.org/art-and-artists/8198/george-5th-lord-seton-and-his-family-after-1572"
+      },
+      {
+        "label": "Alexander’s parentage",
+        "url": "https://deriv.nls.uk/dcn23/9572/95729930.23.pdf#page=159"
+      },
+      {
+        "label": "Dawson on Isobel",
+        "url": "https://electricscotland.com/history/articles/dawson-2024-richt-honorabill-ladies-noble-power-and-aristocratic-women-in-sixteenth-century-scotland.pdf#page=23"
+      },
+      {
+        "label": "Letter, printed pp. 55–57",
+        "url": "https://deriv.nls.uk/dcn23/9553/95531104.23.pdf#page=78"
+      }
+    ]
+  },
+  "george-lord-seton": {
+    "name": "George, Lord Seton",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "isobel-hamilton-sanq"
+    ],
+    "children": [
+      "alexander-seton-dunfermline",
+      "john-seton-portrait",
+      "robert-seton-portrait",
+      "margaret-seton-portrait",
+      "william-seton-portrait"
+    ],
+    "sources": [
+      {
+        "label": "Original in colour",
+        "url": "https://www.nationalgalleries.org/art-and-artists/5289"
+      },
+      {
+        "label": "Gallery’s identification of the sitters",
+        "url": "https://www.nationalgalleries.org/art-and-artists/8198/george-5th-lord-seton-and-his-family-after-1572"
+      },
+      {
+        "label": "Alexander’s parentage",
+        "url": "https://deriv.nls.uk/dcn23/9572/95729930.23.pdf#page=159"
+      },
+      {
+        "label": "Dawson on Isobel",
+        "url": "https://electricscotland.com/history/articles/dawson-2024-richt-honorabill-ladies-noble-power-and-aristocratic-women-in-sixteenth-century-scotland.pdf#page=23"
+      }
+    ]
+  },
+  "isobel-hamilton-sanq": {
+    "name": "Isobel Hamilton",
+    "facts": [],
+    "parents": [
+      "william-hamilton-sanq",
+      "katherine-kennedy"
+    ],
+    "spouses": [
+      "george-lord-seton"
+    ],
+    "children": [
+      "alexander-seton-dunfermline"
+    ],
+    "sources": [
+      {
+        "label": "Read the monument in translation",
+        "url": "https://deriv.nls.uk/dcn23/9572/95729930.23.pdf#page=131"
+      },
+      {
+        "label": "Attribution to Alexander",
+        "url": "https://deriv.nls.uk/dcn23/9572/95729930.23.pdf#page=126"
+      },
+      {
+        "label": "Conflicting pedigree",
+        "url": "https://ftp.thepeerage.com/p11023.htm"
+      }
+    ]
+  },
+  "john-seton-portrait": {
+    "name": "John Seton",
+    "facts": [],
+    "parents": [
+      "george-lord-seton"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "Named among George’s children in the gallery’s identification of the family portrait."
+    ],
+    "sources": [
+      {
+        "label": "Original in colour",
+        "url": "https://www.nationalgalleries.org/art-and-artists/5289"
+      },
+      {
+        "label": "Gallery’s identification of the sitters",
+        "url": "https://www.nationalgalleries.org/art-and-artists/8198/george-5th-lord-seton-and-his-family-after-1572"
+      },
+      {
+        "label": "Alexander’s parentage",
+        "url": "https://deriv.nls.uk/dcn23/9572/95729930.23.pdf#page=159"
+      },
+      {
+        "label": "Dawson on Isobel",
+        "url": "https://electricscotland.com/history/articles/dawson-2024-richt-honorabill-ladies-noble-power-and-aristocratic-women-in-sixteenth-century-scotland.pdf#page=23"
+      }
+    ]
+  },
+  "robert-seton-portrait": {
+    "name": "Robert Seton",
+    "facts": [],
+    "parents": [
+      "george-lord-seton"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "Named among George’s children in the gallery’s identification of the family portrait."
+    ],
+    "sources": [
+      {
+        "label": "Original in colour",
+        "url": "https://www.nationalgalleries.org/art-and-artists/5289"
+      },
+      {
+        "label": "Gallery’s identification of the sitters",
+        "url": "https://www.nationalgalleries.org/art-and-artists/8198/george-5th-lord-seton-and-his-family-after-1572"
+      },
+      {
+        "label": "Alexander’s parentage",
+        "url": "https://deriv.nls.uk/dcn23/9572/95729930.23.pdf#page=159"
+      },
+      {
+        "label": "Dawson on Isobel",
+        "url": "https://electricscotland.com/history/articles/dawson-2024-richt-honorabill-ladies-noble-power-and-aristocratic-women-in-sixteenth-century-scotland.pdf#page=23"
+      }
+    ]
+  },
+  "margaret-seton-portrait": {
+    "name": "Margaret Seton",
+    "facts": [],
+    "parents": [
+      "george-lord-seton"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "Named among George’s children in the gallery’s identification of the family portrait."
+    ],
+    "sources": [
+      {
+        "label": "Original in colour",
+        "url": "https://www.nationalgalleries.org/art-and-artists/5289"
+      },
+      {
+        "label": "Gallery’s identification of the sitters",
+        "url": "https://www.nationalgalleries.org/art-and-artists/8198/george-5th-lord-seton-and-his-family-after-1572"
+      },
+      {
+        "label": "Alexander’s parentage",
+        "url": "https://deriv.nls.uk/dcn23/9572/95729930.23.pdf#page=159"
+      },
+      {
+        "label": "Dawson on Isobel",
+        "url": "https://electricscotland.com/history/articles/dawson-2024-richt-honorabill-ladies-noble-power-and-aristocratic-women-in-sixteenth-century-scotland.pdf#page=23"
+      }
+    ]
+  },
+  "william-seton-portrait": {
+    "name": "William Seton",
+    "facts": [],
+    "parents": [
+      "george-lord-seton"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "Named among George’s children in the gallery’s identification of the family portrait."
+    ],
+    "sources": [
+      {
+        "label": "Original in colour",
+        "url": "https://www.nationalgalleries.org/art-and-artists/5289"
+      },
+      {
+        "label": "Gallery’s identification of the sitters",
+        "url": "https://www.nationalgalleries.org/art-and-artists/8198/george-5th-lord-seton-and-his-family-after-1572"
+      },
+      {
+        "label": "Alexander’s parentage",
+        "url": "https://deriv.nls.uk/dcn23/9572/95729930.23.pdf#page=159"
+      },
+      {
+        "label": "Dawson on Isobel",
+        "url": "https://electricscotland.com/history/articles/dawson-2024-richt-honorabill-ladies-noble-power-and-aristocratic-women-in-sixteenth-century-scotland.pdf#page=23"
+      }
+    ]
+  },
+  "william-hamilton-sanq": {
+    "name": "Sir William Hamilton of Sanquhar",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "katherine-kennedy"
+    ],
+    "children": [
+      "isobel-hamilton-sanq"
+    ],
+    "sources": [
+      {
+        "label": "Read the monument in translation",
+        "url": "https://deriv.nls.uk/dcn23/9572/95729930.23.pdf#page=131"
+      },
+      {
+        "label": "Attribution to Alexander",
+        "url": "https://deriv.nls.uk/dcn23/9572/95729930.23.pdf#page=126"
+      },
+      {
+        "label": "Conflicting pedigree",
+        "url": "https://ftp.thepeerage.com/p11023.htm"
+      }
+    ]
+  },
+  "katherine-kennedy": {
+    "name": "Katherine Kennedy",
+    "facts": [],
+    "parents": [
+      "david-kennedy-cassillis"
+    ],
+    "spouses": [
+      "quintin-mure",
+      "william-hamilton-sanq"
+    ],
+    "children": [
+      "isobel-hamilton-sanq"
+    ],
+    "sources": [
+      {
+        "label": "Kennedy family entry and charter citations",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/The_Scots_peerage%2C_volume_2._Sir_James_Balfour_Paul._1905_%28IA_scotspeeragefoun02paul%29.pdf#page=495"
+      },
+      {
+        "label": "Family epitaph",
+        "url": "https://deriv.nls.uk/dcn23/9572/95729930.23.pdf#page=131"
+      }
+    ]
+  },
+  "quintin-mure": {
+    "name": "Quintin Mure of Aird",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "katherine-kennedy"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Kennedy family entry and charter citations",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/The_Scots_peerage%2C_volume_2._Sir_James_Balfour_Paul._1905_%28IA_scotspeeragefoun02paul%29.pdf#page=495"
+      },
+      {
+        "label": "Family epitaph",
+        "url": "https://deriv.nls.uk/dcn23/9572/95729930.23.pdf#page=131"
+      }
+    ]
+  },
+  "david-kennedy-cassillis": {
+    "name": "David Kennedy, first Earl of Cassillis",
+    "facts": [],
+    "parents": [
+      "john-lord-kennedy"
+    ],
+    "spouses": [
+      "agnes-borthwick"
+    ],
+    "children": [
+      "katherine-kennedy"
+    ],
+    "notes": [
+      "The July 1489 charters identify David as John’s son and Agnes as David’s wife. They leave Katherine’s maternity unresolved."
+    ],
+    "sources": [
+      {
+        "label": "List of charters",
+        "url": "https://deriv.nls.uk/dcn23/9501/95011913.23.pdf#page=27"
+      },
+      {
+        "label": "Account of the Balgra settlement",
+        "url": "https://deriv.nls.uk/dcn23/9501/95011913.23.pdf#page=36"
+      }
+    ]
+  },
+  "agnes-borthwick": {
+    "name": "Agnes Borthwick",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "david-kennedy-cassillis"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "List of charters",
+        "url": "https://deriv.nls.uk/dcn23/9501/95011913.23.pdf#page=27"
+      },
+      {
+        "label": "Account of the Balgra settlement",
+        "url": "https://deriv.nls.uk/dcn23/9501/95011913.23.pdf#page=36"
+      }
+    ]
+  },
+  "john-lord-kennedy": {
+    "name": "John, Lord Kennedy",
+    "facts": [],
+    "parents": [
+      "gilbert-kennedy-dunure"
+    ],
+    "spouses": [],
+    "children": [
+      "david-kennedy-cassillis"
+    ],
+    "notes": [
+      "The published charter account identifies Gilbert as his father. The family history attributes John to Gilbert’s first marriage with Katherine Maxwell."
+    ],
+    "sources": [
+      {
+        "label": "Family account, children and charter",
+        "url": "https://deriv.nls.uk/dcn23/9489/94894897.23.pdf#page=29"
+      },
+      {
+        "label": "Succession and John's use of the title",
+        "url": "https://deriv.nls.uk/dcn23/9489/94894897.23.pdf#page=32"
+      }
+    ]
+  },
+  "gilbert-kennedy-dunure": {
+    "name": "Gilbert Kennedy of Dunure",
+    "facts": [],
+    "parents": [
+      "james-kennedy-dalrymple",
+      "mary-stewart-dalrymple"
+    ],
+    "spouses": [],
+    "children": [
+      "john-lord-kennedy"
+    ],
+    "sources": [
+      {
+        "label": "Royal charter abstract",
+        "url": "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD25%2F1%2F28"
+      },
+      {
+        "label": "Boardman on charter dates",
+        "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/504/Stephen%20Boardman%20PhD%20thesis.pdf?isAllowed=y&sequence=7#page=18"
+      },
+      {
+        "label": "Kennedy family account",
+        "url": "https://deriv.nls.uk/dcn23/9489/94894897.23.pdf#page=29"
+      },
+      {
+        "label": "Brennan on the 1408 succession",
+        "url": "https://theses.gla.ac.uk/70978/1/2019brennanphd.pdf#page=36"
+      }
+    ]
+  },
+  "john-kennedy-1408": {
+    "name": "John Kennedy",
+    "facts": [],
+    "parents": [
+      "james-kennedy-dalrymple",
+      "mary-stewart-dalrymple"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "One of the three sons identified in the account of the 1408 succession agreement."
+    ],
+    "sources": [
+      {
+        "label": "Royal charter abstract",
+        "url": "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD25%2F1%2F28"
+      },
+      {
+        "label": "Boardman on charter dates",
+        "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/504/Stephen%20Boardman%20PhD%20thesis.pdf?isAllowed=y&sequence=7#page=18"
+      },
+      {
+        "label": "Kennedy family account",
+        "url": "https://deriv.nls.uk/dcn23/9489/94894897.23.pdf#page=29"
+      },
+      {
+        "label": "Brennan on the 1408 succession",
+        "url": "https://theses.gla.ac.uk/70978/1/2019brennanphd.pdf#page=36"
+      }
+    ]
+  },
+  "james-kennedy-1408": {
+    "name": "James Kennedy",
+    "facts": [],
+    "parents": [
+      "james-kennedy-dalrymple",
+      "mary-stewart-dalrymple"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "One of the three sons identified in the account of the 1408 succession agreement."
+    ],
+    "sources": [
+      {
+        "label": "Royal charter abstract",
+        "url": "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD25%2F1%2F28"
+      },
+      {
+        "label": "Boardman on charter dates",
+        "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/504/Stephen%20Boardman%20PhD%20thesis.pdf?isAllowed=y&sequence=7#page=18"
+      },
+      {
+        "label": "Kennedy family account",
+        "url": "https://deriv.nls.uk/dcn23/9489/94894897.23.pdf#page=29"
+      },
+      {
+        "label": "Brennan on the 1408 succession",
+        "url": "https://theses.gla.ac.uk/70978/1/2019brennanphd.pdf#page=36"
+      }
+    ]
+  },
+  "james-kennedy-dalrymple": {
+    "name": "James Kennedy of Dunure",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "mary-stewart-dalrymple"
+    ],
+    "children": [
+      "gilbert-kennedy-dunure",
+      "john-kennedy-1408",
+      "james-kennedy-1408"
+    ],
+    "sources": [
+      {
+        "label": "Royal charter abstract",
+        "url": "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD25%2F1%2F28"
+      },
+      {
+        "label": "Boardman on charter dates",
+        "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/504/Stephen%20Boardman%20PhD%20thesis.pdf?isAllowed=y&sequence=7#page=18"
+      },
+      {
+        "label": "Kennedy family account",
+        "url": "https://deriv.nls.uk/dcn23/9489/94894897.23.pdf#page=29"
+      },
+      {
+        "label": "Brennan on the 1408 succession",
+        "url": "https://theses.gla.ac.uk/70978/1/2019brennanphd.pdf#page=36"
+      }
+    ]
+  },
+  "mary-stewart-dalrymple": {
+    "name": "Mary Stewart",
+    "facts": [],
+    "parents": [
+      "robert-iii-scotland"
+    ],
+    "spouses": [
+      "james-kennedy-dalrymple"
+    ],
+    "children": [
+      "gilbert-kennedy-dunure",
+      "john-kennedy-1408",
+      "james-kennedy-1408"
+    ],
+    "notes": [
+      "In the January 1405/06 charter granting Dalrymple to Mary and her husband, Robert III identifies Mary as his daughter."
+    ],
+    "sources": [
+      {
+        "label": "Royal charter abstract",
+        "url": "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD25%2F1%2F28"
+      },
+      {
+        "label": "Boardman on charter dates",
+        "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/504/Stephen%20Boardman%20PhD%20thesis.pdf?isAllowed=y&sequence=7#page=18"
+      },
+      {
+        "label": "Kennedy family account",
+        "url": "https://deriv.nls.uk/dcn23/9489/94894897.23.pdf#page=29"
+      },
+      {
+        "label": "Brennan on the 1408 succession",
+        "url": "https://theses.gla.ac.uk/70978/1/2019brennanphd.pdf#page=36"
+      }
+    ]
+  },
+  "robert-iii-scotland": {
+    "name": "Robert III of Scotland",
+    "facts": [],
+    "parents": [
+      "robert-ii-scotland"
+    ],
+    "spouses": [],
+    "children": [
+      "mary-stewart-dalrymple"
+    ],
+    "sources": [
+      {
+        "label": "1318 succession statute",
+        "url": "https://www.rps.ac.uk/search.php?action=print&filename=roberti_trans&id=305&type=trans"
+      },
+      {
+        "label": "1371 declaration",
+        "url": "https://www.rps.ac.uk/search.php?action=print&filename=robertii_trans&id=1271&type=trans"
+      }
+    ]
+  },
+  "robert-ii-scotland": {
+    "name": "Robert II of Scotland",
+    "facts": [],
+    "parents": [
+      "marjory-bruce",
+      "walter-stewart"
+    ],
+    "spouses": [],
+    "children": [
+      "robert-iii-scotland"
+    ],
+    "sources": [
+      {
+        "label": "1318 succession statute",
+        "url": "https://www.rps.ac.uk/search.php?action=print&filename=roberti_trans&id=305&type=trans"
+      },
+      {
+        "label": "1371 declaration",
+        "url": "https://www.rps.ac.uk/search.php?action=print&filename=robertii_trans&id=1271&type=trans"
+      }
+    ]
+  },
+  "marjory-bruce": {
+    "name": "Marjory Bruce",
+    "facts": [],
+    "parents": [
+      "robert-i-scotland"
+    ],
+    "spouses": [
+      "walter-stewart"
+    ],
+    "children": [
+      "robert-ii-scotland"
+    ],
+    "sources": [
+      {
+        "label": "1318 succession statute",
+        "url": "https://www.rps.ac.uk/search.php?action=print&filename=roberti_trans&id=305&type=trans"
+      },
+      {
+        "label": "1371 declaration",
+        "url": "https://www.rps.ac.uk/search.php?action=print&filename=robertii_trans&id=1271&type=trans"
+      }
+    ]
+  },
+  "walter-stewart": {
+    "name": "Walter Stewart, Steward of Scotland",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "marjory-bruce"
+    ],
+    "children": [
+      "robert-ii-scotland"
+    ],
+    "sources": [
+      {
+        "label": "1318 succession statute",
+        "url": "https://www.rps.ac.uk/search.php?action=print&filename=roberti_trans&id=305&type=trans"
+      },
+      {
+        "label": "1371 declaration",
+        "url": "https://www.rps.ac.uk/search.php?action=print&filename=robertii_trans&id=1271&type=trans"
+      }
+    ]
+  },
+  "robert-i-scotland": {
+    "name": "Robert I of Scotland",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "marjory-bruce"
+    ],
+    "sources": [
+      {
+        "label": "1318 succession statute",
+        "url": "https://www.rps.ac.uk/search.php?action=print&filename=roberti_trans&id=305&type=trans"
+      },
+      {
+        "label": "1371 declaration",
+        "url": "https://www.rps.ac.uk/search.php?action=print&filename=robertii_trans&id=1271&type=trans"
+      },
+      {
+        "label": "Manuscript image, Latin and English translation",
+        "url": "https://www.gla.ac.uk/news/archiveofnews/2013/june/headline_279405_en.html"
       }
     ]
   }
