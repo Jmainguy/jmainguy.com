@@ -3780,7 +3780,8 @@ export const family: Record<string, FamilyPerson> = {
       "The children appear here in the order recorded together in the 1910 Evans census. Alphonso was six, Elizabeth five and Susana three. Later records disagree about Alfonzo’s and Elizabeth’s birth dates, so their exact ages remain uncertain.",
       "The 1910 Evans census records Alexander and Philis in their first marriage, married seven years. Their children at home were Alphonso, six, Elizabeth, five, and Susana, three. Alfonzo’s 1922 application and Elizabeth’s 1924 application both describe their father as deceased.",
       "Susana’s census entry and Sarah’s marriage application may refer to the same daughter. Their separate profiles preserve both names while that identification remains open.",
-      "In the 1910 Evans district census, Alexander and Philis were each recorded as born in South Carolina. The same schedule gives South Carolina as the birthplace of each of their parents."
+      "In the 1910 Evans district census, Alexander and Philis were each recorded as born in South Carolina. The same schedule gives South Carolina as the birthplace of each of their parents.",
+      "Alfonzo’s 1922 marriage application gives South Carolina as the birthplace of both parents. On Elizabeth’s 1924 application the father’s birthplace appears to read Florida and the mother’s entry repeats it. Both children placed their mother’s residence in Florida when they applied."
     ]
   },
   "philis-gaskin": {
@@ -3815,7 +3816,8 @@ export const family: Record<string, FamilyPerson> = {
       "The children appear here in the order recorded together in the 1910 Evans census. Alphonso was six, Elizabeth five and Susana three. Later records disagree about Alfonzo’s and Elizabeth’s birth dates, so their exact ages remain uncertain.",
       "In Evans, Georgia, in 1910, Philis reported three children born and three living. The three at home were Alphonso, Elizabeth and Susana. The evidence leaves open whether Susana and the later Philadelphia bride Sarah were the same daughter.",
       "In their Philadelphia marriage applications two years apart, Alfonzo and Elizabeth both reported that their mother lived in Florida.",
-      "In the 1910 Evans district census, Alexander and Philis were each recorded as born in South Carolina. The same schedule gives South Carolina as the birthplace of each of their parents."
+      "In the 1910 Evans district census, Alexander and Philis were each recorded as born in South Carolina. The same schedule gives South Carolina as the birthplace of each of their parents.",
+      "Alfonzo’s 1922 marriage application gives South Carolina as the birthplace of both parents. On Elizabeth’s 1924 application the father’s birthplace appears to read Florida and the mother’s entry repeats it. Both children placed their mother’s residence in Florida when they applied."
     ]
   },
   "elizabeth-gaskin": {
@@ -7685,13 +7687,32 @@ export const family: Record<string, FamilyPerson> = {
       }
     ]
   },
+  "rose-mother-of-sarah-gaskin": {
+    "name": "Rose (mother of Sarah Gaskin)",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "sarah-gaskin"
+    ],
+    "sources": [
+      {
+        "label": "Sarah’s signed Philadelphia marriage application, August 10, 1925",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-D1P9-WSP"
+      }
+    ],
+    "notes": [
+      "Sarah named Rose as her mother and said she lived in Florida. The handwriting in the maiden-surname field is uncertain. Whether Rose and Philis, who lived with Alexander in the 1910 census, were the same woman remains unresolved."
+    ]
+  },
   "sarah-gaskin": {
     "name": "Sarah Gaskin",
     "facts": [
       "Born February 3, 1904, in Philadelphia according to her signed marriage application."
     ],
     "parents": [
-      "alexander-gaskin"
+      "alexander-gaskin",
+      "rose-mother-of-sarah-gaskin"
     ],
     "spouses": [
       "joshua-matthis"
