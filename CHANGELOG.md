@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.28](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.27...v1.16.28) (2026-12-11)
+
+
+### Bug Fixes
+
+* restore Deborah’s family links and documented vital dates ([3816e0a](https://github.com/Jmainguy/jmainguy.com/commit/3816e0ac51fcefc375623fb66e465ec947641941))
+
 ## [1.16.27](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.26...v1.16.27) (2026-12-11)
 
 
