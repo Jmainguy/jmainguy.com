@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.68](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.67...v1.15.68) (2026-12-11)
+
+
+### Bug Fixes
+
+* include Susana in the documented Evans census household ([2535116](https://github.com/Jmainguy/jmainguy.com/commit/25351165ac3eea604260ccc78c7a0be0693c6c1f))
+
 ## [1.15.67](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.66...v1.15.67) (2026-12-11)
 
 
