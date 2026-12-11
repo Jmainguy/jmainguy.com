@@ -4616,7 +4616,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "deborah-williams": {
     "name": "Deborah Williams",
-    "facts": [],
+    "facts": [
+      "Born in Florida according to her family."
+    ],
     "sources": [
       {
         "label": "Westside Gazette, June 19, 1975, Plantation High commencement",
@@ -4690,7 +4692,8 @@ export const family: Record<string, FamilyPerson> = {
       "Jonathan confirms that Julia Mae and Rosevelt were children of Corene and Charles R. Horne, making them Deborah’s maternal half-siblings.",
       "The 1975 yearbook caption on viewer image 311 names Debra Horne among three seniors in Powder Puff photo A on image 310. The family has questioned the resemblance. Her position in the photograph remains uncertain.",
       "The family places her marriage to Dallas Williams Jr. in Philadelphia. The date and license number are unverified. Philadelphia license 868079 belongs to Dallas’s parents, Dallas Williams and Vivian Lockman.",
-      "The family identifies Deborah as Dallas Williams Jr.’s third wife. The marriage application that could confirm the number of prior marriages has yet to be located."
+      "The family identifies Deborah as Dallas Williams Jr.’s third wife. The marriage application that could confirm the number of prior marriages has yet to be located.",
+      "Her family remembers Deborah as about eight when her father died in July 1966, suggesting birth around 1958. Her exact birth date remains unverified."
     ],
     "siblings": [
       "rufus-b-horne",
@@ -8327,7 +8330,9 @@ export const family: Record<string, FamilyPerson> = {
       "verdelle-deloras-horne",
       "julia-mae-horne",
       "rosevelt-horne",
-      "laura-horne-cochran"
+      "laura-horne-cochran",
+      "charles-r-horne-jr",
+      "patricia-horne"
     ],
     "sources": [
       {
@@ -8585,6 +8590,7 @@ export const family: Record<string, FamilyPerson> = {
   "boston-lewis": {
     "name": "Boston Lewis",
     "facts": [
+      "Born about 1872 in Houston County, Georgia. He was 48 in the 1920 census and 50 at his death in 1922.",
       "Died December 13, 1922 in Bleckley County, Georgia."
     ],
     "parents": [
@@ -8686,6 +8692,7 @@ export const family: Record<string, FamilyPerson> = {
   "lee-gordon-cochran": {
     "name": "Lee Gordon",
     "facts": [
+      "Born about 1877 based on age 53 in the 1930 census.",
       "Railroad laborer in Cochran in 1930."
     ],
     "parents": [],
@@ -8994,7 +9001,8 @@ export const family: Record<string, FamilyPerson> = {
   "charlie-jones-broward": {
     "name": "Charlie Jones",
     "facts": [
-      "Married Wordis Brown in Fort Pierce in 1925. Lived with Corene from 1957 until his death in July 1966, according to the court findings."
+      "Married Wordis Brown in Fort Pierce in 1925. Lived with Corene from 1957 until his death in July 1966, according to the court findings.",
+      "Died July 19, 1966, according to the Broward court judgment."
     ],
     "parents": [],
     "spouses": [
@@ -9180,7 +9188,7 @@ export const family: Record<string, FamilyPerson> = {
   "leola-arpha-jones": {
     "name": "Leola Arpha Jones",
     "facts": [
-      "Born in Fort Pierce, Florida, in September 1927. Married Osceola Chatman by June 1980.",
+      "Born in Fort Pierce, Florida. Her Social Security application record gives September 23, 1927, and the death index gives September 24, 1927.",
       "Divorced in St. Lucie County on September 30, 1997.",
       "Died June 6, 1999."
     ],
@@ -9409,7 +9417,8 @@ export const family: Record<string, FamilyPerson> = {
       "Married Pamela Janeiro Sneed in Broward County on December 14, 1987, and again on February 10, 1994."
     ],
     "parents": [
-      "charles-robert-horne"
+      "charles-robert-horne",
+      "corene-folston-horne"
     ],
     "spouses": [
       "lena-mae-horne",
@@ -9454,6 +9463,7 @@ export const family: Record<string, FamilyPerson> = {
       "deborah-williams"
     ],
     "notes": [
+      "Deborah’s family identifies Charles Jr. as her older brother named for Corene’s first husband. In the 1950 census he is the three-year-old Florida-born son of Charles R. Horne, the household head. Corene is listed as the head’s wife.",
       "The 1986 Larkdale deed names Charles R. Horne Jr. as grantor and Rufus B. Horne and Livia A. Horne as grantees.",
       "The licenses give his full name as Charles Robert Horne Jr. A December 15, 1989 divorce entry names Charles R. Horne and Pamela. The names and timing strongly support identifying them as this couple.",
       "In December 1980, Corene conveyed her interest in the Larkdale home to Charles R. Horne Jr."
@@ -10554,7 +10564,8 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [],
     "children": [],
     "siblings": [
-      "deborah-williams"
+      "deborah-williams",
+      "patricia-horne"
     ],
     "notes": [
       "Identified by the family as Deborah’s sibling. The shared parentage remains unverified.",
@@ -12283,6 +12294,21 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The 1910 census lists Susana, age three, with Alexander, Philis, Alphonso and Elizabeth in Evans, Georgia. She may be the Sarah Gaskin who married Joshua Matthis in Philadelphia. The ages, birthplaces and maternal names differ across the records. The two profiles preserve that unresolved identification."
+    ]
+  },
+  "patricia-horne": {
+    "name": "Patricia Horne",
+    "facts": [],
+    "parents": [
+      "corene-folston-horne"
+    ],
+    "spouses": [],
+    "children": [],
+    "siblings": [
+      "rufus-b-horne"
+    ],
+    "notes": [
+      "Deborah identified Patricia as her sister and recalled seeing her at their mother’s funeral. She remembered Patricia as a few years older than their brother Rufus. Her father and exact dates remain unknown."
     ]
   }
 } as Record<string, FamilyPerson>;
