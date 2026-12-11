@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.56](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.55...v1.15.56) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Dorothy’s four Naval Academy brothers together ([b427a9a](https://github.com/Jmainguy/jmainguy.com/commit/b427a9aa8b698277bbe15b5c14bd53aa6eb9470b))
+
 ## [1.15.55](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.54...v1.15.55) (2026-12-11)
 
 
