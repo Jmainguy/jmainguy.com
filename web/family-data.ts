@@ -2908,6 +2908,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Philadelphia household, 1910",
         "url": "https://www.familysearch.org/ark:/61903/1:1:MGZG-BHP"
+      },
+      {
+        "label": "1940 Philadelphia census, 2310 North Camac Street, lines 47–49",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-1383/m-t0627-03731-00426.jpg"
+      },
+      {
+        "label": "Herbert Lockman’s signed 1942 draft registration",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-DZWZ-64"
       }
     ],
     "parents": [
@@ -2924,7 +2932,8 @@ export const family: Record<string, FamilyPerson> = {
       "martha-lockman"
     ],
     "notes": [
-      "The 1910 census records Blanche as Herbert’s wife. On his 1914 marriage application to Nannie Lewis, Herbert reported no prior marriage. The records agree on Herbert and Blanche’s household, while their civil marriage remains unresolved."
+      "The 1910 census records Blanche as Herbert’s wife. On his 1914 marriage application to Nannie Lewis, Herbert reported no prior marriage. The records agree on Herbert and Blanche’s household, while their civil marriage remains unresolved.",
+      "Herbert, Nannie and Herbert’s granddaughter Vivian lived at 2310 North Camac Street in 1940. Herbert’s 1942 draft card still gives that address and names Nannie as his contact."
     ]
   },
   "blanche-little": {
@@ -3136,6 +3145,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "August 1967 Philadelphia telephone directory, Library of Congress",
         "url": "https://www.loc.gov/item/usteledirec08183/"
+      },
+      {
+        "label": "1940 Philadelphia census, 2310 North Camac Street, lines 47–49",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-1383/m-t0627-03731-00426.jpg"
       }
     ],
     "parents": [
@@ -3161,7 +3174,9 @@ export const family: Record<string, FamilyPerson> = {
       "The Guardian records Vivian speaking at the September 1967 Women Strike for Peace rally in Washington in support of her son Ronald.",
       "The Berkeley Barb quoted Vivian speaking outside the Presidio on November 12, 1967. The Lockman Defense Committee’s handbill announced that rally.",
       "In May 1968 Vivian accepted a certificate honoring Ronald at a Berkeley rally. The Cedar Rapids Gazette identified her by name in its report the next day.",
-      "The August 1967 Philadelphia directory lists Dallas Williams and Ronald Williams at the family’s 3323 West Cumberland Street address with the same telephone number. The Dallas listing gives no generational suffix."
+      "The August 1967 Philadelphia directory lists Dallas Williams and Ronald Williams at the family’s 3323 West Cumberland Street address with the same telephone number. The Dallas listing gives no generational suffix.",
+      "In 1930 four-year-old Vivian lived in Brooklyn with Jennie and Clifton Lockman in Thomas Spenser’s household. The census describes Jennie as a housekeeper. Vivian’s Social Security record names her father as William Bass and also identifies her as Vivian Charlotte Bass.",
+      "Her grandfather Herbert gave the information for the 1940 Philadelphia census. He identified Vivian, fourteen, as his granddaughter. She was attending school, had completed seventh grade and had lived at 2310 North Camac Street in both 1935 and 1940."
     ]
   },
   "clifton-lockman": {
@@ -3183,7 +3198,10 @@ export const family: Record<string, FamilyPerson> = {
       "jennie-lockman"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "On June 30, 1942, eighteen-year-old Clifton registered for the draft at 2310 North Camac Street. He named Mrs. Nannie Lockman at the same address and reported working at Acme Wire Company, 2151 North Warnock Street."
+    ]
   },
   "edward-williams": {
     "name": "Edward Williams",
@@ -7349,7 +7367,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Philadelphia marriage, March 17, 1914",
         "url": "https://www.familysearch.org/ark:/61903/1:1:Q299-FJMC"
+      },
+      {
+        "label": "1940 Philadelphia census, 2310 North Camac Street, lines 47–49",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-1383/m-t0627-03731-00426.jpg"
+      },
+      {
+        "label": "Herbert Lockman’s signed 1942 draft registration",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-DZWZ-64"
       }
+    ],
+    "notes": [
+      "Herbert, Nannie and Herbert’s granddaughter Vivian lived at 2310 North Camac Street in 1940. Herbert’s 1942 draft card still gives that address and names Nannie as his contact."
     ]
   },
   "thomas-lewis-nannie": {
