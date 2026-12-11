@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.29](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.28...v1.16.29) (2026-12-11)
+
+
+### Bug Fixes
+
+* reconcile dated records for George, Laura and Leola ([3d6f96f](https://github.com/Jmainguy/jmainguy.com/commit/3d6f96fa6131185ac763c4cb5161005a22680f58))
+
 ## [1.16.28](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.27...v1.16.28) (2026-12-11)
 
 
