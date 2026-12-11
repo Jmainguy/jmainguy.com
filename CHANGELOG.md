@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.98](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.97...v1.15.98) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Peter Nicholas Maingy’s stake in the Rose ([c4fb206](https://github.com/Jmainguy/jmainguy.com/commit/c4fb20676194c624a6b9991f79dd98c40f5af777))
+
 ## [1.15.97](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.96...v1.15.97) (2026-12-11)
 
 
