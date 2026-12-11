@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.137](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.136...v1.15.137) (2026-12-11)
+
+
+### Bug Fixes
+
+* include six Le Mesurier children documented in Guernsey ([1d84356](https://github.com/Jmainguy/jmainguy.com/commit/1d84356eb5951aab689f7531bd4d31835a4a7720))
+
 ## [1.15.136](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.135...v1.15.136) (2026-12-11)
 
 
