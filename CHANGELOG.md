@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.50](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.49...v1.15.50) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the Brockville census on every Robins household profile ([382d4e4](https://github.com/Jmainguy/jmainguy.com/commit/382d4e404fcd5f990e5a28f7a188140b70c663d1))
+
 ## [1.15.49](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.48...v1.15.49) (2026-12-11)
 
 
