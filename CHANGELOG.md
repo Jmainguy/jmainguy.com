@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.108](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.107...v1.15.108) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Elizabeth Gaskin’s Philadelphia census households ([e027c7b](https://github.com/Jmainguy/jmainguy.com/commit/e027c7b049aa73f8f534734eb678c3ded1c9237e))
+
 ## [1.15.107](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.106...v1.15.107) (2026-12-11)
 
 
