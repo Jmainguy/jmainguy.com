@@ -5737,7 +5737,9 @@ export const family: Record<string, FamilyPerson> = {
     "name": "Louisa Martha Attwood",
     "facts": [
       "Birth registered in Clifton in 1867 (6a, page 143), mother’s maiden surname Boyer.",
-      "Baptized March 31, 1867 at St Philip and Jacob, Bristol."
+      "Baptized March 31, 1867 at St Philip and Jacob, Bristol.",
+      "Died April 18, 1921 in Ottawa.",
+      "Buried April 20, 1921 at Beechwood Cemetery."
     ],
     "parents": [
       "aaron-purnell-attwood",
@@ -5807,7 +5809,7 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The baptism names both parents. Her birth registration supplies Boyer as her mother’s maiden surname.",
-      "Louisa returned from Liverpool to Quebec on the Minnedosa in June 1920. Her death registration records her death in Ottawa on April 18, 1921 and burial at Beechwood Cemetery on April 20.",
+      "Ontario death registration 10175 records her under the spelling Louisa Martha Robbins.",
       "The May 8, 1909 Virginian passenger index places Mrs. Robins, 41, on the same manifest page as S. J., G. L., Ralph and M. L. Robins (film T-4760, page 010-00J). The five appear together by name in Brockville in 1911. These records strongly identify the passenger as Louisa, despite the one-year difference from her registered age.",
       "The Minnedosa reached Quebec from Liverpool on June 27, 1920. Her father Aaron had died in Bristol on March 14. Her eastbound sailing, travelling companions and reason for the visit remain unverified.",
       "The cabin passenger index lists Louisa Robins, age 52, with Montreal, Quebec, as her destination and ticket number 341. The first two columns point to manifest page 5, line 17. The index records her destination at booking. It gives no onward itinerary."
