@@ -4737,7 +4737,7 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "Recorded as H. Vascoe Clanton in 1940. His reported age was 43. Buddy’s genealogy gives 1898 as his birth year.",
       "On April 8, 1940, Thelma reported that Vasco sharecropped near Hahira. The family rented its Boyett Road home for $2 a month. The owner of the fields is unknown.",
-      "A 1964 service-award photograph identifies Henry V. Clanton, a Broward County Port Authority maintenance employee, as the first man on the left in the front row. The caption gives no age or relatives to establish that the employee was Vasco.",
+      "A 1964 service-award photograph identifies Henry V. Clanton, a Broward County Port Authority maintenance employee, as the first man on the left in the front row. Jonathan Mainguy’s father confirmed that Vasco worked at the port and identified him as the man in this photograph.",
       "The Clanton genealogy identifies Allene Clanton as Vasco’s sister. The Berrien marriage register independently records her marriage to B.S. Johnson on December 26, 1909. That entry gives no parents or siblings.",
       "Family research identifies Leland Clanton as Vasco’s brother. Berrien County recorded Leland’s marriage to Hattie E. Coppage on June 25, 1916. The marriage index establishes the couple; it gives no sibling relationship.",
       "The August 1948 Fort Lauderdale telephone directory lists H. V. and Hazel at 93 Dr Kennedy Homes. By the December 1948 edition, both are listed at 920 SW 17th Street. The August 1949 edition repeats that address. Thelma does not appear in these entries."
