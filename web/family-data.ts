@@ -7829,14 +7829,21 @@ export const family: Record<string, FamilyPerson> = {
   "vonnie-harris-clanton": {
     "name": "Vonnie Harris Clanton",
     "facts": [
-      "Born December 26, 1915."
+      "Born December 26, 1915.",
+      "Died August 6, 2006 in Berrien County, Georgia."
     ],
     "parents": [
       "paul-mathew-clanton",
       "pauline-harris-clanton"
     ],
-    "spouses": [],
-    "children": [],
+    "spouses": [
+      "jewel-parker-clanton"
+    ],
+    "children": [
+      "wayne-clanton",
+      "sandra-clanton",
+      "sharon-clanton"
+    ],
     "sources": [
       {
         "label": "Buddy Clanton, Descendants of John Clanton (2011)",
@@ -7903,14 +7910,21 @@ export const family: Record<string, FamilyPerson> = {
   "doris-ann-clanton": {
     "name": "Doris Ann Clanton",
     "facts": [
-      "Born July 24, 1920."
+      "Born July 24, 1920.",
+      "Died August 24, 2016 in Quitman, Georgia."
     ],
     "parents": [
       "paul-mathew-clanton",
       "pauline-harris-clanton"
     ],
-    "spouses": [],
-    "children": [],
+    "spouses": [
+      "carlton-dever-giddens"
+    ],
+    "children": [
+      "jimmy-giddens",
+      "carla-jean-giddens",
+      "carolyn-giddens"
+    ],
     "sources": [
       {
         "label": "Buddy Clanton, Descendants of John Clanton (2011)",
@@ -8051,14 +8065,21 @@ export const family: Record<string, FamilyPerson> = {
   "inez-clanton": {
     "name": "Inez Clanton",
     "facts": [
-      "Born February 7, 1931."
+      "Born February 7, 1931.",
+      "Married L.T. Sellars on September 12, 1954 according to the family history.",
+      "Died May 18, 2010 in Valdosta, Georgia."
     ],
     "parents": [
       "paul-mathew-clanton",
       "pauline-harris-clanton"
     ],
-    "spouses": [],
-    "children": [],
+    "spouses": [
+      "lt-sellars"
+    ],
+    "children": [
+      "terry-sellars",
+      "lori-ann-sellars"
+    ],
     "sources": [
       {
         "label": "Buddy Clanton, Descendants of John Clanton (2011)",
@@ -8083,6 +8104,253 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "She worked in school nutrition for Lowndes County. Her obituary names her husband L.T. Sellars and their children Terry and Lori."
+    ]
+  },
+  "terry-sellars": {
+    "name": "Terry Sellars",
+    "facts": [
+      "Born 1955 according to the Clanton family history."
+    ],
+    "parents": [
+      "inez-clanton",
+      "lt-sellars"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Inez obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/inez-clanton-sellars"
+      }
+    ]
+  },
+  "lori-ann-sellars": {
+    "name": "Lori Ann Sellars",
+    "facts": [
+      "Born 1968 according to the Clanton family history."
+    ],
+    "parents": [
+      "inez-clanton",
+      "lt-sellars"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Inez obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/inez-clanton-sellars"
+      }
+    ]
+  },
+  "lt-sellars": {
+    "name": "L.T. Sellars",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "inez-clanton"
+    ],
+    "children": [
+      "terry-sellars",
+      "lori-ann-sellars"
+    ],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Inez obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/inez-clanton-sellars"
+      }
+    ]
+  },
+  "jimmy-giddens": {
+    "name": "Jimmy Giddens",
+    "facts": [
+      "Born 1939 according to the Clanton family history."
+    ],
+    "parents": [
+      "doris-ann-clanton",
+      "carlton-dever-giddens"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Doris obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/doris-clanton-giddens"
+      }
+    ]
+  },
+  "carla-jean-giddens": {
+    "name": "Carla Jean Giddens",
+    "facts": [
+      "Born 1943 according to the Clanton family history."
+    ],
+    "parents": [
+      "doris-ann-clanton",
+      "carlton-dever-giddens"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Doris obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/doris-clanton-giddens"
+      }
+    ]
+  },
+  "carolyn-giddens": {
+    "name": "Carolyn Giddens",
+    "facts": [
+      "Born 1948 according to the Clanton family history."
+    ],
+    "parents": [
+      "doris-ann-clanton",
+      "carlton-dever-giddens"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Doris obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/doris-clanton-giddens"
+      }
+    ]
+  },
+  "carlton-dever-giddens": {
+    "name": "Carlton Dever Giddens",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "doris-ann-clanton"
+    ],
+    "children": [
+      "jimmy-giddens",
+      "carla-jean-giddens",
+      "carolyn-giddens"
+    ],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Doris obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/doris-clanton-giddens"
+      }
+    ],
+    "notes": [
+      "Doris’s 2016 obituary identifies Carlton as her former husband."
+    ]
+  },
+  "wayne-clanton": {
+    "name": "Wayne Clanton",
+    "facts": [
+      "Born 1948 according to the Clanton family history."
+    ],
+    "parents": [
+      "vonnie-harris-clanton",
+      "jewel-parker-clanton"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Vonnie obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      }
+    ]
+  },
+  "sandra-clanton": {
+    "name": "Sandra Clanton",
+    "facts": [
+      "Born 1949 according to the Clanton family history."
+    ],
+    "parents": [
+      "vonnie-harris-clanton",
+      "jewel-parker-clanton"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Vonnie obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      }
+    ]
+  },
+  "sharon-clanton": {
+    "name": "Sharon Clanton",
+    "facts": [
+      "Born 1953 according to the Clanton family history."
+    ],
+    "parents": [
+      "vonnie-harris-clanton",
+      "jewel-parker-clanton"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Vonnie obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      }
+    ]
+  },
+  "jewel-parker-clanton": {
+    "name": "Jewel Parker Clanton",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "vonnie-harris-clanton"
+    ],
+    "children": [
+      "wayne-clanton",
+      "sandra-clanton",
+      "sharon-clanton"
+    ],
+    "sources": [
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "Vonnie obituary, McLane Funeral Services",
+        "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      }
     ]
   }
 } as Record<string, FamilyPerson>;
