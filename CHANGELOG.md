@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.89](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.88...v1.15.89) (2026-12-11)
+
+
+### Bug Fixes
+
+* link Herbert Mainguy to his family’s railway manifest ([f2056ce](https://github.com/Jmainguy/jmainguy.com/commit/f2056cec5e1c2b4e2e07069ee1c9e98feb7f8281))
+
 ## [1.15.88](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.87...v1.15.88) (2026-12-11)
 
 
