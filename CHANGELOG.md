@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.70](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.69...v1.15.70) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the Lockman parents in Philadelphia records ([25bced1](https://github.com/Jmainguy/jmainguy.com/commit/25bced1d998de32a7677050bef02418075675882))
+
 ## [1.15.69](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.68...v1.15.69) (2026-12-11)
 
 
