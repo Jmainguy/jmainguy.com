@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.94](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.93...v1.15.94) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the Williams biography and Horne family records ([a8d026e](https://github.com/Jmainguy/jmainguy.com/commit/a8d026eac20036dd27d4edf42e3727d6ffb599ae))
+
 ## [1.15.93](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.92...v1.15.93) (2026-12-11)
 
 
