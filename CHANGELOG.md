@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.40](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.39...v1.15.40) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Gertrude Mainguy’s family and Ottawa civil service career ([233ad8a](https://github.com/Jmainguy/jmainguy.com/commit/233ad8a27bc30d952fef98e5320dfb696512b834))
+
 ## [1.15.39](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.38...v1.15.39) (2026-12-11)
 
 
