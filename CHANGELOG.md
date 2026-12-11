@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.14](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.13...v1.15.14) (2026-12-11)
+
+
+### Bug Fixes
+
+* show the census evidence for the Creel households and uncertain childhood identification ([ecd9cfb](https://github.com/Jmainguy/jmainguy.com/commit/ecd9cfbd1efbc49f35c8915d2d894f2c6b1b79a2))
+
 ## [1.15.13](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.12...v1.15.13) (2026-12-11)
 
 
