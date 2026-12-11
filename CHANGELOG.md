@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.20](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.19...v1.15.20) (2026-12-11)
+
+
+### Bug Fixes
+
+* link Charles Horne Jr.’s marriages and Arpha Chatman’s divorce evidence ([4c7b6f2](https://github.com/Jmainguy/jmainguy.com/commit/4c7b6f2b7ffe4c4e9079fb3e2d79697510f53a03))
+
 ## [1.15.19](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.18...v1.15.19) (2026-12-11)
 
 
