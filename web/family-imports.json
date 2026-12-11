@@ -1041,9 +1041,19 @@
     ],
     "sources": [
       {
+        "label": "Mary Maingy, administration with will annexed, PROB 11/1753/149",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D188719"
+      },
+      {
         "label": "Mainguy.ca — pierre chart, page 1",
         "url": "http://mainguy.ca/mainguy_website_new/gy_genealogy/pierre%20gi%205%20gen.pdf"
       }
+    ],
+    "siblings": [
+      "mary-maingy-will-1817"
+    ],
+    "notes": [
+      "Mary’s 1817 will names her brother Peter. The 1829 grant names Peter’s son Peter Nicholas as her nephew."
     ]
   },
   "pierre-12": {
@@ -1087,9 +1097,16 @@
     "children": [],
     "sources": [
       {
+        "label": "Mary Maingy, administration with will annexed, PROB 11/1753/149",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D188719"
+      },
+      {
         "label": "Mainguy.ca — pierre chart, page 1",
         "url": "http://mainguy.ca/mainguy_website_new/gy_genealogy/pierre%20gi%205%20gen.pdf"
       }
+    ],
+    "notes": [
+      "The chart gives this Mary’s death as 1768. A Mary who also named brothers Peter and Nicholas signed a will in 1817. Their identities cannot be reconciled on the available dates."
     ]
   },
   "pierre-14": {
@@ -14628,6 +14645,28 @@
       {
         "label": "St Andrews life of James Lumsden",
         "url": "https://www.st-andrews.ac.uk/history/ssne/item.php?id=3003"
+      }
+    ]
+  },
+  "mary-maingy-will-1817": {
+    "name": "Mary Maingy",
+    "facts": [
+      "Signed her will on September 29, 1817. Administration with the will annexed was granted in London on March 9, 1829."
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "siblings": [
+      "pierre-11"
+    ],
+    "notes": [
+      "Mary named Peter and Nicholas Maingy as her brothers. Her nephew Peter Nicholas Maingy, son of Peter, administered her estate after the executor died.",
+      "The family chart gives 1768 as the death year of a Mary in this sibling group. That date conflicts with the 1817 will. The testator’s parents and the identity of her brother Nicholas among the chart entries remain unresolved."
+    ],
+    "sources": [
+      {
+        "label": "Mary Maingy, administration with will annexed, PROB 11/1753/149",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D188719"
       }
     ]
   }

@@ -63,7 +63,7 @@ for (const [id, additions] of Object.entries(anstruthers)) {
   const person = output[id] ??= structuredClone(base[id] ?? {
     name: additions.name, facts: [], parents: [], spouses: [], children: []
   });
-  for (const field of ['parents', 'spouses', 'facts', 'notes']) {
+  for (const field of ['parents', 'spouses', 'siblings', 'facts', 'notes']) {
     if (additions[field]) person[field] = unique([...(person[field] ?? []), ...additions[field]]);
   }
   person.sources = [...additions.sources, ...(person.sources ?? []).filter(
