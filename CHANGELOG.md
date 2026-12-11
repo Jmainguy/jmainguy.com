@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.107](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.106...v1.15.107) (2026-12-11)
+
+
+### Bug Fixes
+
+* distinguish Dallas Williams union filings from term dates ([6fabd1e](https://github.com/Jmainguy/jmainguy.com/commit/6fabd1e2a69c539bc548e69e6a271a39442c09ce))
+
 ## [1.15.106](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.105...v1.15.106) (2026-12-11)
 
 
