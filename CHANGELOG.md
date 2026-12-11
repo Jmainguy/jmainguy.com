@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.101](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.100...v1.15.101) (2026-12-11)
+
+
+### Bug Fixes
+
+* reunite the six Seton children and document McLeod’s verdict ([42324d2](https://github.com/Jmainguy/jmainguy.com/commit/42324d290f9254a0bc245b302b8f2eb659fe1304))
+
 ## [1.15.100](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.99...v1.15.100) (2026-12-11)
 
 
