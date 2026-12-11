@@ -4749,10 +4749,6 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/"
       },
       {
-        "label": "Bristol baptism",
-        "url": "https://www.familysearch.org/ark:/61903/1:1:XT31-SNR"
-      },
-      {
         "label": "1891 census",
         "url": "https://www.familysearch.org/ark:/61903/1:1:4K94-RT2"
       },
@@ -4775,13 +4771,26 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Canadian vessel index for 1920, item 7098",
         "url": "https://www.bac-lac.gc.ca/eng/discover/immigration/immigration-records/passenger-lists/passenger-lists-1865-1922/Pages/list.aspx?Year=1920"
+      },
+      {
+        "label": "Minnedosa voyage 15 cover, Library and Archives Canada, T-16189, image 92",
+        "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_t16189/92"
+      },
+      {
+        "label": "Cabin passenger index, Louisa Robins, first row, image 152",
+        "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_t16189/152"
+      },
+      {
+        "label": "View the passenger index image",
+        "url": "/records/mainguy/minnedosa-1920-louisa-robins-index.jpg"
       }
     ],
     "notes": [
       "Baptized March 31, 1867 at St Philip and Jacob, Bristol. The baptism names both parents. Her birth registration supplies Boyer as her mother’s maiden surname.",
       "Louisa returned from Liverpool to Quebec on the Minnedosa in June 1920. Her death registration records her death in Ottawa on April 18, 1921 and burial at Beechwood Cemetery on April 20.",
       "The May 8, 1909 Virginian passenger index places Mrs. Robins, 41, on the same manifest page as S. J., G. L., Ralph and M. L. Robins (film T-4760, page 010-00J). The five appear together by name in Brockville in 1911. These records strongly identify the passenger as Louisa, despite the one-year difference from her registered age.",
-      "The Minnedosa reached Quebec from Liverpool on June 27, 1920. Her father Aaron had died in Bristol on March 14. Her eastbound sailing, travelling companions and reason for the visit remain unverified."
+      "The Minnedosa reached Quebec from Liverpool on June 27, 1920. Her father Aaron had died in Bristol on March 14. Her eastbound sailing, travelling companions and reason for the visit remain unverified.",
+      "The cabin passenger index lists Louisa Robins, age 52, with Montreal, Quebec, as her destination and ticket number 341. The first two columns point to manifest page 5, line 17. The index records her destination at booking. It gives no onward itinerary."
     ]
   },
   "ralph-gladstone-robins": {
