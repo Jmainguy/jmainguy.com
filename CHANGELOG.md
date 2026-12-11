@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.17](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.16...v1.16.17) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite Williams and Lockman family records ([27f33ea](https://github.com/Jmainguy/jmainguy.com/commit/27f33ea2c5db70b4465a5891bd7acec51f656a64))
+
 ## [1.16.16](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.15...v1.16.16) (2026-12-11)
 
 
