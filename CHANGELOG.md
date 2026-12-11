@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.37](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.36...v1.15.37) (2026-12-11)
+
+
+### Bug Fixes
+
+* include Verhonda Williams’s son as named in her funeral notice ([735713b](https://github.com/Jmainguy/jmainguy.com/commit/735713b3a39ab94b7cc4f674dd26ea37255d5692))
+
 ## [1.15.36](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.35...v1.15.36) (2026-12-11)
 
 
