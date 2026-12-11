@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.105](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.104...v1.15.105) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the Cardiff memorial, Toronto lead and union records ([f3ad4a6](https://github.com/Jmainguy/jmainguy.com/commit/f3ad4a6da81f14fd4ef96738fbcd1c2884a45fa0))
+
 ## [1.15.104](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.103...v1.15.104) (2026-12-11)
 
 
