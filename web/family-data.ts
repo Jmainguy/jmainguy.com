@@ -3355,6 +3355,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Philadelphia household, 1940",
         "url": "https://www.familysearch.org/ark:/61903/1:1:KQ44-4KR"
+      },
+      {
+        "label": "1950 Monroe Township census, sheet 20, Williams household",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-New_Jersey/43290879-New_Jersey-161324/43290879-New_Jersey-161324-0021.jpg"
       }
     ],
     "parents": [
@@ -3372,6 +3376,9 @@ export const family: Record<string, FamilyPerson> = {
       "carl-benny-williams",
       "angeline-williams",
       "deborah-williams-aunt"
+    ],
+    "notes": [
+      "Elizabeth told the 1950 census enumerator that she had lived in the same Monroe Township house a year earlier, placing her there by April 1949."
     ]
   },
   "alfonzo-gaskin": {
@@ -3427,6 +3434,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "2011 Philadelphia deed, instrument 52322765",
         "url": "https://epayss.phila-records.com/web/document/DOCC52322765?search=DOCSEARCH1076S2"
+      },
+      {
+        "label": "1940 Philadelphia census, sheet 10B, lines 58–64",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-998/m-t0627-03718-00592.jpg"
       }
     ],
     "parents": [
@@ -3445,7 +3456,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "A 2011 deed identifies Dallas Oakley as his grandson and records Dallas Sr. appearing before the notary on February 26. The 2006 transfer had been to himself as Vivian’s surviving husband.",
-      "The 1950 census gives his trade as presser in a coat factory. During the week covered by the employment questions he was looking for work."
+      "The 1950 census gives his trade as presser in a coat factory. During the week covered by the employment questions he was looking for work.",
+      "The 1940 census records school attendance at the time of the count and eighth grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia."
     ]
   },
   "anna-belle-williams": {
@@ -3462,6 +3474,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Social Security application and claims record",
         "url": "https://www.familysearch.org/ark:/61903/1:1:6K38-D4TY"
+      },
+      {
+        "label": "1940 Philadelphia census, sheet 10B, lines 58–64",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-998/m-t0627-03718-00592.jpg"
       }
     ],
     "parents": [
@@ -3471,7 +3487,8 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [],
     "children": [],
     "notes": [
-      "Anna Belle applied for Social Security in June 1942 at age sixteen. Her record gives Philadelphia as her birthplace and residence and names her parents as Dennis Williams and Elizabeth Gashin."
+      "Anna Belle applied for Social Security in June 1942 at age sixteen. Her record gives Philadelphia as her birthplace and residence and names her parents as Dennis Williams and Elizabeth Gashin.",
+      "The 1940 census records school attendance at the time of the count and seventh grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia."
     ]
   },
   "phillip-williams": {
@@ -3488,6 +3505,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Social Security application and claims record",
         "url": "https://www.familysearch.org/ark:/61903/1:1:6K3C-B5WJ"
+      },
+      {
+        "label": "1940 Philadelphia census, sheet 10B, lines 58–64",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-998/m-t0627-03718-00592.jpg"
       }
     ],
     "parents": [
@@ -3497,7 +3518,8 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [],
     "children": [],
     "notes": [
-      "Phillip’s Social Security record names his parents as Dennis Williams and Elizabeth Gaston. In the 1940 Philadelphia census he appears as Philip in Elizabeth’s household with his brother Dallas."
+      "Phillip’s Social Security record names his parents as Dennis Williams and Elizabeth Gaston. In the 1940 Philadelphia census he appears as Philip in Elizabeth’s household with his brother Dallas.",
+      "The 1940 census records school attendance at the time of the count and fifth grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia."
     ]
   },
   "ramona-williams": {
@@ -3525,6 +3547,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1995 access agreement, book 2596, page 62 (first three pages)",
         "url": "/records/hargrove/1995-access-easement.pdf"
+      },
+      {
+        "label": "1940 Philadelphia census, sheet 10B, lines 58–64",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-998/m-t0627-03718-00592.jpg"
       }
     ],
     "parents": [
@@ -3536,7 +3562,9 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "children": [],
     "notes": [
-      "The family identifies Ramona Williams as Ramona Hargrove. The 1950 census places daughter Remona in Dennis and Elizabeth’s household beside Will and Fannie Dudley. In July 1972 Fannie, by then widowed, conveyed 9.22 acres to Frederick Hargrove and his wife Ramona for a stated $1. The 1995 Arbours agreement granted access over adjoining land. A county index search through December 1, 2026 found no subsequent sale of their tract."
+      "The family identifies Ramona Williams as Ramona Hargrove. The 1950 census places daughter Remona in Dennis and Elizabeth’s household beside Will and Fannie Dudley. In July 1972 Fannie, by then widowed, conveyed 9.22 acres to Frederick Hargrove and his wife Ramona for a stated $1. The 1995 Arbours agreement granted access over adjoining land. A county index search through December 1, 2026 found no subsequent sale of their tract.",
+      "The 1940 census records school attendance at the time of the count and fourth grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia.",
+      "Recorded as Remona in 1950, she was twenty and looking for work in Monroe Township."
     ]
   },
   "carl-benny-williams": {
@@ -3557,6 +3585,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "New Jersey death index, 1999, scan 172, state file 19990000585",
         "url": "https://archive.org/details/NJ_Death_Index_1999_T-Z/page/n171/mode/1up"
+      },
+      {
+        "label": "1940 Philadelphia census, sheet 10B, lines 58–64",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-998/m-t0627-03718-00592.jpg"
       }
     ],
     "parents": [
@@ -3566,7 +3598,8 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [],
     "children": [],
     "notes": [
-      "Carl’s Social Security record names his parents as Dennies Williams and Elizabeth Gaskin. His birth and death dates match New Jersey death-index entry 19990000585, which records Camden City."
+      "Carl’s Social Security record names his parents as Dennies Williams and Elizabeth Gaskin. His birth and death dates match New Jersey death-index entry 19990000585, which records Camden City.",
+      "The 1940 census records school attendance at the time of the count and third grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia."
     ]
   },
   "angeline-williams": {
@@ -3578,6 +3611,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Philadelphia household, 1940",
         "url": "https://www.familysearch.org/ark:/61903/1:1:KQ44-4KR"
+      },
+      {
+        "label": "1940 Philadelphia census, sheet 10B, lines 58–64",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-998/m-t0627-03718-00592.jpg"
+      },
+      {
+        "label": "1950 Monroe Township census, sheet 20, Williams household",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-New_Jersey/43290879-New_Jersey-161324/43290879-New_Jersey-161324-0021.jpg"
       }
     ],
     "parents": [
@@ -3585,15 +3626,25 @@ export const family: Record<string, FamilyPerson> = {
       "elizabeth-gaskin"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "The 1940 census records school attendance at the time of the count and first grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia.",
+      "The 1950 census calls her Angiline. At sixteen she was looking for work in Monroe Township, where she lived with her parents."
+    ]
   },
   "deborah-williams-aunt": {
     "name": "Deborah Williams",
-    "facts": [],
+    "facts": [
+      "Born about 1948–49 in Pennsylvania, based on her age in the 1950 census."
+    ],
     "sources": [
       {
         "label": "Gloucester County household, 1950",
         "url": "https://www.familysearch.org/ark:/61903/1:1:6F95-4LPK"
+      },
+      {
+        "label": "1950 Monroe Township census, sheet 20, Williams household",
+        "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-New_Jersey/43290879-New_Jersey-161324/43290879-New_Jersey-161324-0021.jpg"
       }
     ],
     "parents": [
@@ -3601,7 +3652,10 @@ export const family: Record<string, FamilyPerson> = {
       "elizabeth-gaskin"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "The April 10, 1950 census names Deborah as Dennis’s daughter in Monroe Township, New Jersey. She was one year old and born in Pennsylvania."
+    ]
   },
   "dallas-williams-jr": {
     "name": "Dallas Williams Jr.",
