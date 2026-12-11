@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.8](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.7...v1.16.8) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the factory and crossing at Dennis Williams’s work address ([429a929](https://github.com/Jmainguy/jmainguy.com/commit/429a929816fabbf916be26c7f274e150c99f1a92))
+
 ## [1.16.7](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.6...v1.16.7) (2026-12-11)
 
 
