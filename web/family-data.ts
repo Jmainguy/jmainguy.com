@@ -5407,11 +5407,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Virginian passenger index, Robins, S.J., age 39, May 8, 1909",
         "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/#:~:text=Robins%2C%20S.J."
+      },
+      {
+        "label": "City of Brockville, history and photographs of Victoria Hall",
+        "url": "https://brockville.com/city-services/cultural-services/heritage/city-hall-history/"
+      },
+      {
+        "label": "Ottawa’s East Block in 1913, Library of Congress photograph",
+        "url": "https://www.loc.gov/item/2019630060/"
       }
     ],
     "notes": [
       "On September 10, 1898, Samuel laid a foundation stone for the new Baptist chapel at Scapegoat Hill on behalf of his congregation. He left for Birchcliffe before the chapel opened. The church history includes his portrait.",
-      "The Morrisburg Leader of March 30, 1911 reported that Samuel resigned his Brockville Baptist pastorate after a disagreement in the congregation. Many parishioners attended his service at Victoria Hall the preceding Sunday. Several Sunday school teachers resigned, and pupils left with them. The newspaper did not identify the issue in dispute.",
+      "The Morrisburg Leader of March 30, 1911 reported that Samuel resigned his Brockville Baptist pastorate after a disagreement in the congregation. Many parishioners attended his service on March 26, 1911, at Victoria Hall, now Brockville City Hall at 1 King Street West. Several Sunday school teachers resigned, and pupils left with them. The newspaper did not identify the issue in dispute.",
       "The 1913 Ottawa directory identifies Samuel as private secretary to William James Roche, superintendent general of Indian Affairs. The federal roster dates Samuel’s appointment to January 28, 1913.",
       "The 1917 and 1918 Ottawa directories list Gwendoline L. R. Robins, clerk, with her father Samuel at the Westminster Apartments. The 1918 entry gives apartment 12, 150 Metcalfe Street.",
       "The 1911 Brockville directory names Samuel as pastor of First Baptist Church at Court House Square and Pine Street and lists his home at 124 Pine Street. The church building, at 5 Pine Street, dates to 1878–1879.",
