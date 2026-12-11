@@ -6027,6 +6027,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1841 South Street, Mary, William and Grenilda Robins",
         "url": "https://www.freecen.org.uk/search_records/62cbc02bf493fd10796b20f8"
+      },
+      {
+        "label": "Old Meeting House baptism register transcription, 1808 and 1811 entries for James Robins",
+        "url": "https://www.southpethertoninformation.org.uk/wp-content/uploads/2022/03/Old-Meeting-Baptisms1801_1819.pdf"
+      },
+      {
+        "label": "South Petherton burial, March 6, 1807, James son of John and Martha",
+        "url": "https://www.freereg.org.uk/search_records/68522ca4865574058aea382d"
+      },
+      {
+        "label": "South Petherton burial, May 5, 1809, James son of James and Mary",
+        "url": "https://www.freereg.org.uk/search_records/68522ca9865574058aea39c4"
+      },
+      {
+        "label": "1841 census, James the baker on Butt Lane with Elizabeth",
+        "url": "https://www.freecen.org.uk/search_records/62cbc025f493fd10796b1ec0"
       }
     ],
     "notes": [
@@ -6034,7 +6050,7 @@ export const family: Record<string, FamilyPerson> = {
       "In 1841 the enumerator recorded Martha Robins, aged 70, immediately before James the baker and his family on Butt Lane. John Robins of South Petherton had married Martha How in Martock in 1794. Their son James, baptized in 1806, was buried in 1807. No record found identifies the baker as another son of this couple. The recurring name Howe and the nearby household leave a possible family connection open.",
       "In 1871 James and Elizabeth lived at the Old Custom House on East Canal Wharf in Cardiff. James later died there. The probate calendar describes him as deputy shipping master.",
       "The 1871 census lists William J. Bowen, thirteen, born in Cardiff, as James’s grandson in their Custom House household. A matching Cardiff birth registration names him William James Bowen and gives his mother’s maiden surname as Robins.",
-      "A September 1811 chapel baptism names a James born to James and Mary Robins. In 1841 another James, a shoemaker aged 30, lived on South Street two dwellings from Mary, William and Grenilda Robins. William was also a shoemaker. Their ages, occupations and addresses make the South Street man a stronger match for the baptism than the baker on Butt Lane. No record yet identifies a sibling of the baker."
+      "James and Mary Robins had a son James baptized in 1808. The parish buried a child of that name with those parents in May 1809. The chapel records another James baptized to James and Mary in September 1811. In 1841 another James, a shoemaker aged 30, lived on South Street two dwellings from Mary, William and Grenilda Robins. William was also a shoemaker. Their ages, occupations and addresses make the South Street man a stronger match for the baptism than the baker on Butt Lane. No record yet identifies a sibling of the baker."
     ]
   },
   "elizabeth-wale": {
