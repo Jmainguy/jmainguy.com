@@ -942,8 +942,12 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://www.familysearch.org/ark:/61903/1:1:QV9R-PBHT"
       },
       {
-        "label": "1914 Ottawa directory, Gwendoline and Samuel at 138 Lewis",
-        "url": "https://archive.org/details/ottawadirec191400midiuoft/page/n781/mode/1up"
+        "label": "1914 Ottawa directory, printed p. 768, left column",
+        "url": "https://archive.org/details/ottawadirec191400midiuoft/page/768/mode/1up"
+      },
+      {
+        "label": "View the directory page naming Gwendoline and Samuel at 138 Lewis",
+        "url": "/records/robins/ottawa-1914-page-768.jpg"
       },
       {
         "label": "1915 Ottawa directory, Robins entries, p. 770",
@@ -4970,8 +4974,12 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://archive.org/details/ottawadirec191400midiuoft/page/110/mode/1up"
       },
       {
-        "label": "1914 Ottawa directory, Gwendoline and Samuel at 138 Lewis",
-        "url": "https://archive.org/details/ottawadirec191400midiuoft/page/n781/mode/1up"
+        "label": "1914 Ottawa directory, printed p. 768, left column",
+        "url": "https://archive.org/details/ottawadirec191400midiuoft/page/768/mode/1up"
+      },
+      {
+        "label": "View the directory page naming Gwendoline and Samuel at 138 Lewis",
+        "url": "/records/robins/ottawa-1914-page-768.jpg"
       },
       {
         "label": "1915 Ottawa directory, Robins entries, p. 770",
