@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.75](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.74...v1.15.75) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the Greenwood burial records on Maria’s profile ([2206096](https://github.com/Jmainguy/jmainguy.com/commit/22060967ab5863902bedd3ae9b59e2167e79b55b))
+
 ## [1.15.74](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.73...v1.15.74) (2026-12-11)
 
 
