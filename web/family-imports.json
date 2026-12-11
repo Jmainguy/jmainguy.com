@@ -13875,7 +13875,8 @@
     ],
     "notes": [
       "The Doncaster register records her marriage to Sir Robert Anstruther on 22 April 1617. The 1612 pedigree gives Sir Robert Swift two daughters named Mary. It identifies Bridget Hastings’s daughter as Robert Ryther’s wife. That identification and the later marriage and estate records strongly support Ursula Barnham as Lady Anstruther’s mother.",
-      "A 1637 covenant names Mary and her husband together. In 1650, as his widow, she held Wheatley Manor for life."
+      "A 1637 covenant names Mary and her husband together. In 1650, as his widow, she held Wheatley Manor for life.",
+      "By July 11, 1639, the Wheatley deeds identify Sir Robert and his wife as owners. Thomas and Arnold Mountney released a condition on the estate for £750. The couple owed Lady Wateson £100 a year during her lifetime."
     ],
     "sources": [
       {
@@ -13893,6 +13894,10 @@
       {
         "label": "Wheatley estate deeds, 1637 and 1650",
         "url": "https://www.st-andrews.ac.uk/history/ssne/item.php?id=1472"
+      },
+      {
+        "label": "Printed account of Wheatley deeds, p. 513",
+        "url": "https://shop.fmg.ac/phocadownload/userupload/scanned-sources/tpg3/pp513-532.pdf#page=1"
       }
     ]
   },
@@ -13913,7 +13918,9 @@
     ],
     "notes": [
       "On April 7, 1622, Sir Robert interpreted Count Schwarzenberg’s address to King James, rendering the ambassador’s German speech in English. The contemporary pamphlet identifies him as a gentleman of the king’s privy chamber.",
-      "In October 1618 the traveller John Taylor spent two nights at the Swift household. He identified his host Sir Robert Swift, High Sheriff of Yorkshire, as the ambassador’s father-in-law and recalled that Anstruther paid to feed his horses."
+      "In October 1618 the traveller John Taylor spent two nights at the Swift household. He identified his host Sir Robert Swift, High Sheriff of Yorkshire, as the ambassador’s father-in-law and recalled that Anstruther paid to feed his horses.",
+      "Johann Joachim von Rusdorff told Swedish chancellor Axel Oxenstierna in cipher that Robert had privately shared Swedish proposals for restoring the Palatinate. George Lasry deciphered the letter and read its London date as February 15/25, 1625 under the two calendars. The DECODE catalogue labels it 1628.",
+      "The parish reference for April 23, 1578 is Anstruther Wester, OPR 403/0010 0026. St Andrews describes a baptism. The Oxford biography describes Robert’s father recording his birth. The original wording remains to be checked."
     ],
     "sources": [
       {
@@ -13931,6 +13938,18 @@
       {
         "label": "John Taylor’s account of his visit to Doncaster",
         "url": "https://www.gutenberg.org/files/28108/28108-h/28108-h.htm#:~:text=From%20York%20I%20rode%20to%20Doncaster"
+      },
+      {
+        "label": "Read the letter and see the decipherment",
+        "url": "https://cyphersolver.com/rusdorff1625.html"
+      },
+      {
+        "label": "Manuscript photographs, DECODE R4336",
+        "url": "https://de-crypt.org/decrypt-web/RecordsView/4336"
+      },
+      {
+        "label": "Oxford account of the father’s entry",
+        "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579440845"
       }
     ]
   },
@@ -14041,6 +14060,9 @@
       "first-baronet-child-jean",
       "first-baronet-child-alexander"
     ],
+    "notes": [
+      "The Edinburgh register records a warrant to Mr Andrew Affleck on March 12, 1687 for Jean and Robert. The Balcaskie pedigree identifies Philip as their eldest son."
+    ],
     "sources": [
       {
         "label": "Balcaskie pedigree",
@@ -14066,10 +14088,17 @@
       "first-baronet-child-prestina",
       "first-baronet-child-agnes"
     ],
+    "notes": [
+      "The Edinburgh register names Marion’s father as Sir William Preston of Valifield and records her marriage to Sir Robert Anstruther on September 13, 1703."
+    ],
     "sources": [
       {
         "label": "Balcaskie pedigree",
         "url": "https://landedfamilies.blogspot.com/2014/12/150-anstruther-of-balcaskie-baronets.html"
+      },
+      {
+        "label": "Edinburgh parish marriage register, A entries",
+        "url": "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/register_of_marriages_for_the_parish_of_edinburgh_1701-1750_~_1898.pdf#page=31"
       }
     ]
   },
@@ -14160,7 +14189,9 @@
       "catherine-hay"
     ],
     "notes": [
-      "The 1681 disposition identifies Lord Alexander Hay of Spott as the marquess’s son. Council papers connect Alexander of Lawfield to the Spott estate."
+      "The 1681 disposition identifies Lord Alexander Hay of Spott as the marquess’s son. Council papers connect Alexander of Lawfield to the Spott estate.",
+      "The 1738 marriage contract identifies Katherine as the only daughter of the late Lord Alexander Hay of Lawfield. A charter dated August 6, 1779 also names Alexander and recalls the marriage contract.",
+      "In a letter signed at Spott on May 19, Clara Murray protested that Alexander had bought the estate without her consent. He wanted her to leave at Whitsunday. She intended to stay until Martinmas. The printed letter gives no year."
     ],
     "sources": [
       {
@@ -14178,6 +14209,10 @@
       {
         "label": "1681 disposition listing",
         "url": "https://manuscripts.nls.uk/subjects/408?filter_fields%5B%5D=primary_type&filter_values%5B%5D=archival_object&page=8"
+      },
+      {
+        "label": "1779 charter, red number II-16",
+        "url": "https://collections.st-andrews.ac.uk/bundle/deeds-relating-to-balcaskie-carnbee-coals-at-kellie-abercrombie/2069821"
       }
     ]
   },
@@ -14999,7 +15034,8 @@
       "alexander-hay-lawfield"
     ],
     "notes": [
-      "In his autobiography John places his birth at Yester in 1626. His mother died eight days later."
+      "In his autobiography John places his birth at Yester in 1626. His mother died eight days later.",
+      "John wrote that his father’s sister, the Countess of Dunfermline, cared for him after his mother died. He remembered first seeing his future wife, Lady Jean Scott, at church. After their marriage they spent half a year with his father at Yester before moving to Neidpath, where their daughter Jean was born."
     ],
     "sources": [
       {
