@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.13](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.12...v1.15.13) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the Philadelphia Mint filings and Williams household records ([b066945](https://github.com/Jmainguy/jmainguy.com/commit/b066945b34af73452dcbd00d855069a5619bbe1d))
+
 ## [1.15.12](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.11...v1.15.12) (2026-12-11)
 
 
