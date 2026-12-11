@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.123](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.122...v1.15.123) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the competing Somerset identifications ([1f311c6](https://github.com/Jmainguy/jmainguy.com/commit/1f311c69b71edfc6ebb0b10e61b7c3fe2699ebaf))
+
 ## [1.15.122](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.121...v1.15.122) (2026-12-11)
 
 
