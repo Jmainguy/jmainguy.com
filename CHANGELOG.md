@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.23](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.22...v1.16.23) (2026-12-11)
+
+
+### Bug Fixes
+
+* record Willie Mc Folson as Corene’s father ([38cb8c1](https://github.com/Jmainguy/jmainguy.com/commit/38cb8c1ac9ba2dfb97728e93a82b2d80bc9dd40f))
+
 ## [1.16.22](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.21...v1.16.22) (2026-12-11)
 
 
