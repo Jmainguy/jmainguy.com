@@ -5032,12 +5032,23 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1923 Ottawa street directory, p. 74",
         "url": "https://archive.org/details/opl-1923-OttawaCityDirectory/page/n79/mode/1up"
+      },
+      {
+        "label": "1920 alphabetical directory, Ralph G. Robins",
+        "url": "https://archive.org/details/opl-1920-OttawaCityDirectory/page/n719/mode/1up"
+      },
+      {
+        "label": "1920 street directory, Vimy Apartments",
+        "url": "https://archive.org/details/opl-1920-OttawaCityDirectory/page/n69/mode/1up"
+      },
+      {
+        "label": "1927 directory, Ralph W. Robins, printed page 599",
+        "url": "https://archive.org/details/opl-1927-OttawaCityDirectory/page/n590/mode/1up"
       }
     ],
     "notes": [
-      "Ottawa directories list Ralph as a clerk in the Department of Soldiers’ Civil Re-establishment. His individual duties there remain unknown.",
-      "The 1921 Ottawa directory lists Ralph at apartment 2, 219 Waverley. His name also appears in the 1922 edition, the year his sisters crossed into New York.",
-      "In 1922 both the street and alphabetical directories list Ralph at 50½ Carling Avenue. The alphabetical entry describes him as a clerk. The 1923 street directory lists the apartment as vacant."
+      "In 1920 Ralph G. Robins lived in apartment 6 of the Vimy Apartments, 244 Charlotte Street, Ottawa. In 1921 he was listed in apartment 2 at 219 Waverley. Both directories identify him as a clerk in the Department of Soldiers’ Civil Re-establishment.",
+      "The 1922 directory lists Ralph as a clerk at 50½ Carling Avenue. The 1923 street directory marks the apartment vacant. His next address remains unknown. A 1927 listing for a Finance Department clerk at 128 Pretoria Avenue gives the name Ralph W. Robins. The different middle initial leaves that identification open."
     ]
   },
   "maud-louise-robins": {
