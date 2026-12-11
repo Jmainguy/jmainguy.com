@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.19](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.18...v1.15.19) (2026-12-11)
+
+
+### Bug Fixes
+
+* distinguish Deborah’s caption evidence and document her family household ([88aba11](https://github.com/Jmainguy/jmainguy.com/commit/88aba11029a0b189de5d9d7b0f4aac08bbb9e2be))
+
 ## [1.15.18](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.17...v1.15.18) (2026-12-11)
 
 
