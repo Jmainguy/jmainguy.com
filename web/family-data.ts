@@ -3502,10 +3502,22 @@ export const family: Record<string, FamilyPerson> = {
   "dennis-williams-sr-parent": {
     "name": "Dennis Williams",
     "facts": [
-      "Born November 11, 1901 in Greenwood, South Carolina according to his draft card. His signed marriage application gives December 11, 1901.",
-      "Listed Crucible Steel as his employer in 1942"
+      "Born November 11, 1901 in Greenwood County, South Carolina according to his draft card. His signed marriage application gives December 11, 1901.",
+      "Registered for the draft on February 16, 1942."
+    ],
+    "notes": [
+      "Dennis and Elizabeth Gaskin signed their Philadelphia marriage application on February 7, 1924. Dennis named his parents as Edward and Mariah and described Edward as a farmer in South Carolina. The index reads Mariah’s maiden surname as Markin. The handwriting is also consistent with Martin.",
+      "Dennis’s 1942 draft card gives his home as 1907 West Page Street in Philadelphia. He worked for Crucible Steel at Union Avenue and the Pennsylvania Railroad in Lansdowne. Dallas Williams later gave the same address and named the same contact, Elizabeth Williams."
     ],
     "sources": [
+      {
+        "label": "Dallas Williams’s 1942 draft card",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHW-HG1Y"
+      },
+      {
+        "label": "Philadelphia marriage return for Dennis and Elizabeth",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DR9N-DC"
+      },
       {
         "label": "Dennis’s draft card",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHW-F38F-N"
