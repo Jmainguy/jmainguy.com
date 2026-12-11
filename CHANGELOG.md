@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.12](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.11...v1.15.12) (2026-12-11)
+
+
+### Bug Fixes
+
+* show Maud Robins’s Oakland Park household and stepson relationship ([fb70a5c](https://github.com/Jmainguy/jmainguy.com/commit/fb70a5ca4e7ffcde28f525947c70d38c3db8c205))
+
 ## [1.15.11](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.10...v1.15.11) (2026-12-11)
 
 
