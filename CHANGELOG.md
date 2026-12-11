@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.136](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.135...v1.15.136) (2026-12-11)
+
+
+### Bug Fixes
+
+* restore Daniel Pallot Maingy to the Les Rocquettes household ([8894336](https://github.com/Jmainguy/jmainguy.com/commit/88943365b4208b4e4bd9feb05ad51c1bb911795d))
+
 ## [1.15.135](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.134...v1.15.135) (2026-12-11)
 
 
