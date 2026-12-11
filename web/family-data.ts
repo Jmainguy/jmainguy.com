@@ -3539,14 +3539,61 @@ export const family: Record<string, FamilyPerson> = {
       "mike-williams",
       "john-h-williams",
       "vanderbilt-williams",
-      "inez-williams"
+      "inez-williams",
+      "lucinda-wilson-greenwood",
+      "vanmelle-williams"
     ],
     "notes": [
       "In 1910 Edward’s wife was recorded as Annie B. Both reported thirty years of marriage. John H., Edward Jr., Vanderbilt, Inez, Benjamin and Michael correspond to children in the 1900 household of Ned and Maria. The 1910 entry also names Dennis, age six. Several children’s ages differ between records. Whether Annie B. and Maria were the same woman remains uncertain.",
       "In 1920 Ned rented a home in Greenwood Township. The census lists his wife Mariah, age 60, and Lafayette, age 18, as Ned’s son. Lafayette worked as a farm laborer. His age fits Dennis’s reported birth year, but no record reviewed connects the two given names. Lafayette’s mother and his relationship to Dennis remain unresolved.",
       "Ned’s 1930 death certificate names Joe Williams and Malinda as his parents and gives Saluda, South Carolina, as their birthplace.",
       "Ned died July 11, 1930, in Greenwood Township. His death certificate describes him as a married farmer, names his wife Mariah and gives his birthplace as Saluda.",
-      "In June 1900 Ned rented the farm listed as number 172 in the Greenwood Township schedule. His eldest son at home, Wiley, aged nineteen, worked as a farm laborer."
+      "In June 1900 Ned rented the farm listed as number 172 in the Greenwood Township schedule. His eldest son at home, Wiley, aged nineteen, worked as a farm laborer.",
+      "The children shown here include Lucinda and Vanmelle under the names on their death certificates. Either may also appear under a different name in the census, so the number of entries is not a verified count of distinct children."
+    ]
+  },
+  "lucinda-wilson-greenwood": {
+    "name": "Lucinda Wilson",
+    "facts": [
+      "Born about 1888 in Greenwood County, South Carolina.",
+      "Died July 18, 1928 in Greenwood, South Carolina."
+    ],
+    "parents": [
+      "edward-williams",
+      "mariah-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1928 Greenwood death certificate 12646",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6GVS-XH3"
+      }
+    ],
+    "notes": [
+      "Her death certificate names Ned and Mariah Williams as her parents. It gives her occupation as domestic and her burial place as Mt. Tabor Church. Her identity among the children listed in earlier censuses remains unresolved."
+    ]
+  },
+  "vanmelle-williams": {
+    "name": "Vanmelle Williams",
+    "facts": [
+      "Born November 16, 1897 in South Carolina.",
+      "Died May 23, 1917 in Greenwood Township."
+    ],
+    "parents": [
+      "edward-williams",
+      "mariah-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1917 Greenwood death certificate 8780",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-XHR9-R7P"
+      }
+    ],
+    "notes": [
+      "His father Ned named Maria Martin as his mother. The certificate describes Vanmelle as a married farm laborer and records burial at Mt. Zion on May 25. His wife’s name and the proposed identification with Vanderbilt Williams remain unresolved."
     ]
   },
   "jack-williams-cooper": {
@@ -3616,13 +3663,16 @@ export const family: Record<string, FamilyPerson> = {
       "mike-williams",
       "john-h-williams",
       "vanderbilt-williams",
-      "inez-williams"
+      "inez-williams",
+      "lucinda-wilson-greenwood",
+      "vanmelle-williams"
     ],
     "notes": [
       "Ned Williams’s 1930 Greenwood death certificate identifies Mariah as his wife.",
       "In the 1900 Greenwood census, Maria reported twelve children born and ten living. Ten children appear in the household. Later Greenwood death certificates name Vanmelle Williams and Lucinda Wilson as children of Ned and Maria or Mariah. Neither appears under that name in the 1900 household. Their identities among the children listed there remain unresolved.",
       "Ned supplied the information for Vanmelle’s 1917 death certificate. It describes his son as a married farm laborer, born November 16, 1897, who died May 23, 1917. The burial entry gives Mt. Zion, May 25. Lucinda Wilson’s 1928 certificate names Ned and Mariah as her parents, lists her occupation as domestic and gives her burial place as Mt. Tabor Church. Neither certificate gives a street address for the burial place.",
-      "The 1900 Greenwood schedule records both of Maria’s parents as born in South Carolina. It leaves their names and birthplaces within the state unknown."
+      "The 1900 Greenwood schedule records both of Maria’s parents as born in South Carolina. It leaves their names and birthplaces within the state unknown.",
+      "The children shown here include Lucinda and Vanmelle under the names on their death certificates. Either may also appear under a different name in the census, so the number of entries is not a verified count of distinct children."
     ]
   },
   "dennis-williams-sr-parent": {
