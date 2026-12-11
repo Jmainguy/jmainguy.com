@@ -5432,6 +5432,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1930 census image, Jones County, sheet 1B, family 18",
         "url": "/records/creel/1930-alva-mahala-household.jpg"
+      },
+      {
+        "label": "1920 U.S. census, Jones County, Mississippi, ED 92, sheet 15A, lines 23–35",
+        "url": "https://archive.org/details/14thcensusofpopu881unit/page/n578/mode/1up"
+      },
+      {
+        "label": "View the 1920 census sheet",
+        "url": "/records/mainguy/creel-1920-jones-census.jpg"
       }
     ],
     "notes": [
@@ -6526,6 +6534,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1930 census image, Jones County, sheet 1B, family 18",
         "url": "/records/creel/1930-alva-mahala-household.jpg"
+      },
+      {
+        "label": "1920 U.S. census, Jones County, Mississippi, ED 92, sheet 15A, lines 23–35",
+        "url": "https://archive.org/details/14thcensusofpopu881unit/page/n578/mode/1up"
+      },
+      {
+        "label": "View the 1920 census sheet",
+        "url": "/records/mainguy/creel-1920-jones-census.jpg"
       }
     ]
   },
@@ -6634,6 +6650,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1930 Jones County census, family 18",
         "url": "https://archive.org/details/15thcensus1151unit/page/n426/mode/1up"
+      },
+      {
+        "label": "1920 U.S. census, Jones County, Mississippi, ED 92, sheet 15A, lines 23–35",
+        "url": "https://archive.org/details/14thcensusofpopu881unit/page/n578/mode/1up"
+      },
+      {
+        "label": "View the 1920 census sheet",
+        "url": "/records/mainguy/creel-1920-jones-census.jpg"
       }
     ]
   },
@@ -6656,6 +6680,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1930 Jones County census, family 18",
         "url": "https://archive.org/details/15thcensus1151unit/page/n426/mode/1up"
+      },
+      {
+        "label": "1920 U.S. census, Jones County, Mississippi, ED 92, sheet 15A, lines 23–35",
+        "url": "https://archive.org/details/14thcensusofpopu881unit/page/n578/mode/1up"
+      },
+      {
+        "label": "View the 1920 census sheet",
+        "url": "/records/mainguy/creel-1920-jones-census.jpg"
       }
     ]
   },
@@ -8551,6 +8583,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1910 U.S. census, Jones County, Beat 4, lines 65–70",
         "url": "/records/mainguy/creel-1910-jones-census.jpg"
+      },
+      {
+        "label": "1920 U.S. census, Jones County, Mississippi, ED 92, sheet 15A, lines 23–35",
+        "url": "https://archive.org/details/14thcensusofpopu881unit/page/n578/mode/1up"
+      },
+      {
+        "label": "View the 1920 census sheet",
+        "url": "/records/mainguy/creel-1920-jones-census.jpg"
       }
     ]
   },
@@ -8569,6 +8609,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1910 U.S. census, Jones County, Beat 4, lines 65–70",
         "url": "/records/mainguy/creel-1910-jones-census.jpg"
+      },
+      {
+        "label": "1920 U.S. census, Jones County, Mississippi, ED 92, sheet 15A, lines 23–35",
+        "url": "https://archive.org/details/14thcensusofpopu881unit/page/n578/mode/1up"
+      },
+      {
+        "label": "View the 1920 census sheet",
+        "url": "/records/mainguy/creel-1920-jones-census.jpg"
       }
     ]
   },
