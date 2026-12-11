@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.43](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.42...v1.15.43) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the Bowen grandson in the Cardiff Robins household ([623874c](https://github.com/Jmainguy/jmainguy.com/commit/623874c40712c19bd70c0475ae82b9f2d7634441))
+
 ## [1.15.42](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.41...v1.15.42) (2026-12-11)
 
 
