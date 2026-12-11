@@ -866,10 +866,6 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
       },
       {
-        "label": "Virginian passenger index, May 8, 1909",
-        "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/"
-      },
-      {
         "label": "Ottawa City Directory, 1915",
         "url": "https://archive.org/details/ottawadirec191500midiuoft"
       },
@@ -956,6 +952,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "View the 1915 directory page for Gwendoline and Samuel",
         "url": "/records/robins/ottawa-1915-page-771.jpg"
+      },
+      {
+        "label": "Virginian passenger index, Robins, G.L., age 13, May 8, 1909",
+        "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/#:~:text=Robins%2C%20G.L."
       }
     ],
     "notes": [
@@ -966,7 +966,8 @@ export const family: Record<string, FamilyPerson> = {
       "Her sister Maud’s household appears on a callback sheet at 402 SE 1st Street, near Gwendoline’s home at 349 on the same street.",
       "In Ottawa, Herbert and Gwendoline worked in the Railway and Swamp Lands Branch, listed at the Blackburn Building. Herbert’s sister Gertrude worked in Finance, listed at the East Block on Parliament Hill.",
       "The 1911 census lists Gwendoline, age sixteen, with her parents, Ralph and Maud in Brockville, before her first federal appointment in Ottawa.",
-      "The 1914 and 1915 Ottawa directories list Gwendoline at 138 Lewis Street with her father Samuel. Both editions place her in the railway lands branch of the Department of the Interior."
+      "The 1914 and 1915 Ottawa directories list Gwendoline at 138 Lewis Street with her father Samuel. Both editions place her in the railway lands branch of the Department of the Interior.",
+      "The passenger index records “Robins, G.L.” at age 13 on the Virginian’s May 8, 1909 arrival at Quebec. All five family entries refer to film T-4760, manifest page 010-00J."
     ]
   },
   "helen-mcleod-mainguy": {
@@ -4992,6 +4993,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "View the 1915 directory page for Gwendoline and Samuel",
         "url": "/records/robins/ottawa-1915-page-771.jpg"
+      },
+      {
+        "label": "Virginian passenger index, Robins, S.J., age 39, May 8, 1909",
+        "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/#:~:text=Robins%2C%20S.J."
       }
     ],
     "notes": [
@@ -5001,7 +5006,8 @@ export const family: Record<string, FamilyPerson> = {
       "The 1917 and 1918 Ottawa directories list Gwendoline L. R. Robins, clerk, with her father Samuel at the Westminster Apartments. The 1918 entry gives apartment 12, 150 Metcalfe Street.",
       "The 1911 Brockville directory names Samuel as pastor of First Baptist Church at Court House Square and Pine Street and lists his home at 124 Pine Street. The church building, at 5 Pine Street, dates to 1878–1879.",
       "The 1911 census index places Samuel on line 10 of household 42 in Brockville with Louisa and their three children. It gives his birthplace as Wales and his immigration year as 1909.",
-      "In 1913 the Ottawa directory lists Samuel lodging at 9 Westminster Apartments while working as private secretary to the superintendent general of Indian Affairs. In 1914 both the street and alphabetical directories place him at 138 Lewis Street, where Gwendoline also appears. The 1915 directory repeats their shared address."
+      "In 1913 the Ottawa directory lists Samuel lodging at 9 Westminster Apartments while working as private secretary to the superintendent general of Indian Affairs. In 1914 both the street and alphabetical directories place him at 138 Lewis Street, where Gwendoline also appears. The 1915 directory repeats their shared address.",
+      "The passenger index records “Robins, S.J.” at age 39 on the Virginian’s May 8, 1909 arrival at Quebec. All five family entries refer to film T-4760, manifest page 010-00J."
     ],
     "portrait": {
       "url": "/records/mainguy/rev-samuel-john-robins.jpg",
@@ -5039,10 +5045,6 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://www.familysearch.org/ark:/61903/1:1:XT31-SNR"
       },
       {
-        "label": "Virginian passenger index, May 8, 1909",
-        "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/"
-      },
-      {
         "label": "1891 census",
         "url": "https://www.familysearch.org/ark:/61903/1:1:4K94-RT2"
       },
@@ -5077,6 +5079,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "View the passenger index image",
         "url": "/records/mainguy/minnedosa-1920-louisa-robins-index.jpg"
+      },
+      {
+        "label": "Virginian passenger index, Robins, Mrs, age 41, May 8, 1909",
+        "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/#:~:text=Robins%2C%20Mrs"
       }
     ],
     "notes": [
@@ -5102,10 +5108,6 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "General Register Office birth index",
         "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
-      },
-      {
-        "label": "Virginian passenger index, May 8, 1909",
-        "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/"
       },
       {
         "label": "Ottawa city directory, Robins listings",
@@ -5142,12 +5144,17 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1911 Brockville household",
         "url": "https://www.familysearch.org/ark:/61903/1:1:QV9R-PBHT"
+      },
+      {
+        "label": "Virginian passenger index, Robins, Ralph, age 10, May 8, 1909",
+        "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/#:~:text=Robins%2C%20Ralph"
       }
     ],
     "notes": [
       "In 1920 Ralph G. Robins lived in apartment 6 of the Vimy Apartments, 244 Charlotte Street, Ottawa. In 1921 he was listed in apartment 2 at 219 Waverley. Both directories identify him as a clerk in the Department of Soldiers’ Civil Re-establishment.",
       "The 1922 directory lists Ralph as a clerk at 50½ Carling Avenue. The 1923 street directory marks the apartment vacant. His next address remains unknown. A 1927 listing for a Finance Department clerk at 128 Pretoria Avenue gives the name Ralph W. Robins. The different middle initial leaves that identification open.",
-      "The 1911 Brockville census index lists Ralph, age thirteen, with his parents and sisters. Its Welsh birthplace conflicts with his Huddersfield birth registration."
+      "The 1911 Brockville census index lists Ralph, age thirteen, with his parents and sisters. Its Welsh birthplace conflicts with his Huddersfield birth registration.",
+      "The passenger index records “Robins, Ralph” at age 10 on the Virginian’s May 8, 1909 arrival at Quebec. All five family entries refer to film T-4760, manifest page 010-00J."
     ]
   },
   "maud-louise-robins": {
@@ -5169,10 +5176,6 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "General Register Office birth index",
         "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
-      },
-      {
-        "label": "Virginian passenger index, May 8, 1909",
-        "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/"
       },
       {
         "label": "1950 callback sheet, lines 20–23",
@@ -5213,13 +5216,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1911 Brockville household",
         "url": "https://www.familysearch.org/ark:/61903/1:1:QV9R-PBHT"
+      },
+      {
+        "label": "Virginian passenger index, Robins, M.L, age 6, May 8, 1909",
+        "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/#:~:text=Robins%2C%20M.L"
       }
     ],
     "notes": [
       "In 1921 Maud lived at 201 Waverley in Ottawa with her sister Gwendoline, Herbert and their children Constance and Robert. All five appear together on the Rouses Point manifest for Vineland, New Jersey. Maud, nineteen, gave Hebden Bridge as her birthplace, paid her own fare and carried $75. Herbert’s landing entry dates the Rutland Railway crossing to December 27, 1921.",
       "In 1950 Charles T. Morrison and his English-born wife Maud L. lived at 402 SE 1st Street in Oakland Park with his stepson William Darch and William’s wife Roxie. Age, birthplace and proximity to Gwendoline strongly support identifying Maud as her sister. A New Jersey birth index lists William Darch on June 19, 1925. George William Darch remains a probable earlier husband.",
       "Gwendoline’s household was at 349 SE 1st Street and Maud’s was at 402. Both addresses are on the same street. The census gives no distance between the houses.",
-      "The 1911 Brockville census index lists Maud, age nine, with her parents, Gwendoline and Ralph. Its Welsh birthplace conflicts with her English birth registration."
+      "The 1911 Brockville census index lists Maud, age nine, with her parents, Gwendoline and Ralph. Its Welsh birthplace conflicts with her English birth registration.",
+      "The passenger index records “Robins, M.L” at age 6 on the Virginian’s May 8, 1909 arrival at Quebec. All five family entries refer to film T-4760, manifest page 010-00J."
     ]
   },
   "claude-ray-creel": {
