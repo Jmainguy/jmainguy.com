@@ -3338,6 +3338,7 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [],
     "children": [],
     "notes": [
+      "In 1930 six-year-old Clifton lived with Jennie and Vivian Lockman in Brooklyn. The census recorded relationships to the household head, Thomas Spenser. The identification of Jennie as Clifton’s mother is inferred from the family grouping. His father remains unidentified.",
       "On June 30, 1942, eighteen-year-old Clifton registered for the draft at 2310 North Camac Street. He named Mrs. Nannie Lockman at the same address and reported working at Acme Wire Company, 2151 North Warnock Street."
     ]
   },
