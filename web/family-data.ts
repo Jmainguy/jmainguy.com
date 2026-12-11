@@ -3556,7 +3556,7 @@ export const family: Record<string, FamilyPerson> = {
   "lucinda-wilson-greenwood": {
     "name": "Lucinda Wilson",
     "facts": [
-      "Born about 1888 in Greenwood County, South Carolina.",
+      "Born about 1888 in the area later recorded as Greenwood County, South Carolina.",
       "Died July 18, 1928 in Greenwood, South Carolina."
     ],
     "parents": [
@@ -3572,7 +3572,8 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
-      "Her death certificate names Ned and Mariah Williams as her parents. It gives her occupation as domestic and her burial place as Mt. Tabor Church. Her identity among the children listed in earlier censuses remains unresolved."
+      "Her death certificate names Ned and Mariah Williams as her parents. It gives her occupation as domestic and her burial place as Mt. Tabor Church. Her identity among the children listed in earlier censuses remains unresolved.",
+      "Jim Wilson of North Greenwood supplied the personal information on her death certificate. It describes Lucinda as married and leaves Jim’s relationship to her unspecified. Biggs & Thackston handled the funeral. The certificate gives no burial date."
     ]
   },
   "vanmelle-williams": {
