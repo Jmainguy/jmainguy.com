@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.59](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.58...v1.15.59) (2026-12-11)
+
+
+### Bug Fixes
+
+* order the Cornhill Robins children by their census ages ([80dc3cb](https://github.com/Jmainguy/jmainguy.com/commit/80dc3cb270fd46c2b9da0e91bf59602501e114e7))
+
 ## [1.15.58](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.57...v1.15.58) (2026-12-11)
 
 
