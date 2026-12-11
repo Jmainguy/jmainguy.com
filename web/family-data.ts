@@ -10044,6 +10044,10 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "sources": [
       {
+        "label": "1938 Naval Academy Lucky Bag, Cecil Vernon Johnson of Richton",
+        "url": "https://archive.org/details/luckybag1938unse/page/41/mode/1up"
+      },
+      {
         "label": "Brett Johnson’s caption to the family photograph",
         "url": "https://genealogytrails.com/miss/perry/johnson.html"
       },
@@ -10057,6 +10061,7 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
+      "Cecil’s 1938 Naval Academy yearbook gives his hometown as Richton, Mississippi, and his nickname as Johnny. It says three of his brothers had already attended Annapolis.",
       "The photograph caption identifies him beside Nancy and names him among the brothers who attended the U.S. Naval Academy.",
       "The Biloxi Daily Herald identified him as a midshipman in its August 10, 1934 account of his brother Fred’s funeral."
     ]
