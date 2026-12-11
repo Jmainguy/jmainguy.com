@@ -3917,6 +3917,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1940 Philadelphia census, sheet 10B, lines 58–64",
         "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-998/m-t0627-03718-00592.jpg"
+      },
+      {
+        "label": "Adjoining tract, Gloucester County deed book 1242, page 1129 (first two pages)",
+        "url": "/records/hargrove/1972-adjoining-tract.pdf"
       }
     ],
     "parents": [
@@ -3931,7 +3935,8 @@ export const family: Record<string, FamilyPerson> = {
       "The family identifies Ramona Williams as Ramona Hargrove. The 1950 census places daughter Remona in Dennis and Elizabeth’s household beside Will and Fannie Dudley. In July 1972 Fannie, by then widowed, conveyed 9.22 acres to Frederick Hargrove and his wife Ramona for a stated $1. The 1995 Arbours agreement granted access over adjoining land. A county index search through December 1, 2026 found no subsequent sale of their tract.",
       "The 1940 census records school attendance at the time of the count and fourth grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia.",
       "Recorded as Remona in 1950, she was twenty and looking for work in Monroe Township.",
-      "Frederick and Ramona’s 9.22 acres came from the northeastern part of the Dudleys’ tract. The 1995 access agreement identifies the Hargrove property as block 11001, lot 13, and Fannie Dudley’s adjoining property as lot 14."
+      "Frederick and Ramona’s 9.22 acres came from the northeastern part of the Dudleys’ tract. The 1995 access agreement identifies the Hargrove property as block 11001, lot 13, and Fannie Dudley’s adjoining property as lot 14.",
+      "The deed recorded immediately after the Hargroves’ purchase describes the 13.21 acres Fannie Dudley retained to the west. It distinguishes her parcel from the 9.22 acres conveyed to Frederick and Ramona."
     ]
   },
   "carl-benny-williams": {
@@ -8148,6 +8153,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "British transportation register transcription, HO 11/3, p. 380",
         "url": "https://www.hawkesbury.net.au/claimaconvict/convictDetails.php?convictId=99119"
+      },
+      {
+        "label": "William Carse’s 127 Trongate imprint",
+        "url": "/records/mcleod/carse-trongate-imprint.jpg"
+      },
+      {
+        "label": "Carse’s Bonnymuir report, July 13, 1820",
+        "url": "/records/mcleod/carse-bonnymuir.jpg"
+      },
+      {
+        "label": "Scottish Book Trade Index, National Library of Scotland",
+        "url": "https://data.nls.uk/data/metadata-collections/scottish-book-trade-index/"
       }
     ],
     "notes": [
@@ -8160,7 +8177,8 @@ export const family: Record<string, FamilyPerson> = {
       "The 1894 Old Glasgow Exhibition catalogue dates the first issue of The Spirit of the Union to 30 October 1819 and credits G. M’Leod & Co. as printers. The next entry up the page describes a separate Glasgow paper, The Reformer.",
       "Two printings preserve M’Culloch’s account of seeing Gilbert teach in Sydney. John Muir’s printing dates the letter October 12, 1821. The other gives October 21. Both preserve the testimony of the same correspondent.",
       "The New South Wales Colonial Secretary’s index records Gilbert seeking permission to establish another printing office in Sydney in February 1823. It also lists two petitions under Gilbert Macleod, dated January 26 and May 6, 1824, with replies on February 17 and May 27. The index leaves the subjects of those petitions open.",
-      "The jury convicted Gilbert of sedition and unanimously recommended mercy on grounds of character. His lawyers challenged the court’s authority to transport him. The contemporary court account supports a five-year sentence. Later transcriptions of transportation register HO 11/3, page 380, disagree on its length."
+      "The jury convicted Gilbert of sedition and unanimously recommended mercy on grounds of character. His lawyers challenged the court’s authority to transport him. The contemporary court account supports a five-year sentence. Later transcriptions of transportation register HO 11/3, page 380, disagree on its length.",
+      "Gilbert’s Glasgow weekly was printed at William Carse’s office at 127 Trongate. Carse’s imprint survives on another sheet from that address. His July 1820 Bonnymuir report names Thomas M’Culloch, the stocking-weaver whose later letter describes seeing Gilbert in Sydney."
     ]
   },
   "catherine-mcleod-sydney": {
@@ -8402,10 +8420,15 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1995 access agreement, book 2596, page 62 (first three pages)",
         "url": "/records/hargrove/1995-access-easement.pdf"
+      },
+      {
+        "label": "Adjoining tract, Gloucester County deed book 1242, page 1129 (first two pages)",
+        "url": "/records/hargrove/1972-adjoining-tract.pdf"
       }
     ],
     "notes": [
-      "Frederick and Ramona’s 9.22 acres came from the northeastern part of the Dudleys’ tract. The 1995 access agreement identifies the Hargrove property as block 11001, lot 13, and Fannie Dudley’s adjoining property as lot 14."
+      "Frederick and Ramona’s 9.22 acres came from the northeastern part of the Dudleys’ tract. The 1995 access agreement identifies the Hargrove property as block 11001, lot 13, and Fannie Dudley’s adjoining property as lot 14.",
+      "The deed recorded immediately after the Hargroves’ purchase describes the 13.21 acres Fannie Dudley retained to the west. It distinguishes her parcel from the 9.22 acres conveyed to Frederick and Ramona."
     ]
   },
   "joshua-matthis": {
