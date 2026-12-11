@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.85](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.84...v1.15.85) (2026-12-11)
+
+
+### Bug Fixes
+
+* clarify the family identification of Vasco in the port photograph ([d92726a](https://github.com/Jmainguy/jmainguy.com/commit/d92726a3cd39ceaa5e0fe6d159e767b184af97cc))
+
 ## [1.15.84](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.83...v1.15.84) (2026-12-11)
 
 
