@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.35](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.34...v1.15.35) (2026-12-11)
+
+
+### Bug Fixes
+
+* reconcile the Greenwood household count with the later certificates ([799af91](https://github.com/Jmainguy/jmainguy.com/commit/799af917fc20d4d79b7c4c984bf257d0a22614e7))
+
 ## [1.15.34](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.33...v1.15.34) (2026-12-11)
 
 
