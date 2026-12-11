@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.52](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.51...v1.15.52) (2026-12-11)
+
+
+### Bug Fixes
+
+* link the printed Ottawa directory page naming both Robins ([58b3f33](https://github.com/Jmainguy/jmainguy.com/commit/58b3f33a9de8767c39dfee0fd9dc0de88e7285e5))
+
 ## [1.15.51](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.50...v1.15.51) (2026-12-11)
 
 
