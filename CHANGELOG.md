@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.14](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.13...v1.16.14) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Gilbert McLeod’s newspaper and court records ([452ca41](https://github.com/Jmainguy/jmainguy.com/commit/452ca4132115c06955929b34d1085e53a9c4637b))
+
 ## [1.16.13](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.12...v1.16.13) (2026-12-11)
 
 
