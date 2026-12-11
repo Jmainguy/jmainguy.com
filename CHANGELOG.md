@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.104](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.103...v1.15.104) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the Glasgow printer and adjoining Dudley tract ([4f39a65](https://github.com/Jmainguy/jmainguy.com/commit/4f39a65bf5407938e93b409ce1f6db6a38e16d85))
+
 ## [1.15.103](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.102...v1.15.103) (2026-12-11)
 
 
