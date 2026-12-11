@@ -2025,5 +2025,206 @@
         "url": "https://www.priaulxlibrary.co.uk/articles/article/old-house-berthelot-street-legal-documents"
       }
     ]
+  },
+  "pierre-114": {
+    "replaceFacts": [
+      "Born August 4, 1811, in Guernsey.",
+      "Died aged twenty. The family chart gives 1831."
+    ],
+    "notes": [
+      "Walters attended Elizabeth College in Guernsey and left in 1826. His register entry names Peter Nicholas Maingy and Euphemia Anstruther as his parents."
+    ],
+    "sources": [
+      {
+        "label": "Elizabeth College register, entry 22",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Walters"
+      }
+    ]
+  },
+  "frederick-william-le-feuvre": {
+    "name": "Frederick William Le Feuvre",
+    "parents": [
+      "pierre-104",
+      "pierre-103"
+    ],
+    "facts": [
+      "Born February 26, 1830, in Southampton, Hampshire."
+    ],
+    "notes": [
+      "The register identifies him as the eldest son of William James Le Feuvre and Martha Mansell Mainguy. He left college in 1845 and died in Madeira aged twenty-one."
+    ],
+    "sources": [
+      {
+        "label": "Elizabeth College register, entry 649",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Martha+Mansell"
+      }
+    ]
+  },
+  "william-seward-le-feuvre": {
+    "name": "William Seward Le Feuvre",
+    "parents": [
+      "pierre-104",
+      "pierre-103"
+    ],
+    "facts": [
+      "Born December 3, 1832, in Southampton, Hampshire."
+    ],
+    "notes": [
+      "He served with the Hampshire Militia and later in the police in Ceylon."
+    ],
+    "sources": [
+      {
+        "label": "Elizabeth College register, entry 799",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Seward"
+      },
+      {
+        "label": "Elizabeth College register, entry 649",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Martha+Mansell"
+      }
+    ]
+  },
+  "john-emilius-le-feuvre": {
+    "name": "John Emilius Le Feuvre",
+    "parents": [
+      "pierre-104",
+      "pierre-103"
+    ],
+    "facts": [
+      "Born September 7, 1835, in Southampton, Hampshire."
+    ],
+    "notes": [
+      "He was a Lloyd’s agent and served as alderman and sheriff in Southampton."
+    ],
+    "sources": [
+      {
+        "label": "Elizabeth College register, entry 838",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Emilius"
+      },
+      {
+        "label": "Elizabeth College register, entry 649",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Martha+Mansell"
+      }
+    ]
+  },
+  "lancelot-le-feuvre": {
+    "name": "Lancelot Le Feuvre",
+    "parents": [
+      "pierre-104",
+      "pierre-103"
+    ],
+    "facts": [
+      "Born July 21, 1837, in Southampton, Hampshire."
+    ],
+    "notes": [
+      "He became a captain in the 16th Regiment and died at Lee in 1897."
+    ],
+    "sources": [
+      {
+        "label": "Elizabeth College register, entry 918",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Lancelot"
+      },
+      {
+        "label": "Elizabeth College register, entry 649",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Martha+Mansell"
+      }
+    ]
+  },
+  "louisa-susan-le-feuvre": {
+    "name": "Louisa Susan Le Feuvre",
+    "facts": [
+      "Born in 1839 in Southampton. Baptized in 1840 at All Saints.",
+      "Married Philip Le Feuvre Kilroy in 1867.",
+      "Died in 1919 on the Isle of Wight."
+    ],
+    "sources": [
+      {
+        "label": "Kilroy family history, with census and registration references",
+        "url": "https://www.ocotilloroad.com/geneal/kilroy1.html"
+      }
+    ],
+    "parents": [
+      "pierre-104",
+      "pierre-103"
+    ],
+    "spouses": [
+      "philip-le-feuvre-kilroy"
+    ]
+  },
+  "philip-le-feuvre-kilroy": {
+    "name": "Philip Le Feuvre Kilroy",
+    "facts": [
+      "Born in 1844 in Plymouth.",
+      "Served as an army surgeon. Died August 13, 1905, in Paramé, France."
+    ],
+    "sources": [
+      {
+        "label": "Kilroy family history, with census and registration references",
+        "url": "https://www.ocotilloroad.com/geneal/kilroy1.html"
+      }
+    ]
+  },
+  "lancelot-kilroy": {
+    "name": "Lancelot Kilroy",
+    "facts": [
+      "Born 1870. Died 1941."
+    ],
+    "sources": [
+      {
+        "label": "Kilroy family history, with census and registration references",
+        "url": "https://www.ocotilloroad.com/geneal/kilroy1.html"
+      }
+    ],
+    "parents": [
+      "philip-le-feuvre-kilroy",
+      "louisa-susan-le-feuvre"
+    ]
+  },
+  "louise-maria-kilroy": {
+    "name": "Louise Maria Kilroy",
+    "facts": [
+      "Born 1874. Died 1955."
+    ],
+    "sources": [
+      {
+        "label": "Kilroy family history, with census and registration references",
+        "url": "https://www.ocotilloroad.com/geneal/kilroy1.html"
+      }
+    ],
+    "parents": [
+      "philip-le-feuvre-kilroy",
+      "louisa-susan-le-feuvre"
+    ]
+  },
+  "willie-dickson-kilroy": {
+    "name": "Willie Dickson Kilroy",
+    "facts": [
+      "Born 1876. Died 1956."
+    ],
+    "sources": [
+      {
+        "label": "Kilroy family history, with census and registration references",
+        "url": "https://www.ocotilloroad.com/geneal/kilroy1.html"
+      }
+    ],
+    "parents": [
+      "philip-le-feuvre-kilroy",
+      "louisa-susan-le-feuvre"
+    ]
+  },
+  "daisy-kilroy": {
+    "name": "Daisy Kilroy",
+    "facts": [
+      "Born 1880. Died 1922."
+    ],
+    "sources": [
+      {
+        "label": "Kilroy family history, with census and registration references",
+        "url": "https://www.ocotilloroad.com/geneal/kilroy1.html"
+      }
+    ],
+    "parents": [
+      "philip-le-feuvre-kilroy",
+      "louisa-susan-le-feuvre"
+    ]
   }
 }

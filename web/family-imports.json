@@ -3649,7 +3649,13 @@
     "spouses": [
       "pierre-104"
     ],
-    "children": [],
+    "children": [
+      "frederick-william-le-feuvre",
+      "william-seward-le-feuvre",
+      "john-emilius-le-feuvre",
+      "lancelot-le-feuvre",
+      "louisa-susan-le-feuvre"
+    ],
     "sources": [
       {
         "label": "Peter Nicholas Maingy’s will",
@@ -3677,7 +3683,13 @@
     "spouses": [
       "pierre-103"
     ],
-    "children": [],
+    "children": [
+      "frederick-william-le-feuvre",
+      "william-seward-le-feuvre",
+      "john-emilius-le-feuvre",
+      "lancelot-le-feuvre",
+      "louisa-susan-le-feuvre"
+    ],
     "sources": [
       {
         "label": "Mainguy.ca — pierre chart, page 1",
@@ -3689,6 +3701,7 @@
     "name": "William Anstruther Maingy",
     "facts": [
       "Born 1807 in Guernsey",
+      "Married Helen McLeod on March 22, 1830, in New South Wales.",
       "Died 1886 in Canada",
       "Married Helen McLeod in New South Wales in 1830."
     ],
@@ -3718,6 +3731,7 @@
       "E. Deas Thomson’s June 1830 reference describes William’s year as a copying clerk in Sydney. In April 1833 Sir Charles Flint explained that the post had been abolished. A Downing Street introduction recommended William as a settler in Upper Canada.",
       "A July 1833 Guernsey letter recommends his brother Robert Alexander, a mining and civil engineer. That November William wrote from Brantford seeking work collecting bridge tolls. By 1848 the Montréal register listed William on the Legislative Council staff.",
       "The Sydney Gazette announced their March 22, 1830 marriage by special licence. It identifies the minister as John McGarvie of the Scots’ Church at Portland Head. The exact wedding venue is uncertain.",
+      "A Sydney Supreme Court notice names Henry Douglass as the creditor seeking William’s examination for alleged insolvency. The December 13, 1830 order was issued two weeks before his daughter Euphemia was born. The Sydney Gazette printed notices in January and February 1831. The outcome remains unknown.",
       "The family identifies William with Mr Maingy, a passenger from Europe aboard the Wave who arrived in Hobart on November 1, 1828. In March 1829 the Alice’s departure register paired Mr Mingay with Thomas Cumming. The Sydney Gazette records their arrival from Hobart on April 6. Neither ledger spells out William’s given names.",
       "His father’s will recorded lifetime advances of £280 to William Anstruther. It gives no dates or purpose for the payments."
     ],
@@ -3775,6 +3789,14 @@
         "url": "https://trove.nla.gov.au/newspaper/article/2194774"
       },
       {
+        "label": "Sydney Gazette, January 18, 1831, court notice",
+        "url": "https://trove.nla.gov.au/newspaper/article/2198527"
+      },
+      {
+        "label": "Sydney Gazette, February 3, 1831, notice to creditors",
+        "url": "https://trove.nla.gov.au/newspaper/article/2198851"
+      },
+      {
         "label": "Mainguy.ca — pierre chart, page 1",
         "url": "http://mainguy.ca/mainguy_website_new/gy_genealogy/pierre%20gi%205%20gen.pdf"
       }
@@ -3784,6 +3806,8 @@
     "name": "Helen McLeod",
     "facts": [
       "Born 1813 in Glasgow (family chart). Her census age supports the approximate year. Her birthplace awaits independent confirmation.",
+      "Married William Anstruther Maingy on March 22, 1830, in New South Wales.",
+      "The family chart places her death in Ottawa in 1892. An independent death record remains unverified.",
       "Married 1830 in Australia",
       "Died 1892 in Ottawa, Canada"
     ],
@@ -3812,7 +3836,8 @@
       "The New South Wales land correspondence index identifies Helen under her married name Maingy, gives her maiden name as McLeod and names her husband William Anstruther Maingy. Two entries point to the same file, item 2/7912, reel 1155. Its date range, 1830–1852, describes the correspondence.",
       "In November 1828, Catherine McLeod, 40, and her daughter, recorded as Ellen, 15, lived on Prince Street in Sydney. The census gives the Mary Anne and 1822 as the ship and year of arrival for both.",
       "Governor Darling promised 320 acres at Mulbring as Helen’s marriage portion on April 17, 1830. The 1839 notice lists trustees for Helen. It does not establish that she lived on the land.",
-      "The Sydney Gazette announced their March 22, 1830 marriage by special licence. It identifies the minister as John McGarvie of the Scots’ Church at Portland Head. The exact wedding venue is uncertain."
+      "The Sydney Gazette announced their March 22, 1830 marriage by special licence. It identifies the minister as John McGarvie of the Scots’ Church at Portland Head. The exact wedding venue is uncertain.",
+      "The Ancaster baptismal register names Helen and William as Robert George’s parents in 1838. The 1891–92 Ottawa directory lists an Ann Maingy, widow of William A., at 133 Frank Street with Martha and Helenus Maingy. The directory leaves Ann’s identity unresolved."
     ],
     "sources": [
       {
@@ -3834,6 +3859,14 @@
       {
         "label": "Sydney Gazette, March 25, 1830, p. 3",
         "url": "https://trove.nla.gov.au/newspaper/article/2194774"
+      },
+      {
+        "label": "Rev. John Miller’s Ancaster register, baptism of Robert George Maingy",
+        "url": "https://ontariohistoricalsociety.ca/wp-content/uploads/2020/02/Ontario-History-1904-v5.pdf#page=177"
+      },
+      {
+        "label": "1891–92 Ottawa directory, Maingy household entries",
+        "url": "https://www.lowertownottawa.ca/documents/Ottawacitydirectory1891.pdf#page=381"
       },
       {
         "label": "Mainguy.ca — pierre chart, page 1",
@@ -3995,8 +4028,8 @@
   "pierre-114": {
     "name": "Walters Maingy",
     "facts": [
-      "Born 1811",
-      "Died 1831"
+      "Born August 4, 1811, in Guernsey.",
+      "Died aged twenty. The family chart gives 1831."
     ],
     "parents": [
       "pierre-33",
@@ -4006,9 +4039,16 @@
     "children": [],
     "sources": [
       {
+        "label": "Elizabeth College register, entry 22",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Walters"
+      },
+      {
         "label": "Mainguy.ca — pierre chart, page 1",
         "url": "http://mainguy.ca/mainguy_website_new/gy_genealogy/pierre%20gi%205%20gen.pdf"
       }
+    ],
+    "notes": [
+      "Walters attended Elizabeth College in Guernsey and left in 1826. His register entry names Peter Nicholas Maingy and Euphemia Anstruther as his parents."
     ]
   },
   "pierre-115": {
@@ -15644,6 +15684,224 @@
       {
         "label": "Priaulx Library, Berthelot Street deeds of 1774 and 1786 and editorial note 3",
         "url": "https://www.priaulxlibrary.co.uk/articles/article/old-house-berthelot-street-legal-documents"
+      }
+    ]
+  },
+  "frederick-william-le-feuvre": {
+    "name": "Frederick William Le Feuvre",
+    "facts": [
+      "Born February 26, 1830, in Southampton, Hampshire."
+    ],
+    "parents": [
+      "pierre-104",
+      "pierre-103"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "The register identifies him as the eldest son of William James Le Feuvre and Martha Mansell Mainguy. He left college in 1845 and died in Madeira aged twenty-one."
+    ],
+    "sources": [
+      {
+        "label": "Elizabeth College register, entry 649",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Martha+Mansell"
+      }
+    ]
+  },
+  "william-seward-le-feuvre": {
+    "name": "William Seward Le Feuvre",
+    "facts": [
+      "Born December 3, 1832, in Southampton, Hampshire."
+    ],
+    "parents": [
+      "pierre-104",
+      "pierre-103"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "He served with the Hampshire Militia and later in the police in Ceylon."
+    ],
+    "sources": [
+      {
+        "label": "Elizabeth College register, entry 799",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Seward"
+      },
+      {
+        "label": "Elizabeth College register, entry 649",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Martha+Mansell"
+      }
+    ]
+  },
+  "john-emilius-le-feuvre": {
+    "name": "John Emilius Le Feuvre",
+    "facts": [
+      "Born September 7, 1835, in Southampton, Hampshire."
+    ],
+    "parents": [
+      "pierre-104",
+      "pierre-103"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "He was a Lloyd’s agent and served as alderman and sheriff in Southampton."
+    ],
+    "sources": [
+      {
+        "label": "Elizabeth College register, entry 838",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Emilius"
+      },
+      {
+        "label": "Elizabeth College register, entry 649",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Martha+Mansell"
+      }
+    ]
+  },
+  "lancelot-le-feuvre": {
+    "name": "Lancelot Le Feuvre",
+    "facts": [
+      "Born July 21, 1837, in Southampton, Hampshire."
+    ],
+    "parents": [
+      "pierre-104",
+      "pierre-103"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "He became a captain in the 16th Regiment and died at Lee in 1897."
+    ],
+    "sources": [
+      {
+        "label": "Elizabeth College register, entry 918",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Lancelot"
+      },
+      {
+        "label": "Elizabeth College register, entry 649",
+        "url": "https://archive.org/details/elizabethcolleg00brocgoog/mode/2up?q=Martha+Mansell"
+      }
+    ]
+  },
+  "louisa-susan-le-feuvre": {
+    "name": "Louisa Susan Le Feuvre",
+    "facts": [
+      "Born in 1839 in Southampton. Baptized in 1840 at All Saints.",
+      "Married Philip Le Feuvre Kilroy in 1867.",
+      "Died in 1919 on the Isle of Wight."
+    ],
+    "parents": [
+      "pierre-104",
+      "pierre-103"
+    ],
+    "spouses": [
+      "philip-le-feuvre-kilroy"
+    ],
+    "children": [
+      "lancelot-kilroy",
+      "louise-maria-kilroy",
+      "willie-dickson-kilroy",
+      "daisy-kilroy"
+    ],
+    "sources": [
+      {
+        "label": "Kilroy family history, with census and registration references",
+        "url": "https://www.ocotilloroad.com/geneal/kilroy1.html"
+      }
+    ]
+  },
+  "philip-le-feuvre-kilroy": {
+    "name": "Philip Le Feuvre Kilroy",
+    "facts": [
+      "Born in 1844 in Plymouth.",
+      "Served as an army surgeon. Died August 13, 1905, in Paramé, France."
+    ],
+    "parents": [],
+    "spouses": [
+      "louisa-susan-le-feuvre"
+    ],
+    "children": [
+      "lancelot-kilroy",
+      "louise-maria-kilroy",
+      "willie-dickson-kilroy",
+      "daisy-kilroy"
+    ],
+    "sources": [
+      {
+        "label": "Kilroy family history, with census and registration references",
+        "url": "https://www.ocotilloroad.com/geneal/kilroy1.html"
+      }
+    ]
+  },
+  "lancelot-kilroy": {
+    "name": "Lancelot Kilroy",
+    "facts": [
+      "Born 1870. Died 1941."
+    ],
+    "parents": [
+      "philip-le-feuvre-kilroy",
+      "louisa-susan-le-feuvre"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Kilroy family history, with census and registration references",
+        "url": "https://www.ocotilloroad.com/geneal/kilroy1.html"
+      }
+    ]
+  },
+  "louise-maria-kilroy": {
+    "name": "Louise Maria Kilroy",
+    "facts": [
+      "Born 1874. Died 1955."
+    ],
+    "parents": [
+      "philip-le-feuvre-kilroy",
+      "louisa-susan-le-feuvre"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Kilroy family history, with census and registration references",
+        "url": "https://www.ocotilloroad.com/geneal/kilroy1.html"
+      }
+    ]
+  },
+  "willie-dickson-kilroy": {
+    "name": "Willie Dickson Kilroy",
+    "facts": [
+      "Born 1876. Died 1956."
+    ],
+    "parents": [
+      "philip-le-feuvre-kilroy",
+      "louisa-susan-le-feuvre"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Kilroy family history, with census and registration references",
+        "url": "https://www.ocotilloroad.com/geneal/kilroy1.html"
+      }
+    ]
+  },
+  "daisy-kilroy": {
+    "name": "Daisy Kilroy",
+    "facts": [
+      "Born 1880. Died 1922."
+    ],
+    "parents": [
+      "philip-le-feuvre-kilroy",
+      "louisa-susan-le-feuvre"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Kilroy family history, with census and registration references",
+        "url": "https://www.ocotilloroad.com/geneal/kilroy1.html"
       }
     ]
   }
