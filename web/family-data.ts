@@ -5488,7 +5488,8 @@ export const family: Record<string, FamilyPerson> = {
       "joseph-frederick-johnson",
       "ruby-opal-johnson",
       "marion-guy-johnson",
-      "james-everett-johnson"
+      "james-everett-johnson",
+      "gladys-estelle-johnson"
     ],
     "sources": [
       {
@@ -5506,10 +5507,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Contributed Joseph Johnson family profile",
         "url": "https://www.werelate.org/wiki/Person%3AJoseph_Johnson_%2890%29"
+      },
+      {
+        "label": "1910 census, Richton, lines 57–62",
+        "url": "https://archive.org/details/13thcensus1910po747unit/page/n1138/mode/1up"
+      },
+      {
+        "label": "View the Richton household on the original schedule",
+        "url": "/records/johnson/1910-richton.jpg"
       }
     ],
     "notes": [
-      "A contributed genealogy names William Henry Johnson and Julia Annette Moreman as Joseph’s parents. The 1880 Scott County census records farmer William H. Johnson and his wife Nettie, both born in Georgia, with six Alabama-born children. The nine-year-old boy’s name appears as John E. The record leaves Joseph’s parentage and birthplace unresolved."
+      "A contributed genealogy names William Henry Johnson and Julia Annette Moreman as Joseph’s parents. The 1880 Scott County census records farmer William H. Johnson and his wife Nettie, both born in Georgia, with six Alabama-born children. The nine-year-old boy’s name appears as John E. The record leaves Joseph’s parentage and birthplace unresolved.",
+      "In 1910 Joseph, 39, taught public school in Richton. Nancy and four children lived with him."
     ]
   },
   "nancy-kittrell": {
@@ -5533,7 +5543,8 @@ export const family: Record<string, FamilyPerson> = {
       "joseph-frederick-johnson",
       "ruby-opal-johnson",
       "marion-guy-johnson",
-      "james-everett-johnson"
+      "james-everett-johnson",
+      "gladys-estelle-johnson"
     ],
     "sources": [
       {
@@ -5547,10 +5558,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Johnson family photograph, Perry County",
         "url": "https://genealogytrails.com/miss/perry/johnson.html"
+      },
+      {
+        "label": "1910 census, Richton, lines 57–62",
+        "url": "https://archive.org/details/13thcensus1910po747unit/page/n1138/mode/1up"
+      },
+      {
+        "label": "View the Richton household on the original schedule",
+        "url": "/records/johnson/1910-richton.jpg"
       }
     ],
     "notes": [
-      "Brett Johnson identifies Dorothy and four brothers in the front row. He tentatively identifies Bernard Wentworth, Marion Guy and William Clifford in the back row. The caption describes only some of Nancy’s children."
+      "Brett Johnson identifies Dorothy and four brothers in the front row. He tentatively identifies Bernard Wentworth, Marion Guy and William Clifford in the back row. The caption describes only some of Nancy’s children.",
+      "In 1910 Nancy, 26, reported ten years of marriage and four children born, all living. Joseph F., Gladys, Ruby and Stewart appear on the next four lines."
     ]
   },
   "jonathan-kittrell": {
@@ -9558,7 +9578,9 @@ export const family: Record<string, FamilyPerson> = {
   },
   "john-henry-stewart-johnson": {
     "name": "John Henry Stewart Johnson",
-    "facts": [],
+    "facts": [
+      "Born about 1909, based on his age in the 1910 census."
+    ],
     "parents": [
       "joseph-etheridge-johnson",
       "nancy-kittrell"
@@ -9573,10 +9595,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Kittrell family compilation, household of Joseph and Nancy",
         "url": "https://www.genealogieonline.nl/en/genealogy-kittrell/I282788.php"
+      },
+      {
+        "label": "1910 census, Richton, lines 57–62",
+        "url": "https://archive.org/details/13thcensus1910po747unit/page/n1138/mode/1up"
+      },
+      {
+        "label": "View the Richton household on the original schedule",
+        "url": "/records/johnson/1910-richton.jpg"
       }
     ],
     "notes": [
-      "Brett Johnson identifies him beside Dorothy in the front row and names him among the brothers who attended the U.S. Naval Academy."
+      "Brett Johnson identifies him beside Dorothy in the front row and names him among the brothers who attended the U.S. Naval Academy.",
+      "The 1910 enumerator recorded him as Stewart, age one, on line 62."
     ]
   },
   "cecil-vernon-johnson": {
@@ -9685,11 +9716,20 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "U.S. Naval Academy Virtual Memorial Hall, Joseph Frederick Johnson",
         "url": "https://usnamemorialhall.org/honorees/lt-joseph-f-johnson-usn/"
+      },
+      {
+        "label": "1910 census, Richton, lines 57–62",
+        "url": "https://archive.org/details/13thcensus1910po747unit/page/n1138/mode/1up"
+      },
+      {
+        "label": "View the Richton household on the original schedule",
+        "url": "/records/johnson/1910-richton.jpg"
       }
     ],
     "notes": [
       "Brett Johnson names Joseph among the brothers who attended the U.S. Naval Academy. Sunset Cemetery records him as a lieutenant.",
-      "The 1924 academy yearbook identifies Joseph as a midshipman from Richton. He served as engineering officer aboard USS Chaumont and died in Shanghai."
+      "The 1924 academy yearbook identifies Joseph as a midshipman from Richton. He served as engineering officer aboard USS Chaumont and died in Shanghai.",
+      "Listed as Joseph F., age eight, on line 59 of the 1910 Richton census."
     ]
   },
   "ruby-opal-johnson": {
@@ -9712,10 +9752,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Sunset Cemetery transcription",
         "url": "https://genealogytrails.com/miss/perry/cemeteries/sunset.htm"
+      },
+      {
+        "label": "1910 census, Richton, lines 57–62",
+        "url": "https://archive.org/details/13thcensus1910po747unit/page/n1138/mode/1up"
+      },
+      {
+        "label": "View the Richton household on the original schedule",
+        "url": "/records/johnson/1910-richton.jpg"
       }
     ],
     "notes": [
-      "The Kittrell family compilation identifies Ruby as a daughter of Joseph and Nancy. Her dates follow the Sunset Cemetery transcription."
+      "The Kittrell family compilation identifies Ruby as a daughter of Joseph and Nancy. Her dates follow the Sunset Cemetery transcription.",
+      "Ruby appears as a two-year-old daughter on line 61 of the 1910 Richton census."
     ]
   },
   "marion-guy-johnson": {
@@ -9826,6 +9875,35 @@ export const family: Record<string, FamilyPerson> = {
         "label": "James Everett Johnson obituary, Washington Post, June 19, 1996",
         "url": "https://www.washingtonpost.com/archive/local/1996/06/19/bernard-a-clarey-dies/0214af8e-f13c-4d28-907a-0929b4dd82f7/#:~:text=JAMES%20EVERETT%20JOHNSON"
       }
+    ]
+  },
+  "gladys-estelle-johnson": {
+    "name": "Gladys Estelle Johnson",
+    "facts": [
+      "Born about 1905 in Mississippi, based on her age of five in the 1910 census."
+    ],
+    "parents": [
+      "joseph-etheridge-johnson",
+      "nancy-kittrell"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1910 census, Richton, lines 57–62",
+        "url": "https://archive.org/details/13thcensus1910po747unit/page/n1138/mode/1up"
+      },
+      {
+        "label": "View the Richton household on the original schedule",
+        "url": "/records/johnson/1910-richton.jpg"
+      },
+      {
+        "label": "Kittrell family compilation, Joseph and Nancy’s household",
+        "url": "https://www.genealogieonline.nl/en/genealogy-kittrell/I282788.php"
+      }
+    ],
+    "notes": [
+      "The enumerator lists Gladys as Joseph’s daughter on line 60. The family compilation gives her middle name as Estelle."
     ]
   }
 } as Record<string, FamilyPerson>;
