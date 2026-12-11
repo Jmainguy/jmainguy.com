@@ -2993,6 +2993,9 @@ export const family: Record<string, FamilyPerson> = {
   "george-lockman": {
     "name": "George Lockman",
     "facts": [],
+    "notes": [
+      "In March 1914 Herbert named George as his father and said George was born in Philadelphia and had died by then."
+    ],
     "sources": [
       {
         "label": "Herbert’s marriage application",
@@ -3011,7 +3014,14 @@ export const family: Record<string, FamilyPerson> = {
   "martha-winters": {
     "name": "Martha Winters",
     "facts": [],
+    "notes": [
+      "In 1910 Martha was recorded as a widow, age 41, born in Pennsylvania. Lydia, Edward and Georgana lived with her in Philadelphia. In March 1914 her son Herbert said Martha was born in New Jersey and still lived in Philadelphia. Her birthplace remains uncertain."
+    ],
     "sources": [
+      {
+        "label": "Martha’s household, 1910 Philadelphia census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MG85-88Y"
+      },
       {
         "label": "Herbert’s marriage application",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-66B7-PLX"
