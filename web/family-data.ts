@@ -6420,17 +6420,17 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "sources": [
       {
-        "label": "Bristol baptism",
-        "url": "https://www.familysearch.org/ark:/61903/1:1:XT31-SNR"
-      },
-      {
-        "label": "1891 census",
+        "label": "1891 Monmouthshire census, Aaron and Sarah Ann’s household",
         "url": "https://www.familysearch.org/ark:/61903/1:1:4K94-RT2"
       },
       {
-        "label": "Profile source list",
-        "url": "https://www.familysearch.org/en/tree/person/sources/MJXM-J9L"
+        "label": "Gloucestershire marriage index, 1895, register 18, entry 56",
+        "url": "https://ww3.gloucestershire.gov.uk/grsi/MarriageSearch.aspx"
       }
+    ],
+    "notes": [
+      "The 1891 census lists Rosa, Elizabeth, Frank and Louisa in the household of Aaron and Sarah Ann Attwood.",
+      "A Gloucestershire marriage index pairs a Rosa Attwood with Thomas Henry Reece in 1895. The entry omits the bride’s age and father, leaving her identity as Louisa’s sister unconfirmed."
     ]
   },
   "elizabeth-attwood-bristol": {
@@ -6444,17 +6444,12 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "sources": [
       {
-        "label": "Bristol baptism",
-        "url": "https://www.familysearch.org/ark:/61903/1:1:XT31-SNR"
-      },
-      {
-        "label": "1891 census",
+        "label": "1891 Monmouthshire census, Aaron and Sarah Ann’s household",
         "url": "https://www.familysearch.org/ark:/61903/1:1:4K94-RT2"
-      },
-      {
-        "label": "Profile source list",
-        "url": "https://www.familysearch.org/en/tree/person/sources/MJXM-J9L"
       }
+    ],
+    "notes": [
+      "The 1891 census lists Rosa, Elizabeth, Frank and Louisa in the household of Aaron and Sarah Ann Attwood."
     ]
   },
   "frank-stanley-attwood": {
