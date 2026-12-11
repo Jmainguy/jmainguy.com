@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.13](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.12...v1.16.13) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the 1920 Greenwood census education entries ([8720935](https://github.com/Jmainguy/jmainguy.com/commit/8720935c3a89bc6f51c3f1a50099b2c1fbbdc330))
+
 ## [1.16.12](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.11...v1.16.12) (2026-12-11)
 
 
