@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.100](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.99...v1.15.100) (2026-12-11)
+
+
+### Bug Fixes
+
+* restore the documented Hay, Kennedy and Stewart ancestry ([d5dd1d7](https://github.com/Jmainguy/jmainguy.com/commit/d5dd1d74dc717040d43e63db5cdcb7e6530b036d))
+
 ## [1.15.99](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.98...v1.15.99) (2026-12-11)
 
 
