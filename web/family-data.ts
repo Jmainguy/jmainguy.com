@@ -6563,7 +6563,8 @@ export const family: Record<string, FamilyPerson> = {
   "leola-arpha-jones": {
     "name": "Leola Arpha Jones",
     "facts": [
-      "Born in Fort Pierce in September 1927. Later married Osceola Chatman."
+      "Born in Fort Pierce in September 1927. Later married Osceola Chatman.",
+      "Divorced in St. Lucie County on September 30, 1997."
     ],
     "parents": [
       "charlie-jones-broward",
@@ -6575,7 +6576,7 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "sources": [
       {
-        "label": "Marriage register",
+        "label": "Her parents’ 1925 marriage register",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C91S-TNRT"
       },
       {
@@ -6587,14 +6588,23 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://www.familysearch.org/ark:/61903/1:1:SBYL-2ZM"
       },
       {
-        "label": "Death entry",
-        "url": "https://www.familysearch.org/ark:/61903/1:1:VV86-P66"
+        "label": "Florida divorce index, certificate 061459",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:VKQD-PJB"
+      },
+      {
+        "label": "1946 application and parental consent",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94X-BZHS"
       }
+    ],
+    "notes": [
+      "Leola and James Henry Vones applied to marry in Suwannee County on April 1, 1946. Wordis Jones signed the parental consent. The application does not certify that a wedding took place."
     ]
   },
   "osceola-chatman": {
     "name": "Osceola Chatman",
-    "facts": [],
+    "facts": [
+      "Divorced in St. Lucie County on September 30, 1997."
+    ],
     "parents": [],
     "spouses": [
       "leola-arpha-jones"
@@ -6604,6 +6614,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Original warranty deed, book 8963, page 549",
         "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/8963/549"
+      },
+      {
+        "label": "Florida divorce index, certificate 061459",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:VKQD-PJB"
       }
     ]
   },
@@ -6746,12 +6760,17 @@ export const family: Record<string, FamilyPerson> = {
   "charles-r-horne-jr": {
     "name": "Charles R. Horne Jr.",
     "facts": [
-      "Born about 1947 in Florida (age 3 in the 1950 census)."
+      "Born about 1947 in Florida (age 3 in the 1950 census).",
+      "Divorced Lena Mae Horne in 1981.",
+      "Married Pamela Janeiro Sneed in 1987 and again in 1994."
     ],
     "parents": [
       "charles-robert-horne"
     ],
-    "spouses": [],
+    "spouses": [
+      "lena-mae-horne",
+      "pamela-janeiro-sneed"
+    ],
     "children": [],
     "sources": [
       {
@@ -6765,13 +6784,30 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "View the 1950 Broward census, household 330, lines 11–16",
         "url": "/records/horne/1950-broward-household.jpg"
+      },
+      {
+        "label": "1981 final judgment, book 9905, page 914",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/9905/914"
+      },
+      {
+        "label": "Certified recording, book 9932, page 359",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/9932/359"
+      },
+      {
+        "label": "Broward marriage licenses 1987-003596 and 1994-001326",
+        "url": "https://www.browardclerk.org/Web2/Marriage/LicenseSearch"
+      },
+      {
+        "label": "1989 Florida divorce index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:VK4L-D9K"
       }
     ],
     "siblings": [
       "deborah-williams"
     ],
     "notes": [
-      "The 1986 Larkdale deed names Charles R. Horne Jr. as grantor and Rufus B. Horne and Livia A. Horne as grantees."
+      "The 1986 Larkdale deed names Charles R. Horne Jr. as grantor and Rufus B. Horne and Livia A. Horne as grantees.",
+      "Broward marriage records identify the groom as Charles Robert Horne Jr., born in 1946. The 1989 divorce index gives no suffix; the parties and dates strongly fit Jr. and Pamela."
     ]
   },
   "rosevelt-horne": {
@@ -8573,6 +8609,54 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "In the 1950 census Roxie follows William Darch in Charles Morrison’s household. The enumerator identified her as Charles’s stepdaughter-in-law."
+    ]
+  },
+  "lena-mae-horne": {
+    "name": "Lena Mae Horne",
+    "facts": [
+      "Divorced Charles R. Horne Jr. in Broward County in 1981."
+    ],
+    "spouses": [
+      "charles-r-horne-jr"
+    ],
+    "parents": [],
+    "children": [],
+    "notes": [
+      "The November 24 judgment and December 11 certified recording both identify Charles as Jr. The marriage date remains unknown."
+    ],
+    "sources": [
+      {
+        "label": "1981 final judgment, book 9905, page 914",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/9905/914"
+      },
+      {
+        "label": "Certified recording, book 9932, page 359",
+        "url": "https://officialrecords.broward.org/AcclaimWeb/Details/GetDocumentbyBookPage/O/9932/359"
+      }
+    ]
+  },
+  "pamela-janeiro-sneed": {
+    "name": "Pamela Janeiro Sneed",
+    "facts": [
+      "Married Charles Robert Horne Jr. on December 14, 1987, and again on February 10, 1994, in Broward County."
+    ],
+    "spouses": [
+      "charles-r-horne-jr"
+    ],
+    "parents": [],
+    "children": [],
+    "notes": [
+      "The two license entries identify the same couple. A December 15, 1989 divorce index entry for Charles R. Horne and Pamela strongly fits the interval between the marriages."
+    ],
+    "sources": [
+      {
+        "label": "Broward marriage licenses 1987-003596 and 1994-001326",
+        "url": "https://www.browardclerk.org/Web2/Marriage/LicenseSearch"
+      },
+      {
+        "label": "1989 Florida divorce index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:VK4L-D9K"
+      }
     ]
   }
 } as Record<string, FamilyPerson>;
