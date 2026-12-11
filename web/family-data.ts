@@ -3331,6 +3331,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1940 Philadelphia census, 2310 North Camac Street, lines 47–49",
         "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-1383/m-t0627-03731-00426.jpg"
+      },
+      {
+        "label": "Philadelphia property assessment for the Cumberland Street rowhouse",
+        "url": "https://phl.carto.com/api/v2/sql?q=select%20location,building_code_description,frontage,year_built,year_built_estimate,number_of_bedrooms,total_livable_area%20from%20opa_properties_public%20where%20location=%273323%20W%20CUMBERLAND%20ST%27"
+      },
+      {
+        "label": "Philadelphia recording index, mortgage and lender releases",
+        "url": "https://phl.carto.com/api/v2/sql?q=SELECT%20document_id%2Cdocument_type%2Crecording_date%2Cgrantors%2Cgrantees%20FROM%20rtt_summary%20WHERE%20document_id%20IN%20%2850071032%2C50075334%2C51374601%2C51381493%29%20ORDER%20BY%20recording_date"
+      },
+      {
+        "label": "July 1958 Philadelphia telephone directory, image 319",
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.usteledirec08129/?sp=319"
       }
     ],
     "parents": [
@@ -3359,7 +3371,9 @@ export const family: Record<string, FamilyPerson> = {
       "The August 1967 Philadelphia directory lists Dallas Williams and Ronald Williams at the family’s 3323 West Cumberland Street address with the same telephone number. The Dallas listing gives no generational suffix.",
       "In 1930 four-year-old Vivian lived in Brooklyn with Jennie and Clifton Lockman in Thomas Spenser’s household. The census describes Jennie as a housekeeper. Vivian’s Social Security record names her father as William Bass and also identifies her as Vivian Charlotte Bass.",
       "Her grandfather Herbert gave the information for the 1940 Philadelphia census. He identified Vivian, fourteen, as his granddaughter. She was attending school, had completed seventh grade and had lived at 2310 North Camac Street in both 1935 and 1940.",
-      "In the supplemental questions on line 18, Vivian reported that both her parents were born in the United States. The form recorded their countries of birth."
+      "In the supplemental questions on line 18, Vivian reported that both her parents were born in the United States. The form recorded their countries of birth.",
+      "Dallas and Vivian’s Cumberland Street home was a two-story masonry rowhouse. Philadelphia estimates that it was built in 1915. The July 1958 directory lists “Williams Dalles Mrs” at the house, probably Vivian under her husband’s name.",
+      "Philadelphia recorded a mortgage in both spouses’ names on April 26, 2000. The February 2006 entries bearing Vivian’s name record lenders releasing claims after her death."
     ]
   },
   "clifton-lockman": {
@@ -3773,6 +3787,18 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1940 Philadelphia census, sheet 10B, lines 58–64",
         "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/philadelphia-county/ed/51-998/m-t0627-03718-00592.jpg"
+      },
+      {
+        "label": "Philadelphia property assessment for the Cumberland Street rowhouse",
+        "url": "https://phl.carto.com/api/v2/sql?q=select%20location,building_code_description,frontage,year_built,year_built_estimate,number_of_bedrooms,total_livable_area%20from%20opa_properties_public%20where%20location=%273323%20W%20CUMBERLAND%20ST%27"
+      },
+      {
+        "label": "Philadelphia recording index, mortgage and lender releases",
+        "url": "https://phl.carto.com/api/v2/sql?q=SELECT%20document_id%2Cdocument_type%2Crecording_date%2Cgrantors%2Cgrantees%20FROM%20rtt_summary%20WHERE%20document_id%20IN%20%2850071032%2C50075334%2C51374601%2C51381493%29%20ORDER%20BY%20recording_date"
+      },
+      {
+        "label": "July 1958 Philadelphia telephone directory, image 319",
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.usteledirec08129/?sp=319"
       }
     ],
     "parents": [
@@ -3793,7 +3819,9 @@ export const family: Record<string, FamilyPerson> = {
       "In 1930, five-year-old Dallas lived with Dennis and Elizabeth Williams at 1223 West Oxford Street in Philadelphia. Their census household spans two sheets. John Edwards was the head, and Phylis Gaskin, a 43-year-old widow, was listed as his cousin. The census leaves Phylis’s relationship to Elizabeth unspecified.",
       "A 2011 deed identifies Dallas Oakley as his grandson and records Dallas Sr. appearing before the notary on February 26. The 2006 transfer had been to himself as Vivian’s surviving husband.",
       "The 1950 census gives his trade as presser in a coat factory. During the week covered by the employment questions he was looking for work.",
-      "The 1940 census records school attendance at the time of the count and eighth grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia."
+      "The 1940 census records school attendance at the time of the count and eighth grade as the highest grade completed. The family lived at 1907 Page Street in Philadelphia.",
+      "Dallas and Vivian’s Cumberland Street home was a two-story masonry rowhouse. Philadelphia estimates that it was built in 1915. The July 1958 directory lists “Williams Dalles Mrs” at the house, probably Vivian under her husband’s name.",
+      "Philadelphia recorded a mortgage in both spouses’ names on April 26, 2000. The February 2006 entries bearing Vivian’s name record lenders releasing claims after her death."
     ]
   },
   "anna-belle-williams": {
