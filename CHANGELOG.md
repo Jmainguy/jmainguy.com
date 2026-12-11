@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.55](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.54...v1.15.55) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the six surviving Mainguy children named in 1936 ([f625499](https://github.com/Jmainguy/jmainguy.com/commit/f6254997da695e4876a5dcbbb065b3ec33eb1412))
+
 ## [1.15.54](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.53...v1.15.54) (2026-12-11)
 
 
