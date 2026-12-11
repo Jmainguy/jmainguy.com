@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.34](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.33...v1.15.34) (2026-12-11)
+
+
+### Bug Fixes
+
+* connect Gussie Matthis and Leon Anderson in the Philadelphia records ([9d053ee](https://github.com/Jmainguy/jmainguy.com/commit/9d053ee1539362d21b67c025a9ab557c34bd5805))
+
 ## [1.15.33](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.32...v1.15.33) (2026-12-11)
 
 
