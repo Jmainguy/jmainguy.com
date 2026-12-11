@@ -1122,12 +1122,17 @@
   },
   "pierre-16": {
     "notes": [
-      "Nicholas signed his will at Les Roquettes in St Peter Port on July 8, 1824, identifying himself as the son of Peter. He appointed his wife Mary Falla executrix and provided for his son James while under twenty-one. A July 20 codicil names his daughter Susanna and her marriage contract with William James Broun. London probate was granted April 11, 1826."
+      "Nicholas signed his will at Les Roquettes in St Peter Port on July 8, 1824, identifying himself as the son of Peter. He appointed his wife Mary Falla executrix and provided for his son James while under twenty-one. A July 20 codicil names his daughter Susanna and her marriage contract with William James Broun. London probate was granted April 11, 1826.",
+      "Nicolas and his first wife Susanne Pinaux bought a house on rue Berthelot in St Peter Port on December 17, 1774. Both appear again as the sellers on November 4, 1786. The Priaulx Library identifies him as a captain and dates his second marriage, to Marie Falla, to 1797."
     ],
     "sources": [
       {
         "label": "Nicholas Maingy of Les Roquettes, will and codicil, PROB 11/1711/156",
         "url": "https://discovery.nationalarchives.gov.uk/details/r/D178443"
+      },
+      {
+        "label": "Priaulx Library, Berthelot Street deeds of 1774 and 1786 and editorial note 3",
+        "url": "https://www.priaulxlibrary.co.uk/articles/article/old-house-berthelot-street-legal-documents"
       }
     ]
   },
@@ -1973,6 +1978,51 @@
       {
         "label": "The House of Seton, six children of George and Isabel, printed p. 166",
         "url": "https://deriv.nls.uk/dcn23/9544/95446570.23.pdf#page=180"
+      }
+    ]
+  },
+  "pierre-15": {
+    "displayName": "Susanne Pinaux",
+    "replaceFacts": [
+      "Born May 1738, according to the Priaulx Library.",
+      "Married Nicolas Maingy in 1773.",
+      "Died September 1796, according to the library’s editorial note."
+    ],
+    "parents": [
+      "william-pinaux",
+      "marie-arnold"
+    ],
+    "notes": [
+      "The two property records name Susanne Pinaux as Nicolas’s wife. The family chart renders her name as Suaanne Penmore and gives different years for her birth and death. The library reports that she died without children."
+    ],
+    "sources": [
+      {
+        "label": "Priaulx Library, Berthelot Street deeds of 1774 and 1786 and editorial note 3",
+        "url": "https://www.priaulxlibrary.co.uk/articles/article/old-house-berthelot-street-legal-documents"
+      }
+    ]
+  },
+  "william-pinaux": {
+    "name": "William Pinaux",
+    "notes": [
+      "Identified as a parent of Susanne Pinaux in the Priaulx Library’s editorial note."
+    ],
+    "sources": [
+      {
+        "label": "Priaulx Library, Berthelot Street deeds of 1774 and 1786 and editorial note 3",
+        "url": "https://www.priaulxlibrary.co.uk/articles/article/old-house-berthelot-street-legal-documents"
+      }
+    ]
+  },
+  "marie-arnold": {
+    "name": "Marie Arnold",
+    "notes": [
+      "Identified as a parent of Susanne Pinaux in the Priaulx Library’s editorial note."
+    ],
+    "sources": [
+      {
+        "label": "Priaulx Library, Berthelot Street deeds of 1774 and 1786 and editorial note 3",
+        "url": "https://www.priaulxlibrary.co.uk/articles/article/old-house-berthelot-street-legal-documents"
       }
     ]
   }
