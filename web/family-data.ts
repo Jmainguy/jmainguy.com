@@ -834,6 +834,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Herbert’s railway landing entry, December 27, 1921",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89D9-43DP"
+      },
+      {
+        "label": "21st Battalion chronology, discharge address and British War Medal",
+        "url": "https://21stbattalion.ca/tributemn/mainguy_hl.html"
       }
     ],
     "facts": [
@@ -866,7 +870,9 @@ export const family: Record<string, FamilyPerson> = {
       "The 1920 Ottawa directory lists Herbert at 22 Euclid Avenue, working as a clerk in the Department of the Interior’s Water Power Branch.",
       "In Ottawa, Herbert and Gwendoline worked in the Railway and Swamp Lands Branch, listed at the Blackburn Building. Herbert’s sister Gertrude worked in Finance, listed at the East Block on Parliament Hill.",
       "Herbert’s July 1936 death notice names Gwendoline as his widow and lists six surviving children: Robert, Constance, Phyllis, Dorothy, Holden and Layton. The family chart also records William Anstruther and Florence Gwen, whose reported births and deaths in 1932 await independent confirmation.",
-      "Herbert crossed at Rouses Point on the Rutland Railway on December 27, 1921. The manifest lists him with Gwendoline, their children Constance and Robert, and Gwendoline’s sister Maud, all bound for Vineland, New Jersey. The January 1922 stamp was added later."
+      "Herbert crossed at Rouses Point on the Rutland Railway on December 27, 1921. The manifest lists him with Gwendoline, their children Constance and Robert, and Gwendoline’s sister Maud, all bound for Vineland, New Jersey. The January 1922 stamp was added later.",
+      "Nora Mainguy witnessed the marriage and gave her address as 382 Elgin Street, Ottawa. Her signature establishes her presence at the wedding. Her relationship to Herbert is unresolved.",
+      "The 21st Battalion chronology gives apartment 12, Westminster Apartments, as Herbert’s proposed home on discharge in February 1917. It says his British War Medal was later sent to 201 Waverley Street, where the 1921 census lists the family."
     ]
   },
   "gwendolyn-louise-robins": {
@@ -1006,7 +1012,8 @@ export const family: Record<string, FamilyPerson> = {
       "The 1911 census lists Gwendoline, age sixteen, with her parents, Ralph and Maud in Brockville, before she entered temporary federal employment in Ottawa on August 9, 1912. The 1915 civil service list dates her appointment as a sorter to November 1, 1913, and gives her annual salary as $550.",
       "The 1914 and 1915 Ottawa directories list Gwendoline at 138 Lewis Street with her father Samuel. Both editions place her in the railway lands branch of the Department of the Interior.",
       "The passenger index records “Robins, G.L.” at age 13 on the Virginian’s May 8, 1909 arrival at Quebec. All five family entries refer to film T-4760, manifest page 010-00J.",
-      "Herbert’s July 1936 death notice names Gwendoline as his widow and lists six surviving children: Robert, Constance, Phyllis, Dorothy, Holden and Layton. The family chart also records William Anstruther and Florence Gwen, whose reported births and deaths in 1932 await independent confirmation."
+      "Herbert’s July 1936 death notice names Gwendoline as his widow and lists six surviving children: Robert, Constance, Phyllis, Dorothy, Holden and Layton. The family chart also records William Anstruther and Florence Gwen, whose reported births and deaths in 1932 await independent confirmation.",
+      "Nora Mainguy witnessed the marriage and gave her address as 382 Elgin Street, Ottawa. Her signature establishes her presence at the wedding. Her relationship to Herbert is unresolved."
     ]
   },
   "helen-mcleod-mainguy": {
