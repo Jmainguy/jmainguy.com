@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.134](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.133...v1.15.134) (2026-12-11)
+
+
+### Bug Fixes
+
+* distinguish the Swift half-sisters and their marriages ([3f6a7be](https://github.com/Jmainguy/jmainguy.com/commit/3f6a7bed907a6c46ecd09bc7ad2827a8942a3fc7))
+
 ## [1.15.133](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.132...v1.15.133) (2026-12-11)
 
 
