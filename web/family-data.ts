@@ -3248,7 +3248,7 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://diva.sfsu.edu/collections/sfbatv/bundles/241909"
       },
       {
-        "label": "1950 Philadelphia household",
+        "label": "1950 Philadelphia census, ED 51-1375, sheet 7, household 80, lines 17–24 and supplemental questions for line 18",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
       },
       {
@@ -3313,7 +3313,8 @@ export const family: Record<string, FamilyPerson> = {
       "In May 1968 Vivian accepted a certificate honoring Ronald at a Berkeley rally. The Cedar Rapids Gazette identified her by name in its report the next day.",
       "The August 1967 Philadelphia directory lists Dallas Williams and Ronald Williams at the family’s 3323 West Cumberland Street address with the same telephone number. The Dallas listing gives no generational suffix.",
       "In 1930 four-year-old Vivian lived in Brooklyn with Jennie and Clifton Lockman in Thomas Spenser’s household. The census describes Jennie as a housekeeper. Vivian’s Social Security record names her father as William Bass and also identifies her as Vivian Charlotte Bass.",
-      "Her grandfather Herbert gave the information for the 1940 Philadelphia census. He identified Vivian, fourteen, as his granddaughter. She was attending school, had completed seventh grade and had lived at 2310 North Camac Street in both 1935 and 1940."
+      "Her grandfather Herbert gave the information for the 1940 Philadelphia census. He identified Vivian, fourteen, as his granddaughter. She was attending school, had completed seventh grade and had lived at 2310 North Camac Street in both 1935 and 1940.",
+      "In the supplemental questions on line 18, Vivian reported that both her parents were born in the United States. The form recorded their countries of birth."
     ]
   },
   "clifton-lockman": {
@@ -3625,7 +3626,7 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://www.familysearch.org/ark:/61903/1:1:KQ44-4KR"
       },
       {
-        "label": "1950 Philadelphia household",
+        "label": "1950 Philadelphia census, ED 51-1375, sheet 7, household 80, lines 17–24",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
       },
       {
@@ -3869,7 +3870,7 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://www.legacy.com/us/obituaries/name/verhonda-williams-obituary?id=62608640"
       },
       {
-        "label": "1950 Philadelphia census, household 80",
+        "label": "1950 Philadelphia census, ED 51-1375, sheet 7, household 80, lines 17–24",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
       },
       {
@@ -3959,7 +3960,7 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://www.familysearch.org/ark:/61903/1:1:6K9P-YS5D"
       },
       {
-        "label": "1950 Philadelphia census, household 80",
+        "label": "1950 Philadelphia census, ED 51-1375, sheet 7, household 80, lines 17–24",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
       },
       {
@@ -3989,7 +3990,7 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "sources": [
       {
-        "label": "1950 Philadelphia household",
+        "label": "1950 Philadelphia census, ED 51-1375, sheet 7, household 80, lines 17–24",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
       }
     ]
@@ -4007,7 +4008,7 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "sources": [
       {
-        "label": "1950 Philadelphia household",
+        "label": "1950 Philadelphia census, ED 51-1375, sheet 7, household 80, lines 17–24",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
       },
       {
@@ -4029,7 +4030,7 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "sources": [
       {
-        "label": "1950 Philadelphia household",
+        "label": "1950 Philadelphia census, ED 51-1375, sheet 7, household 80, lines 17–24",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
       },
       {
@@ -4069,7 +4070,7 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://www.legacy.com/us/obituaries/name/verhonda-williams-obituary?id=62608640"
       },
       {
-        "label": "1950 Philadelphia census, household 80",
+        "label": "1950 Philadelphia census, ED 51-1375, sheet 7, household 80, lines 17–24",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-179549/43290879-Pennsylvania-179549-0008.jpg"
       },
       {
