@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.135](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.134...v1.15.135) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Margaret Douglas and the Anstruther mill settlement ([b6ade77](https://github.com/Jmainguy/jmainguy.com/commit/b6ade776ee426426f56d373ca1b4e56c52aaa70e))
+
 ## [1.15.134](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.133...v1.15.134) (2026-12-11)
 
 
