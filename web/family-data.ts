@@ -8872,7 +8872,8 @@ export const family: Record<string, FamilyPerson> = {
   "catherine-mcleod-sydney": {
     "name": "Catherine McLeod",
     "facts": [
-      "Arrived in Sydney with children Helen and George on the Mary Ann in May 1822."
+      "Arrived in Sydney with children Helen and George on the Mary Ann in May 1822.",
+      "Her death in Sydney was reported on April 2, 1829. Her funeral took place on April 3."
     ],
     "parents": [],
     "spouses": [
@@ -8914,11 +8915,19 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "View the reunion report below Andrew White’s letter",
         "url": "/records/mcleod/1822-reunion-report.jpg"
+      },
+      {
+        "label": "Transcription of the April 4, 1829 funeral report",
+        "url": "https://freesettlerorfelon.com/convict_ship_asia_1820.htm#:~:text=The%20funeral%20of%20Mrs%20McLeod"
+      },
+      {
+        "label": "Devonshire Street memorial transcription for the 1839 namesake",
+        "url": "https://gutenberg.net.au/Devonshire-street/people/PersonPN10787.html"
       }
     ],
     "notes": [
       "In November 1828, Catherine McLeod, 40, and her daughter, recorded as Ellen, 15, lived on Prince Street in Sydney. The census gives the Mary Anne and 1822 as the ship and year of arrival for both.",
-      "An April 1829 Sydney newspaper identified the deceased Catherine as Gilbert’s widow. Her burial place and birth surname remain unknown.",
+      "The Sydney Gazette’s death notice identifies Catherine as Gilbert’s widow. Its April 4 funeral report says a few friends attended the previous morning. The exact day of her death, her burial place and her birth surname remain unknown. A separate memorial records a Catherine McLeod who died in March 1839, aged 49, and names no spouse.",
       "A Glasgow broadside reports that Mrs M’Leod and her family had joined her husband. Its April date conflicts with the Mary Ann’s recorded arrival in Sydney on May 20, 1822. The paragraph leaves the children unnamed."
     ]
   },
