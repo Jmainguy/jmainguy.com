@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.34](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.33...v1.16.34) (2026-12-11)
+
+
+### Bug Fixes
+
+* record Gladys as a daughter of Charlie Jones ([b32b8d2](https://github.com/Jmainguy/jmainguy.com/commit/b32b8d2fdf6199caae6510bee3cfce96ba954869))
+
 ## [1.16.33](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.32...v1.16.33) (2026-12-11)
 
 
