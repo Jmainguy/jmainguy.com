@@ -940,6 +940,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1911 Brockville household",
         "url": "https://www.familysearch.org/ark:/61903/1:1:QV9R-PBHT"
+      },
+      {
+        "label": "1914 Ottawa directory, Gwendoline and Samuel at 138 Lewis",
+        "url": "https://archive.org/details/ottawadirec191400midiuoft/page/n781/mode/1up"
+      },
+      {
+        "label": "1915 Ottawa directory, Robins entries, p. 770",
+        "url": "https://archive.org/details/ottawadirec191500midiuoft/page/770/mode/2up"
       }
     ],
     "notes": [
@@ -949,7 +957,8 @@ export const family: Record<string, FamilyPerson> = {
       "The 1917 and 1918 Ottawa directories list Gwendoline L. R. Robins, clerk, with her father Samuel at the Westminster Apartments. The 1918 entry gives apartment 12, 150 Metcalfe Street.",
       "Her sister Maud’s household appears on a callback sheet at 402 SE 1st Street, near Gwendoline’s home at 349 on the same street.",
       "In Ottawa, Herbert and Gwendoline worked in the Railway and Swamp Lands Branch, listed at the Blackburn Building. Herbert’s sister Gertrude worked in Finance, listed at the East Block on Parliament Hill.",
-      "The 1911 census lists Gwendoline, age sixteen, with her parents, Ralph and Maud in Brockville, before her first federal appointment in Ottawa."
+      "The 1911 census lists Gwendoline, age sixteen, with her parents, Ralph and Maud in Brockville, before her first federal appointment in Ottawa.",
+      "The 1914 and 1915 Ottawa directories list Gwendoline at 138 Lewis Street with her father Samuel. Both editions place her in the railway lands branch of the Department of the Interior."
     ]
   },
   "helen-mcleod-mainguy": {
@@ -4951,6 +4960,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1911 Brockville household",
         "url": "https://www.familysearch.org/ark:/61903/1:1:QV9R-PBHT"
+      },
+      {
+        "label": "1913 Ottawa directory, Samuel at Westminster Apartments, p. 720",
+        "url": "https://archive.org/details/ottawadirec191300midiuoft/page/720/mode/1up"
+      },
+      {
+        "label": "1914 Ottawa street directory, 138 Lewis Street, p. 110",
+        "url": "https://archive.org/details/ottawadirec191400midiuoft/page/110/mode/1up"
+      },
+      {
+        "label": "1914 Ottawa directory, Gwendoline and Samuel at 138 Lewis",
+        "url": "https://archive.org/details/ottawadirec191400midiuoft/page/n781/mode/1up"
+      },
+      {
+        "label": "1915 Ottawa directory, Robins entries, p. 770",
+        "url": "https://archive.org/details/ottawadirec191500midiuoft/page/770/mode/2up"
       }
     ],
     "notes": [
@@ -4959,7 +4984,8 @@ export const family: Record<string, FamilyPerson> = {
       "The 1913 Ottawa directory identifies Samuel as private secretary to William James Roche, superintendent general of Indian Affairs. The federal roster dates Samuel’s appointment to January 28, 1913.",
       "The 1917 and 1918 Ottawa directories list Gwendoline L. R. Robins, clerk, with her father Samuel at the Westminster Apartments. The 1918 entry gives apartment 12, 150 Metcalfe Street.",
       "The 1911 Brockville directory names Samuel as pastor of First Baptist Church at Court House Square and Pine Street and lists his home at 124 Pine Street. The church building, at 5 Pine Street, dates to 1878–1879.",
-      "The 1911 census index places Samuel on line 10 of household 42 in Brockville with Louisa and their three children. It gives his birthplace as Wales and his immigration year as 1909."
+      "The 1911 census index places Samuel on line 10 of household 42 in Brockville with Louisa and their three children. It gives his birthplace as Wales and his immigration year as 1909.",
+      "In 1913 the Ottawa directory lists Samuel lodging at 9 Westminster Apartments while working as private secretary to the superintendent general of Indian Affairs. In 1914 both the street and alphabetical directories place him at 138 Lewis Street, where Gwendoline also appears. The 1915 directory repeats their shared address."
     ],
     "portrait": {
       "url": "/records/mainguy/rev-samuel-john-robins.jpg",
