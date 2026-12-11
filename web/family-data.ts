@@ -3158,6 +3158,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Herbert Lockman’s signed 1942 draft registration",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-DZWZ-64"
+      },
+      {
+        "label": "1940 Philadelphia census, sheet 9B",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9MT-B6MK"
       }
     ],
     "parents": [
@@ -3175,7 +3179,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The 1910 census records Blanche as Herbert’s wife. On his 1914 marriage application to Nannie Lewis, Herbert reported no prior marriage. The records agree on Herbert and Blanche’s household, while their civil marriage remains unresolved.",
-      "Herbert, Nannie and Herbert’s granddaughter Vivian lived at 2310 North Camac Street in 1940. Herbert’s 1942 draft card still gives that address and names Nannie as his contact."
+      "Herbert, Nannie and Herbert’s granddaughter Vivian lived at 2310 North Camac Street in 1940. Herbert’s 1942 draft card still gives that address and names Nannie as his contact.",
+      "Herbert reported monthly rent of $20 for the North Camac Street house in the 1940 census."
     ]
   },
   "blanche-little": {
@@ -3441,7 +3446,9 @@ export const family: Record<string, FamilyPerson> = {
       "Her grandfather Herbert gave the information for the 1940 Philadelphia census. He identified Vivian, fourteen, as his granddaughter. She was attending school, had completed seventh grade and had lived at 2310 North Camac Street in both 1935 and 1940.",
       "In the supplemental questions on line 18, Vivian reported that both her parents were born in the United States. The form recorded their countries of birth.",
       "Dallas and Vivian’s Cumberland Street home was a two-story masonry rowhouse. Philadelphia estimates that it was built in 1915. The July 1958 directory lists “Williams Dalles Mrs” at the house, probably Vivian under her husband’s name.",
-      "Philadelphia recorded a mortgage in both spouses’ names on April 26, 2000. The February 2006 entries bearing Vivian’s name record lenders releasing claims after her death."
+      "Philadelphia recorded a mortgage in both spouses’ names on April 26, 2000. The February 2006 entries bearing Vivian’s name record lenders releasing claims after her death.",
+      "Vivian applied for Social Security in September 1943. The record lists Philadelphia as her residence and gives Vivian Charlotte Bass as another name, without dating her use of that surname.",
+      "A photograph and KTVU news footage show Vivian embracing her son Ronald after his San Francisco court-martial on November 13, 1967. The photograph’s caption identifies his fiancée Lynette Polk at left."
     ]
   },
   "clifton-lockman": {
