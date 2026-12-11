@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.81](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.80...v1.15.81) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the Presidio photograph and rally flyer on both family profiles ([e1eb80a](https://github.com/Jmainguy/jmainguy.com/commit/e1eb80a5b9db40e3b619c1b88aa093515ff222b3))
+
 ## [1.15.80](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.79...v1.15.80) (2026-12-11)
 
 
