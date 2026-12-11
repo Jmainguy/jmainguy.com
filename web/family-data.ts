@@ -4715,13 +4715,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1918 Ottawa directory",
         "url": "https://archive.org/details/opl-1918-OttawaCityDirectory"
+      },
+      {
+        "label": "Vernon’s 1911 Brockville directory, First Baptist Church",
+        "url": "https://archive.org/details/vernonbrockville00vernuoft/mode/2up?q=%22First+Baptist+Church%22"
+      },
+      {
+        "label": "Brockville Museum walking guide, stop 18",
+        "url": "https://brockvillemuseum.com/wp-content/uploads/2023/09/65ea58_8cea3c8e26d7430c98b244a17b71790a.pdf#page=2"
       }
     ],
     "notes": [
       "On September 10, 1898, Samuel laid a foundation stone for the new Baptist chapel at Scapegoat Hill on behalf of his congregation. He left for Birchcliffe before the chapel opened. The church history includes his portrait.",
       "The Morrisburg Leader of March 30, 1911 reported that Samuel resigned his Brockville Baptist pastorate after a disagreement in the congregation. Many parishioners attended his service at Victoria Hall the preceding Sunday. Several Sunday school teachers resigned, and pupils left with them. The newspaper did not identify the issue in dispute.",
       "The 1913 Ottawa directory identifies Samuel as private secretary to William James Roche, superintendent general of Indian Affairs. The federal roster dates Samuel’s appointment to January 28, 1913.",
-      "The 1917 and 1918 Ottawa directories list Gwendoline L. R. Robins, clerk, with her father Samuel at the Westminster Apartments. The 1918 entry gives apartment 12, 150 Metcalfe Street."
+      "The 1917 and 1918 Ottawa directories list Gwendoline L. R. Robins, clerk, with her father Samuel at the Westminster Apartments. The 1918 entry gives apartment 12, 150 Metcalfe Street.",
+      "The 1911 Brockville directory names Samuel as pastor of First Baptist Church at Court House Square and Pine Street and lists his home at 124 Pine Street. The church building, at 5 Pine Street, dates to 1878–1879."
     ],
     "portrait": {
       "url": "/records/mainguy/rev-samuel-john-robins.jpg",
@@ -5381,11 +5390,20 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "John Robins and Martha How marriage, Martock, entry 634",
         "url": "https://www.freereg.org.uk/search_records/6851980f865574058ab705a0"
+      },
+      {
+        "label": "1871 census, East Wharf Custom House",
+        "url": "https://www.freecen.org.uk/search_records/66db9a07b18f7c4a25cf8bc0/james-robins-1871-glamorgan-morgannwg-cardiff-1813-"
+      },
+      {
+        "label": "Cadw, Cardiff Old Custom House, listed building 14064",
+        "url": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14064&lang=en"
       }
     ],
     "notes": [
       "Died December 10, 1873 at the Cardiff Custom House. His son Samuel proved the will at Llandaff on January 27, 1874.",
-      "In 1841 the enumerator recorded Martha Robins, aged 70, immediately before James the baker and his family on Butt Lane. John Robins of South Petherton had married Martha How in Martock in 1794. Their son James, baptized in 1806, was buried in 1807. No record found identifies the baker as another son of this couple. The recurring name Howe and the nearby household leave a possible family connection open."
+      "In 1841 the enumerator recorded Martha Robins, aged 70, immediately before James the baker and his family on Butt Lane. John Robins of South Petherton had married Martha How in Martock in 1794. Their son James, baptized in 1806, was buried in 1807. No record found identifies the baker as another son of this couple. The recurring name Howe and the nearby household leave a possible family connection open.",
+      "In 1871 James and Elizabeth lived at the Old Custom House on East Canal Wharf in Cardiff. James later died there. The probate calendar describes him as deputy shipping master."
     ]
   },
   "elizabeth-wale": {
@@ -5423,10 +5441,24 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Cathays Cemetery memorial transcription",
         "url": "https://cathayscemetery.coffeecup.com/inscriptions_mnk.html"
+      },
+      {
+        "label": "1871 census, East Wharf Custom House",
+        "url": "https://www.freecen.org.uk/search_records/66db9a07b18f7c4a25cf8bc0/james-robins-1871-glamorgan-morgannwg-cardiff-1813-"
+      },
+      {
+        "label": "Cadw, Cardiff Old Custom House, listed building 14064",
+        "url": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14064&lang=en"
+      },
+      {
+        "label": "South Petherton marriage register transcription, January 1830",
+        "url": "https://www.southpethertoninformation.org.uk/marriages-1812-1837/"
       }
     ],
     "notes": [
-      "The Cathays Cemetery memorial records her death on April 25, 1879, aged 72."
+      "The Cathays Cemetery memorial records her death on April 25, 1879, aged 72.",
+      "In 1871 James and Elizabeth lived at the Old Custom House on East Canal Wharf in Cardiff. James later died there. The probate calendar describes him as deputy shipping master.",
+      "An Elizabeth Wale witnessed Fanny Wale’s marriage to Samuel Hallett at South Petherton on January 28, 1830. The entry leaves open whether the witness was James’s future wife and whether the women were sisters."
     ]
   },
   "martha-robins": {
