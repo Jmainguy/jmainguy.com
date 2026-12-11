@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.22](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.21...v1.15.22) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Gilbert McLeod speaking in Glasgow and in court ([d552388](https://github.com/Jmainguy/jmainguy.com/commit/d5523884c0751f83f9686853cc2df56ff26f4312))
+
 ## [1.15.21](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.20...v1.15.21) (2026-12-11)
 
 
