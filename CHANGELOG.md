@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.112](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.111...v1.15.112) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Deborah Horne’s chorus and school portraits ([3e73eee](https://github.com/Jmainguy/jmainguy.com/commit/3e73eee076501f0e0323ae42c3b093ae8e07420c))
+
 ## [1.15.111](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.110...v1.15.111) (2026-12-11)
 
 
