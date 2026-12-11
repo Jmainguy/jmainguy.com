@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.78](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.77...v1.15.78) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Dennis Williams’s birthplace and Philadelphia records ([9151b92](https://github.com/Jmainguy/jmainguy.com/commit/9151b9284a2dcbded753e60657fb355f7a54551e))
+
 ## [1.15.77](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.76...v1.15.77) (2026-12-11)
 
 
