@@ -8481,7 +8481,7 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
-      "Her Social Security record gives the surnames Lyons and Russ. Her Fort Lauderdale obituary names four surviving children, counts twelve grandchildren and reports seven surviving sisters and four surviving brothers. The children’s birth order remains unknown.",
+      "Her Social Security record gives the surnames Lyons and Russ. The death index lists her last residence in Broward County, Florida (ZIP code 33310). Her Fort Lauderdale obituary names four surviving children, counts twelve grandchildren and reports seven surviving sisters and four surviving brothers. The children’s birth order remains unknown.",
       "In 1950 Louise lived with Hansel and Addie Lee Yopp at 312 Ash Street in Cochran, Georgia. Ten years earlier her father Charles had lived with them at the same address. His draft card identifies Addie Lee as his aunt. The 1950 census records Addie Lee working twenty hours as a self-employed laundress in the reference week."
     ]
   },
