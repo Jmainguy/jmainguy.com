@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.45](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.44...v1.15.45) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite cemetery dates for the Kittrell household ([0925710](https://github.com/Jmainguy/jmainguy.com/commit/0925710eb80651c2c777b85409d45375a45fabb3))
+
 ## [1.15.44](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.43...v1.15.44) (2026-12-11)
 
 
