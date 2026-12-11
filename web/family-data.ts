@@ -3518,6 +3518,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1900 Greenwood census",
         "url": "https://archive.org/details/12thcensusofpopu1530unit/page/n608/mode/1up"
+      },
+      {
+        "label": "1880 Cooper Township census, lines 48–50",
+        "url": "https://archive.org/details/populationsc18801228unit/page/n263/mode/1up"
       }
     ],
     "parents": [
@@ -3550,7 +3554,8 @@ export const family: Record<string, FamilyPerson> = {
       "Ned’s 1930 death certificate names Joe Williams and Malinda as his parents and gives Saluda, South Carolina, as their birthplace.",
       "Ned died July 11, 1930, in Greenwood Township. His death certificate describes him as a married farmer, names his wife Mariah and gives his birthplace as Saluda.",
       "In June 1900 Ned rented the farm listed as number 172 in the Greenwood Township schedule. His eldest son at home, Wiley, aged nineteen, worked as a farm laborer.",
-      "The children shown here include Lucinda and Vanmelle under the names on their death certificates. Either may also appear under a different name in the census, so the number of entries is not a verified count of distinct children."
+      "The children shown here include Lucinda and Vanmelle under the names on their death certificates. Either may also appear under a different name in the census, so the number of entries is not a verified count of distinct children.",
+      "In the 1880 Cooper Township census, Ned was listed as a field hand. The schedule gives South Carolina as the birthplace of both spouses and all four of their parents."
     ]
   },
   "lucinda-wilson-greenwood": {
@@ -3669,6 +3674,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Lucinda Wilson’s 1928 Greenwood death certificate",
         "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6GVS-XH3"
+      },
+      {
+        "label": "1880 Cooper Township census, lines 48–50",
+        "url": "https://archive.org/details/populationsc18801228unit/page/n263/mode/1up"
       }
     ],
     "parents": [],
@@ -3695,7 +3704,8 @@ export const family: Record<string, FamilyPerson> = {
       "In the 1900 Greenwood census, Maria reported twelve children born and ten living. Ten children appear in the household. Later Greenwood death certificates name Vanmelle Williams and Lucinda Wilson as children of Ned and Maria or Mariah. Neither appears under that name in the 1900 household. Their identities among the children listed there remain unresolved.",
       "Ned supplied the information for Vanmelle’s 1917 death certificate. It describes his son as a married farm laborer, born November 16, 1897, who died May 23, 1917. The burial entry gives Mt. Zion, May 25. Lucinda Wilson’s 1928 certificate names Ned and Mariah as her parents, lists her occupation as domestic and gives her burial place as Mt. Tabor Church. Neither certificate gives a street address for the burial place.",
       "The 1900 Greenwood schedule records both of Maria’s parents as born in South Carolina. It leaves their names and birthplaces within the state unknown.",
-      "The children shown here include Lucinda and Vanmelle under the names on their death certificates. Either may also appear under a different name in the census, so the number of entries is not a verified count of distinct children."
+      "The children shown here include Lucinda and Vanmelle under the names on their death certificates. Either may also appear under a different name in the census, so the number of entries is not a verified count of distinct children.",
+      "In the 1880 Cooper Township census, the enumerator described Mariah’s occupation as “keeping house.” The schedule gives South Carolina as the birthplace of both spouses and all four of their parents."
     ]
   },
   "dennis-williams-sr-parent": {
