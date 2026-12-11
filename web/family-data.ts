@@ -9025,7 +9025,8 @@ export const family: Record<string, FamilyPerson> = {
     "children": [
       "deborah-williams",
       "leola-arpha-jones",
-      "charles-younger-brother-of-deborah"
+      "charles-younger-brother-of-deborah",
+      "gladys-daughter-of-charlie-jones"
     ],
     "sources": [
       {
@@ -12350,6 +12351,18 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The family identifies Charles Robert Horne and Corene as Patricia’s parents. Deborah identified Patricia as her sister and recalled that she was a few years older than Rufus. Her exact dates remain unknown."
+    ]
+  },
+  "gladys-daughter-of-charlie-jones": {
+    "name": "Gladys",
+    "facts": [],
+    "parents": [
+      "charlie-jones-broward"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "The family identifies Gladys as a daughter of Charlie Jones and a paternal half-sister of Deborah Horne Williams. Her mother was a different woman from Corene Folston Horne and Wordis Brown. Her mother’s name, Gladys’s surname and her dates have yet to be established."
     ]
   }
 } as Record<string, FamilyPerson>;
