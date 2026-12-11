@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.54](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.53...v1.15.54) (2026-12-11)
+
+
+### Bug Fixes
+
+* identify the five Robins passenger index entries on their profiles ([0dd3086](https://github.com/Jmainguy/jmainguy.com/commit/0dd3086fd29f6baeca5ff2a2fce3d5935e89caa5))
+
 ## [1.15.53](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.52...v1.15.53) (2026-12-11)
 
 
