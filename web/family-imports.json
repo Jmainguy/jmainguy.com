@@ -1215,7 +1215,8 @@
       "pierre-42",
       "pierre-43",
       "pierre-45",
-      "pierre-47"
+      "pierre-47",
+      "daniel-pallot-maingy"
     ],
     "sources": [
       {
@@ -1227,13 +1228,22 @@
         "url": "https://www.priaulxlibrary.co.uk/articles/article/old-house-berthelot-street-legal-documents"
       },
       {
+        "label": "Brothers’ Cemetery, vault 110, inscription and census",
+        "url": "https://brotherscemetery.wordpress.com/2017/04/09/vault-no-110/"
+      },
+      {
+        "label": "Priaulx Library, Lukis manuscript on Rocquettes House",
+        "url": "https://www.priaulxlibrary.co.uk/articles/article/grange-again"
+      },
+      {
         "label": "Mainguy.ca — pierre chart, page 1",
         "url": "http://mainguy.ca/mainguy_website_new/gy_genealogy/pierre%20gi%205%20gen.pdf"
       }
     ],
     "notes": [
       "Nicholas signed his will at Les Roquettes in St Peter Port on July 8, 1824, identifying himself as the son of Peter. He appointed his wife Mary Falla executrix and provided for his son James while under twenty-one. A July 20 codicil names his daughter Susanna and her marriage contract with William James Broun. London probate was granted April 11, 1826.",
-      "Nicolas and his first wife Susanne Pinaux bought a house on rue Berthelot in St Peter Port on December 17, 1774. Both appear again as the sellers on November 4, 1786. The Priaulx Library identifies him as a captain and dates his second marriage, to Marie Falla, to 1797."
+      "Nicolas and his first wife Susanne Pinaux bought a house on rue Berthelot in St Peter Port on December 17, 1774. Both appear again as the sellers on November 4, 1786. The Priaulx Library identifies him as a captain and dates his second marriage, to Marie Falla, to 1797.",
+      "A local account preserved in the Lukis manuscripts credits Captain N. Maingy with building Rocquettes House and living there until his death. His family’s monument names Nicolas of Les Rocquettes."
     ]
   },
   "pierre-17": {
@@ -1243,7 +1253,9 @@
       "Married 1797",
       "Died 1847"
     ],
-    "parents": [],
+    "parents": [
+      "pierre-falla-rocquettes"
+    ],
     "spouses": [
       "pierre-16"
     ],
@@ -1251,7 +1263,8 @@
       "pierre-42",
       "pierre-43",
       "pierre-45",
-      "pierre-47"
+      "pierre-47",
+      "daniel-pallot-maingy"
     ],
     "sources": [
       {
@@ -1259,12 +1272,17 @@
         "url": "https://discovery.nationalarchives.gov.uk/details/r/D178443"
       },
       {
+        "label": "Brothers’ Cemetery, vault 110, inscription and census",
+        "url": "https://brotherscemetery.wordpress.com/2017/04/09/vault-no-110/"
+      },
+      {
         "label": "Mainguy.ca — pierre chart, page 1",
         "url": "http://mainguy.ca/mainguy_website_new/gy_genealogy/pierre%20gi%205%20gen.pdf"
       }
     ],
     "notes": [
-      "Named Mary Falla in her husband’s registered will. Nicholas appointed her sole executrix and left her an annuity of £200 for life."
+      "Named Mary Falla in her husband’s registered will. Nicholas appointed her sole executrix and left her an annuity of £200 for life.",
+      "The family inscription identifies her as Pierre Falla’s daughter. The 1841 census places her at Rocquette on the Rohais."
     ]
   },
   "pierre-18": {
@@ -16079,6 +16097,43 @@
       {
         "label": "Privy Seal register, 1518 mill settlement, entry 3010",
         "url": "https://archive.org/details/registrumsecret00scotgoog/page/470/mode/1up"
+      }
+    ]
+  },
+  "daniel-pallot-maingy": {
+    "name": "Daniel Pallot Maingy",
+    "facts": [
+      "Born 8 September 1800 in St Peter Port, Guernsey.",
+      "Died 17 March 1823, aged 22, according to the cemetery transcription."
+    ],
+    "parents": [
+      "pierre-16",
+      "pierre-17"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "The family monument names his parents. The year and age at death are partly worn. The cemetery researcher also traced his birth in the St Peter Port baptism register."
+    ],
+    "sources": [
+      {
+        "label": "Brothers’ Cemetery, vault 110, inscription and census",
+        "url": "https://brotherscemetery.wordpress.com/2017/04/09/vault-no-110/"
+      }
+    ]
+  },
+  "pierre-falla-rocquettes": {
+    "name": "Pierre Falla",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "pierre-17"
+    ],
+    "sources": [
+      {
+        "label": "Brothers’ Cemetery, vault 110, inscription and census",
+        "url": "https://brotherscemetery.wordpress.com/2017/04/09/vault-no-110/"
       }
     ]
   }
