@@ -6047,6 +6047,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "View the Richton household on the original schedule",
         "url": "/records/johnson/1910-richton.jpg"
+      },
+      {
+        "label": "1880 Scott County, William and Nettie Johnson’s household",
+        "url": "/records/johnson/1880-scott-county.jpg"
       }
     ],
     "notes": [
@@ -6155,6 +6159,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Greene County Herald, November 1, 1912, funeral account on page 5",
         "url": "/records/kittrell/1912-11-01.jpg"
+      },
+      {
+        "label": "1850 Greene County, start of household 26",
+        "url": "/records/kittrell/1850-household-26.jpg"
+      },
+      {
+        "label": "1850 Greene County, continuation naming Jonathan",
+        "url": "/records/kittrell/1850-household-26-continued.jpg"
       }
     ],
     "notes": [
@@ -6209,6 +6221,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Greene County Herald, November 1, 1912, funeral account on page 5",
         "url": "/records/kittrell/1912-11-01.jpg"
+      },
+      {
+        "label": "1850 Greene County, Catherine with Samuel and Annis Breland",
+        "url": "/records/kittrell/1850-breland.jpg"
       }
     ],
     "notes": [
