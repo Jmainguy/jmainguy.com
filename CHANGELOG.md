@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.11](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.10...v1.15.11) (2026-12-11)
+
+
+### Bug Fixes
+
+* connect three Clanton households to their documented children ([32517ac](https://github.com/Jmainguy/jmainguy.com/commit/32517ac7c653d12962ced9fa7960db7ca283cde5))
+
 ## [1.15.10](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.9...v1.15.10) (2026-12-11)
 
 
