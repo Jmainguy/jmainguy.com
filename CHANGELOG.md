@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.53](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.52...v1.15.53) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the exact 1915 page for the Ottawa Robins household ([bddb5e0](https://github.com/Jmainguy/jmainguy.com/commit/bddb5e06a62295bb6bfed8ab49c9d41b4a7189ef))
+
 ## [1.15.52](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.51...v1.15.52) (2026-12-11)
 
 
