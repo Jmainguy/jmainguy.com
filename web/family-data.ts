@@ -5709,7 +5709,10 @@ export const family: Record<string, FamilyPerson> = {
   },
   "martha-robins": {
     "name": "Martha Robins",
-    "facts": [],
+    "facts": [
+      "Born about 1835 in South Petherton, Somerset, from the census and baptism records.",
+      "Baptized September 2, 1835 in South Petherton."
+    ],
     "parents": [
       "james-robins-baker",
       "elizabeth-wale"
@@ -5720,12 +5723,30 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1851 South Petherton census, Cornhill",
         "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
+      },
+      {
+        "label": "Parish baptism transcription, date and father, PDF page 25",
+        "url": "https://www.southpethertoninformation.org.uk/wp-content/uploads/2022/03/Baptisms-1813-1842.pdf#page=25"
+      },
+      {
+        "label": "Same entry, mother and father’s occupation, PDF page 58",
+        "url": "https://www.southpethertoninformation.org.uk/wp-content/uploads/2022/03/Baptisms-1813-1842.pdf#page=58"
+      },
+      {
+        "label": "1841 census, Butt Lane household",
+        "url": "https://www.freecen.org.uk/search_records/62cbc025f493fd10796b1ec0/james-robins-1841-somerset-south-petherton-1813-"
       }
+    ],
+    "notes": [
+      "The parish transcription names James and Elizabeth Robins as her parents and describes James as a baker. The 1841 census records her at age 5 in their Butt Lane household."
     ]
   },
   "mary-robins": {
     "name": "Mary Robins",
-    "facts": [],
+    "facts": [
+      "Born about 1837 in South Petherton, Somerset, from the census and baptism records.",
+      "Baptized August 6, 1837 in South Petherton."
+    ],
     "parents": [
       "james-robins-baker",
       "elizabeth-wale"
@@ -5736,7 +5757,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1851 South Petherton census, Cornhill",
         "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
+      },
+      {
+        "label": "Parish baptism transcription, date and father, PDF page 27",
+        "url": "https://www.southpethertoninformation.org.uk/wp-content/uploads/2022/03/Baptisms-1813-1842.pdf#page=27"
+      },
+      {
+        "label": "Same entry, mother and father’s occupation, PDF page 60",
+        "url": "https://www.southpethertoninformation.org.uk/wp-content/uploads/2022/03/Baptisms-1813-1842.pdf#page=60"
+      },
+      {
+        "label": "1841 census, Butt Lane household",
+        "url": "https://www.freecen.org.uk/search_records/62cbc025f493fd10796b1ec0/james-robins-1841-somerset-south-petherton-1813-"
       }
+    ],
+    "notes": [
+      "The parish transcription names James and Elizabeth Robins as her parents and describes James as a baker. The 1841 census records her at age 4 in their Butt Lane household."
     ]
   },
   "samuel-howe-robins": {
