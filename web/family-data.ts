@@ -4617,7 +4617,7 @@ export const family: Record<string, FamilyPerson> = {
   "deborah-williams": {
     "name": "Deborah Williams",
     "facts": [
-      "Born in Florida according to her family."
+      "Born Deborah Horne in Florida according to her family."
     ],
     "sources": [
       {
@@ -4686,7 +4686,7 @@ export const family: Record<string, FamilyPerson> = {
       "The 1972 Plantation High yearbook names Deborah Horne in the caption for the Trebleaires chorus (image 283, photo B). Jonathan identifies her as third from the left in the second row from the bottom. The caption lists singers alphabetically.",
       "The 1973 sophomore roster shows Deborah fourth in her row on printed page 180. In the 1974 junior roster her name is printed Debra Horne. Shirley Horman and Bev Howe flank her in both portraits.",
       "Her family identifies Laura and Bernie as her siblings and identifies Bernie as Rufus B. Horne, whose name appears on the 1986 Larkdale deed. That deed does not specify his parents.",
-      "The family remembers two brothers named Charles. The older brother fits Charles R. Horne Jr., who appears with Julia Mae and Rosevelt in the 1950 household of Charles R. Horne and Corene. The census identifies all three as children of Charles R. Horne without naming their mother. The younger brother’s full recorded name is unknown.",
+      "The family remembers two brothers named Charles. The older brother fits Charles R. Horne Jr., who appears with Julia Mae and Rosevelt in the 1950 household of Charles R. Horne and Corene. The census identifies all three as children of Charles R. Horne without naming their mother. The family believes Deborah’s two younger siblings used Jones. Their recorded surnames remain unverified.",
       "Louise’s 2004 obituary counted seven surviving sisters and four surviving brothers. It leaves their names and shared parents unspecified. That count describes Louise’s siblings.",
       "Plantation High’s 1975 yearbook lists Deborah Horne and Rufus Horne on the Graduation Committee. Deborah’s entry also lists Powder Puff. The Westside Gazette reported that her class held commencement on June 4, 1975, at Dania Jai-Alai.",
       "Jonathan confirms that Julia Mae and Rosevelt were children of Corene and Charles R. Horne, making them Deborah’s maternal half-siblings.",
@@ -8332,7 +8332,8 @@ export const family: Record<string, FamilyPerson> = {
       "rosevelt-horne",
       "laura-horne-cochran",
       "charles-r-horne-jr",
-      "patricia-horne"
+      "patricia-horne",
+      "charles-younger-brother-of-deborah"
     ],
     "sources": [
       {
@@ -8956,7 +8957,8 @@ export const family: Record<string, FamilyPerson> = {
       "julia-mae-horne",
       "charles-r-horne-jr",
       "rosevelt-horne",
-      "laura-horne-cochran"
+      "laura-horne-cochran",
+      "patricia-horne"
     ],
     "sources": [
       {
@@ -9020,7 +9022,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "children": [
       "deborah-williams",
-      "leola-arpha-jones"
+      "leola-arpha-jones",
+      "charles-younger-brother-of-deborah"
     ],
     "sources": [
       {
@@ -10595,16 +10598,19 @@ export const family: Record<string, FamilyPerson> = {
     ]
   },
   "charles-younger-brother-of-deborah": {
-    "name": "Charles (younger brother)",
+    "name": "Charlie (Deborah’s younger brother)",
     "facts": [],
-    "parents": [],
+    "parents": [
+      "charlie-jones-broward",
+      "corene-folston-horne"
+    ],
     "spouses": [],
     "children": [],
     "siblings": [
       "deborah-williams"
     ],
     "notes": [
-      "Identified by the family as Deborah’s sibling. The shared parentage remains unverified."
+      "The family identifies Charlie as Deborah’s younger brother and as the son of Charlie Jones and Corene. The family believes he used Jones. His full recorded name and dates remain unverified. Charles R. Horne Jr., son of Charles R. Horne and Corene, was their older maternal half-brother."
     ]
   },
   "anthony-freeman": {
@@ -12311,6 +12317,7 @@ export const family: Record<string, FamilyPerson> = {
     "name": "Patricia Horne",
     "facts": [],
     "parents": [
+      "charles-robert-horne",
       "corene-folston-horne"
     ],
     "spouses": [],
@@ -12319,7 +12326,7 @@ export const family: Record<string, FamilyPerson> = {
       "rufus-b-horne"
     ],
     "notes": [
-      "Deborah identified Patricia as her sister and recalled seeing her at their mother’s funeral. She remembered Patricia as a few years older than their brother Rufus. Her father and exact dates remain unknown."
+      "The family identifies Charles Robert Horne and Corene as Patricia’s parents. Deborah identified Patricia as her sister and recalled that she was a few years older than Rufus. Her exact dates remain unknown."
     ]
   }
 } as Record<string, FamilyPerson>;

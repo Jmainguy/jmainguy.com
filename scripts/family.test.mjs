@@ -111,7 +111,7 @@ test('children appear once per parent and only with their own recorded co-parent
   assert.equal(birthKey(family['gertrude-mainguy']), 18780709);
   const charlie = households('charlie-jones-broward', family);
   assert.deepEqual(charlie.get('wordis-brown'), ['leola-arpha-jones']);
-  assert.deepEqual(charlie.get('corene-folston-horne'), ['deborah-williams']);
+  assert.deepEqual(charlie.get('corene-folston-horne'), ['deborah-williams', 'charles-younger-brother-of-deborah']);
   assert.equal(family['charlie-jones-broward'].knownChildCounts['corene-folston-horne'], 3);
   assert.deepEqual(households('claude-ray-creel',family).get('dorothy-nan-johnson'), ['karen-creel','frances-creel','terry-creel','mark-jay-creel']);
 });
