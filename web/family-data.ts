@@ -8146,9 +8146,103 @@ export const family: Record<string, FamilyPerson> = {
       "The Florida death index lists Charlie Jones in Broward County in July 1966 under certificate 33276. The July 19 date comes from the court judgment."
     ]
   },
+  "calgene-jones": {
+    "name": "Calgene Jones",
+    "facts": [
+      "Born August 24, 1938 in Fort Pierce, Florida."
+    ],
+    "parents": [
+      "arch-jones",
+      "victoria-oneal"
+    ],
+    "spouses": [],
+    "children": [
+      "connie-barnes-truesdell"
+    ],
+    "sources": [
+      {
+        "label": "Calgene Jones obituary, October 7, 2022",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-B771-13CD-Y"
+      }
+    ],
+    "siblings": [
+      "ella-mcphee"
+    ],
+    "relatives": [
+      {
+        "id": "wordis-brown",
+        "relationship": "Stepmother"
+      }
+    ]
+  },
+  "arch-jones": {
+    "name": "Arch Jones",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "calgene-jones"
+    ],
+    "sources": [
+      {
+        "label": "Calgene Jones obituary, October 7, 2022",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-B771-13CD-Y"
+      }
+    ]
+  },
+  "victoria-oneal": {
+    "name": "Victoria Oneal",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "calgene-jones"
+    ],
+    "sources": [
+      {
+        "label": "Calgene Jones obituary, October 7, 2022",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-B771-13CD-Y"
+      }
+    ]
+  },
+  "ella-mcphee": {
+    "name": "Ella McPhee",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Calgene Jones obituary, October 7, 2022",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-B771-13CD-Y"
+      }
+    ],
+    "siblings": [
+      "calgene-jones"
+    ]
+  },
+  "connie-barnes-truesdell": {
+    "name": "Connie Barnes Truesdell",
+    "facts": [],
+    "parents": [
+      "calgene-jones"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Calgene Jones obituary, October 7, 2022",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-B771-13CD-Y"
+      }
+    ]
+  },
   "wordis-brown": {
     "name": "Wordis Brown",
-    "facts": [],
+    "facts": [
+      "Born August 4, 1904.",
+      "Married Charlie Jones on June 23, 1925 in Fort Pierce, Florida.",
+      "Died November 20, 1985 in Hillsborough County, Florida."
+    ],
     "parents": [],
     "spouses": [
       "charlie-jones-broward"
@@ -8170,12 +8264,23 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://www.familysearch.org/ark:/61903/1:1:SBYL-2ZM"
       },
       {
-        "label": "Death entry",
-        "url": "https://www.familysearch.org/ark:/61903/1:1:VV86-P66"
+        "label": "Calgene Jones obituary, October 7, 2022",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-B771-13CD-Y"
+      },
+      {
+        "label": "Florida death index, Wordis Jones",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:VVWL-78Z"
       }
     ],
     "notes": [
-      "Sam Johnson and Betty Summerlin witnessed the June 23, 1925 marriage of Charlie Jones and Wordis Brown in Fort Pierce. Summerlin also signed the filing as clerk."
+      "Sam Johnson and Betty Summerlin witnessed the June 23, 1925 marriage of Charlie Jones and Wordis Brown in Fort Pierce. Summerlin also signed the filing as clerk.",
+      "Calgene Jones’s obituary identifies Wordis as the stepmother who raised her. It names Arch Jones and Victoria Oneal as Calgene’s parents."
+    ],
+    "relatives": [
+      {
+        "id": "calgene-jones",
+        "relationship": "Stepdaughter"
+      }
     ]
   },
   "leola-arpha-jones": {
