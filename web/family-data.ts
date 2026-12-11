@@ -4652,6 +4652,162 @@ export const family: Record<string, FamilyPerson> = {
       }
     ]
   },
+  "james-adams-clanton": {
+    "name": "James Adams Clanton",
+    "facts": [
+      "Born about 1850, based on age 10 in the 1860 census."
+    ],
+    "parents": [
+      "artimeus-j.-clanton",
+      "mary-ann-mcleod"
+    ],
+    "spouses": [],
+    "children": [],
+    "birthOrder": 2,
+    "sources": [
+      {
+        "label": "1860 Madison County census transcription, household 601, lines 24–32",
+        "url": "https://www.us-census.org/pub/usgenweb/census/fl/madison/1860/pg00216.txt#:~:text=CLANTON%20%20%20%20%20%20%20%20Arthur"
+      },
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      }
+    ],
+    "notes": [
+      "The 1860 Madison County census records James A., age 10, in household 601 with Arthur and Mary Ann. Buddy Clanton’s family history identifies them as the parents."
+    ]
+  },
+  "susan-clanton": {
+    "name": "Susan Clanton",
+    "facts": [
+      "Born about 1852, based on age 8 in the 1860 census."
+    ],
+    "parents": [
+      "artimeus-j.-clanton",
+      "mary-ann-mcleod"
+    ],
+    "spouses": [],
+    "children": [],
+    "birthOrder": 3,
+    "sources": [
+      {
+        "label": "1860 Madison County census transcription, household 601, lines 24–32",
+        "url": "https://www.us-census.org/pub/usgenweb/census/fl/madison/1860/pg00216.txt#:~:text=CLANTON%20%20%20%20%20%20%20%20Arthur"
+      },
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      }
+    ],
+    "notes": [
+      "The 1860 Madison County census records Susan, age 8, in household 601 with Arthur and Mary Ann. Buddy Clanton’s family history identifies them as the parents."
+    ]
+  },
+  "mary-clanton-child-of-artimeus": {
+    "name": "Mary Clanton",
+    "facts": [
+      "Born about 1854, based on age 6 in the 1860 census."
+    ],
+    "parents": [
+      "artimeus-j.-clanton",
+      "mary-ann-mcleod"
+    ],
+    "spouses": [],
+    "children": [],
+    "birthOrder": 4,
+    "sources": [
+      {
+        "label": "1860 Madison County census transcription, household 601, lines 24–32",
+        "url": "https://www.us-census.org/pub/usgenweb/census/fl/madison/1860/pg00216.txt#:~:text=CLANTON%20%20%20%20%20%20%20%20Arthur"
+      },
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      }
+    ],
+    "notes": [
+      "The 1860 Madison County census records Mary, age 6, in household 601 with Arthur and Mary Ann. Buddy Clanton’s family history identifies them as the parents."
+    ]
+  },
+  "john-franklin-clanton": {
+    "name": "John Franklin Clanton",
+    "facts": [
+      "Born about 1856, based on age 4 in the 1860 census."
+    ],
+    "parents": [
+      "artimeus-j.-clanton",
+      "mary-ann-mcleod"
+    ],
+    "spouses": [],
+    "children": [],
+    "birthOrder": 5,
+    "sources": [
+      {
+        "label": "1860 Madison County census transcription, household 601, lines 24–32",
+        "url": "https://www.us-census.org/pub/usgenweb/census/fl/madison/1860/pg00216.txt#:~:text=CLANTON%20%20%20%20%20%20%20%20Arthur"
+      },
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      }
+    ],
+    "notes": [
+      "The 1860 Madison County census records John, age 4, in household 601 with Arthur and Mary Ann. Buddy Clanton’s family history identifies them as the parents."
+    ]
+  },
+  "ellen-clanton": {
+    "name": "Ellen Clanton",
+    "facts": [
+      "Born about 1857, based on age 3 in the 1860 census."
+    ],
+    "parents": [
+      "artimeus-j.-clanton",
+      "mary-ann-mcleod"
+    ],
+    "spouses": [],
+    "children": [],
+    "birthOrder": 6,
+    "sources": [
+      {
+        "label": "1860 Madison County census transcription, household 601, lines 24–32",
+        "url": "https://www.us-census.org/pub/usgenweb/census/fl/madison/1860/pg00216.txt#:~:text=CLANTON%20%20%20%20%20%20%20%20Arthur"
+      },
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      }
+    ],
+    "notes": [
+      "The 1860 Madison County census records Ellen, age 3, in household 601 with Arthur and Mary Ann. Buddy Clanton’s family history identifies them as the parents."
+    ]
+  },
+  "samuel-p-clanton": {
+    "name": "Samuel P. Clanton",
+    "facts": [
+      "Born about 1859, based on age 1 in the 1860 census."
+    ],
+    "parents": [
+      "artimeus-j.-clanton",
+      "mary-ann-mcleod"
+    ],
+    "spouses": [],
+    "children": [],
+    "birthOrder": 7,
+    "sources": [
+      {
+        "label": "1860 Madison County census transcription, household 601, lines 24–32",
+        "url": "https://www.us-census.org/pub/usgenweb/census/fl/madison/1860/pg00216.txt#:~:text=CLANTON%20%20%20%20%20%20%20%20Arthur"
+      },
+      {
+        "label": "Buddy Clanton, Descendants of John Clanton (2011)",
+        "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      }
+    ],
+    "notes": [
+      "The 1860 Madison County census records Samuel, age 1, in household 601 with Arthur and Mary Ann. Buddy Clanton’s family history identifies them as the parents."
+    ]
+  },
   "artimeus-j.-clanton": {
     "name": "Artimeus J. Clanton",
     "facts": [
@@ -4666,17 +4822,27 @@ export const family: Record<string, FamilyPerson> = {
       "mary-ann-mcleod"
     ],
     "children": [
-      "henry-harmon-clanton"
+      "henry-harmon-clanton",
+      "james-adams-clanton",
+      "susan-clanton",
+      "mary-clanton-child-of-artimeus",
+      "john-franklin-clanton",
+      "ellen-clanton",
+      "samuel-p-clanton"
     ],
     "sources": [
       {
         "label": "Buddy Clanton, Descendants of John Clanton (2011)",
         "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "1860 Madison County census transcription, household 601, lines 24–32",
+        "url": "https://www.us-census.org/pub/usgenweb/census/fl/madison/1860/pg00216.txt#:~:text=CLANTON%20%20%20%20%20%20%20%20Arthur"
       }
     ],
     "notes": [
       "Also recorded as Arthur or Artemis. The family history transcribes federal patent 13145 for 80.31 acres in Madison County, Florida, dated December 1, 1857. The description places the tract in the north half of the southwest quarter of section 14, township 1 north, range 10 east.",
-      "Buddy Clanton’s family history lists ten children for Artimeus and Mary Ann: Henry Harmon, Mary, John Franklin, Susan, Ellen, James Adams, Samuel P., Daniel, Ida and George Washington. It cites the 1860 Madison County census for Ellen and Samuel. The complete sibling list still needs comparison with independent records."
+      "Buddy Clanton’s family history lists ten children for Artimeus and Mary Ann: Henry Harmon, Mary, John Franklin, Susan, Ellen, James Adams, Samuel P., Daniel, Ida and George Washington. Seven of these children appear together in Arthur and Mary Ann’s 1860 Madison County household. The relationships come from the family history. The census records household membership and supplies the relative ages used here. Daniel, Ida and George Washington are reported as born after that census."
     ]
   },
   "mary-ann-mcleod": {
@@ -4689,17 +4855,27 @@ export const family: Record<string, FamilyPerson> = {
       "artimeus-j.-clanton"
     ],
     "children": [
-      "henry-harmon-clanton"
+      "henry-harmon-clanton",
+      "james-adams-clanton",
+      "susan-clanton",
+      "mary-clanton-child-of-artimeus",
+      "john-franklin-clanton",
+      "ellen-clanton",
+      "samuel-p-clanton"
     ],
     "sources": [
       {
         "label": "Buddy Clanton, Descendants of John Clanton (2011)",
         "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "1860 Madison County census transcription, household 601, lines 24–32",
+        "url": "https://www.us-census.org/pub/usgenweb/census/fl/madison/1860/pg00216.txt#:~:text=CLANTON%20%20%20%20%20%20%20%20Arthur"
       }
     ],
     "notes": [
       "Buddy gives April 1827 but also reports age 35 in the 1860 census.",
-      "Buddy Clanton’s family history lists ten children for Artimeus and Mary Ann: Henry Harmon, Mary, John Franklin, Susan, Ellen, James Adams, Samuel P., Daniel, Ida and George Washington. It cites the 1860 Madison County census for Ellen and Samuel. The complete sibling list still needs comparison with independent records."
+      "Buddy Clanton’s family history lists ten children for Artimeus and Mary Ann: Henry Harmon, Mary, John Franklin, Susan, Ellen, James Adams, Samuel P., Daniel, Ida and George Washington. Seven of these children appear together in Arthur and Mary Ann’s 1860 Madison County household. The relationships come from the family history. The census records household membership and supplies the relative ages used here. Daniel, Ida and George Washington are reported as born after that census."
     ]
   },
   "henry-harmon-clanton": {
@@ -4726,9 +4902,16 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Buddy Clanton, Descendants of John Clanton (2011)",
         "url": "https://www.scribd.com/document/49367079/Descendants-of-John-Clanton-1609-979-7th-edition-February-20-2011"
+      },
+      {
+        "label": "1860 Madison County census transcription, household 601, lines 24–32",
+        "url": "https://www.us-census.org/pub/usgenweb/census/fl/madison/1860/pg00216.txt#:~:text=CLANTON%20%20%20%20%20%20%20%20Arthur"
       }
     ],
-    "notes": []
+    "notes": [
+      "The 1860 Madison County census records Henry H., age 12, in household 601 with Arthur and Mary Ann. Buddy Clanton’s family history identifies them as the parents."
+    ],
+    "birthOrder": 1
   },
   "ella-kelly": {
     "name": "Ella Kelly",
