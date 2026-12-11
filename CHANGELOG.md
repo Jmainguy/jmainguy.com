@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.121](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.120...v1.15.121) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the Ottawa wedding witness and service addresses ([4cceda1](https://github.com/Jmainguy/jmainguy.com/commit/4cceda14b8df585fccc62e946ec67503af4bf69c))
+
 ## [1.15.120](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.119...v1.15.120) (2026-12-11)
 
 
