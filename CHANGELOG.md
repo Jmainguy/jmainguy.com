@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.15.58](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.57...v1.15.58) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the source and limits of Ralph Robins’s Ottawa enlistment lead ([f06103d](https://github.com/Jmainguy/jmainguy.com/commit/f06103d29a9f3b8056a95e315c45e0a62d0a375f))
+* document the two printings of the McLeod letter and the reunion report ([622aa51](https://github.com/Jmainguy/jmainguy.com/commit/622aa5150eece1222ef839cb245352140ee7cabc))
+* identify Vasco in the port photograph and link the Hobart register ([ef5354f](https://github.com/Jmainguy/jmainguy.com/commit/ef5354fae6ead54c009eda49d232b22e72e1aeb8))
+* identify Williams census entries and Vivian’s supplemental answers ([6d033d2](https://github.com/Jmainguy/jmainguy.com/commit/6d033d29797a44ca92cb5063ac21e9b2bbe92753))
+* link the saved Boyett Road census from each citing profile ([90cef39](https://github.com/Jmainguy/jmainguy.com/commit/90cef39f18ca7d3aabcc8e1cc15d82e95fc23269))
+* reconcile Charles Horne Jr’s birth and marriage dates ([8ce62d4](https://github.com/Jmainguy/jmainguy.com/commit/8ce62d427684777f70f28482860ae89589a224f6))
+* show the original Clanton service-award page with its identification limits ([b51e61d](https://github.com/Jmainguy/jmainguy.com/commit/b51e61d48cda47cbc9c47dc643998e325fe92e56))
+
 ## [1.15.57](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.56...v1.15.57) (2026-12-11)
 
 
