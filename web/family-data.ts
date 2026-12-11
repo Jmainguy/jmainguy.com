@@ -3880,6 +3880,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "United States Mint agreement, Article 1, Philadelphia bargaining local (PDF page 11)",
         "url": "https://www.afge.org/globalassets/documents/cbas/c157-mint-contract-sep-29-2010.pdf#page=11"
+      },
+      {
+        "label": "AFGE Local 1023 constitution filed in 1979, pages 2 and 6",
+        "url": "https://olmsapps.dol.gov/query/orgReport.do?rptId=47794&rptForm=attachment"
       }
     ],
     "parents": [
@@ -3898,7 +3902,9 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "Philadelphia Mint Local 1023 named Dallas Williams as second vice president in its 2001, 2002, 2003 and 2004 federal filings. The reports omit the generational suffix. The family identifies the Mint employee as Dallas Jr.",
       "The 1950 census places Dallas Jr. with Dallas and Vivian at 1931 North 13th Street in Philadelphia. His sister Verhonda’s funeral notice later named him as Dallas Williams II.",
-      "The family identifies his Mint occupation as machinist. The federal reports record his union office. Under filing number 501498, the four LM-3 report identifiers are 134617 (2001), 182839 (2002), 215131 (2003) and 240811 (2004)."
+      "The family identifies his Mint occupation as machinist. The federal reports record his union office. Under filing number 501498, the four LM-3 report identifiers are 134617 (2001), 182839 (2002), 215131 (2003) and 240811 (2004).",
+      "The family also remembers Dallas working for a furniture manufacturer and studying the Bible in preparation for ministry. The employer, school and dates remain unidentified, and ordination has yet to be documented.",
+      "The four annual filings document his appearances as an officer. The records leave his exact term dates open. Local 1023’s 1979 constitution assigned the second vice president the chair when both the president and first vice president were absent."
     ]
   },
   "dallas-williams-son-of-jr": {
