@@ -79,7 +79,7 @@ export const family: Record<string, FamilyPerson> = {
   "helen-mcleod": {
     "name": "Helen McLeod",
     "facts": [
-      "Born 1813 in Glasgow",
+      "Born 1813 in Glasgow (family chart). Her census age supports the approximate year. Her birthplace awaits independent confirmation.",
       "Married 1830 in Australia",
       "Died 1892 in Ottawa, Canada"
     ],

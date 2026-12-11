@@ -51,7 +51,8 @@ for(const [i,p] of raw.entries()) {
     name:p.name.replace(/\[\d+\]\s*/g,'').replace(/\b[A-Z][A-Z]+\b/g,s=>s[0]+s.slice(1).toLowerCase()),
     facts:[], parents:[], spouses:[], children:[]
   };
-  person.facts = unique([...person.facts, ...p.facts]);
+  const additionalFacts = p.facts.filter(fact => !person.facts.some(existing => existing.startsWith(fact + " (family chart)")));
+  person.facts = unique([...person.facts, ...additionalFacts]);
   for(const relation of ['parents','spouses','children']) person[relation] = unique([...person[relation], ...p[relation].map(j=>resolve(canonical[j]))]);
   person.sources ??= [];
   if(!person.sources.some(s=>s.url===p.url)) person.sources.push({label:`Mainguy.ca — ${p.chart} chart, page ${p.page}`, url:p.url});
