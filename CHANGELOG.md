@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.90](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.89...v1.15.90) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the childhood records distinguishing the Somerset bakers family ([e4e0e8f](https://github.com/Jmainguy/jmainguy.com/commit/e4e0e8f87446794dfbc30c0b04c40deb91ba87d8))
+
 ## [1.15.89](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.88...v1.15.89) (2026-12-11)
 
 
