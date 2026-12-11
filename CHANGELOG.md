@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.60](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.59...v1.15.60) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite Guernsey probate findings on the seven named children ([ac9f451](https://github.com/Jmainguy/jmainguy.com/commit/ac9f451a89f1cea5ea358ade4a995b027b9153f2))
+
 ## [1.15.59](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.58...v1.15.59) (2026-12-11)
 
 
