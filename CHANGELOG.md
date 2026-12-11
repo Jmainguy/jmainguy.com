@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.16.18](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.17...v1.16.18) (2026-12-11)
+
+
+### Bug Fixes
+
+* distinguish Guernsey family evidence and document shipping records ([a7482a8](https://github.com/Jmainguy/jmainguy.com/commit/a7482a86a3d77cd30743048e176a67eedb468b53))
+* replace conflicting chart vital facts for Anne Maingy ([f0b885a](https://github.com/Jmainguy/jmainguy.com/commit/f0b885a1ccf81db026137c94fc8a8cedf2d63771))
+
 ## [1.16.17](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.16...v1.16.17) (2026-12-11)
 
 
