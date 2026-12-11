@@ -721,13 +721,45 @@ export const family: Record<string, FamilyPerson> = {
   },
   "gertrude-mainguy": {
     "name": "Gertrude Mainguy",
-    "facts": [],
+    "facts": [
+      "Born July 9, 1878, according to the 1918 civil service roster."
+    ],
     "parents": [
       "philip-anstruther-wynder-mainguy",
       "louise-layton"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "The eastern Canada family chart names Gertrude and Herbert as children of Philip Mainguy and Louise Layton. Ottawa directories place Gertrude L. A. and Herbert in Kingsmere in 1912 and at apartment 16, MacKenzie Apartments, in 1913. The 1914 directory lists their father Philip at apartment 16 as well. This strongly identifies the Finance clerk as Herbert’s older sister and Gwendoline’s sister-in-law.",
+      "The 1918 federal roster lists Gertrude L. Mainguy as a Finance Department clerk and dates her entry into temporary service to July 4, 1901. In the years before Herbert and Gwendoline married, their Railway and Swamp Lands Branch was in the Blackburn Building. Finance was in the East Block on Parliament Hill."
+    ],
+    "sources": [
+      {
+        "label": "Eastern Canada Mainguy family chart",
+        "url": "http://mainguy.ca/mainguy_website_new/guy_E_Canada/w.a.%20maingy%208%20gen.pdf"
+      },
+      {
+        "label": "1912 Ottawa directory, Kingsmere listings",
+        "url": "https://archive.org/details/ottawadirec191200midiuoft/mode/2up?q=Kingsmere"
+      },
+      {
+        "label": "1913 Ottawa directory, Mainguy entries",
+        "url": "https://archive.org/details/ottawadirec191300midiuoft/mode/2up?q=Mainguy"
+      },
+      {
+        "label": "1914 Ottawa directory, MacKenzie Apartments",
+        "url": "https://archive.org/details/ottawadirec191400midiuoft/mode/2up?q=Mainguy"
+      },
+      {
+        "label": "1918 civil service roster, printed page 118",
+        "url": "https://archive.org/details/1919v54i9p30_1445/page/118/mode/1up"
+      },
+      {
+        "label": "1914 Ottawa directory, departmental listings",
+        "url": "https://archive.org/details/ottawadirec191400midiuoft/mode/2up?q=%22Swamp%22"
+      }
+    ]
   },
   "herbert-layton-mainguy": {
     "name": "Herbert Layton Mainguy",
@@ -767,6 +799,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1920 Ottawa directory, image 567",
         "url": "https://archive.org/details/opl-1920-OttawaCityDirectory/page/n567/mode/1up"
+      },
+      {
+        "label": "1914 Ottawa directory, departmental listings",
+        "url": "https://archive.org/details/ottawadirec191400midiuoft/mode/2up?q=%22Swamp%22"
       }
     ],
     "facts": [
@@ -795,7 +831,8 @@ export const family: Record<string, FamilyPerson> = {
       "The Anglican Diocese of Ottawa archivist located Herbert’s 1888 baptism at Saint George’s under Maingy. The 1915 marriage entry at the same church uses Mainguy (Parish Register 81, page 136).",
       "Herbert was buried at Evergreen Cemetery in Fort Lauderdale on July 11, 1936, two days after his death.",
       "Recorded as Maingay, Herbert and Gwendoline bought Lot 8A in Chesapeake Terrace in March 1925 and sold it back to George and Elizabeth Janssen in February 1926. Their 1930 census address was a rented home at 1221 Forest Road, Sparrows Point.",
-      "The 1920 Ottawa directory lists Herbert at 22 Euclid Avenue, working as a clerk in the Department of the Interior’s Water Power Branch."
+      "The 1920 Ottawa directory lists Herbert at 22 Euclid Avenue, working as a clerk in the Department of the Interior’s Water Power Branch.",
+      "In Ottawa, Herbert and Gwendoline worked in the Railway and Swamp Lands Branch, listed at the Blackburn Building. Herbert’s sister Gertrude worked in Finance, listed at the East Block on Parliament Hill."
     ]
   },
   "gwendolyn-louise-robins": {
@@ -895,6 +932,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 callback sheet, lines 20–23",
         "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Florida%2F43290879-Florida-223031%2F43290879-Florida-223031-0016.jpg/full/full/0/default.jpg"
+      },
+      {
+        "label": "1914 Ottawa directory, departmental listings",
+        "url": "https://archive.org/details/ottawadirec191400midiuoft/mode/2up?q=%22Swamp%22"
       }
     ],
     "notes": [
@@ -902,7 +943,8 @@ export const family: Record<string, FamilyPerson> = {
       "In 1921 Gwendoline and Herbert lived at 201 Waverley in Ottawa with Constance, Robert and Gwendoline’s sister Maud. All five headed for Vineland, New Jersey. Herbert’s railway entry gives December 27, 1921 at Rouses Point. The family manifest carries a January 1922 stamp. Later, Herbert and Gwendoline bought a Chesapeake Terrace lot in Maryland in 1925 and sold it back in 1926. By 1930 they were renting at 1221 Forest Road in Sparrows Point.",
       "Recorded as Maingay, Herbert and Gwendoline bought Lot 8A in Chesapeake Terrace in March 1925 and sold it back to George and Elizabeth Janssen in February 1926. Their 1930 census address was a rented home at 1221 Forest Road, Sparrows Point.",
       "The 1917 and 1918 Ottawa directories list Gwendoline L. R. Robins, clerk, with her father Samuel at the Westminster Apartments. The 1918 entry gives apartment 12, 150 Metcalfe Street.",
-      "Her sister Maud’s household appears on a callback sheet at 402 SE 1st Street, near Gwendoline’s home at 349 on the same street."
+      "Her sister Maud’s household appears on a callback sheet at 402 SE 1st Street, near Gwendoline’s home at 349 on the same street.",
+      "In Ottawa, Herbert and Gwendoline worked in the Railway and Swamp Lands Branch, listed at the Blackburn Building. Herbert’s sister Gertrude worked in Finance, listed at the East Block on Parliament Hill."
     ]
   },
   "helen-mcleod-mainguy": {
