@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.61](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.60...v1.15.61) (2026-12-11)
+
+
+### Bug Fixes
+
+* distinguish Mary Maingy’s 1817 will from the conflicting chart entry ([e5d6cfb](https://github.com/Jmainguy/jmainguy.com/commit/e5d6cfb50f0cffa00d5e5857f71e9197bc7ac23c))
+
 ## [1.15.60](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.59...v1.15.60) (2026-12-11)
 
 
