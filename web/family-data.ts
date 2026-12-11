@@ -5833,8 +5833,8 @@ export const family: Record<string, FamilyPerson> = {
       "mary-robins",
       "samuel-howe-robins",
       "elizabeth-robins",
-      "james-robins-son",
       "john-robins-dock-clerk",
+      "james-robins-son",
       "george-howe-robins",
       "susan-robins"
     ],
@@ -5893,8 +5893,8 @@ export const family: Record<string, FamilyPerson> = {
       "mary-robins",
       "samuel-howe-robins",
       "elizabeth-robins",
-      "james-robins-son",
       "john-robins-dock-clerk",
+      "james-robins-son",
       "george-howe-robins",
       "susan-robins"
     ],
@@ -5980,7 +5980,8 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "The parish transcription names James and Elizabeth Robins as her parents and describes James as a baker. The 1841 census records her at age 5 in their Butt Lane household.",
       "Martha Robins and John Bowen appear on the same Cardiff marriage-index page in 1855. In 1871 her parents had a grandson, William J. Bowen, living with them. His birth index gives Robins as his mother’s maiden surname. These records point to Martha as his probable mother, but neither index names her as his parent."
-    ]
+    ],
+    "birthOrder": 1
   },
   "mary-robins": {
     "name": "Mary Robins",
@@ -6014,7 +6015,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The parish transcription names James and Elizabeth Robins as her parents and describes James as a baker. The 1841 census records her at age 4 in their Butt Lane household."
-    ]
+    ],
+    "birthOrder": 2
   },
   "samuel-howe-robins": {
     "name": "Samuel Howe Robins",
@@ -6050,11 +6052,14 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "Samuel was a licensed shipping agent in Cardiff. In 1871 he and Jane lived at 7 Stuart Street. His father James’s probate entry identifies the shipping agent at that address as his son.",
       "Samuel’s own probate entry gives his address as 14 Adelaide Street, Swansea. On March 8, 1905, the London registry granted probate to the Reverend Samuel John Robins, Baptist minister. The family identification of the minister as his nephew draws on the Somerset census and birth registrations. The grant names both men but gives no relationship."
-    ]
+    ],
+    "birthOrder": 3
   },
   "elizabeth-robins": {
     "name": "Elizabeth Robins",
-    "facts": [],
+    "facts": [
+      "Born about 1842 in South Petherton, Somerset, based on age 9 in the 1851 census."
+    ],
     "parents": [
       "james-robins-baker",
       "elizabeth-wale"
@@ -6066,11 +6071,14 @@ export const family: Record<string, FamilyPerson> = {
         "label": "1851 South Petherton census, Cornhill",
         "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
       }
-    ]
+    ],
+    "birthOrder": 4
   },
   "james-robins-son": {
     "name": "James Robins",
-    "facts": [],
+    "facts": [
+      "Born about 1846 in South Petherton, Somerset, based on age 5 in the 1851 census."
+    ],
     "parents": [
       "james-robins-baker",
       "elizabeth-wale"
@@ -6082,7 +6090,8 @@ export const family: Record<string, FamilyPerson> = {
         "label": "1851 South Petherton census, Cornhill",
         "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
       }
-    ]
+    ],
+    "birthOrder": 6
   },
   "george-howe-robins": {
     "name": "George Howe Robins",
@@ -6103,11 +6112,14 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The March 1849 quarter includes both George’s Yeovil birth registration (volume 10, page 617) and his death registration at age zero (volume 10, page 415). He died before the 1851 household census."
-    ]
+    ],
+    "birthOrder": 7
   },
   "susan-robins": {
     "name": "Susan Robins",
-    "facts": [],
+    "facts": [
+      "Born about 1850 in South Petherton, Somerset, based on age 1 in the 1851 census."
+    ],
     "parents": [
       "james-robins-baker",
       "elizabeth-wale"
@@ -6119,7 +6131,8 @@ export const family: Record<string, FamilyPerson> = {
         "label": "1851 South Petherton census, Cornhill",
         "url": "https://www.freecen.org.uk/search_records/68c93ee6b18f7cd839209806"
       }
-    ]
+    ],
+    "birthOrder": 8
   },
   "john-robins-dock-clerk": {
     "name": "John Robins",
@@ -6162,7 +6175,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The age, birthplace and family probate records strongly identify the dock clerk with James and Elizabeth’s son on Cornhill. The 1866 Cardiff marriage index omits the groom’s father."
-    ]
+    ],
+    "birthOrder": 5
   },
   "margaret-perkins": {
     "name": "Margaret Perkins",
