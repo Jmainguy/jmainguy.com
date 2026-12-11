@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.86](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.85...v1.15.86) (2026-12-11)
+
+
+### Bug Fixes
+
+* distinguish the Williams residence and Hargrove deeded land ([641d504](https://github.com/Jmainguy/jmainguy.com/commit/641d504ddaaf232297ba28bcbcd717b00a4b7ead))
+
 ## [1.15.85](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.84...v1.15.85) (2026-12-11)
 
 
