@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.103](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.102...v1.15.103) (2026-12-11)
+
+
+### Bug Fixes
+
+* link six saved shipping and census records to family profiles ([8367e5d](https://github.com/Jmainguy/jmainguy.com/commit/8367e5d26a56f36b7517d580568ad398335f9be3))
+
 ## [1.15.102](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.101...v1.15.102) (2026-12-11)
 
 
