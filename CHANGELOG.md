@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.16](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.15...v1.16.16) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Williams household census and directory evidence ([25485f8](https://github.com/Jmainguy/jmainguy.com/commit/25485f8f152835a65d0edd9f5cc2f6d187a769cf))
+
 ## [1.16.15](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.14...v1.16.15) (2026-12-11)
 
 
