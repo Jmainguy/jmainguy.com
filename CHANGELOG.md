@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.119](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.118...v1.15.119) (2026-12-11)
+
+
+### Bug Fixes
+
+* trace the Taylor and Yopp census households ([f93d037](https://github.com/Jmainguy/jmainguy.com/commit/f93d037eaca82b0b94a16d89c731c8c116e96368))
+
 ## [1.15.118](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.117...v1.15.118) (2026-12-11)
 
 
