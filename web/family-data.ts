@@ -754,6 +754,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1930 census, Sparrows Point, sheet 7A",
         "url": "/records/mainguy/1930-us-census-sparrows-point-sheet-7A.pdf"
+      },
+      {
+        "label": "1920 Ottawa directory, image 567",
+        "url": "https://archive.org/details/opl-1920-OttawaCityDirectory/page/n567/mode/1up"
       }
     ],
     "facts": [
@@ -781,7 +785,8 @@ export const family: Record<string, FamilyPerson> = {
       "Herbert enlisted in November 1914. His commission in the 8th Canadian Mounted Rifles took effect three days after his August 2, 1915 marriage to Gwendoline at Saint George’s in Ottawa. The 1921 census records him as a draughtsman. The 1930 census places him at the Sparrows Point steel plant as a stationary engineer, and the 1935 Florida census records him as a bookkeeper.",
       "The Anglican Diocese of Ottawa archivist located Herbert’s 1888 baptism at Saint George’s under Maingy. The 1915 marriage entry at the same church uses Mainguy (Parish Register 81, page 136).",
       "Herbert was buried at Evergreen Cemetery in Fort Lauderdale on July 11, 1936, two days after his death.",
-      "Recorded as Maingay, Herbert and Gwendoline bought Lot 8A in Chesapeake Terrace in March 1925 and sold it back to George and Elizabeth Janssen in February 1926. Their 1930 census address was a rented home at 1221 Forest Road, Sparrows Point."
+      "Recorded as Maingay, Herbert and Gwendoline bought Lot 8A in Chesapeake Terrace in March 1925 and sold it back to George and Elizabeth Janssen in February 1926. Their 1930 census address was a rented home at 1221 Forest Road, Sparrows Point.",
+      "The 1920 Ottawa directory lists Herbert at 22 Euclid Avenue, working as a clerk in the Department of the Interior’s Water Power Branch."
     ]
   },
   "gwendolyn-louise-robins": {
@@ -869,12 +874,21 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1930 census, Sparrows Point, sheet 7A",
         "url": "/records/mainguy/1930-us-census-sparrows-point-sheet-7A.pdf"
+      },
+      {
+        "label": "1917 Ottawa directory",
+        "url": "https://archive.org/details/opl-1917-OttawaCityDirectory"
+      },
+      {
+        "label": "1918 Ottawa directory",
+        "url": "https://archive.org/details/opl-1918-OttawaCityDirectory"
       }
     ],
     "notes": [
       "The 1950 census records her as Gwendolyn Harriss, a South Wales-born widow at 349 SE 1st Street in Oakland Park. Her daughter Dorothy and son-in-law William Hasenauer lived with her. Herbert and Alice Mainguy formed a separate household at the same address.",
       "In 1921 Gwendoline and Herbert lived at 201 Waverley in Ottawa with Constance, Robert and Gwendoline’s sister Maud. All five headed for Vineland, New Jersey. Herbert’s railway entry gives December 27, 1921 at Rouses Point. The family manifest carries a January 1922 stamp. Later, Herbert and Gwendoline bought a Chesapeake Terrace lot in Maryland in 1925 and sold it back in 1926. By 1930 they were renting at 1221 Forest Road in Sparrows Point.",
-      "Recorded as Maingay, Herbert and Gwendoline bought Lot 8A in Chesapeake Terrace in March 1925 and sold it back to George and Elizabeth Janssen in February 1926. Their 1930 census address was a rented home at 1221 Forest Road, Sparrows Point."
+      "Recorded as Maingay, Herbert and Gwendoline bought Lot 8A in Chesapeake Terrace in March 1925 and sold it back to George and Elizabeth Janssen in February 1926. Their 1930 census address was a rented home at 1221 Forest Road, Sparrows Point.",
+      "The 1917 and 1918 Ottawa directories list Gwendoline L. R. Robins, clerk, with her father Samuel at the Westminster Apartments. The 1918 entry gives apartment 12, 150 Metcalfe Street."
     ]
   },
   "helen-mcleod-mainguy": {
@@ -4591,12 +4605,21 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Civil Service List of Canada, printed p. 262",
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/The_Civil_Service_List_of_Canada_for_1915._%28IA_1916v51i25p30_1213%29.pdf#page=270"
+      },
+      {
+        "label": "1917 Ottawa directory",
+        "url": "https://archive.org/details/opl-1917-OttawaCityDirectory"
+      },
+      {
+        "label": "1918 Ottawa directory",
+        "url": "https://archive.org/details/opl-1918-OttawaCityDirectory"
       }
     ],
     "notes": [
       "On September 10, 1898, Samuel laid a foundation stone for the new Baptist chapel at Scapegoat Hill on behalf of his congregation. He left for Birchcliffe before the chapel opened. The church history includes his portrait.",
       "The Morrisburg Leader of March 30, 1911 reported that Samuel resigned his Brockville Baptist pastorate after a disagreement in the congregation. Many parishioners attended his service at Victoria Hall the preceding Sunday. Several Sunday school teachers resigned, and pupils left with them. The newspaper did not identify the issue in dispute.",
-      "The 1913 Ottawa directory identifies Samuel as private secretary to William James Roche, superintendent general of Indian Affairs. The federal roster dates Samuel’s appointment to January 28, 1913."
+      "The 1913 Ottawa directory identifies Samuel as private secretary to William James Roche, superintendent general of Indian Affairs. The federal roster dates Samuel’s appointment to January 28, 1913.",
+      "The 1917 and 1918 Ottawa directories list Gwendoline L. R. Robins, clerk, with her father Samuel at the Westminster Apartments. The 1918 entry gives apartment 12, 150 Metcalfe Street."
     ],
     "portrait": {
       "url": "/records/mainguy/rev-samuel-john-robins.jpg",
@@ -4704,11 +4727,20 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1922 Ottawa directory, Ralph Robins",
         "url": "https://archive.org/details/opl-1922-OttawaCityDirectory/mode/2up?q=Robins+Ralph"
+      },
+      {
+        "label": "1922 Ottawa street listing",
+        "url": "https://archive.org/details/opl-1922-OttawaCityDirectory/page/n74/mode/1up"
+      },
+      {
+        "label": "1923 Ottawa street directory, p. 74",
+        "url": "https://archive.org/details/opl-1923-OttawaCityDirectory/page/n79/mode/1up"
       }
     ],
     "notes": [
       "Ottawa directories list Ralph as a clerk in the Department of Soldiers’ Civil Re-establishment. His individual duties there remain unknown.",
-      "The 1921 Ottawa directory lists Ralph at apartment 2, 219 Waverley. His name also appears in the 1922 edition, the year his sisters crossed into New York."
+      "The 1921 Ottawa directory lists Ralph at apartment 2, 219 Waverley. His name also appears in the 1922 edition, the year his sisters crossed into New York.",
+      "In 1922 both the street and alphabetical directories list Ralph at 50½ Carling Avenue. The alphabetical entry describes him as a clerk. The 1923 street directory lists the apartment as vacant."
     ]
   },
   "maud-louise-robins": {
@@ -6421,7 +6453,8 @@ export const family: Record<string, FamilyPerson> = {
   "verdelle-deloras-horne": {
     "name": "Verdelle Deloras Horne",
     "facts": [
-      "Born in Oakland Park in 1952. Later recorded under Washington."
+      "Born May 15, 1952 in Oakland Park, Florida.",
+      "Died April 4, 1998 in Broward County, Florida."
     ],
     "parents": [
       "charles-robert-horne",
@@ -6437,7 +6470,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Verdelle",
         "url": "https://www.familysearch.org/ark:/61903/1:1:6KS5-HKY5"
+      },
+      {
+        "label": "Florida death index, Verdelle Washington",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:VV8C-V5T"
       }
+    ],
+    "notes": [
+      "Her Social Security and Florida death records also identify her under the surname Washington."
     ]
   },
   "julia-mae-horne": {
