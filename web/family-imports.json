@@ -14869,6 +14869,10 @@
       {
         "label": "Letter, printed pp. 55–57",
         "url": "https://deriv.nls.uk/dcn23/9553/95531104.23.pdf#page=78"
+      },
+      {
+        "label": "The House of Seton, six children of George and Isabel, printed p. 166",
+        "url": "https://deriv.nls.uk/dcn23/9544/95446570.23.pdf#page=180"
       }
     ]
   },
@@ -14884,7 +14888,11 @@
       "john-seton-portrait",
       "robert-seton-portrait",
       "margaret-seton-portrait",
-      "william-seton-portrait"
+      "william-seton-portrait",
+      "george-master-of-seton"
+    ],
+    "notes": [
+      "The family history names six children. The eldest, George, died in 1562, ten years before the family portrait. The surviving sons were Robert, John, Alexander and William. Their sister Margaret was born about 1554. Her exact place in the birth order is uncertain."
     ],
     "sources": [
       {
@@ -14902,6 +14910,10 @@
       {
         "label": "Dawson on Isobel",
         "url": "https://electricscotland.com/history/articles/dawson-2024-richt-honorabill-ladies-noble-power-and-aristocratic-women-in-sixteenth-century-scotland.pdf#page=23"
+      },
+      {
+        "label": "The House of Seton, six children of George and Isabel, printed p. 166",
+        "url": "https://deriv.nls.uk/dcn23/9544/95446570.23.pdf#page=180"
       }
     ]
   },
@@ -14916,7 +14928,15 @@
       "george-lord-seton"
     ],
     "children": [
-      "alexander-seton-dunfermline"
+      "alexander-seton-dunfermline",
+      "john-seton-portrait",
+      "robert-seton-portrait",
+      "margaret-seton-portrait",
+      "william-seton-portrait",
+      "george-master-of-seton"
+    ],
+    "notes": [
+      "The family history names six children. The eldest, George, died in 1562, ten years before the family portrait. The surviving sons were Robert, John, Alexander and William. Their sister Margaret was born about 1554. Her exact place in the birth order is uncertain."
     ],
     "sources": [
       {
@@ -14930,6 +14950,10 @@
       {
         "label": "Conflicting pedigree",
         "url": "https://ftp.thepeerage.com/p11023.htm"
+      },
+      {
+        "label": "The House of Seton, six children of George and Isabel, printed p. 166",
+        "url": "https://deriv.nls.uk/dcn23/9544/95446570.23.pdf#page=180"
       }
     ]
   },
@@ -14937,7 +14961,8 @@
     "name": "John Seton",
     "facts": [],
     "parents": [
-      "george-lord-seton"
+      "george-lord-seton",
+      "isobel-hamilton-sanq"
     ],
     "spouses": [],
     "children": [],
@@ -14960,6 +14985,10 @@
       {
         "label": "Dawson on Isobel",
         "url": "https://electricscotland.com/history/articles/dawson-2024-richt-honorabill-ladies-noble-power-and-aristocratic-women-in-sixteenth-century-scotland.pdf#page=23"
+      },
+      {
+        "label": "The House of Seton, six children of George and Isabel, printed p. 166",
+        "url": "https://deriv.nls.uk/dcn23/9544/95446570.23.pdf#page=180"
       }
     ]
   },
@@ -14967,7 +14996,8 @@
     "name": "Robert Seton",
     "facts": [],
     "parents": [
-      "george-lord-seton"
+      "george-lord-seton",
+      "isobel-hamilton-sanq"
     ],
     "spouses": [],
     "children": [],
@@ -14990,16 +15020,26 @@
       {
         "label": "Dawson on Isobel",
         "url": "https://electricscotland.com/history/articles/dawson-2024-richt-honorabill-ladies-noble-power-and-aristocratic-women-in-sixteenth-century-scotland.pdf#page=23"
+      },
+      {
+        "label": "The House of Seton, six children of George and Isabel, printed p. 166",
+        "url": "https://deriv.nls.uk/dcn23/9544/95446570.23.pdf#page=180"
       }
     ]
   },
   "margaret-seton-portrait": {
     "name": "Margaret Seton",
-    "facts": [],
-    "parents": [
-      "george-lord-seton"
+    "facts": [
+      "Born about 1554",
+      "Married Lord Claud Hamilton at Niddrie Castle on August 1, 1574"
     ],
-    "spouses": [],
+    "parents": [
+      "george-lord-seton",
+      "isobel-hamilton-sanq"
+    ],
+    "spouses": [
+      "claud-hamilton-paisley"
+    ],
     "children": [],
     "notes": [
       "Named among George’s children in the gallery’s identification of the family portrait."
@@ -15020,6 +15060,10 @@
       {
         "label": "Dawson on Isobel",
         "url": "https://electricscotland.com/history/articles/dawson-2024-richt-honorabill-ladies-noble-power-and-aristocratic-women-in-sixteenth-century-scotland.pdf#page=23"
+      },
+      {
+        "label": "The House of Seton, six children of George and Isabel, printed p. 166",
+        "url": "https://deriv.nls.uk/dcn23/9544/95446570.23.pdf#page=180"
       }
     ]
   },
@@ -15027,7 +15071,8 @@
     "name": "William Seton",
     "facts": [],
     "parents": [
-      "george-lord-seton"
+      "george-lord-seton",
+      "isobel-hamilton-sanq"
     ],
     "spouses": [],
     "children": [],
@@ -15050,6 +15095,10 @@
       {
         "label": "Dawson on Isobel",
         "url": "https://electricscotland.com/history/articles/dawson-2024-richt-honorabill-ladies-noble-power-and-aristocratic-women-in-sixteenth-century-scotland.pdf#page=23"
+      },
+      {
+        "label": "The House of Seton, six children of George and Isabel, printed p. 166",
+        "url": "https://deriv.nls.uk/dcn23/9544/95446570.23.pdf#page=180"
       }
     ]
   },
@@ -15456,6 +15505,40 @@
       {
         "label": "Manuscript image, Latin and English translation",
         "url": "https://www.gla.ac.uk/news/archiveofnews/2013/june/headline_279405_en.html"
+      }
+    ]
+  },
+  "george-master-of-seton": {
+    "name": "George, Master of Seton",
+    "facts": [
+      "Born about 1551",
+      "Died in 1562"
+    ],
+    "parents": [
+      "george-lord-seton",
+      "isobel-hamilton-sanq"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "The House of Seton, six children of George and Isabel, printed p. 166",
+        "url": "https://deriv.nls.uk/dcn23/9544/95446570.23.pdf#page=180"
+      }
+    ]
+  },
+  "claud-hamilton-paisley": {
+    "name": "Lord Claud Hamilton",
+    "facts": [],
+    "parents": [],
+    "spouses": [
+      "margaret-seton-portrait"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "The House of Seton, six children of George and Isabel, printed p. 166",
+        "url": "https://deriv.nls.uk/dcn23/9544/95446570.23.pdf#page=180"
       }
     ]
   }

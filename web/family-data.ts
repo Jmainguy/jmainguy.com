@@ -8106,6 +8106,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "NSW Colonial Secretary’s index, Gilbert Macleod, petitions no. 605",
         "url": "https://colsec.records.nsw.gov.au/m/F36c_mch-mcw-08.htm"
+      },
+      {
+        "label": "Henry Cockburn on the verdict and recommendation, printed p. 212",
+        "url": "https://archive.org/details/anexaminationtr00cockgoog/page/212/mode/1up"
+      },
+      {
+        "label": "British transportation register transcription, HO 11/3, p. 380",
+        "url": "https://www.hawkesbury.net.au/claimaconvict/convictDetails.php?convictId=99119"
       }
     ],
     "notes": [
@@ -8117,7 +8125,8 @@ export const family: Record<string, FamilyPerson> = {
       "In court Gilbert acknowledged writing the Christmas Day paragraph about George Kinloch. He explained that he had relied on an inaccurate newspaper account and spoke of the death of a child. The report leaves the child’s identity and relationship to Helen unresolved.",
       "The 1894 Old Glasgow Exhibition catalogue dates the first issue of The Spirit of the Union to 30 October 1819 and credits G. M’Leod & Co. as printers. The next entry up the page describes a separate Glasgow paper, The Reformer.",
       "Two printings preserve M’Culloch’s account of seeing Gilbert teach in Sydney. John Muir’s printing dates the letter October 12, 1821. The other gives October 21. Both preserve the testimony of the same correspondent.",
-      "The New South Wales Colonial Secretary’s index records Gilbert seeking permission to establish another printing office in Sydney in February 1823. It also lists two petitions under Gilbert Macleod, dated January 26 and May 6, 1824, with replies on February 17 and May 27. The index leaves the subjects of those petitions open."
+      "The New South Wales Colonial Secretary’s index records Gilbert seeking permission to establish another printing office in Sydney in February 1823. It also lists two petitions under Gilbert Macleod, dated January 26 and May 6, 1824, with replies on February 17 and May 27. The index leaves the subjects of those petitions open.",
+      "The jury convicted Gilbert of sedition and unanimously recommended mercy on grounds of character. His lawyers challenged the court’s authority to transport him. The contemporary court account supports a five-year sentence. Later transcriptions of transportation register HO 11/3, page 380, disagree on its length."
     ]
   },
   "catherine-mcleod-sydney": {
