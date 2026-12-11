@@ -3788,9 +3788,8 @@ export const family: Record<string, FamilyPerson> = {
   "verhonda-williams": {
     "name": "Verhonda Vivian Williams",
     "facts": [
-      "Born May 7, 1953 in Philadelphia",
-      "Her obituary also names siblings Dennis Williams, Ann Graham-Williams and Jennifer E. Williams-Buttram.",
-      "Worked as a payroll supervisor at Independence Blue Cross"
+      "Born May 7, 1953, in Philadelphia.",
+      "Died September 19, 2026, in Philadelphia."
     ],
     "sources": [
       {
@@ -3803,7 +3802,13 @@ export const family: Record<string, FamilyPerson> = {
       "vivian-charlotte-lockman"
     ],
     "spouses": [],
-    "children": []
+    "children": [
+      "walter-williams-son-of-verhonda"
+    ],
+    "notes": [
+      "Known as V.V., Verhonda earned a bachelor’s degree and worked as a payroll supervisor at Independence Blue Cross. Her funeral notice names her son Walter Williams and identifies Dallas and Vivian as her parents.",
+      "Her homegoing service was scheduled for September 28 at Deliverance Evangelistic Church in Philadelphia, followed by interment at Rolling Green Memorial Park in West Chester."
+    ]
   },
   "walter-thomas-lockman": {
     "name": "Walter Thomas Lockman",
@@ -9201,6 +9206,21 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 Philadelphia census, Leon and Gussie Anderson",
         "url": "https://www.familysearch.org/ark:/61903/1:1:6XBP-NDZF"
+      }
+    ]
+  },
+  "walter-williams-son-of-verhonda": {
+    "name": "Walter Williams",
+    "facts": [],
+    "parents": [
+      "verhonda-williams"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Verhonda’s obituary",
+        "url": "https://www.legacy.com/us/obituaries/name/verhonda-williams-obituary?id=62608640"
       }
     ]
   }
