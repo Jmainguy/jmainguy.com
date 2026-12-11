@@ -5876,13 +5876,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "GRO birth index, William James Bowen, Cardiff, September quarter 1857, 11a/243",
         "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+      },
+      {
+        "label": "1841 South Street, James Robins the shoemaker",
+        "url": "https://www.freecen.org.uk/search_records/62cbc02bf493fd10796b20f3"
+      },
+      {
+        "label": "1841 South Street, Mary, William and Grenilda Robins",
+        "url": "https://www.freecen.org.uk/search_records/62cbc02bf493fd10796b20f8"
       }
     ],
     "notes": [
       "Died December 10, 1873 at the Cardiff Custom House. His son Samuel proved the will at Llandaff on January 27, 1874.",
       "In 1841 the enumerator recorded Martha Robins, aged 70, immediately before James the baker and his family on Butt Lane. John Robins of South Petherton had married Martha How in Martock in 1794. Their son James, baptized in 1806, was buried in 1807. No record found identifies the baker as another son of this couple. The recurring name Howe and the nearby household leave a possible family connection open.",
       "In 1871 James and Elizabeth lived at the Old Custom House on East Canal Wharf in Cardiff. James later died there. The probate calendar describes him as deputy shipping master.",
-      "The 1871 census lists William J. Bowen, thirteen, born in Cardiff, as James’s grandson in their Custom House household. A matching Cardiff birth registration names him William James Bowen and gives his mother’s maiden surname as Robins."
+      "The 1871 census lists William J. Bowen, thirteen, born in Cardiff, as James’s grandson in their Custom House household. A matching Cardiff birth registration names him William James Bowen and gives his mother’s maiden surname as Robins.",
+      "A September 1811 chapel baptism names a James born to James and Mary Robins. In 1841 another James, a shoemaker aged 30, lived on South Street two dwellings from Mary, William and Grenilda Robins. William was also a shoemaker. Their ages, occupations and addresses make the South Street man a stronger match for the baptism than the baker on Butt Lane. No record yet identifies a sibling of the baker."
     ]
   },
   "elizabeth-wale": {
