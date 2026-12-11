@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.72](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.71...v1.15.72) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the probable Graham identification for Vennie Creel ([f9e0b90](https://github.com/Jmainguy/jmainguy.com/commit/f9e0b902a3998cd1e69c1a3b78a1bd8d59124709))
+
 ## [1.15.71](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.70...v1.15.71) (2026-12-11)
 
 
