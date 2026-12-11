@@ -5496,7 +5496,7 @@ export const family: Record<string, FamilyPerson> = {
   "samuel-howe-robins": {
     "name": "Samuel Howe Robins",
     "facts": [
-      "Born in 1839. Shipping agent in Cardiff. Died in Swansea in 1905."
+      "Born in 1839. Died February 21, 1905, in Swansea."
     ],
     "parents": [
       "james-robins-baker",
@@ -5518,7 +5518,15 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Samuel Howe’s 1905 probate entry",
         "url": "https://probatesearch.service.gov.uk/api/csp/nxfile/default/0ede8144-105a-4deb-bc76-28c378b641d3/file:content/002206_robertson_1905.pdf"
+      },
+      {
+        "label": "1871 Cardiff household at 7 Stuart Street",
+        "url": "https://www.freecen.org.uk/search_records/6aaf4aeaf7568aee1a41ccdd"
       }
+    ],
+    "notes": [
+      "Samuel was a licensed shipping agent in Cardiff. In 1871 he and Jane lived at 7 Stuart Street. His father James’s probate entry identifies the shipping agent at that address as his son.",
+      "Samuel’s own probate entry gives his address as 14 Adelaide Street, Swansea. On March 8, 1905, the London registry granted probate to the Reverend Samuel John Robins, Baptist minister. The family identification of the minister as his nephew draws on the Somerset census and birth registrations. The grant names both men but gives no relationship."
     ]
   },
   "elizabeth-robins": {
@@ -5678,13 +5686,16 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "sources": [
       {
-        "label": "General Register Office birth index",
+        "label": "Cardiff birth index, March quarter 1867, volume 11a, page 243",
         "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
       },
       {
         "label": "1871 Penarth census, John Street",
         "url": "https://www.freecen.org.uk/search_records/67be5766b18f7c58367bd576"
       }
+    ],
+    "notes": [
+      "The birth index gives Perkins as her mother’s maiden surname. The 1871 census places her with her parents, John and Margaret, on John Street in Penarth."
     ]
   },
   "jennett-robins": {
@@ -5700,13 +5711,16 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "sources": [
       {
-        "label": "General Register Office birth index",
+        "label": "Cardiff birth index, December quarter 1868, volume 11a, page 233",
         "url": "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
       },
       {
         "label": "1871 Penarth census, John Street",
         "url": "https://www.freecen.org.uk/search_records/67be5766b18f7c58367bd576"
       }
+    ],
+    "notes": [
+      "The birth index gives Perkins as her mother’s maiden surname. The 1871 census places her with her parents, John and Margaret, on John Street in Penarth."
     ]
   },
   "wiley-williams": {
