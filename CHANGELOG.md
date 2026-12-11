@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.64](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.63...v1.15.64) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite the Crown Point inquiry plan on William’s profile ([a175c68](https://github.com/Jmainguy/jmainguy.com/commit/a175c68b0466e23c7f151372fc12f814699d8127))
+
 ## [1.15.63](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.62...v1.15.63) (2026-12-11)
 
 
