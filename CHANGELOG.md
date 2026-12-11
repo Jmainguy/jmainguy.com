@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.24](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.23...v1.15.24) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the Attwood and Jones household and Bristol probate records ([33ec215](https://github.com/Jmainguy/jmainguy.com/commit/33ec215f4bdb9db00a4b7f124ae44de596e3c23a))
+
 ## [1.15.23](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.22...v1.15.23) (2026-12-11)
 
 
