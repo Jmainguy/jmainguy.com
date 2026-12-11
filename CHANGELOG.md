@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.125](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.124...v1.15.125) (2026-12-11)
+
+
+### Bug Fixes
+
+* distinguish Catherine McLeod’s funeral from the 1839 burial ([c1587aa](https://github.com/Jmainguy/jmainguy.com/commit/c1587aa038bbe9924d2b6b64008645ba60286a9a))
+
 ## [1.15.124](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.123...v1.15.124) (2026-12-11)
 
 
