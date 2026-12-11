@@ -5537,7 +5537,9 @@ export const family: Record<string, FamilyPerson> = {
   "jonathan-kittrell": {
     "name": "Jonathan Kittrell",
     "facts": [
-      "1842–1912. Served as Greene County sheriff and as a Mississippi state representative."
+      "Born December 5, 1842.",
+      "Died October 13, 1912.",
+      "Served as Greene County sheriff and as a Mississippi state representative."
     ],
     "parents": [],
     "spouses": [
@@ -5562,17 +5564,27 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Continuation of the Kittrell household, including Jonathan",
         "url": "https://archive.org/details/populationschedu0372unix/page/n71/mode/1up"
+      },
+      {
+        "label": "Mutual Rights Cemetery, Greene County (MSGenWeb)",
+        "url": "https://msgw.org/greene/cemetery/mutrite.htm"
+      },
+      {
+        "label": "Mutual Rights Cemetery, Greene County (Genealogy Trails)",
+        "url": "https://www.genealogytrails.com/miss/greene/cemeteries/mutualrights.html"
       }
     ],
     "notes": [
       "In 1850 seven-year-old Jonathan lived with Rubin Kittrell, born in South Carolina, and Mary, born in Georgia.",
-      "The 1850 schedule continues household 26 on a second page. William, 10, Jonathan, 7, Elizabeth, 5, and Mary, 2, were all born in Mississippi. The schedule records household membership without specifying relationships."
+      "The 1850 schedule continues household 26 on a second page. William, 10, Jonathan, 7, Elizabeth, 5, and Mary, 2, were all born in Mississippi. The schedule records household membership without specifying relationships.",
+      "The Mutual Rights Cemetery transcriptions in Greene County give the birth and death dates."
     ]
   },
   "catherine-breland": {
     "name": "Matilda Catherine Breland",
     "facts": [
-      "Born about 1847, based on age three in the 1850 Greene County census.",
+      "Born January 30, 1847.",
+      "Died October 8, 1900.",
       "Jonathan Kittrell’s funeral account names his first wife as Catherine Breland."
     ],
     "parents": [],
@@ -5590,11 +5602,20 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1850 census, Greene County",
         "url": "https://archive.org/details/populationschedu0372unix/page/n78/mode/1up"
+      },
+      {
+        "label": "Mutual Rights Cemetery, Greene County (MSGenWeb)",
+        "url": "https://msgw.org/greene/cemetery/mutrite.htm"
+      },
+      {
+        "label": "Mutual Rights Cemetery, Greene County (Genealogy Trails)",
+        "url": "https://www.genealogytrails.com/miss/greene/cemeteries/mutualrights.html"
       }
     ],
     "notes": [
       "In 1850 three-year-old Catherine lived with Samuel and Annis Breland in Greene County, Mississippi.",
-      "The Greene County schedule lists Samuel, 33, born in South Carolina, and Annis, born in Mississippi. Elizabeth Breland, 58, born in South Carolina, lived in the next household. These entries leave their kinship unstated."
+      "The Greene County schedule lists Samuel, 33, born in South Carolina, and Annis, born in Mississippi. Elizabeth Breland, 58, born in South Carolina, lived in the next household. These entries leave their kinship unstated.",
+      "The Mutual Rights Cemetery transcriptions in Greene County give the birth and death dates."
     ]
   },
   "james-robins-baker": {
