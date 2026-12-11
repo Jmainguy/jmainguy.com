@@ -88,7 +88,7 @@ export const family: Record<string, FamilyPerson> = {
     "facts": [
       "Born 1813 in Glasgow (family chart). Her census age supports the approximate year. Her birthplace awaits independent confirmation.",
       "Married William Anstruther Maingy on March 22, 1830, in New South Wales.",
-      "Died 1892 in Ottawa, Canada"
+      "The family chart places her death in Ottawa in 1892. An independent death record remains unverified."
     ],
     "parents": [
       "gilbert-mcleod",
@@ -115,7 +115,8 @@ export const family: Record<string, FamilyPerson> = {
       "The New South Wales land correspondence index identifies Helen under her married name Maingy, gives her maiden name as McLeod and names her husband William Anstruther Maingy. Two entries point to the same file, item 2/7912, reel 1155. Its date range, 1830–1852, describes the correspondence.",
       "In November 1828, Catherine McLeod, 40, and her daughter, recorded as Ellen, 15, lived on Prince Street in Sydney. The census gives the Mary Anne and 1822 as the ship and year of arrival for both.",
       "Governor Darling promised 320 acres at Mulbring as Helen’s marriage portion on April 17, 1830. The 1839 notice lists trustees for Helen. It does not establish that she lived on the land.",
-      "The Sydney Gazette announced their March 22, 1830 marriage by special licence. It identifies the minister as John McGarvie of the Scots’ Church at Portland Head. The exact wedding venue is uncertain."
+      "The Sydney Gazette announced their March 22, 1830 marriage by special licence. It identifies the minister as John McGarvie of the Scots’ Church at Portland Head. The exact wedding venue is uncertain.",
+      "The Ancaster baptismal register names Helen and William as Robert George’s parents in 1838. The 1891–92 Ottawa directory lists an Ann Maingy, widow of William A., at 133 Frank Street with Martha and Helenus Maingy. The directory leaves Ann’s identity unresolved."
     ],
     "sources": [
       {
@@ -137,6 +138,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Sydney Gazette, March 25, 1830, p. 3",
         "url": "https://trove.nla.gov.au/newspaper/article/2194774"
+      },
+      {
+        "label": "Rev. John Miller’s Ancaster register, baptism of Robert George Maingy",
+        "url": "https://ontariohistoricalsociety.ca/wp-content/uploads/2020/02/Ontario-History-1904-v5.pdf#page=177"
+      },
+      {
+        "label": "1891–92 Ottawa directory, Maingy household entries",
+        "url": "https://www.lowertownottawa.ca/documents/Ottawacitydirectory1891.pdf#page=381"
       }
     ]
   },
@@ -175,9 +184,9 @@ export const family: Record<string, FamilyPerson> = {
     ]
   },
   "euphemia-mary-maingy": {
-    "name": "Euphemia Mary Maingy",
+    "name": "Euphemia Catherine Mary Maingy",
     "facts": [
-      "Born 1830 in New South Wales, Australia",
+      "Born December 27, 1830, in Sydney, New South Wales. Baptized March 1, 1831.",
       "Died 1895 in Canada"
     ],
     "parents": [
@@ -193,7 +202,7 @@ export const family: Record<string, FamilyPerson> = {
       "helen-pope"
     ],
     "notes": [
-      "The Scots Kirk register transcription names her Euphemia Catherine Mary. It records her birth on December 27, 1830 and baptism on March 1, 1831. Her father is listed as a clerk."
+      "The Scots Kirk baptism entry gives all three of her given names and records her father William’s occupation as clerk."
     ],
     "sources": [
       {
@@ -380,7 +389,7 @@ export const family: Record<string, FamilyPerson> = {
   "robert-george-mainguy": {
     "name": "Robert George Mainguy",
     "facts": [
-      "Born 1838"
+      "Born April 19, 1838. Baptized May 9, 1838, at his father’s house in Upper Canada."
     ],
     "parents": [
       "william-anstruther-maingy",
@@ -389,7 +398,16 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [
       "hale"
     ],
-    "children": []
+    "children": [],
+    "notes": [
+      "The Rev. John Miller recorded the child as Robert George Maingy and named his parents William and Helen."
+    ],
+    "sources": [
+      {
+        "label": "Rev. John Miller’s Ancaster register, baptism of Robert George Maingy",
+        "url": "https://ontariohistoricalsociety.ca/wp-content/uploads/2020/02/Ontario-History-1904-v5.pdf#page=177"
+      }
+    ]
   },
   "hale": {
     "name": "Hale",
