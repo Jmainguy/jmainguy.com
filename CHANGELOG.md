@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.6](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.5...v1.15.6) (2026-12-11)
+
+
+### Bug Fixes
+
+* link the younger Creel children from the 1920 Jones County census ([12da3c4](https://github.com/Jmainguy/jmainguy.com/commit/12da3c48e5ad01f2438a0de893905a56f2ece7f6))
+
 ## [1.15.5](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.4...v1.15.5) (2026-12-11)
 
 
