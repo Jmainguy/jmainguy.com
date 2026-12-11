@@ -5736,7 +5736,8 @@ export const family: Record<string, FamilyPerson> = {
   "louisa-martha-attwood": {
     "name": "Louisa Martha Attwood",
     "facts": [
-      "Birth registered in Clifton in 1867 (6a, page 143), mother’s maiden surname Boyer."
+      "Birth registered in Clifton in 1867 (6a, page 143), mother’s maiden surname Boyer.",
+      "Baptized March 31, 1867 at St Philip and Jacob, Bristol."
     ],
     "parents": [
       "aaron-purnell-attwood",
@@ -5805,7 +5806,7 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
-      "Baptized March 31, 1867 at St Philip and Jacob, Bristol. The baptism names both parents. Her birth registration supplies Boyer as her mother’s maiden surname.",
+      "The baptism names both parents. Her birth registration supplies Boyer as her mother’s maiden surname.",
       "Louisa returned from Liverpool to Quebec on the Minnedosa in June 1920. Her death registration records her death in Ottawa on April 18, 1921 and burial at Beechwood Cemetery on April 20.",
       "The May 8, 1909 Virginian passenger index places Mrs. Robins, 41, on the same manifest page as S. J., G. L., Ralph and M. L. Robins (film T-4760, page 010-00J). The five appear together by name in Brockville in 1911. These records strongly identify the passenger as Louisa, despite the one-year difference from her registered age.",
       "The Minnedosa reached Quebec from Liverpool on June 27, 1920. Her father Aaron had died in Bristol on March 14. Her eastbound sailing, travelling companions and reason for the visit remain unverified.",
@@ -6523,7 +6524,8 @@ export const family: Record<string, FamilyPerson> = {
   "james-robins-baker": {
     "name": "James Robins",
     "facts": [
-      "Born about 1812–13 in South Petherton, Somerset. Baker on Butt Lane in 1841 and confectioner on Cornhill in 1851. Later worked at Cardiff Custom House."
+      "Born about 1812–13 in South Petherton, Somerset. Baker on Butt Lane in 1841 and confectioner on Cornhill in 1851. Later worked at Cardiff Custom House.",
+      "Died December 10, 1873 at the Cardiff Custom House."
     ],
     "parents": [],
     "spouses": [
@@ -6598,7 +6600,7 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
-      "Died December 10, 1873 at the Cardiff Custom House. His son Samuel proved the will at Llandaff on January 27, 1874.",
+      "His son Samuel proved the will at Llandaff on January 27, 1874.",
       "In 1841 the enumerator recorded Martha Robins, aged 70, immediately before James the baker and his family on Butt Lane. John Robins of South Petherton had married Martha How in Martock in 1794. Their son James, baptized in 1806, was buried in 1807. No record found identifies the baker as another son of this couple. The recurring name Howe and the nearby household leave a possible family connection open.",
       "In 1871 James and Elizabeth lived at the Old Custom House on East Canal Wharf in Cardiff. James later died there. The probate calendar describes him as deputy shipping master.",
       "The 1871 census lists William J. Bowen, thirteen, born in Cardiff, as James’s grandson in their Custom House household. A matching Cardiff birth registration names him William James Bowen and gives his mother’s maiden surname as Robins.",
