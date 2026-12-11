@@ -4675,7 +4675,8 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
-      "Also recorded as Arthur or Artemis. The family history transcribes federal patent 13145 for 80.31 acres in Madison County, Florida, dated December 1, 1857."
+      "Also recorded as Arthur or Artemis. The family history transcribes federal patent 13145 for 80.31 acres in Madison County, Florida, dated December 1, 1857. The description places the tract in the north half of the southwest quarter of section 14, township 1 north, range 10 east.",
+      "Buddy Clanton’s family history lists ten children for Artimeus and Mary Ann: Henry Harmon, Mary, John Franklin, Susan, Ellen, James Adams, Samuel P., Daniel, Ida and George Washington. It cites the 1860 Madison County census for Ellen and Samuel. The complete sibling list still needs comparison with independent records."
     ]
   },
   "mary-ann-mcleod": {
@@ -4697,7 +4698,8 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
-      "Buddy gives April 1827 but also reports age 35 in the 1860 census."
+      "Buddy gives April 1827 but also reports age 35 in the 1860 census.",
+      "Buddy Clanton’s family history lists ten children for Artimeus and Mary Ann: Henry Harmon, Mary, John Franklin, Susan, Ellen, James Adams, Samuel P., Daniel, Ida and George Washington. It cites the 1860 Madison County census for Ellen and Samuel. The complete sibling list still needs comparison with independent records."
     ]
   },
   "henry-harmon-clanton": {
