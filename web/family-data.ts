@@ -4303,6 +4303,10 @@ export const family: Record<string, FamilyPerson> = {
     "facts": [],
     "sources": [
       {
+        "label": "Westside Gazette, June 19, 1975, Plantation High commencement",
+        "url": "https://digitalarchives.broward.org/digital/collection/westside/id/123"
+      },
+      {
         "label": "Nehemiah’s thesis dedication",
         "url": "https://trace.tennessee.edu/server/api/core/bitstreams/6e4818a1-3a45-44cc-bee1-a3ef51a5f52b/content#page=3"
       },
@@ -4366,7 +4370,7 @@ export const family: Record<string, FamilyPerson> = {
       "Her family identifies Laura and Bernie as her siblings and identifies Bernie as Rufus B. Horne, whose name appears on the 1986 Larkdale deed. That deed does not specify his parents.",
       "The family remembers two brothers named Charles. The older brother fits Charles R. Horne Jr., who appears with Julia Mae and Rosevelt in the 1950 household of Charles R. Horne and Corene. The census identifies all three as children of Charles R. Horne without naming their mother. The younger brother’s full recorded name is unknown.",
       "Louise’s 2004 obituary counted seven surviving sisters and four surviving brothers. It leaves their names and shared parents unspecified. That count describes Louise’s siblings.",
-      "Plantation High’s 1975 yearbook lists Deborah Horne and Rufus Horne on the Graduation Committee. Deborah’s entry also lists Powder Puff.",
+      "Plantation High’s 1975 yearbook lists Deborah Horne and Rufus Horne on the Graduation Committee. Deborah’s entry also lists Powder Puff. The Westside Gazette reported that her class held commencement on June 4, 1975, at Dania Jai-Alai.",
       "Jonathan confirms that Julia Mae and Rosevelt were children of Corene and Charles R. Horne, making them Deborah’s maternal half-siblings.",
       "The 1975 yearbook caption on viewer image 311 names Debra Horne among three seniors in Powder Puff photo A on image 310. The family has questioned the resemblance. Her position in the photograph remains uncertain.",
       "The family places her marriage to Dallas Williams Jr. in Philadelphia. The date and license number are unverified. Philadelphia license 868079 belongs to Dallas’s parents, Dallas Williams and Vivian Lockman.",
@@ -9609,7 +9613,7 @@ export const family: Record<string, FamilyPerson> = {
     "notes": [
       "Identified by the family as Deborah’s sibling. The shared parentage remains unverified.",
       "The 1986 Larkdale deed names Rufus B. Horne. The identification as Bernie comes from the family.",
-      "Plantation High’s 1975 yearbook lists Deborah Horne and Rufus Horne on the Graduation Committee. Deborah’s entry also lists Powder Puff."
+      "Plantation High’s 1975 yearbook lists Deborah Horne and Rufus Horne on the Graduation Committee. Deborah’s entry also lists Powder Puff. The Westside Gazette reported that her class held commencement on June 4, 1975, at Dania Jai-Alai."
     ],
     "sources": [
       {
