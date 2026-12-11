@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.124](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.123...v1.15.124) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite surviving issues of Gilbert McLeod’s weekly ([558ee6c](https://github.com/Jmainguy/jmainguy.com/commit/558ee6c13e6276834860f7f6e9487dae3c9c58a0))
+
 ## [1.15.123](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.122...v1.15.123) (2026-12-11)
 
 
