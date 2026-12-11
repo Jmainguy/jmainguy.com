@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.10](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.9...v1.15.10) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Pauline Harris and Paul Clanton’s eight children ([cb4c808](https://github.com/Jmainguy/jmainguy.com/commit/cb4c8089398aa100122eda422009b67e83857f4a))
+
 ## [1.15.9](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.8...v1.15.9) (2026-12-11)
 
 
