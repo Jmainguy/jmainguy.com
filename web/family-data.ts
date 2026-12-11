@@ -5183,8 +5183,8 @@ export const family: Record<string, FamilyPerson> = {
       "mary-ann-mcleod"
     ],
     "spouses": [
-      "ella-kelly",
-      "annie-brantley"
+      "annie-brantley",
+      "ella-kelly"
     ],
     "children": [
       "paul-mathew-clanton",
