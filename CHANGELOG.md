@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.116](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.115...v1.15.116) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Leola Jones’s Social Security records ([ac2d05f](https://github.com/Jmainguy/jmainguy.com/commit/ac2d05f948c5d57c331038577922b93feaf3d070))
+
 ## [1.15.115](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.114...v1.15.115) (2026-12-11)
 
 
