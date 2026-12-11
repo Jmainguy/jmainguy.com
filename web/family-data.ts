@@ -8822,6 +8822,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Vonnie obituary, McLane Funeral Services",
         "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ],
     "notes": [
@@ -8866,6 +8870,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Vonnie obituary, McLane Funeral Services",
         "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ],
     "notes": [
@@ -8903,6 +8911,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Vonnie obituary, McLane Funeral Services",
         "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ],
     "notes": [
@@ -8947,6 +8959,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Vonnie obituary, McLane Funeral Services",
         "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ],
     "notes": [
@@ -8984,6 +9000,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Vonnie obituary, McLane Funeral Services",
         "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ],
     "notes": [
@@ -9021,6 +9041,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Vonnie obituary, McLane Funeral Services",
         "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ],
     "notes": [
@@ -9058,6 +9082,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Vonnie obituary, McLane Funeral Services",
         "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ],
     "notes": [
@@ -9102,6 +9130,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Vonnie obituary, McLane Funeral Services",
         "url": "https://www.mclanefuneralservices.com/obituaries/vonnie-harris-clanton"
+      },
+      {
+        "label": "View the 1940 Boyett Road census, households 34 and 35",
+        "url": "/records/clanton/1940-boyett-road.jpg"
       }
     ],
     "notes": [
