@@ -8848,6 +8848,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Scottish Book Trade Index, National Library of Scotland",
         "url": "https://data.nls.uk/data/metadata-collections/scottish-book-trade-index/"
+      },
+      {
+        "label": "National Library of Scotland, two surviving issues of The Spirit of the Union",
+        "url": "https://nls.alma.exlibrisgroup.com/view/sru/44NLS_INST?version=1.2&operation=searchRetrieve&query=alma.mms_id%3D99473193804341"
       }
     ],
     "notes": [
@@ -8861,7 +8865,8 @@ export const family: Record<string, FamilyPerson> = {
       "Two printings preserve M’Culloch’s account of seeing Gilbert teach in Sydney. John Muir’s printing dates the letter October 12, 1821. The other gives October 21. Both preserve the testimony of the same correspondent.",
       "The New South Wales Colonial Secretary’s index records Gilbert seeking permission to establish another printing office in Sydney in February 1823. It also lists two petitions under Gilbert Macleod, dated January 26 and May 6, 1824, with replies on February 17 and May 27. The index leaves the subjects of those petitions open.",
       "The jury convicted Gilbert of sedition and unanimously recommended mercy on grounds of character. His lawyers challenged the court’s authority to transport him. The contemporary court account supports a five-year sentence. Later transcriptions of transportation register HO 11/3, page 380, disagree on its length.",
-      "Gilbert’s Glasgow weekly was printed at William Carse’s office at 127 Trongate. Carse’s imprint survives on another sheet from that address. His July 1820 Bonnymuir report names Thomas M’Culloch, the stocking-weaver whose later letter describes seeing Gilbert in Sydney."
+      "Gilbert’s Glasgow weekly was printed at William Carse’s office at 127 Trongate. Carse’s imprint survives on another sheet from that address. His July 1820 Bonnymuir report names Thomas M’Culloch, the stocking-weaver whose later letter describes seeing Gilbert in Sydney.",
+      "The National Library of Scotland holds two issues of Gilbert’s Glasgow weekly together in Edinburgh: number 5, dated November 27, 1819, and number 10, dated January 1, 1820. Both credit G. M’Leod & Co. as printers. The library shelfmark is RB.l.290(15,16)."
     ]
   },
   "catherine-mcleod-sydney": {
