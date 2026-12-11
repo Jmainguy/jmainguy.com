@@ -803,6 +803,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1914 Ottawa directory, departmental listings",
         "url": "https://archive.org/details/ottawadirec191400midiuoft/mode/2up?q=%22Swamp%22"
+      },
+      {
+        "label": "Miami Daily News, July 13, 1936, “Broward Highway Death Is Queried”",
+        "url": "https://21stbattalion.ca/photosmn/mainguy_hl-obit.jpg"
       }
     ],
     "facts": [
@@ -832,7 +836,8 @@ export const family: Record<string, FamilyPerson> = {
       "Herbert was buried at Evergreen Cemetery in Fort Lauderdale on July 11, 1936, two days after his death.",
       "Recorded as Maingay, Herbert and Gwendoline bought Lot 8A in Chesapeake Terrace in March 1925 and sold it back to George and Elizabeth Janssen in February 1926. Their 1930 census address was a rented home at 1221 Forest Road, Sparrows Point.",
       "The 1920 Ottawa directory lists Herbert at 22 Euclid Avenue, working as a clerk in the Department of the Interior’s Water Power Branch.",
-      "In Ottawa, Herbert and Gwendoline worked in the Railway and Swamp Lands Branch, listed at the Blackburn Building. Herbert’s sister Gertrude worked in Finance, listed at the East Block on Parliament Hill."
+      "In Ottawa, Herbert and Gwendoline worked in the Railway and Swamp Lands Branch, listed at the Blackburn Building. Herbert’s sister Gertrude worked in Finance, listed at the East Block on Parliament Hill.",
+      "Herbert’s July 1936 death notice names Gwendoline as his widow and lists six surviving children: Robert, Constance, Phyllis, Dorothy, Holden and Layton. The family chart also records William Anstruther and Florence Gwen, whose reported births and deaths in 1932 await independent confirmation."
     ]
   },
   "gwendolyn-louise-robins": {
@@ -956,6 +961,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Virginian passenger index, Robins, G.L., age 13, May 8, 1909",
         "url": "https://nanaimofamilyhistory.ca/passenger-list-project/passenger-list-names-robb-robi/#:~:text=Robins%2C%20G.L."
+      },
+      {
+        "label": "Miami Daily News, July 13, 1936, “Broward Highway Death Is Queried”",
+        "url": "https://21stbattalion.ca/photosmn/mainguy_hl-obit.jpg"
       }
     ],
     "notes": [
@@ -967,7 +976,8 @@ export const family: Record<string, FamilyPerson> = {
       "In Ottawa, Herbert and Gwendoline worked in the Railway and Swamp Lands Branch, listed at the Blackburn Building. Herbert’s sister Gertrude worked in Finance, listed at the East Block on Parliament Hill.",
       "The 1911 census lists Gwendoline, age sixteen, with her parents, Ralph and Maud in Brockville, before her first federal appointment in Ottawa.",
       "The 1914 and 1915 Ottawa directories list Gwendoline at 138 Lewis Street with her father Samuel. Both editions place her in the railway lands branch of the Department of the Interior.",
-      "The passenger index records “Robins, G.L.” at age 13 on the Virginian’s May 8, 1909 arrival at Quebec. All five family entries refer to film T-4760, manifest page 010-00J."
+      "The passenger index records “Robins, G.L.” at age 13 on the Virginian’s May 8, 1909 arrival at Quebec. All five family entries refer to film T-4760, manifest page 010-00J.",
+      "Herbert’s July 1936 death notice names Gwendoline as his widow and lists six surviving children: Robert, Constance, Phyllis, Dorothy, Holden and Layton. The family chart also records William Anstruther and Florence Gwen, whose reported births and deaths in 1932 await independent confirmation."
     ]
   },
   "helen-mcleod-mainguy": {
@@ -1264,6 +1274,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Herbert’s railway landing entry, December 27, 1921",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89D9-43DP"
+      },
+      {
+        "label": "Miami Daily News, July 13, 1936, “Broward Highway Death Is Queried”",
+        "url": "https://21stbattalion.ca/photosmn/mainguy_hl-obit.jpg"
       }
     ],
     "notes": [
@@ -1343,6 +1357,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Herbert’s railway landing entry, December 27, 1921",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89D9-43DP"
+      },
+      {
+        "label": "Miami Daily News, July 13, 1936, “Broward Highway Death Is Queried”",
+        "url": "https://21stbattalion.ca/photosmn/mainguy_hl-obit.jpg"
       }
     ]
   },
@@ -1390,6 +1408,12 @@ export const family: Record<string, FamilyPerson> = {
       "holden-christian",
       "robert-christian",
       "raymond-christian"
+    ],
+    "sources": [
+      {
+        "label": "Miami Daily News, July 13, 1936, “Broward Highway Death Is Queried”",
+        "url": "https://21stbattalion.ca/photosmn/mainguy_hl-obit.jpg"
+      }
     ]
   },
   "richard-christian": {
@@ -1437,6 +1461,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Southern Bell directories, Library of Congress",
         "url": "https://www.loc.gov/item/usteledirec06906/"
+      },
+      {
+        "label": "Miami Daily News, July 13, 1936, “Broward Highway Death Is Queried”",
+        "url": "https://21stbattalion.ca/photosmn/mainguy_hl-obit.jpg"
       }
     ]
   },
@@ -1486,6 +1514,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Florida Division of Corporations, document 455993 (transcription)",
         "url": "/records/mainguy/cypress-electric-455993.txt"
+      },
+      {
+        "label": "Miami Daily News, July 13, 1936, “Broward Highway Death Is Queried”",
+        "url": "https://21stbattalion.ca/photosmn/mainguy_hl-obit.jpg"
       }
     ]
   },
@@ -1578,6 +1610,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Florida Commission on Ethics, opinion 79-46",
         "url": "https://www.ethics.state.fl.us/Documents/Opinions/79/CEO%2079-046.htm"
+      },
+      {
+        "label": "Miami Daily News, July 13, 1936, “Broward Highway Death Is Queried”",
+        "url": "https://21stbattalion.ca/photosmn/mainguy_hl-obit.jpg"
       }
     ]
   },
@@ -1604,8 +1640,7 @@ export const family: Record<string, FamilyPerson> = {
       "The family tree records this child. An independent birth or death record has yet to be verified."
     ],
     "facts": [
-      "Born 1932",
-      "Died 1932"
+      "The family chart records birth and death in 1932. Both dates await independent confirmation."
     ],
     "parents": [
       "herbert-layton-mainguy",
@@ -1620,8 +1655,7 @@ export const family: Record<string, FamilyPerson> = {
       "The family tree records this child. An independent birth or death record has yet to be verified."
     ],
     "facts": [
-      "Born 1932",
-      "Died 1932"
+      "The family chart records birth and death in 1932. Both dates await independent confirmation."
     ],
     "parents": [
       "herbert-layton-mainguy",
