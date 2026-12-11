@@ -8286,8 +8286,9 @@ export const family: Record<string, FamilyPerson> = {
   "leola-arpha-jones": {
     "name": "Leola Arpha Jones",
     "facts": [
-      "Born in Fort Pierce in September 1927. Later married Osceola Chatman.",
-      "Divorced in St. Lucie County on September 30, 1997."
+      "Born in Fort Pierce, Florida, in September 1927. Married Osceola Chatman by June 1980.",
+      "Divorced in St. Lucie County on September 30, 1997.",
+      "Died June 6, 1999."
     ],
     "parents": [
       "charlie-jones-broward",
@@ -8301,6 +8302,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Her parents’ 1925 marriage register",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C91S-TNRT"
+      },
+      {
+        "label": "Social Security Death Index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:JYDH-Y4H"
       },
       {
         "label": "Arpha’s Social Security record",
@@ -8328,6 +8333,7 @@ export const family: Record<string, FamilyPerson> = {
       }
     ],
     "notes": [
+      "Social Security recorded her under the names Leola Arpha Jones, Arpha Bevel and Arpha Chatman. Her application record gives September 23, 1927, as her birthday. The death index gives September 24. Both give the same date of death.",
       "Leola and James Henry Vones applied to marry in Suwannee County on April 1, 1946. Wordis Jones signed the parental consent. The application does not certify that a wedding took place.",
       "A 1979 Broward judgment identified Arpha as the titleholder of the Larkdale home. On June 17, 1980, she and her husband, Osceola Chatman, signed a warranty deed conveying it to Corene Horne."
     ]
