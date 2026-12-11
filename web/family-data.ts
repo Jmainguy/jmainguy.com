@@ -5487,7 +5487,8 @@ export const family: Record<string, FamilyPerson> = {
       "albert-lloyd-johnson",
       "joseph-frederick-johnson",
       "ruby-opal-johnson",
-      "marion-guy-johnson"
+      "marion-guy-johnson",
+      "james-everett-johnson"
     ],
     "sources": [
       {
@@ -5531,7 +5532,8 @@ export const family: Record<string, FamilyPerson> = {
       "albert-lloyd-johnson",
       "joseph-frederick-johnson",
       "ruby-opal-johnson",
-      "marion-guy-johnson"
+      "marion-guy-johnson",
+      "james-everett-johnson"
     ],
     "sources": [
       {
@@ -9679,10 +9681,15 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Sunset Cemetery transcription",
         "url": "https://genealogytrails.com/miss/perry/cemeteries/sunset.htm"
+      },
+      {
+        "label": "U.S. Naval Academy Virtual Memorial Hall, Joseph Frederick Johnson",
+        "url": "https://usnamemorialhall.org/honorees/lt-joseph-f-johnson-usn/"
       }
     ],
     "notes": [
-      "Brett Johnson names Joseph among the brothers who attended the U.S. Naval Academy. Sunset Cemetery records him as a lieutenant."
+      "Brett Johnson names Joseph among the brothers who attended the U.S. Naval Academy. Sunset Cemetery records him as a lieutenant.",
+      "The 1924 academy yearbook identifies Joseph as a midshipman from Richton. He served as engineering officer aboard USS Chaumont and died in Shanghai."
     ]
   },
   "ruby-opal-johnson": {
@@ -9732,6 +9739,93 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The Kittrell compilation lists Guy as a son. Brett Johnson tentatively identifies Marion Guy in the back row of the family photograph."
+    ]
+  },
+  "james-everett-johnson": {
+    "name": "James Everett Johnson",
+    "parents": [
+      "joseph-etheridge-johnson",
+      "nancy-kittrell"
+    ],
+    "spouses": [
+      "rita-margaret-ellett-johnson"
+    ],
+    "children": [
+      "wayne-e-johnson",
+      "sally-leland"
+    ],
+    "facts": [
+      "Born about 1910–1911, based on his reported age of 85.",
+      "Died May 30, 1996, in Baltimore, Maryland."
+    ],
+    "sources": [
+      {
+        "label": "1934 U.S. Naval Academy Lucky Bag, James Everett Johnson",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Lucky_Bag_%28IA_luckybag1934unse%29.pdf#page=126"
+      },
+      {
+        "label": "James Everett Johnson obituary, Washington Post, June 19, 1996",
+        "url": "https://www.washingtonpost.com/archive/local/1996/06/19/bernard-a-clarey-dies/0214af8e-f13c-4d28-907a-0929b4dd82f7/#:~:text=JAMES%20EVERETT%20JOHNSON"
+      },
+      {
+        "label": "U.S. Naval Academy Virtual Memorial Hall, Joseph Frederick Johnson",
+        "url": "https://usnamemorialhall.org/honorees/lt-joseph-f-johnson-usn/"
+      },
+      {
+        "label": "Brett Johnson’s caption to the family photograph",
+        "url": "https://genealogytrails.com/miss/perry/johnson.html"
+      }
+    ],
+    "notes": [
+      "His 1934 Naval Academy yearbook says he graduated from Richton High School in 1929 and followed two older brothers to Annapolis. It gives his middle name as Everett. The family photograph’s accompanying account calls him James Etheridge.",
+      "After retiring as a Navy captain, James taught mathematics. His obituary names his wife Rita and his children Wayne and Sally."
+    ]
+  },
+  "rita-margaret-ellett-johnson": {
+    "name": "Rita Margaret Ellett Johnson",
+    "parents": [],
+    "spouses": [
+      "james-everett-johnson"
+    ],
+    "children": [],
+    "facts": [
+      "Died in 1987."
+    ],
+    "sources": [
+      {
+        "label": "James Everett Johnson obituary, Washington Post, June 19, 1996",
+        "url": "https://www.washingtonpost.com/archive/local/1996/06/19/bernard-a-clarey-dies/0214af8e-f13c-4d28-907a-0929b4dd82f7/#:~:text=JAMES%20EVERETT%20JOHNSON"
+      }
+    ]
+  },
+  "wayne-e-johnson": {
+    "name": "Wayne E. Johnson",
+    "parents": [
+      "james-everett-johnson"
+    ],
+    "spouses": [],
+    "children": [],
+    "facts": [],
+    "sources": [
+      {
+        "label": "James Everett Johnson obituary, Washington Post, June 19, 1996",
+        "url": "https://www.washingtonpost.com/archive/local/1996/06/19/bernard-a-clarey-dies/0214af8e-f13c-4d28-907a-0929b4dd82f7/#:~:text=JAMES%20EVERETT%20JOHNSON"
+      }
+    ]
+  },
+  "sally-leland": {
+    "name": "Sally Leland",
+    "parents": [
+      "james-everett-johnson"
+    ],
+    "spouses": [],
+    "children": [],
+    "facts": [],
+    "sources": [
+      {
+        "label": "James Everett Johnson obituary, Washington Post, June 19, 1996",
+        "url": "https://www.washingtonpost.com/archive/local/1996/06/19/bernard-a-clarey-dies/0214af8e-f13c-4d28-907a-0929b4dd82f7/#:~:text=JAMES%20EVERETT%20JOHNSON"
+      }
     ]
   }
 } as Record<string, FamilyPerson>;
