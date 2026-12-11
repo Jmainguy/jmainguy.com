@@ -8682,11 +8682,16 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1927 Georgia death certificate of Sallie Golden",
         "url": "https://vault.georgiaarchives.org/digital/collection/gadeaths/id/336366"
+      },
+      {
+        "label": "1940 Bleckley County census, district 12-3, sheet 17B, line 65",
+        "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/bleckley-county/ed/12-3/m-t0627-00643-00130.jpg"
       }
     ],
     "notes": [
       "The family identifies Boston’s widow as Lee Gordon’s wife. The two census households and the Folsom grandchildren support this identification. The date of her marriage to Lee remains unknown. In 1950 Laura Gordon, 68, lived with seven-year-old Laura Horne, recorded as her granddaughter. The family reconstruction places one additional generation between them.",
-      "The 1910 census lists Henry, Willie and Lucius. Laura reported five children born and three living. The 1920 household lists William, Lucius, Rosa, Sallie, James and George. The ages and Laura’s 1910 count conflict with later records. The names of the two children reported deceased and the complete birth order remain unknown."
+      "The 1910 census lists Henry, Willie and Lucius. Laura reported five children born and three living. The 1920 household lists William, Lucius, Rosa, Sallie, James and George. The ages and Laura’s 1910 count conflict with later records. The names of the two children reported deceased and the complete birth order remain unknown.",
+      "In 1940 a widow named Laura Lewis, 60, lived alone on Milledgeville Road. The county and name fit, but the age differs and no relative appears with her to establish identity."
     ]
   },
   "lee-gordon-cochran": {
@@ -8888,7 +8893,8 @@ export const family: Record<string, FamilyPerson> = {
   "george-lewis-broward": {
     "name": "George Lewis",
     "facts": [
-      "Born December 25, 1914 in Cochran, Georgia, according to his draft card. Recorded as 5 in the 1920 Cochran census and 35 in Broward County in 1950."
+      "Born December 25, 1914 in Cochran, Georgia, according to his draft card. Recorded as 5 in the 1920 Cochran census and 35 in Broward County in 1950.",
+      "Death probably occurred June 20, 1983 in Broward County. Florida certificate index 52256 matches his full birth date and county of residence."
     ],
     "parents": [
       "boston-lewis",
@@ -8915,6 +8921,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1920 Cochran census, Boston and Laura Lewis with their children, lines 32–39",
         "url": "https://archive.org/download/14thcensusofpopu236unit/page/n999.jpg"
+      },
+      {
+        "label": "Florida death index, George Lewis, certificate 52256",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:VVD9-VC5"
       }
     ],
     "relatives": [
@@ -9189,6 +9199,7 @@ export const family: Record<string, FamilyPerson> = {
     "name": "Leola Arpha Jones",
     "facts": [
       "Born in Fort Pierce, Florida. Her Social Security application record gives September 23, 1927, and the death index gives September 24, 1927.",
+      "Married Osceola Chatman by June 1980.",
       "Divorced in St. Lucie County on September 30, 1997.",
       "Died June 6, 1999."
     ],
