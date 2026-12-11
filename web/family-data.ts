@@ -3181,7 +3181,8 @@ export const family: Record<string, FamilyPerson> = {
       "The 1910 census records Blanche as Herbert’s wife. On his 1914 marriage application to Nannie Lewis, Herbert reported no prior marriage. The records agree on Herbert and Blanche’s household, while their civil marriage remains unresolved.",
       "Herbert, Nannie and Herbert’s granddaughter Vivian lived at 2310 North Camac Street in 1940. Herbert’s 1942 draft card still gives that address and names Nannie as his contact.",
       "Herbert reported monthly rent of $20 for the North Camac Street house in the 1940 census.",
-      "The 1940 census gave Herbert’s occupation as porter in a rug factory. He was seeking work when the census was taken and reported no paid work in 1939."
+      "The 1940 census gave Herbert’s occupation as porter in a rug factory. He was seeking work when the census was taken and reported no paid work in 1939.",
+      "On his 1914 marriage application Herbert described himself as a porter. He said his father George had been born in Philadelphia and had died, and his mother Martha Winters had been born in New Jersey and was living in Philadelphia."
     ]
   },
   "blanche-little": {
@@ -3538,6 +3539,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1880 Cooper Township census, lines 48–50",
         "url": "https://archive.org/details/populationsc18801228unit/page/n263/mode/1up"
+      },
+      {
+        "label": "1900 original",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-XX6Q-7BB"
       }
     ],
     "parents": [
@@ -3572,7 +3577,8 @@ export const family: Record<string, FamilyPerson> = {
       "In June 1900 Ned rented the farm listed as number 172 in the Greenwood Township schedule. His eldest son at home, Wiley, aged nineteen, worked as a farm laborer.",
       "The children shown here include Lucinda and Vanmelle under the names on their death certificates. Either may also appear under a different name in the census, so the number of entries is not a verified count of distinct children.",
       "In the 1880 Cooper Township census, Ned was listed as a field hand. The schedule gives South Carolina as the birthplace of both spouses and all four of their parents.",
-      "On January 14, 1920, the Greenwood enumerator entered “no” for both reading and writing on Ned’s census line."
+      "On January 14, 1920, the Greenwood enumerator entered “no” for both reading and writing on Ned’s census line.",
+      "The 1900 census records 12 children born to Maria and 10 living. In 1910 the entry for Annie B. appears to read 17 born and 10 living. That census lists Edward as a farmer and Annie as a laborer on the home farm. The differing names leave her identification with Maria unresolved."
     ]
   },
   "lucinda-wilson-greenwood": {
@@ -3742,7 +3748,9 @@ export const family: Record<string, FamilyPerson> = {
       "Dennis’s 1942 draft card gives his home as 1907 West Page Street in Philadelphia. He worked for Crucible Steel at Union Avenue and the Pennsylvania Railroad in Lansdowne. Dallas Williams later gave the same address and named the same contact, Elizabeth Williams.",
       "In 1950 Dennis and Elizabeth lived in Monroe Township, Gloucester County, New Jersey. The census location appears to read “off Blue Bell.” The enumerator recorded a home on three or more acres and marked “no” in the farm column. Will and Fannie Dudley were the next household enumerated. Ownership of the Williams home remains unknown.",
       "When Dennis registered in 1942, his employer, Crucible Steel Casting Company in Lansdowne, was producing naval castings on three shifts. The 1910 directory places the company at the intersection Dennis later gave on his draft card. A photograph taken in 1905 shows the crossing and the factory beside it. Dennis’s own job and shift in 1942 remain unknown.",
-      "In April 1950 Dennis reported working 40 hours the previous week as a laborer in an iron ore foundry. The enumerator corrected the relationship of the youngest child, recorded as Debrah, to daughter."
+      "In April 1950 Dennis reported working 40 hours the previous week as a laborer in an iron ore foundry. The enumerator corrected the relationship of the youngest child, recorded as Debrah, to daughter.",
+      "Philadelphia marriage license 492151 includes the minister’s completed return for Dennis and Elizabeth. The index dates their marriage to February 7, 1924. The minister’s signature appears to read S. A. McCants.",
+      "Dennis described himself as a laborer on the marriage application and gave South Carolina as the residence of both his parents."
     ],
     "sources": [
       {
@@ -3906,6 +3914,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 Monroe Township census, sheet 20, Williams household",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-New_Jersey/43290879-New_Jersey-161324/43290879-New_Jersey-161324-0021.jpg"
+      },
+      {
+        "label": "1910 census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:MLKC-2KB"
+      },
+      {
+        "label": "Alfonzo’s application",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6989-VG2"
       }
     ],
     "parents": [
@@ -3933,7 +3949,8 @@ export const family: Record<string, FamilyPerson> = {
       "In 1950 Dennis and Elizabeth lived in Monroe Township, Gloucester County, New Jersey. The census location appears to read “off Blue Bell.” The enumerator recorded a home on three or more acres and marked “no” in the farm column. Will and Fannie Dudley were the next household enumerated. Ownership of the Williams home remains unknown.",
       "In 1940 Elizabeth reported that she and the six children then at home had lived elsewhere in Philadelphia in 1935. The 1940 census gives fifth grade as her highest grade completed. The 1950 census gives eighth grade. The reason for the difference is unknown.",
       "John Edwards, who headed the household in 1930, was a 52-year-old widower. His line on sheet 3B gives South Carolina as his birthplace and the birthplace of both parents.",
-      "Elizabeth was keeping house during the April 1950 census reference week. Her answers about 1949 show 26 weeks and a wage entry alongside marked “None” boxes. The corrections leave her exact earnings uncertain."
+      "Elizabeth was keeping house during the April 1950 census reference week. Her answers about 1949 show 26 weeks and a wage entry alongside marked “None” boxes. The corrections leave her exact earnings uncertain.",
+      "The 1910 census places Elizabeth’s childhood household in Columbia County, Georgia. Her brother Alfonzo lived in Philadelphia by November 1922, and Elizabeth signed her marriage application there in February 1924. Both gave Florida as their mother’s residence."
     ]
   },
   "alfonzo-gaskin": {
@@ -4570,6 +4587,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Contemporary article",
         "url": "https://content.time.com/time/subscriber/article/0,33009,844148,00.html"
+      },
+      {
+        "label": "Yale finding aid, rally entry",
+        "url": "https://ead-pdfs-new.library.yale.edu/1292.pdf#page=34"
       }
     ],
     "parents": [
@@ -4583,7 +4604,8 @@ export const family: Record<string, FamilyPerson> = {
       "The October 2, 1967 Militant described Ronald as a founding member of the national Du Bois Clubs, active in Philadelphia, and reported his election as honorary chairman.",
       "In May 1968 Vivian accepted a certificate honoring Ronald at a Berkeley rally. The Cedar Rapids Gazette identified her by name in its report the next day.",
       "In October 1967 the W.E.B. Du Bois Clubs of America published Ronald’s pamphlet My Fight Is in the Ghettos of Philadelphia – Not in Vietnam! Columbia University digitized its cover. NYU holds two copies.",
-      "Ronald told TIME that he was born and raised in Philadelphia. The November 1967 article gave his age as 23, placing his birth around 1943–44. The age in the 1950 household census points to about 1945."
+      "Ronald told TIME that he was born and raised in Philadelphia. The November 1967 article gave his age as 23, placing his birth around 1943–44. The age in the 1950 household census points to about 1945.",
+      "Yale’s Leon F. Litwack collection lists two items from the defense campaign. Resist the War & the Draft announced the November 12 San Francisco rally where Vivian spoke. Meet Ron Lockman included a reproduced photograph of Ronald."
     ],
     "relatives": [
       {
