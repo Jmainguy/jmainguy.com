@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.113](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.112...v1.15.113) (2026-12-11)
+
+
+### Bug Fixes
+
+* attribute the Clanton burial and marriage accounts ([34e5a2d](https://github.com/Jmainguy/jmainguy.com/commit/34e5a2dd46b1c17ab16320469179c2bc4e5a2d5d))
+
 ## [1.15.112](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.111...v1.15.112) (2026-12-11)
 
 
