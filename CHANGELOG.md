@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.79](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.78...v1.15.79) (2026-12-11)
+
+
+### Bug Fixes
+
+* document Elizabeth Gaskin’s two birthplace accounts ([8d680d8](https://github.com/Jmainguy/jmainguy.com/commit/8d680d8fc8d9c765621556bfdf9d6d1d404e375b))
+
 ## [1.15.78](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.77...v1.15.78) (2026-12-11)
 
 
