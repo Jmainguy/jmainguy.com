@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.4](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.3...v1.15.4) (2026-12-11)
+
+
+### Bug Fixes
+
+* cite Ottawa household directories and Verdelle Horne’s vital records ([f3f9c43](https://github.com/Jmainguy/jmainguy.com/commit/f3f9c43e9edd970472277124c64e8a2d4b85466e))
+
 ## [1.15.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.2...v1.15.3) (2026-12-11)
 
 
