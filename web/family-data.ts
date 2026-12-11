@@ -9135,6 +9135,30 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "St Philip’s, Sydney, burial entry 90263",
         "url": "https://fellowshipfirstfleeters.org.au/cjsmee_database/sps_d_4.htm#:~:text=undersherriff"
+      },
+      {
+        "label": "Friend’s account, printed p. 158, right column",
+        "url": "https://archive.org/details/sim_examiner-a-weekly-paper-on-politics-literature-music_1821-03-11_688/page/158/mode/1up"
+      },
+      {
+        "label": "Cockburn on the two contempt cases and the unfinished report, pp. 207–208",
+        "url": "https://archive.org/details/anexaminationtr00cockgoog/page/208/mode/2up"
+      },
+      {
+        "label": "March 1820 magazine, printed p. 282, headings “Sedition” and “Newspaper Report of Trials”",
+        "url": "https://archive.org/details/sim_edinburgh-magazine-and-literary-miscellany_the-edinburgh-magazine-a_1820-03_6/page/282/mode/1up"
+      },
+      {
+        "label": "Edinburgh periodical bibliography, entry 151 and footnote, PDF p. 39",
+        "url": "https://www.electricscotland.com/history/newspapers/notes/vol6.pdf#page=39"
+      },
+      {
+        "label": "Cockburn’s description, p. 210",
+        "url": "https://archive.org/details/anexaminationtr00cockgoog/page/210/mode/2up"
+      },
+      {
+        "label": "Research article, printed p. 2",
+        "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/352281936/DavidsonAllinsonSLHSJ2020De_Provincialising1820TheWest.pdf#page=3"
       }
     ],
     "notes": [
@@ -9153,7 +9177,10 @@ export const family: Record<string, FamilyPerson> = {
       "On February 14, 1821, Mr Kennedy cited Gilbert’s five-year transportation sentence in the House of Commons during debate on the Scotch Juries Bill. Kennedy contrasted the penalties for a first conviction for seditious libel in Scotland and England. In a separate proceeding, Governor Brisbane confirmed Gilbert’s free pardon in a dispatch dated November 10, 1823.",
       "The Crown investigation names William Carse as Gilbert’s partner in G. McLeod and Company. William Roach’s history of the Glasgow press reports a usual print run of more than 1,000 copies a week. For the Christmas issue that drew prosecution, Gilbert acknowledged selling 200 copies before the remaining stock was held back.",
       "Gilbert sailed on the Asia on September 3, 1820. Governor Lachlan Macquarie recorded the ship anchoring at Sydney on December 28. The prisoners landed on January 5, 1821. Macquarie described inspecting the men that morning before they were assigned work. Gilbert’s first assignment remains unknown.",
-      "St Philip’s burial transcription identifies Gilbert by his occupation, under sheriff, and gives his age as 37. Entry 90263 records his burial on May 3, 1828. The entry leaves the grave location unspecified."
+      "St Philip’s burial transcription identifies Gilbert by his occupation, under sheriff, and gives his age as 37. Entry 90263 records his burial on May 3, 1828. The entry leaves the grave location unspecified.",
+      "While under indictment, Gilbert complained about a newspaper account of his case. The Edinburgh Magazine reported that editor William Watson was fined £5 and compositor Alexander Murray received a month in Edinburgh jail. The magazine dates the ruling to February 28, 1820. Henry Cockburn gives February 23. Cockburn called the paper the Edinburgh Correspondent. A later bibliography gives its revived title as the New Correspondent.",
+      "Cockburn, who represented Gilbert in the contempt proceeding, described him as “quiet and gentle.” He wrote that trial counsel John Peter Grant had intended to supervise a published account of the sedition trial. A friend writing to the Examiner in 1821 said Grant defended Gilbert without charge and later sought a reduction in his sentence.",
+      "A study of the Scottish reform movement reports that Gilbert and Alexander Rodger advertised a successor to The Spirit of the Union called The Scottish Patriot. The authors give the old weekly’s price as threepence and the proposed price as sevenpence with the newspaper stamp. They report that the new paper never appeared."
     ]
   },
   "catherine-mcleod-sydney": {
