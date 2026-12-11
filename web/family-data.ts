@@ -3509,6 +3509,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1950 Monroe Township census, lines 22–29",
         "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-New_Jersey/43290879-New_Jersey-161324/43290879-New_Jersey-161324-0021.jpg"
+      },
+      {
+        "label": "1972 deed from Fannie Dudley, book 1242, page 1125",
+        "url": "/records/hargrove/1972-dudley-deed.pdf"
+      },
+      {
+        "label": "1995 access agreement, book 2596, page 62 (first three pages)",
+        "url": "/records/hargrove/1995-access-easement.pdf"
       }
     ],
     "parents": [
@@ -7103,6 +7111,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Gloucester County deed book 1242, page 1125; access easement, book 2596, page 62",
         "url": "https://i2e.uslandrecords.com/NJ/Gloucester/"
+      },
+      {
+        "label": "1972 deed from Fannie Dudley, book 1242, page 1125",
+        "url": "/records/hargrove/1972-dudley-deed.pdf"
+      },
+      {
+        "label": "1995 access agreement, book 2596, page 62 (first three pages)",
+        "url": "/records/hargrove/1995-access-easement.pdf"
       }
     ]
   },
