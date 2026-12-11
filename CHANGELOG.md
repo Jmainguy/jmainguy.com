@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.46](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.45...v1.15.46) (2026-12-11)
+
+
+### Bug Fixes
+
+* distinguish Jonathan Kittrell's two households ([c7b18a1](https://github.com/Jmainguy/jmainguy.com/commit/c7b18a13ed1f0f4926cef2b8cb4e5406c2db7caf))
+
 ## [1.15.45](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.44...v1.15.45) (2026-12-11)
 
 
