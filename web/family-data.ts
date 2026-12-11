@@ -3555,7 +3555,8 @@ export const family: Record<string, FamilyPerson> = {
       "Ned died July 11, 1930, in Greenwood Township. His death certificate describes him as a married farmer, names his wife Mariah and gives his birthplace as Saluda.",
       "In June 1900 Ned rented the farm listed as number 172 in the Greenwood Township schedule. His eldest son at home, Wiley, aged nineteen, worked as a farm laborer.",
       "The children shown here include Lucinda and Vanmelle under the names on their death certificates. Either may also appear under a different name in the census, so the number of entries is not a verified count of distinct children.",
-      "In the 1880 Cooper Township census, Ned was listed as a field hand. The schedule gives South Carolina as the birthplace of both spouses and all four of their parents."
+      "In the 1880 Cooper Township census, Ned was listed as a field hand. The schedule gives South Carolina as the birthplace of both spouses and all four of their parents.",
+      "On January 14, 1920, the Greenwood enumerator entered “no” for both reading and writing on Ned’s census line."
     ]
   },
   "lucinda-wilson-greenwood": {
@@ -3621,7 +3622,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "In January 1920 Lafayette, eighteen, worked as a farm laborer and lived with Ned and Mariah Williams. The census identifies him as Ned’s son and Mariah as Ned’s wife. It leaves Lafayette’s mother unnamed.",
-      "Dennis Williams was born around the same time. Their names have not been found together in a record, and whether these entries represent one man or two remains unresolved."
+      "Dennis Williams was born around the same time. Their names have not been found together in a record, and whether these entries represent one man or two remains unresolved.",
+      "On January 14, 1920, the Greenwood enumerator entered “no” for both reading and writing on Lafayette’s census line. His school attendance entry also reads “no” for the period since September 1, 1919."
     ]
   },
   "jack-williams-cooper": {
@@ -3678,6 +3680,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1880 Cooper Township census, lines 48–50",
         "url": "https://archive.org/details/populationsc18801228unit/page/n263/mode/1up"
+      },
+      {
+        "label": "1920 Greenwood census, sheet 9A, lines 1–3",
+        "url": "https://archive.org/details/14thcensusofpopu1694unit/page/n110/mode/1up"
       }
     ],
     "parents": [],
@@ -3705,7 +3711,8 @@ export const family: Record<string, FamilyPerson> = {
       "Ned supplied the information for Vanmelle’s 1917 death certificate. It describes his son as a married farm laborer, born November 16, 1897, who died May 23, 1917. The burial entry gives Mt. Zion, May 25. Lucinda Wilson’s 1928 certificate names Ned and Mariah as her parents, lists her occupation as domestic and gives her burial place as Mt. Tabor Church. Neither certificate gives a street address for the burial place.",
       "The 1900 Greenwood schedule records both of Maria’s parents as born in South Carolina. It leaves their names and birthplaces within the state unknown.",
       "The children shown here include Lucinda and Vanmelle under the names on their death certificates. Either may also appear under a different name in the census, so the number of entries is not a verified count of distinct children.",
-      "In the 1880 Cooper Township census, the enumerator described Mariah’s occupation as “keeping house.” The schedule gives South Carolina as the birthplace of both spouses and all four of their parents."
+      "In the 1880 Cooper Township census, the enumerator described Mariah’s occupation as “keeping house.” The schedule gives South Carolina as the birthplace of both spouses and all four of their parents.",
+      "On January 14, 1920, the Greenwood enumerator entered “no” for both reading and writing on Mariah’s census line."
     ]
   },
   "dennis-williams-sr-parent": {
