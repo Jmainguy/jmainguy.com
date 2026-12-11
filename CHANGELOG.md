@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.51](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.50...v1.15.51) (2026-12-11)
+
+
+### Bug Fixes
+
+* date the Robins household on Lewis Street from Ottawa directories ([a913eeb](https://github.com/Jmainguy/jmainguy.com/commit/a913eeb7510e24c4bff0dfdd46b5f2c00ce439f1))
+
 ## [1.15.50](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.49...v1.15.50) (2026-12-11)
 
 
