@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.96](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.95...v1.15.96) (2026-12-11)
+
+
+### Bug Fixes
+
+* reconcile Hattie Bonner’s conflicting census birthplaces ([ac573a4](https://github.com/Jmainguy/jmainguy.com/commit/ac573a4b57596d6d4d15281e5dd10d924bb00331))
+
 ## [1.15.95](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.94...v1.15.95) (2026-12-11)
 
 
