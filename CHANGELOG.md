@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.62](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.61...v1.15.62) (2026-12-11)
+
+
+### Bug Fixes
+
+* document William Anstruther’s Bermuda commission letters ([c0e36df](https://github.com/Jmainguy/jmainguy.com/commit/c0e36dff13a5db834b4bb8958f88d06d6460321d))
+
 ## [1.15.61](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.60...v1.15.61) (2026-12-11)
 
 
