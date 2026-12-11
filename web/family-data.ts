@@ -5331,10 +5331,15 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Claude Ray Creel’s obituary",
         "url": "https://www.legacy.com/us/obituaries/nwfdailynews/name/claude-creel-obituary?id=24423223"
+      },
+      {
+        "label": "Fred Johnson’s Naval Academy memorial, including the Biloxi Daily Herald funeral report, August 10, 1934, p. 5",
+        "url": "https://usnamemorialhall.org/honorees/lt-joseph-f-johnson-usn/"
       }
     ],
     "notes": [
-      "Brett Johnson’s caption identifies Dorothy at the far left of the front row. John Henry Stewart Johnson sits between her and her mother, Nancy Kittrell Johnson. The contributor expressed uncertainty about the people in the back row."
+      "Brett Johnson’s caption identifies Dorothy at the far left of the front row. John Henry Stewart Johnson sits between her and her mother, Nancy Kittrell Johnson. The contributor expressed uncertainty about the people in the back row.",
+      "Dorothy’s daughter Terri identifies four of her uncles who attended the U.S. Naval Academy at Annapolis: Fred (Joseph Frederick Johnson), Jim (James Everett Johnson), Cecil Vernon Johnson and John Henry Stewart Johnson. At Fred’s funeral in 1934, the Biloxi Daily Herald identified Jim and Stewart as ensigns and Cecil as a midshipman."
     ]
   },
   "benjamin-alva-creel": {
