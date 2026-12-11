@@ -240,7 +240,8 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [],
     "children": [],
     "notes": [
-      "The 1851 household return in York records Martha’s birthplace as England. The 1871 and 1911 censuses give Guernsey. In 1911 she was living in Deschênes Village, Quebec. That return gives September 1832 as her birth month and 1833 as her immigration year. Her ship and traveling companions remain unknown."
+      "The 1851 household return in York records Martha’s birthplace as England. The 1871 and 1911 censuses give Guernsey. In 1911 she was living in Deschênes Village, Quebec. That return gives September 1832 as her birth month and 1833 as her immigration year. Her ship and traveling companions remain unknown.",
+      "The 1891–92 Ottawa directory lists Miss Martha Maingy at 133 Frank Street, the address it also gives for her brother Helenus and for Ann Maingy."
     ],
     "sources": [
       {
@@ -254,6 +255,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1911 Hull South census, family 240",
         "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=16492585"
+      },
+      {
+        "label": "1891–92 Ottawa directory, alphabetical entries",
+        "url": "https://www.lowertownottawa.ca/documents/Ottawacitydirectory1891.pdf#page=381"
       }
     ]
   },
@@ -285,6 +290,19 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "children": [
       "george-mainguy"
+    ],
+    "notes": [
+      "The 1891–92 Ottawa directory lists Helenus at 133 Frank Street as a clerk in the Department of Indian Affairs. The street listing gives his name as H. G. McLeod Maingy, and the alphabetical index also files him under McLeod-Maingy."
+    ],
+    "sources": [
+      {
+        "label": "1891–92 Ottawa directory, McLeod-Maingy entry",
+        "url": "https://www.lowertownottawa.ca/documents/Ottawacitydirectory1891.pdf#page=375"
+      },
+      {
+        "label": "1891–92 Ottawa directory, Frank Street",
+        "url": "https://www.lowertownottawa.ca/documents/Ottawacitydirectory1891.pdf#page=115"
+      }
     ]
   },
   "margaret-murray": {
@@ -356,6 +374,19 @@ export const family: Record<string, FamilyPerson> = {
       "gertrude-mainguy",
       "herbert-layton-mainguy",
       "helen-mcleod-mainguy"
+    ],
+    "notes": [
+      "The 1891–92 Ottawa directory lists Philip on Creighton Street as a railway mail clerk. The 1903 civil service list gives his first appointment as October 25, 1871, his appointment as a second-class clerk as June 1, 1883, and his annual salary in 1903 as $800."
+    ],
+    "sources": [
+      {
+        "label": "1891–92 Ottawa directory, railway mail clerk",
+        "url": "https://www.lowertownottawa.ca/documents/Ottawacitydirectory1891.pdf#page=381"
+      },
+      {
+        "label": "1903 Canadian civil service list, printed page 147",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Report_of_the_Board_of_Civil_Service_Examiners%2C_for_the_year_ended_31st_December%2C_1903._%28IA_1904v38i12p31_0221%29.pdf#page=155"
+      }
     ]
   },
   "louise-layton": {
