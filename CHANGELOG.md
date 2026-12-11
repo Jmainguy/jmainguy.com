@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.8](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.7...v1.15.8) (2026-12-11)
+
+
+### Bug Fixes
+
+* refresh Helen’s chart-linked profile with her census evidence ([8561ccd](https://github.com/Jmainguy/jmainguy.com/commit/8561ccd2557a7e2ba1e09fb7a89247dc8126b63b))
+
 ## [1.15.7](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.6...v1.15.7) (2026-12-11)
 
 
