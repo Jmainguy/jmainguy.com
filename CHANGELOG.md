@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.23](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.22...v1.15.23) (2026-12-11)
+
+
+### Bug Fixes
+
+* document the Robins households in Cardiff and Brockville ([6c09e62](https://github.com/Jmainguy/jmainguy.com/commit/6c09e625e894f64cbc82bc78fb885ebd30b9709a))
+
 ## [1.15.22](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.21...v1.15.22) (2026-12-11)
 
 
