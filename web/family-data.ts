@@ -3501,10 +3501,12 @@ export const family: Record<string, FamilyPerson> = {
     "children": [
       "elizabeth-gaskin",
       "alfonzo-gaskin",
-      "sarah-gaskin"
+      "sarah-gaskin",
+      "susana-gaskin-1910"
     ],
     "notes": [
-      "The 1910 Evans census records Alexander and Philis in their first marriage, married seven years. Their children at home were Alphonso, six, Elizabeth, five, and Susana, three. Alfonzo’s 1922 application and Elizabeth’s 1924 application both describe their father as deceased."
+      "The 1910 Evans census records Alexander and Philis in their first marriage, married seven years. Their children at home were Alphonso, six, Elizabeth, five, and Susana, three. Alfonzo’s 1922 application and Elizabeth’s 1924 application both describe their father as deceased.",
+      "Susana’s census entry and Sarah’s marriage application may refer to the same daughter. Their separate profiles preserve both names while that identification remains open."
     ]
   },
   "philis-gaskin": {
@@ -3532,7 +3534,8 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "children": [
       "elizabeth-gaskin",
-      "alfonzo-gaskin"
+      "alfonzo-gaskin",
+      "susana-gaskin-1910"
     ],
     "notes": [
       "In Evans, Georgia, in 1910, Philis reported three children born and three living. The three at home were Alphonso, Elizabeth and Susana. The evidence leaves open whether Susana and the later Philadelphia bride Sarah were the same daughter.",
@@ -10176,6 +10179,27 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "notes": [
       "The enumerator lists Gladys as Joseph’s daughter on line 60. The family compilation gives her middle name as Estelle."
+    ]
+  },
+  "susana-gaskin-1910": {
+    "name": "Susana Gaskin",
+    "facts": [
+      "Born about 1906–07 in South Carolina according to the 1910 census."
+    ],
+    "parents": [
+      "alexander-gaskin",
+      "philis-gaskin"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "1910 census, Evans district",
+        "url": "https://archive.org/details/13thcensus1910po181unit/page/n592/mode/1up"
+      }
+    ],
+    "notes": [
+      "The 1910 census lists Susana, age three, with Alexander, Philis, Alphonso and Elizabeth in Evans, Georgia. She may be the Sarah Gaskin who married Joshua Matthis in Philadelphia. The ages, birthplaces and maternal names differ across the records. The two profiles preserve that unresolved identification."
     ]
   }
 } as Record<string, FamilyPerson>;
