@@ -8852,6 +8852,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "National Library of Scotland, two surviving issues of The Spirit of the Union",
         "url": "https://nls.alma.exlibrisgroup.com/view/sru/44NLS_INST?version=1.2&operation=searchRetrieve&query=alma.mms_id%3D99473193804341"
+      },
+      {
+        "label": "House of Commons debate, February 14, 1821, column 673",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1821/feb/14/scotch-juries-bill"
       }
     ],
     "notes": [
@@ -8866,7 +8870,8 @@ export const family: Record<string, FamilyPerson> = {
       "The New South Wales Colonial Secretary’s index records Gilbert seeking permission to establish another printing office in Sydney in February 1823. It also lists two petitions under Gilbert Macleod, dated January 26 and May 6, 1824, with replies on February 17 and May 27. The index leaves the subjects of those petitions open.",
       "The jury convicted Gilbert of sedition and unanimously recommended mercy on grounds of character. His lawyers challenged the court’s authority to transport him. The contemporary court account supports a five-year sentence. Later transcriptions of transportation register HO 11/3, page 380, disagree on its length.",
       "Gilbert’s Glasgow weekly was printed at William Carse’s office at 127 Trongate. Carse’s imprint survives on another sheet from that address. His July 1820 Bonnymuir report names Thomas M’Culloch, the stocking-weaver whose later letter describes seeing Gilbert in Sydney.",
-      "The National Library of Scotland holds two issues of Gilbert’s Glasgow weekly together in Edinburgh: number 5, dated November 27, 1819, and number 10, dated January 1, 1820. Both credit G. M’Leod & Co. as printers. The library shelfmark is RB.l.290(15,16)."
+      "The National Library of Scotland holds two issues of Gilbert’s Glasgow weekly together in Edinburgh: number 5, dated November 27, 1819, and number 10, dated January 1, 1820. Both credit G. M’Leod & Co. as printers. The library shelfmark is RB.l.290(15,16).",
+      "On February 14, 1821, Mr Kennedy cited Gilbert’s five-year transportation sentence in the House of Commons during debate on the Scotch Juries Bill. Kennedy contrasted the penalties for a first conviction for seditious libel in Scotland and England. In a separate proceeding, Governor Brisbane confirmed Gilbert’s free pardon in a dispatch dated November 10, 1823."
     ]
   },
   "catherine-mcleod-sydney": {
