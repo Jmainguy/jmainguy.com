@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.16.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.137...v1.16.0) (2026-12-11)
+
+
+### Features
+
+* document Vivian Lockman’s application and court-martial photograph ([e43d344](https://github.com/Jmainguy/jmainguy.com/commit/e43d344f6da1843dfd8f425e76650d497116e4c8))
+
 ## [1.15.137](https://github.com/Jmainguy/jmainguy.com/compare/v1.15.136...v1.15.137) (2026-12-11)
 
 
