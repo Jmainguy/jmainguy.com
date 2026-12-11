@@ -7608,6 +7608,26 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Old Glasgow Exhibition catalogue, item 2674 (PDF page 429)",
         "url": "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/old_g_asgow_exhibition_1894.pdf#page=429"
+      },
+      {
+        "label": "John Muir printing of M’Culloch’s letter, National Library of Scotland",
+        "url": "https://digital.nls.uk/74460111"
+      },
+      {
+        "label": "Glasgow report beneath Andrew White’s letter, National Library of Scotland",
+        "url": "https://digital.nls.uk/74459948"
+      },
+      {
+        "label": "View John Muir’s printing of the Sydney letter",
+        "url": "/records/mcleod/1821-mcculloch-muir.jpg"
+      },
+      {
+        "label": "View the second printing of the Sydney letter",
+        "url": "/records/mcleod/1821-mcculloch-letter.jpg"
+      },
+      {
+        "label": "View the reunion report below Andrew White’s letter",
+        "url": "/records/mcleod/1822-reunion-report.jpg"
       }
     ],
     "notes": [
@@ -7617,7 +7637,8 @@ export const family: Record<string, FamilyPerson> = {
       "Gilbert’s lawyer Henry Cockburn later credited the case with prompting his own study of Scottish sedition trials. He also wrote about the selection of juries in the Edinburgh Review.",
       "On November 1, 1819, two days after his newspaper first appeared, Gilbert spoke at Clay-Knowes at the end of Glasgow’s Gallowgate. The Examiner names him among the speakers and describes reformers arriving from Calton and Bridgeton with music and banners.",
       "In court Gilbert acknowledged writing the Christmas Day paragraph about George Kinloch. He explained that he had relied on an inaccurate newspaper account and spoke of the death of a child. The report leaves the child’s identity and relationship to Helen unresolved.",
-      "The 1894 Old Glasgow Exhibition catalogue dates the first issue of The Spirit of the Union to 30 October 1819 and credits G. M’Leod & Co. as printers. The next entry up the page describes a separate Glasgow paper, The Reformer."
+      "The 1894 Old Glasgow Exhibition catalogue dates the first issue of The Spirit of the Union to 30 October 1819 and credits G. M’Leod & Co. as printers. The next entry up the page describes a separate Glasgow paper, The Reformer.",
+      "Two printings preserve M’Culloch’s account of seeing Gilbert teach in Sydney. John Muir’s printing dates the letter October 12, 1821. The other gives October 21. Both preserve the testimony of the same correspondent."
     ]
   },
   "catherine-mcleod-sydney": {
@@ -7661,6 +7682,10 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Glasgow report beneath Andrew White’s letter, National Library of Scotland",
         "url": "https://digital.nls.uk/74459948"
+      },
+      {
+        "label": "View the reunion report below Andrew White’s letter",
+        "url": "/records/mcleod/1822-reunion-report.jpg"
       }
     ],
     "notes": [
