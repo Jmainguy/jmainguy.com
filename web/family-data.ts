@@ -350,10 +350,6 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Daily Sun, June 5, 1880",
         "url": "https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=e61fabc7-0758-4f62-9537-4c91251a3ecd&r=1&ni=164562"
-      },
-      {
-        "label": "Two Layton sisters married two Mainguy brothers",
-        "url": "/logbook/two-layton-sisters/"
       }
     ]
   },
@@ -382,10 +378,6 @@ export const family: Record<string, FamilyPerson> = {
       "Also recorded as Anne and Anna Maria. Her older sister Louise married her husband’s brother Philip."
     ],
     "sources": [
-      {
-        "label": "Two Layton sisters married two Mainguy brothers",
-        "url": "/logbook/two-layton-sisters/"
-      },
       {
         "label": "Chatham census, 1871, family 40",
         "url": "https://data2.archives.ca/006003/c-10389/jpg/4396661_00471.jpg"
@@ -433,10 +425,6 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1903 Canadian civil service list, printed page 147",
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Report_of_the_Board_of_Civil_Service_Examiners%2C_for_the_year_ended_31st_December%2C_1903._%28IA_1904v38i12p31_0221%29.pdf#page=155"
-      },
-      {
-        "label": "Two watches, two clocks and the Mainguys of Vineland",
-        "url": "/logbook/the-mainguys-of-vineland/"
       },
       {
         "label": "Ottawa marriage register, May 6, 1874",
@@ -490,14 +478,6 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Ottawa Free Press marriage notices, 1874 (transcription)",
         "url": "https://web.ncf.ca/es568/timesott.htm"
-      },
-      {
-        "label": "Two Layton sisters married two Mainguy brothers",
-        "url": "/logbook/two-layton-sisters/"
-      },
-      {
-        "label": "Two watches, two clocks and the Mainguys of Vineland",
-        "url": "/logbook/the-mainguys-of-vineland/"
       },
       {
         "label": "Ottawa marriage register, May 6, 1874",
@@ -887,10 +867,6 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "sources": [
       {
-        "label": "Two watches, two clocks and the Mainguys of Vineland",
-        "url": "/logbook/the-mainguys-of-vineland/"
-      },
-      {
         "label": "Birth registration 003650",
         "url": "https://www.familysearch.org/ark:/61903/3:1:9Q97-Y3SH-ZHY"
       },
@@ -937,10 +913,6 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Mount Hermon register, indexed as Maingey",
         "url": "https://www2.banq.qc.ca/archives/genealogie_histoire_familiale/ressources/bd/recherche.html?id=HERMON_20170823&2=Maingey"
-      },
-      {
-        "label": "Two watches, two clocks and the Mainguys of Vineland",
-        "url": "/logbook/the-mainguys-of-vineland/"
       }
     ]
   },
@@ -989,10 +961,6 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1914 Ottawa directory, departmental listings",
         "url": "https://archive.org/details/ottawadirec191400midiuoft/mode/2up?q=%22Swamp%22"
-      },
-      {
-        "label": "Two watches, two clocks and the Mainguys of Vineland",
-        "url": "/logbook/the-mainguys-of-vineland/"
       },
       {
         "label": "Rouses Point, March 9, 1922, lines 8–9",
@@ -1094,20 +1062,20 @@ export const family: Record<string, FamilyPerson> = {
         "url": "https://21stbattalion.ca/tributemn/mainguy_hl.html"
       },
       {
-        "label": "Two watches, two clocks and the Mainguys of Vineland",
-        "url": "/logbook/the-mainguys-of-vineland/"
-      },
-      {
-        "label": "Two Layton sisters married two Mainguy brothers",
-        "url": "/logbook/two-layton-sisters/"
-      },
-      {
         "label": "Ottawa census, 1901, lines 34–39",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSS1-L7C4-W"
       },
       {
         "label": "Philip’s will, October 7, 1929",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTW-4VH3"
+      },
+      {
+        "label": "1911 Ottawa census, lines 1–5",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L98W-S4KM"
+      },
+      {
+        "label": "1911 South Hull census, lines 1–4",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-998W-3HL6"
       }
     ],
     "facts": [
@@ -1143,7 +1111,7 @@ export const family: Record<string, FamilyPerson> = {
       "Herbert crossed at Rouses Point on the Rutland Railway on December 27, 1921. The manifest lists him with Gwendoline, their children Constance and Robert, and Gwendoline’s sister Maud, all bound for Vineland, New Jersey. The January 1922 stamp was added later.",
       "Nora Mainguy witnessed the marriage and gave her address as 382 Elgin Street, Ottawa. Her signature establishes her presence at the wedding. Her relationship to Herbert is unresolved.",
       "The 21st Battalion chronology gives apartment 12, Westminster Apartments, as Herbert’s proposed home on discharge in February 1917. It says his British War Medal was later sent to 201 Waverley Street, where the 1921 census lists the family.",
-      "Helen was probably his twin. The 1901 census gives both children the same birthday. His father left him a silver watch and a bedroom clock."
+      "Helen was his twin sister. The 1901 census gives both children the same birthday. His father left him a silver watch and a bedroom clock."
     ]
   },
   "gwendolyn-louise-robins": {
@@ -1301,13 +1269,9 @@ export const family: Record<string, FamilyPerson> = {
     "spouses": [],
     "children": [],
     "notes": [
-      "Probably Herbert’s twin. Helen lived with Gertrude at 352 Elgin Street in Ottawa and traveled with her to Vineland. The funeral notice gives January 12, the newspaper index January 11. Her funeral was announced for January 15 at Clifford’s home."
+      "Herbert was her twin brother. The 1901 census gives them the same birthday and two 1911 returns record both as born in October 1888. Helen lived with Gertrude at 352 Elgin Street in Ottawa and traveled with her to Vineland. The funeral notice gives January 12, the newspaper index January 11. Her funeral was announced for January 15 at Clifford’s home."
     ],
     "sources": [
-      {
-        "label": "Two watches, two clocks and the Mainguys of Vineland",
-        "url": "/logbook/the-mainguys-of-vineland/"
-      },
       {
         "label": "Ottawa census, 1901, lines 34–39",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSS1-L7C4-W"
@@ -1331,6 +1295,14 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Beechwood family monument, Section 37, Lot 34 SE",
         "url": "https://www.familysearch.org/memories/memory/242061280"
+      },
+      {
+        "label": "1911 Ottawa census, lines 1–5",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L98W-S4KM"
+      },
+      {
+        "label": "1911 South Hull census, lines 1–4",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-998W-3HL6"
       }
     ]
   },
@@ -1544,9 +1516,9 @@ export const family: Record<string, FamilyPerson> = {
     "children": []
   },
   "betty-mainguy": {
-    "name": "Betty Mainguy Cole",
+    "name": "Gertrude Elizabeth “Betty” Mainguy Cole",
     "facts": [
-      "Born about 1920 if identified correctly"
+      "Born about 1920 in Ontario"
     ],
     "parents": [
       "clifford-mainguy",
@@ -1560,13 +1532,10 @@ export const family: Record<string, FamilyPerson> = {
       "susan-cole"
     ],
     "notes": [
-      "Probably Gertrude Elizabeth Mainguy, the daughter listed with Roy and Gladys. The family chart calls her Betty. The shared burial lot and Cole notices support the match. Betty was still living in May 2011."
+      "The 1931 census lists Gertrude Elizabeth with her siblings Roy and Gladys. The family chart lists Betty with the same siblings and links her to J. Cole. Robert Cole’s obituary names his parents as Jack Cole and Betty Mainguy. Jack and Robert share Gladys’s family lot at Beechwood.",
+      "The identification rests on these family connections. The chart gives no dates. Frederick Cole’s obituary names Betty as a surviving sister-in-law in May 2011."
     ],
     "sources": [
-      {
-        "label": "Two watches, two clocks and the Mainguys of Vineland",
-        "url": "/logbook/the-mainguys-of-vineland/"
-      },
       {
         "label": "Ottawa census, 1931, lines 7–11",
         "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-GQ53-DSV8"
@@ -1586,6 +1555,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Frederick Cole’s 2011 notice",
         "url": "https://blairandson.com/tribute/details/3683/Frederick-Cole/obituary.html"
+      },
+      {
+        "label": "Eastern Canada Mainguy family chart",
+        "url": "http://mainguy.ca/mainguy_website_new/guy_E_Canada/w.a.%20maingy%208%20gen.pdf"
+      },
+      {
+        "label": "1921 Ottawa census, household 85",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:X7NN-8534"
+      },
+      {
+        "label": "Beechwood, Jack Cole",
+        "url": "https://beechwood.cemsites.com/grave/1600391/"
+      },
+      {
+        "label": "Beechwood, Gladys Mainguy",
+        "url": "https://beechwood.cemsites.com/grave/1593860/"
       }
     ]
   },
@@ -1637,10 +1622,6 @@ export const family: Record<string, FamilyPerson> = {
       "At age 22, Roy named his uncle Herbert in Fort Lauderdale as the person he intended to visit."
     ],
     "sources": [
-      {
-        "label": "Two watches, two clocks and the Mainguys of Vineland",
-        "url": "/logbook/the-mainguys-of-vineland/"
-      },
       {
         "label": "Saskatchewan birth index, registration 4397",
         "url": "https://www.ehealthsask.ca/residents/birth-marriage-death-certificates/genealogy"
@@ -5216,10 +5197,6 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Ottawa Free Press marriage notices, 1874 (transcription)",
         "url": "https://web.ncf.ca/es568/timesott.htm"
-      },
-      {
-        "label": "Two Layton sisters married two Mainguy brothers",
-        "url": "/logbook/two-layton-sisters/"
       },
       {
         "label": "New Brunswick Courier, April 13, 1844",
@@ -13344,10 +13321,6 @@ export const family: Record<string, FamilyPerson> = {
       "Also spelled Anne Maria. The wedding notice identifies William Bowser as her uncle without identifying her parents."
     ],
     "sources": [
-      {
-        "label": "Two Layton sisters married two Mainguy brothers",
-        "url": "/logbook/two-layton-sisters/"
-      },
       {
         "label": "New Brunswick Courier, April 13, 1844",
         "url": "https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=1771c7b7-27dd-47af-b94a-23f3bfba769a&r=1&ni=164573"
