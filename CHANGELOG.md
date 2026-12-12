@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.17.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.34...v1.17.0) (2026-12-12)
+
+
+### Features
+
+* tell the Vineland and Layton stories and connect their family records ([370bbcf](https://github.com/Jmainguy/jmainguy.com/commit/370bbcf2ecd2822e5f82f02b80e8c63ec97a64f1))
+
 ## [1.16.34](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.33...v1.16.34) (2026-12-11)
 
 
