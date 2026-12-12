@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.17.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.17.0...v1.17.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* return two family stories to draft and document the twins and Betty Cole ([74c277f](https://github.com/Jmainguy/jmainguy.com/commit/74c277fe4af35bf571e94fd1a555d804b0d0810c))
+
 ## [1.17.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.16.34...v1.17.0) (2026-12-12)
 
 
