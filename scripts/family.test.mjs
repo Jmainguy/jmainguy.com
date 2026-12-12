@@ -115,3 +115,21 @@ test('children appear once per parent and only with their own recorded co-parent
   assert.equal(family['charlie-jones-broward'].knownChildCounts['corene-folston-horne'], 3);
   assert.deepEqual(households('claude-ray-creel',family).get('dorothy-nan-johnson'), ['karen-creel','frances-creel','terry-creel','mark-jay-creel']);
 });
+
+test('the Layton sisters connect two Mainguy households without merging their children', () => {
+  const parents = ['j.-g.-g.-layton', 'ann-maria-pine'];
+  assert.deepEqual(family['anne-layton'].parents, parents);
+  assert.deepEqual(family['louise-layton'].parents, parents);
+  assert.deepEqual(family['herbert-layton-mainguy'].parents, ['philip-anstruther-wynder-mainguy', 'louise-layton']);
+  assert.deepEqual(family['guy-wilson-james-mainguy'].parents, ['lefeuvre-anstruther-mainguy', 'anne-layton']);
+  assert.deepEqual(family['lefeuvre-anstruther-mainguy'].parents, family['philip-anstruther-wynder-mainguy'].parents);
+});
+
+test('Clifford’s daughter Margaret is separate from the later Margaret and tentative links stay qualified', () => {
+  assert.deepEqual(family['margaret-mainguy-1916'].parents, ['clifford-mainguy', 'mary-beatrice-loney']);
+  assert.deepEqual(family['margaret-mainguy'].parents, ['david-holden-mainguy', 'terry-creel']);
+  assert.equal(family['clifford-mainguy'].children.length, 4);
+  assert.deepEqual(family['gertrude-mainguy'].children, []);
+  assert.ok(family['gertrude-mainguy'].relatives.some(r => r.id === 'john-arthur-stott' && /probable stepson/i.test(r.relationship)));
+  assert.equal(family['patricia-ann-richardson'].parents.length, 0);
+});

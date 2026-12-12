@@ -329,6 +329,7 @@ export const family: Record<string, FamilyPerson> = {
     "name": "Lefeuvre Anstruther Mainguy",
     "facts": [
       "Born 1847",
+      "Married Anna Maria Layton on June 1, 1880 in Ottawa",
       "Died 1920"
     ],
     "parents": [
@@ -344,15 +345,29 @@ export const family: Record<string, FamilyPerson> = {
       "roy-le-feuvre-mainguy",
       "david-anstruther-mainguy",
       "john-gregory-mainguy"
+    ],
+    "sources": [
+      {
+        "label": "Daily Sun, June 5, 1880",
+        "url": "https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=e61fabc7-0758-4f62-9537-4c91251a3ecd&r=1&ni=164562"
+      },
+      {
+        "label": "Two Layton sisters married two Mainguy brothers",
+        "url": "/logbook/two-layton-sisters/"
+      }
     ]
   },
   "anne-layton": {
-    "name": "Anne Layton",
+    "name": "Ann Maria Layton",
     "facts": [
-      "Born 1858",
-      "Died 1934"
+      "Born about 1858 in New Brunswick",
+      "Married LeFeuvre Anstruther Maingy on June 1, 1880 in Ottawa",
+      "Died May 26, 1934 in Toronto"
     ],
-    "parents": [],
+    "parents": [
+      "j.-g.-g.-layton",
+      "ann-maria-pine"
+    ],
     "spouses": [
       "lefeuvre-anstruther-mainguy"
     ],
@@ -362,13 +377,35 @@ export const family: Record<string, FamilyPerson> = {
       "roy-le-feuvre-mainguy",
       "david-anstruther-mainguy",
       "john-gregory-mainguy"
+    ],
+    "notes": [
+      "Also recorded as Anne and Anna Maria. Her older sister Louise married her husband’s brother Philip."
+    ],
+    "sources": [
+      {
+        "label": "Two Layton sisters married two Mainguy brothers",
+        "url": "/logbook/two-layton-sisters/"
+      },
+      {
+        "label": "Chatham census, 1871, family 40",
+        "url": "https://data2.archives.ca/006003/c-10389/jpg/4396661_00471.jpg"
+      },
+      {
+        "label": "Daily Sun, June 5, 1880",
+        "url": "https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=e61fabc7-0758-4f62-9537-4c91251a3ecd&r=1&ni=164562"
+      },
+      {
+        "label": "Ann Maria Maingy’s death index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:JKDV-JH1"
+      }
     ]
   },
   "philip-anstruther-wynder-mainguy": {
-    "name": "Philip Anstruther Wynder Mainguy",
+    "name": "Philip Anstruther Winder Wellington Mainguy",
     "facts": [
-      "Born 1849",
-      "Died in USA"
+      "Born 1849 in Montreal, Quebec",
+      "Married Maria Louise Layton on May 6, 1874 in Ottawa",
+      "Died October 13, 1929 in Vineland, New Jersey"
     ],
     "parents": [
       "william-anstruther-maingy",
@@ -385,7 +422,8 @@ export const family: Record<string, FamilyPerson> = {
       "helen-mcleod-mainguy"
     ],
     "notes": [
-      "The 1891–92 Ottawa directory lists Philip on Creighton Street as a railway mail clerk. The 1903 civil service list gives his first appointment as October 25, 1871, his appointment as a second-class clerk as June 1, 1883, and his annual salary in 1903 as $800."
+      "The 1891–92 Ottawa directory lists Philip on Creighton Street as a railway mail clerk. The 1903 civil service list gives his first appointment as October 25, 1871, his appointment as a second-class clerk as June 1, 1883, and his annual salary in 1903 as $800.",
+      "Also recorded as Maingy and with Wynder for Winder. His will names Clifford, Gertrude and Herbert. Gertrude was his executor."
     ],
     "sources": [
       {
@@ -395,16 +433,45 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1903 Canadian civil service list, printed page 147",
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Report_of_the_Board_of_Civil_Service_Examiners%2C_for_the_year_ended_31st_December%2C_1903._%28IA_1904v38i12p31_0221%29.pdf#page=155"
+      },
+      {
+        "label": "Two watches, two clocks and the Mainguys of Vineland",
+        "url": "/logbook/the-mainguys-of-vineland/"
+      },
+      {
+        "label": "Ottawa marriage register, May 6, 1874",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:9Q97-Y39L-DDR"
+      },
+      {
+        "label": "Philip’s will, October 7, 1929",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTW-4VH3"
+      },
+      {
+        "label": "Estate inventory, Schedule B",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTW-4P2T"
+      },
+      {
+        "label": "Vineland Daily Journal, October 14, 1929",
+        "url": "https://www.findagrave.com/memorial/207495156/philip_anstruther_w_w-mainguy/photo#view-photo=232944280"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "infant-mainguy-1886",
+        "relationship": "Probable son"
       }
     ]
   },
   "louise-layton": {
-    "name": "Louise Layton",
+    "name": "Maria Louise Layton",
     "facts": [
-      "Married Philip Anstruther Maingy on May 6, 1874"
+      "Born about 1851 in Richibucto, New Brunswick",
+      "Married Philip Anstruther Maingy on May 6, 1874 at Bishop’s Chapel, Ottawa",
+      "Died April 3, 1913, aged 62"
     ],
     "parents": [
-      "j.-g.-g.-layton"
+      "j.-g.-g.-layton",
+      "ann-maria-pine"
     ],
     "spouses": [
       "philip-anstruther-wynder-mainguy"
@@ -423,6 +490,36 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "Ottawa Free Press marriage notices, 1874 (transcription)",
         "url": "https://web.ncf.ca/es568/timesott.htm"
+      },
+      {
+        "label": "Two Layton sisters married two Mainguy brothers",
+        "url": "/logbook/two-layton-sisters/"
+      },
+      {
+        "label": "Two watches, two clocks and the Mainguys of Vineland",
+        "url": "/logbook/the-mainguys-of-vineland/"
+      },
+      {
+        "label": "Ottawa marriage register, May 6, 1874",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:9Q97-Y39L-DDR"
+      },
+      {
+        "label": "Beechwood family monument, Section 37, Lot 34 SE",
+        "url": "https://www.familysearch.org/memories/memory/242061280"
+      },
+      {
+        "label": "Dorchester census, 1851",
+        "url": "https://data2.archives.ca/e/e092/e002294926.jpg"
+      },
+      {
+        "label": "Chatham census, 1871, family 40",
+        "url": "https://data2.archives.ca/006003/c-10389/jpg/4396661_00471.jpg"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "infant-mainguy-1886",
+        "relationship": "Probable son"
       }
     ]
   },
@@ -766,33 +863,65 @@ export const family: Record<string, FamilyPerson> = {
     "children": []
   },
   "clifford-mainguy": {
-    "name": "Clifford Mainguy",
-    "facts": [],
+    "name": "Clifford Hamilton Mainguy",
+    "facts": [
+      "Born August 28, 1884 in New Edinburgh, Ontario",
+      "Married Mary Beatrice Loney on January 8, 1908 in Maxville, Ontario",
+      "Died 1952"
+    ],
     "parents": [
       "philip-anstruther-wynder-mainguy",
       "louise-layton"
     ],
-    "spouses": [],
+    "spouses": [
+      "mary-beatrice-loney"
+    ],
     "children": [
       "betty-mainguy",
       "roy-mainguy",
-      "gladys-mainguy"
+      "gladys-mainguy",
+      "margaret-mainguy-1916"
+    ],
+    "notes": [
+      "Clifford worked at the Bank of Ottawa before his marriage. The family lived in Elbow, Saskatchewan, in 1912 and Ottawa by 1916. After the Vineland crossing he appears in Ottawa as a manufacturers’ agent in 1923 and a biscuit salesman in 1931."
+    ],
+    "sources": [
+      {
+        "label": "Two watches, two clocks and the Mainguys of Vineland",
+        "url": "/logbook/the-mainguys-of-vineland/"
+      },
+      {
+        "label": "Birth registration 003650",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:9Q97-Y3SH-ZHY"
+      },
+      {
+        "label": "Maxville marriage return, entry 019766",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:9Q97-Y391-ZFB"
+      },
+      {
+        "label": "Bank of Ottawa staff, 1907",
+        "url": "https://archive.org/details/opl-1907-OttawaCityDirectory/page/n34/mode/1up"
+      },
+      {
+        "label": "Rouses Point, June 1, 1922, lines 23–27",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99DS-WLCK"
+      },
+      {
+        "label": "Ottawa census, 1931, lines 7–11",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-GQ53-DSV8"
+      },
+      {
+        "label": "Beechwood family monument, Section 37, Lot 34 SE",
+        "url": "https://www.familysearch.org/memories/memory/242061280"
+      }
     ]
   },
   "frederick-mainguy": {
-    "name": "Frederick Mainguy",
-    "facts": [],
-    "parents": [
-      "philip-anstruther-wynder-mainguy",
-      "louise-layton"
-    ],
-    "spouses": [],
-    "children": []
-  },
-  "gertrude-mainguy": {
-    "name": "Gertrude Mainguy",
+    "name": "Frederick Anstruther Layton Maingy",
     "facts": [
-      "Born July 9, 1878, according to the 1918 civil service roster."
+      "Born March 27, 1875 in Ontario",
+      "Died September 6, 1879 in Quebec City",
+      "Buried at Mount Hermon Cemetery"
     ],
     "parents": [
       "philip-anstruther-wynder-mainguy",
@@ -800,9 +929,41 @@ export const family: Record<string, FamilyPerson> = {
     ],
     "spouses": [],
     "children": [],
+    "sources": [
+      {
+        "label": "Carleton birth register, entry 002560",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:9Q97-Y3S4-DHR"
+      },
+      {
+        "label": "Mount Hermon register, indexed as Maingey",
+        "url": "https://www2.banq.qc.ca/archives/genealogie_histoire_familiale/ressources/bd/recherche.html?id=HERMON_20170823&2=Maingey"
+      },
+      {
+        "label": "Two watches, two clocks and the Mainguys of Vineland",
+        "url": "/logbook/the-mainguys-of-vineland/"
+      }
+    ]
+  },
+  "gertrude-mainguy": {
+    "name": "Gertrude Louisa Andrews Mainguy",
+    "facts": [
+      "Born July 9, 1878 in Quebec",
+      "Married John Joseph Stott on September 27, 1922 in Vineland, New Jersey",
+      "Died October 16, 1952",
+      "Buried at Princeton Cemetery, New Jersey"
+    ],
+    "parents": [
+      "philip-anstruther-wynder-mainguy",
+      "louise-layton"
+    ],
+    "spouses": [
+      "john-joseph-stott"
+    ],
+    "children": [],
     "notes": [
       "The eastern Canada family chart names Gertrude and Herbert as children of Philip Mainguy and Louise Layton. Ottawa directories place Gertrude L. A. and Herbert in Kingsmere in 1912 and at apartment 16, MacKenzie Apartments, in 1913. The 1914 directory lists their father Philip at apartment 16 as well. This strongly identifies the Finance clerk as Herbert’s older sister and Gwendoline’s sister-in-law.",
-      "The 1918 federal roster lists Gertrude L. Mainguy as a Finance Department clerk and dates her entry into temporary service to July 4, 1901. In the years before Herbert and Gwendoline married, their Railway and Swamp Lands Branch was in the Blackburn Building. Finance was in the East Block on Parliament Hill."
+      "The 1918 federal roster lists Gertrude L. Mainguy as a Finance Department clerk and dates her entry into temporary service to July 4, 1901. In the years before Herbert and Gwendoline married, their Railway and Swamp Lands Branch was in the Blackburn Building. Finance was in the East Block on Parliament Hill.",
+      "Gertrude reported no children on her 1941 petition. The two Stott brothers named in family notices were born long before her marriage. They were probably her stepsons."
     ],
     "sources": [
       {
@@ -828,6 +989,40 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "1914 Ottawa directory, departmental listings",
         "url": "https://archive.org/details/ottawadirec191400midiuoft/mode/2up?q=%22Swamp%22"
+      },
+      {
+        "label": "Two watches, two clocks and the Mainguys of Vineland",
+        "url": "/logbook/the-mainguys-of-vineland/"
+      },
+      {
+        "label": "Rouses Point, March 9, 1922, lines 8–9",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99D9-HTBX"
+      },
+      {
+        "label": "Philip’s will, October 7, 1929",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTW-4VH3"
+      },
+      {
+        "label": "Gertrude’s signed naturalization petition",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLX-3SGJ-H"
+      },
+      {
+        "label": "Princeton Cemetery, Gertrude and John Stott",
+        "url": "https://www.findagrave.com/memorial/60572338/gertrude-louisa-stott#view-photo=34742144"
+      },
+      {
+        "label": "Trenton Evening Times obituary index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:Q535-XX9X"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "john-arthur-stott",
+        "relationship": "Probable stepson"
+      },
+      {
+        "id": "joseph-harold-stott",
+        "relationship": "Probable stepson"
       }
     ]
   },
@@ -897,6 +1092,22 @@ export const family: Record<string, FamilyPerson> = {
       {
         "label": "21st Battalion chronology, discharge address and British War Medal",
         "url": "https://21stbattalion.ca/tributemn/mainguy_hl.html"
+      },
+      {
+        "label": "Two watches, two clocks and the Mainguys of Vineland",
+        "url": "/logbook/the-mainguys-of-vineland/"
+      },
+      {
+        "label": "Two Layton sisters married two Mainguy brothers",
+        "url": "/logbook/two-layton-sisters/"
+      },
+      {
+        "label": "Ottawa census, 1901, lines 34–39",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSS1-L7C4-W"
+      },
+      {
+        "label": "Philip’s will, October 7, 1929",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTW-4VH3"
       }
     ],
     "facts": [
@@ -931,7 +1142,8 @@ export const family: Record<string, FamilyPerson> = {
       "Herbert’s July 1936 death notice names Gwendoline as his widow and lists six surviving children: Robert, Constance, Phyllis, Dorothy, Holden and Layton. The family chart also records William Anstruther and Florence Gwen, whose reported births and deaths in 1932 await independent confirmation.",
       "Herbert crossed at Rouses Point on the Rutland Railway on December 27, 1921. The manifest lists him with Gwendoline, their children Constance and Robert, and Gwendoline’s sister Maud, all bound for Vineland, New Jersey. The January 1922 stamp was added later.",
       "Nora Mainguy witnessed the marriage and gave her address as 382 Elgin Street, Ottawa. Her signature establishes her presence at the wedding. Her relationship to Herbert is unresolved.",
-      "The 21st Battalion chronology gives apartment 12, Westminster Apartments, as Herbert’s proposed home on discharge in February 1917. It says his British War Medal was later sent to 201 Waverley Street, where the 1921 census lists the family."
+      "The 21st Battalion chronology gives apartment 12, Westminster Apartments, as Herbert’s proposed home on discharge in February 1917. It says his British War Medal was later sent to 201 Waverley Street, where the 1921 census lists the family.",
+      "Helen was probably his twin. The 1901 census gives both children the same birthday. His father left him a silver watch and a bedroom clock."
     ]
   },
   "gwendolyn-louise-robins": {
@@ -1077,13 +1289,50 @@ export const family: Record<string, FamilyPerson> = {
   },
   "helen-mcleod-mainguy": {
     "name": "Helen McLeod Mainguy",
-    "facts": [],
+    "facts": [
+      "Born October 14, 1888 according to the 1901 census",
+      "Died January 1929 in Vineland, New Jersey",
+      "Buried at Beechwood Cemetery, Ottawa"
+    ],
     "parents": [
       "philip-anstruther-wynder-mainguy",
       "louise-layton"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "Probably Herbert’s twin. Helen lived with Gertrude at 352 Elgin Street in Ottawa and traveled with her to Vineland. The funeral notice gives January 12, the newspaper index January 11. Her funeral was announced for January 15 at Clifford’s home."
+    ],
+    "sources": [
+      {
+        "label": "Two watches, two clocks and the Mainguys of Vineland",
+        "url": "/logbook/the-mainguys-of-vineland/"
+      },
+      {
+        "label": "Ottawa census, 1901, lines 34–39",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSS1-L7C4-W"
+      },
+      {
+        "label": "1911 Wright census",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QVB8-L8BT"
+      },
+      {
+        "label": "Rouses Point, March 9, 1922, lines 8–9",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99D9-HTBX"
+      },
+      {
+        "label": "Family funeral notice",
+        "url": "https://www.findagrave.com/memorial/203703395/helen-mcleod/photo#view-photo=288748868"
+      },
+      {
+        "label": "Trenton newspaper index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:Q535-1FQ3"
+      },
+      {
+        "label": "Beechwood family monument, Section 37, Lot 34 SE",
+        "url": "https://www.familysearch.org/memories/memory/242061280"
+      }
+    ]
   },
   "william-francis-mainguy": {
     "name": "William Francis Mainguy",
@@ -1295,10 +1544,13 @@ export const family: Record<string, FamilyPerson> = {
     "children": []
   },
   "betty-mainguy": {
-    "name": "Betty Mainguy",
-    "facts": [],
+    "name": "Betty Mainguy Cole",
+    "facts": [
+      "Born about 1920 if identified correctly"
+    ],
     "parents": [
-      "clifford-mainguy"
+      "clifford-mainguy",
+      "mary-beatrice-loney"
     ],
     "spouses": [
       "j-cole"
@@ -1306,11 +1558,43 @@ export const family: Record<string, FamilyPerson> = {
     "children": [
       "robert-cole",
       "susan-cole"
+    ],
+    "notes": [
+      "Probably Gertrude Elizabeth Mainguy, the daughter listed with Roy and Gladys. The family chart calls her Betty. The shared burial lot and Cole notices support the match. Betty was still living in May 2011."
+    ],
+    "sources": [
+      {
+        "label": "Two watches, two clocks and the Mainguys of Vineland",
+        "url": "/logbook/the-mainguys-of-vineland/"
+      },
+      {
+        "label": "Ottawa census, 1931, lines 7–11",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-GQ53-DSV8"
+      },
+      {
+        "label": "Rouses Point, June 1, 1922, lines 23–27",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99DS-WLCK"
+      },
+      {
+        "label": "Jack E. Cole’s obituary",
+        "url": "https://www.mesaieux.com/genealogy/jack_cole"
+      },
+      {
+        "label": "Robert Cole’s obituary",
+        "url": "https://www.legacy.com/us/obituaries/legacyremembers/robert-cole-obituary?id=45588974"
+      },
+      {
+        "label": "Frederick Cole’s 2011 notice",
+        "url": "https://blairandson.com/tribute/details/3683/Frederick-Cole/obituary.html"
+      }
     ]
   },
   "j-cole": {
-    "name": "J. Cole",
-    "facts": [],
+    "name": "Jack Edward Cole",
+    "facts": [
+      "Born November 2, 1913",
+      "Died August 25, 2008"
+    ],
     "parents": [],
     "spouses": [
       "betty-mainguy"
@@ -1318,25 +1602,111 @@ export const family: Record<string, FamilyPerson> = {
     "children": [
       "robert-cole",
       "susan-cole"
+    ],
+    "sources": [
+      {
+        "label": "Jack E. Cole’s obituary",
+        "url": "https://www.mesaieux.com/genealogy/jack_cole"
+      },
+      {
+        "label": "Robert Cole’s obituary",
+        "url": "https://www.legacy.com/us/obituaries/legacyremembers/robert-cole-obituary?id=45588974"
+      },
+      {
+        "label": "Beechwood Cemetery",
+        "url": "https://beechwood.cemsites.com/grave/1600391/"
+      }
     ]
   },
   "roy-mainguy": {
-    "name": "Roy Mainguy",
-    "facts": [],
-    "parents": [
-      "clifford-mainguy"
+    "name": "Roy Layton Mainguy",
+    "facts": [
+      "Born August 5, 1912 in Elbow, Saskatchewan",
+      "Died 1963",
+      "Buried at Beechwood Cemetery, Ottawa"
     ],
-    "spouses": [],
-    "children": []
+    "parents": [
+      "clifford-mainguy",
+      "mary-beatrice-loney"
+    ],
+    "spouses": [
+      "norma-mainguy"
+    ],
+    "children": [],
+    "notes": [
+      "At age 22, Roy named his uncle Herbert in Fort Lauderdale as the person he intended to visit."
+    ],
+    "sources": [
+      {
+        "label": "Two watches, two clocks and the Mainguys of Vineland",
+        "url": "/logbook/the-mainguys-of-vineland/"
+      },
+      {
+        "label": "Saskatchewan birth index, registration 4397",
+        "url": "https://www.ehealthsask.ca/residents/birth-marriage-death-certificates/genealogy"
+      },
+      {
+        "label": "Glengarry News, August 16, 1912",
+        "url": "https://www.glengarrycountyarchives.ca/Glengarry_pdf/The-Glengarry-News/1911-1920/1912/Aug/08-16-1912.pdf#page=4"
+      },
+      {
+        "label": "Rouses Point, June 1, 1922, lines 23–27",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99DS-WLCK"
+      },
+      {
+        "label": "Ottawa census, 1931, lines 7–11",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-GQ53-DSV8"
+      },
+      {
+        "label": "Detroit entry card, March 27, 1935",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-G5MV-9NV"
+      },
+      {
+        "label": "Roy and Norma’s gravestone",
+        "url": "https://www.findagrave.com/memorial/207495165/norma-mainguy#view-photo=200033475"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "patricia-ann-richardson",
+        "relationship": "Reported daughter"
+      }
+    ]
   },
   "gladys-mainguy": {
-    "name": "Gladys Mainguy",
-    "facts": [],
+    "name": "Gladys Irene Mainguy",
+    "facts": [
+      "Born April 4, 1922 in Ontario",
+      "Died January 18, 2007",
+      "Buried at Beechwood Cemetery, Section 37, Lot 34 SE"
+    ],
     "parents": [
-      "clifford-mainguy"
+      "clifford-mainguy",
+      "mary-beatrice-loney"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "Eight weeks old when her family crossed at Rouses Point."
+    ],
+    "sources": [
+      {
+        "label": "Rouses Point, June 1, 1922, lines 23–27",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99DS-WLCK"
+      },
+      {
+        "label": "Ottawa census, 1931, lines 7–11",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-GQ53-DSV8"
+      },
+      {
+        "label": "Beechwood Cemetery",
+        "url": "https://beechwood.cemsites.com/grave/1593860/"
+      },
+      {
+        "label": "Memorial index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:CKQ6-853Z"
+      }
+    ]
   },
   "constance-louise-mainguy": {
     "name": "Constance Louise Mainguy",
@@ -1963,13 +2333,29 @@ export const family: Record<string, FamilyPerson> = {
   },
   "robert-cole": {
     "name": "Robert Cole",
-    "facts": [],
+    "facts": [
+      "Born October 31, 1958",
+      "Died February 28, 2009 in Jamaica"
+    ],
     "parents": [
       "betty-mainguy",
       "j-cole"
     ],
     "spouses": [],
-    "children": []
+    "children": [],
+    "notes": [
+      "Bob worked in banking and later in Ottawa real estate. His son was also his business partner."
+    ],
+    "sources": [
+      {
+        "label": "Robert Cole’s obituary",
+        "url": "https://www.legacy.com/us/obituaries/legacyremembers/robert-cole-obituary?id=45588974"
+      },
+      {
+        "label": "Beechwood Cemetery",
+        "url": "https://beechwood.cemsites.com/grave/1589654/"
+      }
+    ]
   },
   "harry-layton-wimberly": {
     "name": "Harry Layton Wimberly",
@@ -4805,17 +5191,88 @@ export const family: Record<string, FamilyPerson> = {
     ]
   },
   "j.-g.-g.-layton": {
-    "name": "J. G. G. Layton",
-    "facts": [],
+    "name": "John Gregory Graham Layton",
+    "facts": [
+      "Born about 1818 in England",
+      "Married Ann Maria Pine on March 26, 1844 in Richibucto, New Brunswick",
+      "Died May 23, 1888, aged 70",
+      "Buried at Beechwood Cemetery, Ottawa"
+    ],
     "parents": [],
-    "spouses": [],
+    "spouses": [
+      "ann-maria-pine"
+    ],
     "children": [
-      "louise-layton"
+      "louise-layton",
+      "john-g-layton",
+      "emily-layton",
+      "rosina-layton",
+      "anne-layton",
+      "james-rufus-layton",
+      "albert-layton",
+      "davis-layton"
     ],
     "sources": [
       {
         "label": "Ottawa Free Press marriage notices, 1874 (transcription)",
         "url": "https://web.ncf.ca/es568/timesott.htm"
+      },
+      {
+        "label": "Two Layton sisters married two Mainguy brothers",
+        "url": "/logbook/two-layton-sisters/"
+      },
+      {
+        "label": "New Brunswick Courier, April 13, 1844",
+        "url": "https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=1771c7b7-27dd-47af-b94a-23f3bfba769a&r=1&ni=164573"
+      },
+      {
+        "label": "Dorchester census, 1851",
+        "url": "https://data2.archives.ca/e/e092/e002294926.jpg"
+      },
+      {
+        "label": "Chatham census, 1871, family 40",
+        "url": "https://data2.archives.ca/006003/c-10389/jpg/4396661_00471.jpg"
+      },
+      {
+        "label": "Ottawa marriage register, May 6, 1874",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:9Q97-Y39L-DDR"
+      },
+      {
+        "label": "Ann Maria Maingy’s death index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:JKDV-JH1"
+      },
+      {
+        "label": "Beechwood monument, Section 35, Lot 9",
+        "url": "https://www.findagrave.com/memorial/218867521/anne_maria-layton#view-photo=240065834"
+      },
+      {
+        "label": "Carshalton marriage, July 20, 1878",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:N2ZX-YJR"
+      },
+      {
+        "label": "Ottawa census, 1881",
+        "url": "https://data2.archives.ca/e/e327/e008169676.jpg"
+      }
+    ],
+    "notes": [
+      "Farmer in Dorchester, land surveyor in Chatham and civil servant in Ottawa. The English marriage record and Ottawa household strongly suggest a second marriage to Mary Emma Fisher in 1878."
+    ],
+    "relatives": [
+      {
+        "id": "mary-emma-fisher",
+        "relationship": "Probable second wife"
+      },
+      {
+        "id": "gregory-charles-john-layton",
+        "relationship": "Probable father"
+      },
+      {
+        "id": "william-layton",
+        "relationship": "Probable son"
+      },
+      {
+        "id": "charles-layton",
+        "relationship": "Probable son"
       }
     ]
   },
@@ -12363,6 +12820,921 @@ export const family: Record<string, FamilyPerson> = {
     "children": [],
     "notes": [
       "The family identifies Gladys as a daughter of Charlie Jones and a paternal half-sister of Deborah Horne Williams. Her mother was a different woman from Corene Folston Horne and Wordis Brown. Her mother’s name, Gladys’s surname and her dates have yet to be established."
+    ]
+  },
+  "infant-mainguy-1886": {
+    "name": "Unnamed Mainguy son (probable)",
+    "facts": [
+      "Reported stillbirth on October 10, 1886"
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "The memorial names Philip A. and Louisa. This identification awaits the cemetery register."
+    ],
+    "sources": [
+      {
+        "label": "Beechwood memorial, Section 28, Lot 23 NW",
+        "url": "https://www.findagrave.com/memorial/280607864/baby_boy-mainguy"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "philip-anstruther-wynder-mainguy",
+        "relationship": "Reported parent"
+      },
+      {
+        "id": "louise-layton",
+        "relationship": "Reported parent"
+      }
+    ]
+  },
+  "john-joseph-stott": {
+    "name": "John Joseph Stott",
+    "facts": [
+      "Born November 20, 1875 in England",
+      "Married Gertrude Mainguy on September 27, 1922 in Vineland",
+      "Died May 31, 1964 in Princeton, New Jersey"
+    ],
+    "parents": [],
+    "spouses": [
+      "gertrude-mainguy"
+    ],
+    "children": [],
+    "notes": [
+      "A steam engineer in Landis Township. His stone gives Manchester and Gertrude’s petition gives Liverpool. His obituary names two sons whose early records appear under Lawton."
+    ],
+    "sources": [
+      {
+        "label": "Gertrude’s signed naturalization petition",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLX-3SGJ-H"
+      },
+      {
+        "label": "Princeton Cemetery, Gertrude and John Stott",
+        "url": "https://www.findagrave.com/memorial/60572338/gertrude-louisa-stott#view-photo=34742144"
+      },
+      {
+        "label": "Town Topics, June 4, 1964",
+        "url": "https://archive.org/details/towntopicsprince1913unse/page/n34/mode/1up"
+      },
+      {
+        "label": "Landis Township census, 1930",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRHT-4KC"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "john-arthur-stott",
+        "relationship": "Son in obituary"
+      },
+      {
+        "id": "joseph-harold-stott",
+        "relationship": "Son in obituary"
+      }
+    ]
+  },
+  "mary-beatrice-loney": {
+    "name": "Mary Beatrice Loney",
+    "facts": [
+      "Born October 16, 1881 in Charlottenburgh, Ontario",
+      "Married Clifford Hamilton Mainguy on January 8, 1908 in Maxville",
+      "Died October 3, 1957"
+    ],
+    "parents": [
+      "ephron-allan-loney",
+      "j-ann-adams"
+    ],
+    "spouses": [
+      "clifford-mainguy"
+    ],
+    "children": [
+      "roy-mainguy",
+      "margaret-mainguy-1916",
+      "betty-mainguy",
+      "gladys-mainguy"
+    ],
+    "notes": [
+      "The 1881 birth year agrees with the monument and later censuses. Her age on the marriage return differs."
+    ],
+    "sources": [
+      {
+        "label": "Maxville marriage return, entry 019766",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:9Q97-Y391-ZFB"
+      },
+      {
+        "label": "Ontario birth index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:VNLT-5GV"
+      },
+      {
+        "label": "Beechwood memorial index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:CKQ6-8PT2"
+      },
+      {
+        "label": "Beechwood family monument, Section 37, Lot 34 SE",
+        "url": "https://www.familysearch.org/memories/memory/242061280"
+      },
+      {
+        "label": "Rouses Point, June 1, 1922, lines 23–27",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99DS-WLCK"
+      },
+      {
+        "label": "Ottawa census, 1931, lines 7–11",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-GQ53-DSV8"
+      }
+    ]
+  },
+  "ephron-allan-loney": {
+    "name": "Ephron Allan Loney",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "mary-beatrice-loney"
+    ],
+    "notes": [
+      "Named as a parent on Mary Beatrice’s marriage return."
+    ],
+    "sources": [
+      {
+        "label": "Maxville marriage return, entry 019766",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:9Q97-Y391-ZFB"
+      }
+    ]
+  },
+  "j-ann-adams": {
+    "name": "J. Ann Adams",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [
+      "mary-beatrice-loney"
+    ],
+    "notes": [
+      "Named as a parent on Mary Beatrice’s marriage return."
+    ],
+    "sources": [
+      {
+        "label": "Maxville marriage return, entry 019766",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:9Q97-Y391-ZFB"
+      }
+    ]
+  },
+  "margaret-mainguy-1916": {
+    "name": "Margaret Mainguy",
+    "facts": [
+      "Born October 28, 1916 in Ottawa",
+      "Died May 30, 1918 in Ottawa, aged 19 months"
+    ],
+    "parents": [
+      "clifford-mainguy",
+      "mary-beatrice-loney"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Glengarry News, November 3, 1916",
+        "url": "https://www.glengarrycountyarchives.ca/Glengarry_pdf/The-Glengarry-News/1911-1920/1916/Nov/11-03-1916.pdf#page=4"
+      },
+      {
+        "label": "Ontario death return 13062",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-64GQ-YND"
+      },
+      {
+        "label": "Beechwood family monument, Section 37, Lot 34 SE",
+        "url": "https://www.familysearch.org/memories/memory/242061280"
+      }
+    ]
+  },
+  "norma-mainguy": {
+    "name": "Norma Mainguy",
+    "facts": [
+      "Born September 13, 1913",
+      "Died 1994"
+    ],
+    "parents": [],
+    "spouses": [
+      "roy-mainguy"
+    ],
+    "children": [],
+    "notes": [
+      "The stone identifies her as Roy’s wife. Her birth surname remains unknown."
+    ],
+    "sources": [
+      {
+        "label": "Roy and Norma’s gravestone",
+        "url": "https://www.findagrave.com/memorial/207495165/norma-mainguy#view-photo=200033475"
+      },
+      {
+        "label": "Beechwood Cemetery",
+        "url": "https://beechwood.cemsites.com/grave/1595790/"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "patricia-ann-richardson",
+        "relationship": "Reported daughter"
+      }
+    ]
+  },
+  "patricia-ann-richardson": {
+    "name": "Patricia Ann Richardson Ouellette",
+    "facts": [
+      "Born July 4, 1942",
+      "Died November 24, 2010 in Ottawa"
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "The obituary summary and memorial links associate Patricia with Roy and Norma. Her obituary gives Richardson as her birth surname. The exact relationship is unresolved. The November death date comes from the notices."
+    ],
+    "sources": [
+      {
+        "label": "Ouellette obituary and memorial notices",
+        "url": "https://www.mesaieux.com/genealogie/patricia_ouellette"
+      },
+      {
+        "label": "Ramsayville gravestone",
+        "url": "https://www.findagrave.com/memorial/216999432/patricia_ann-ouellette#view-photo=215152025"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "roy-mainguy",
+        "relationship": "Reported parent"
+      },
+      {
+        "id": "norma-mainguy",
+        "relationship": "Reported parent"
+      }
+    ]
+  },
+  "john-arthur-stott": {
+    "name": "John Arthur Stott",
+    "facts": [
+      "Born December 9, 1900",
+      "Married Marion Gunther in 1932",
+      "Died May 20, 1998"
+    ],
+    "parents": [],
+    "spouses": [
+      "marion-gunther"
+    ],
+    "children": [
+      "arlene-stott",
+      "norman-w-stott",
+      "ethel-ann-stott"
+    ],
+    "notes": [
+      "Known as Arthur. His birthday matches John Arthur Lawton in Sheffield. The relationship to John Joseph Stott is recorded in later family notices. Biological parentage remains unresolved."
+    ],
+    "sources": [
+      {
+        "label": "John J. Stott’s obituary index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:Q532-ZKR2"
+      },
+      {
+        "label": "Edmonton Journal, October 30, 1986",
+        "url": "https://www.findagrave.com/memorial/291905079/joseph-harold-stott#view-photo=335255526"
+      },
+      {
+        "label": "Ethel Terhune, Montgomery News",
+        "url": "https://www.themontynews.org/single-post/ethel-s-terhune-83"
+      },
+      {
+        "label": "Montgomery Township census, 1950",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6F9R-7XSJ"
+      },
+      {
+        "label": "New Jersey marriage index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QPW5-K4B3"
+      },
+      {
+        "label": "New Jersey death index, entry 0026037",
+        "url": "https://archive.org/details/NJ_Death_Index_1998_Q-Z/page/n180/mode/1up"
+      },
+      {
+        "label": "Sheffield baptism, John Arthur Lawton",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6619-X3X9"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "gertrude-mainguy",
+        "relationship": "Probable stepmother"
+      },
+      {
+        "id": "john-joseph-stott",
+        "relationship": "Father in obituary"
+      }
+    ],
+    "siblings": [
+      "joseph-harold-stott"
+    ]
+  },
+  "joseph-harold-stott": {
+    "name": "Joseph Harold Stott",
+    "facts": [
+      "Born about 1902",
+      "Married Mabel Bretall in Edmonton in 1944",
+      "Died October 29, 1986"
+    ],
+    "parents": [],
+    "spouses": [
+      "mabel-bretall"
+    ],
+    "children": [],
+    "notes": [
+      "The likely Sheffield match was born October 30, 1902. Harold’s obituary identifies his brother Arthur in New Jersey and recalls Harold’s years in Hardisty, Alberta."
+    ],
+    "sources": [
+      {
+        "label": "John J. Stott’s obituary index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:Q532-ZKR2"
+      },
+      {
+        "label": "Edmonton Journal, October 30, 1986",
+        "url": "https://www.findagrave.com/memorial/291905079/joseph-harold-stott#view-photo=335255526"
+      },
+      {
+        "label": "Alberta groom index, Edmonton 1743",
+        "url": "https://www.provincialarchives.alberta.ca/sites/default/files/2026-01/Grooms_so_1919-1950%28op%29.pdf#page=44"
+      },
+      {
+        "label": "Alberta bride index, Edmonton 1743",
+        "url": "https://www.provincialarchives.alberta.ca/sites/default/files/2026-01/Brides_be_1919-1950%28op%29.pdf#page=52"
+      },
+      {
+        "label": "Sheffield baptism, Joseph Harold Lawton",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:66BP-XLZ3"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "gertrude-mainguy",
+        "relationship": "Probable stepmother"
+      },
+      {
+        "id": "john-joseph-stott",
+        "relationship": "Father in obituary"
+      }
+    ],
+    "siblings": [
+      "john-arthur-stott"
+    ]
+  },
+  "mabel-bretall": {
+    "name": "Mabel Bretall",
+    "facts": [
+      "Married Joseph Harold Stott in Edmonton in 1944",
+      "Died 1981"
+    ],
+    "parents": [],
+    "spouses": [
+      "joseph-harold-stott"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Edmonton Journal, October 30, 1986",
+        "url": "https://www.findagrave.com/memorial/291905079/joseph-harold-stott#view-photo=335255526"
+      },
+      {
+        "label": "Alberta groom index, Edmonton 1743",
+        "url": "https://www.provincialarchives.alberta.ca/sites/default/files/2026-01/Grooms_so_1919-1950%28op%29.pdf#page=44"
+      },
+      {
+        "label": "Alberta bride index, Edmonton 1743",
+        "url": "https://www.provincialarchives.alberta.ca/sites/default/files/2026-01/Brides_be_1919-1950%28op%29.pdf#page=52"
+      }
+    ]
+  },
+  "marion-gunther": {
+    "name": "Marion L. Gunther",
+    "facts": [
+      "Born January 24, 1908",
+      "Married John Arthur Stott in 1932",
+      "Died December 5, 1992"
+    ],
+    "parents": [],
+    "spouses": [
+      "john-arthur-stott"
+    ],
+    "children": [
+      "arlene-stott",
+      "norman-w-stott",
+      "ethel-ann-stott"
+    ],
+    "sources": [
+      {
+        "label": "Ethel Terhune, Montgomery News",
+        "url": "https://www.themontynews.org/single-post/ethel-s-terhune-83"
+      },
+      {
+        "label": "Montgomery Township census, 1950",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6F9R-7XSJ"
+      },
+      {
+        "label": "New Jersey death index, entry 0067979",
+        "url": "https://archive.org/details/NJ_Death_Index_1992_L-Z/page/n483/mode/1up"
+      }
+    ]
+  },
+  "arlene-stott": {
+    "name": "Arlene M. Stott",
+    "facts": [
+      "Born about 1932"
+    ],
+    "parents": [
+      "john-arthur-stott",
+      "marion-gunther"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "Also known as Arlene Binger and Arlene Franolich."
+    ],
+    "sources": [
+      {
+        "label": "Montgomery Township census, 1950",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6F9R-7XSJ"
+      },
+      {
+        "label": "Ethel Terhune, Montgomery News",
+        "url": "https://www.themontynews.org/single-post/ethel-s-terhune-83"
+      }
+    ]
+  },
+  "norman-w-stott": {
+    "name": "Norman W. Stott",
+    "facts": [
+      "Born about 1933",
+      "Died January 23, 2010 in Hamilton, New Jersey"
+    ],
+    "parents": [
+      "john-arthur-stott",
+      "marion-gunther"
+    ],
+    "spouses": [],
+    "children": [],
+    "sources": [
+      {
+        "label": "Montgomery Township census, 1950",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6F9R-7XSJ"
+      },
+      {
+        "label": "Ethel Terhune, Montgomery News",
+        "url": "https://www.themontynews.org/single-post/ethel-s-terhune-83"
+      },
+      {
+        "label": "Trenton obituary index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:QK5Q-GQ9G"
+      }
+    ]
+  },
+  "ethel-ann-stott": {
+    "name": "Ethel Ann Stott Terhune",
+    "facts": [
+      "Born May 22, 1942 according to her obituary",
+      "Died March 30, 2026"
+    ],
+    "parents": [
+      "john-arthur-stott",
+      "marion-gunther"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "The age on the 1950 return differs from the obituary. Ethel grew up in Bridgepoint and Kingston and later co-owned the Konditori Cafe in Hopewell."
+    ],
+    "sources": [
+      {
+        "label": "Montgomery Township census, 1950",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:6F9R-7XSJ"
+      },
+      {
+        "label": "Ethel Terhune, Montgomery News",
+        "url": "https://www.themontynews.org/single-post/ethel-s-terhune-83"
+      }
+    ]
+  },
+  "ann-maria-pine": {
+    "name": "Ann Maria Pine",
+    "facts": [
+      "Born about 1827 or 1828 in New Brunswick",
+      "Married John G. Layton on March 26, 1844 at St. Mary’s, Richibucto",
+      "Died July 28, 1875 in New Edinburgh, Ontario",
+      "Buried at Beechwood Cemetery, Ottawa"
+    ],
+    "parents": [],
+    "spouses": [
+      "j.-g.-g.-layton"
+    ],
+    "children": [
+      "john-g-layton",
+      "emily-layton",
+      "louise-layton",
+      "rosina-layton",
+      "anne-layton",
+      "james-rufus-layton"
+    ],
+    "notes": [
+      "Also spelled Anne Maria. The wedding notice identifies William Bowser as her uncle without identifying her parents."
+    ],
+    "sources": [
+      {
+        "label": "Two Layton sisters married two Mainguy brothers",
+        "url": "/logbook/two-layton-sisters/"
+      },
+      {
+        "label": "New Brunswick Courier, April 13, 1844",
+        "url": "https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=1771c7b7-27dd-47af-b94a-23f3bfba769a&r=1&ni=164573"
+      },
+      {
+        "label": "Dorchester census, 1851",
+        "url": "https://data2.archives.ca/e/e092/e002294926.jpg"
+      },
+      {
+        "label": "Chatham census, 1871, family 40",
+        "url": "https://data2.archives.ca/006003/c-10389/jpg/4396661_00471.jpg"
+      },
+      {
+        "label": "Ann Maria Maingy’s death index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:JKDV-JH1"
+      },
+      {
+        "label": "Beechwood monument, Section 35, Lot 9",
+        "url": "https://www.findagrave.com/memorial/218867521/anne_maria-layton#view-photo=240065834"
+      },
+      {
+        "label": "Daily Telegraph, August 19, 1875",
+        "url": "https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=f2d40973-239d-449f-9c8b-66d21f5df8cd&r=1&ni=164525"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "william-bowser",
+        "relationship": "Uncle"
+      },
+      {
+        "id": "william-layton",
+        "relationship": "Probable son"
+      },
+      {
+        "id": "charles-layton",
+        "relationship": "Probable son"
+      },
+      {
+        "id": "albert-layton",
+        "relationship": "Probable son"
+      },
+      {
+        "id": "davis-layton",
+        "relationship": "Probable son"
+      }
+    ]
+  },
+  "william-bowser": {
+    "name": "William Bowser",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "Richibucto’s postmaster. His niece Ann Maria Pine married John G. Layton there in 1844."
+    ],
+    "sources": [
+      {
+        "label": "New Brunswick Courier, April 13, 1844",
+        "url": "https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=1771c7b7-27dd-47af-b94a-23f3bfba769a&r=1&ni=164573"
+      },
+      {
+        "label": "1850 New Brunswick Almanac, page 54",
+        "url": "https://archive.org/details/cihm_38430/page/n60/mode/1up"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "ann-maria-pine",
+        "relationship": "Niece"
+      }
+    ]
+  },
+  "mary-emma-fisher": {
+    "name": "Mary Emma Fisher",
+    "facts": [
+      "Married John Gregory Graham Layton on July 20, 1878 at Carshalton, Surrey"
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "The marriage index names her father as Richard Young. The identification with the Ottawa household is probable."
+    ],
+    "sources": [
+      {
+        "label": "Carshalton marriage, July 20, 1878",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:N2ZX-YJR"
+      },
+      {
+        "label": "Ottawa census, 1881",
+        "url": "https://data2.archives.ca/e/e327/e008169676.jpg"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "j.-g.-g.-layton",
+        "relationship": "Probable husband"
+      }
+    ]
+  },
+  "gregory-charles-john-layton": {
+    "name": "Gregory Charles John Layton",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "Named as the groom’s father at Carshalton. Probably the English-born bookkeeper Gregory C. J. Layton who died in Boston on February 13, 1864, aged 69. The Boston record names his father John."
+    ],
+    "sources": [
+      {
+        "label": "Carshalton marriage, July 20, 1878",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:N2ZX-YJR"
+      },
+      {
+        "label": "Boston death register, 1864, entry 644",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G975-932L"
+      },
+      {
+        "label": "Massachusetts death register",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-D18S-M1Y"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "j.-g.-g.-layton",
+        "relationship": "Probable son"
+      },
+      {
+        "id": "john-layton-england",
+        "relationship": "Possible father"
+      }
+    ]
+  },
+  "john-layton-england": {
+    "name": "John Layton of England",
+    "facts": [],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "Father of Gregory C. J. Layton in the Boston death register. The identification of Gregory with the Carshalton family is tentative."
+    ],
+    "sources": [
+      {
+        "label": "Boston death register, 1864, entry 644",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G975-932L"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "gregory-charles-john-layton",
+        "relationship": "Possible son"
+      }
+    ]
+  },
+  "john-g-layton": {
+    "name": "John G. Layton",
+    "facts": [
+      "Born about 1846"
+    ],
+    "parents": [
+      "j.-g.-g.-layton",
+      "ann-maria-pine"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "Aged five in Dorchester. Probably the 24-year-old office clerk in Chatham in 1871."
+    ],
+    "sources": [
+      {
+        "label": "Dorchester census, 1851",
+        "url": "https://data2.archives.ca/e/e092/e002294926.jpg"
+      },
+      {
+        "label": "Chatham census, 1871, family 40",
+        "url": "https://data2.archives.ca/006003/c-10389/jpg/4396661_00471.jpg"
+      }
+    ]
+  },
+  "emily-layton": {
+    "name": "Emily Layton",
+    "facts": [
+      "Born about 1848"
+    ],
+    "parents": [
+      "j.-g.-g.-layton",
+      "ann-maria-pine"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "Listed as a daughter aged three in Dorchester."
+    ],
+    "sources": [
+      {
+        "label": "Dorchester census, 1851",
+        "url": "https://data2.archives.ca/e/e092/e002294926.jpg"
+      }
+    ]
+  },
+  "rosina-layton": {
+    "name": "Rosina Abigail Layton",
+    "facts": [
+      "Born about 1855 in New Brunswick",
+      "Married Henry Pace on January 13, 1875 in New Edinburgh",
+      "Died July 28, 1931 in Saint Paul, Minnesota"
+    ],
+    "parents": [
+      "j.-g.-g.-layton",
+      "ann-maria-pine"
+    ],
+    "spouses": [
+      "henry-pace"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "Chatham census, 1871, family 40",
+        "url": "https://data2.archives.ca/006003/c-10389/jpg/4396661_00471.jpg"
+      },
+      {
+        "label": "New Edinburgh marriage, January 13, 1875",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:FMN8-QL6"
+      },
+      {
+        "label": "Minnesota death index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:DDLR-VJ6Z"
+      }
+    ]
+  },
+  "henry-pace": {
+    "name": "Henry Pace",
+    "facts": [
+      "Married Rosina Abigail Layton on January 13, 1875 in New Edinburgh"
+    ],
+    "parents": [],
+    "spouses": [
+      "rosina-layton"
+    ],
+    "children": [],
+    "sources": [
+      {
+        "label": "New Edinburgh marriage, January 13, 1875",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:FMN8-QL6"
+      }
+    ]
+  },
+  "james-rufus-layton": {
+    "name": "James Rufus Layton",
+    "facts": [
+      "Born about 1864 in New Brunswick",
+      "Died August 10, 1930 in Ontario"
+    ],
+    "parents": [
+      "j.-g.-g.-layton",
+      "ann-maria-pine"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "His death index names John Gregory Graham Layton and Mary Pine. His sister Ann’s record gives their mother’s name as Ann Maria Pine."
+    ],
+    "sources": [
+      {
+        "label": "Chatham census, 1871, family 40",
+        "url": "https://data2.archives.ca/006003/c-10389/jpg/4396661_00471.jpg"
+      },
+      {
+        "label": "Ontario death index",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:JNYP-6LN"
+      }
+    ]
+  },
+  "william-layton": {
+    "name": "William Layton",
+    "facts": [
+      "Born about 1854"
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "The Chatham census lists the household without specifying relationships."
+    ],
+    "sources": [
+      {
+        "label": "Chatham census, 1871, family 40",
+        "url": "https://data2.archives.ca/006003/c-10389/jpg/4396661_00471.jpg"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "j.-g.-g.-layton",
+        "relationship": "Probable father"
+      },
+      {
+        "id": "ann-maria-pine",
+        "relationship": "Probable mother"
+      }
+    ]
+  },
+  "charles-layton": {
+    "name": "Charles Layton",
+    "facts": [
+      "Born about 1858"
+    ],
+    "parents": [],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "The Chatham census lists the household without specifying relationships."
+    ],
+    "sources": [
+      {
+        "label": "Chatham census, 1871, family 40",
+        "url": "https://data2.archives.ca/006003/c-10389/jpg/4396661_00471.jpg"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "j.-g.-g.-layton",
+        "relationship": "Probable father"
+      },
+      {
+        "id": "ann-maria-pine",
+        "relationship": "Probable mother"
+      }
+    ]
+  },
+  "albert-layton": {
+    "name": "Albert Edward Layton",
+    "facts": [
+      "Born about 1861"
+    ],
+    "parents": [
+      "j.-g.-g.-layton"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "The Chatham census lists the household without specifying relationships."
+    ],
+    "sources": [
+      {
+        "label": "Chatham census, 1871, family 40",
+        "url": "https://data2.archives.ca/006003/c-10389/jpg/4396661_00471.jpg"
+      },
+      {
+        "label": "Saint John Globe, August 29, 1890",
+        "url": "https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=5e132cb6-57b4-4394-b370-9bc27b977f53&r=1&ni=164560"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "ann-maria-pine",
+        "relationship": "Probable mother"
+      }
+    ]
+  },
+  "davis-layton": {
+    "name": "Davis Layton",
+    "facts": [
+      "Died July 20, 1860, aged four months"
+    ],
+    "parents": [
+      "j.-g.-g.-layton"
+    ],
+    "spouses": [],
+    "children": [],
+    "notes": [
+      "The death notice identifies his father by initials."
+    ],
+    "sources": [
+      {
+        "label": "Morning News, July 25, 1860",
+        "url": "https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=397fc475-fd44-433d-a786-bb77975b5f28&r=1&ni=164562"
+      }
+    ],
+    "relatives": [
+      {
+        "id": "ann-maria-pine",
+        "relationship": "Probable mother"
+      }
     ]
   }
 } as Record<string, FamilyPerson>;
