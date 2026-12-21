@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.18.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.18.2...v1.18.3) (2026-12-21)
+
+
+### Bug Fixes
+
+* follow LeFeuvre’s family to aviator Lorna deBlicquy ([98cccd3](https://github.com/Jmainguy/jmainguy.com/commit/98cccd37925cbda2951661cb1be333773d76607c))
+
 ## [1.18.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.18.1...v1.18.2) (2026-12-21)
 
 
