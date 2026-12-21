@@ -335,6 +335,10 @@ When Philip’s brother [LeFeuvre died in 1920](https://www.familysearch.org/ark
 
 Two years after Philip died, the Canadian census found his brother William’s widow, Laura (88), living in [Montreal West](https://central.bac-lac.gc.ca/.item?app=Census1931&op=img&id=e011617069) with her son Philip Neville, his wife Jessie and three grandsons, Neville, Robert and Philip. In [Humphrey’s, New Brunswick](https://central.bac-lac.gc.ca/.item?id=e011562732&op=img&app=census1931), his eldest sister Euphemia’s son Charles Pope (73) lived with his wife Audrey and their two teenagers, Audrey Cecilia (17) and Charles (16).
 
+On November 30, 1931, a little over two years after Philip died, his niece Nora and [her husband, Vivian Bray](https://www.familysearch.org/ark:/61903/3:1:33S7-81P4-9CC2), welcomed their youngest child in Blyth, Ontario. **Lorna Vivian Bray** was LeFeuvre and Anna Maria’s granddaughter and Philip’s great-niece.
+
+While still in school, Lorna worked part time to pay for flying lessons in Ottawa. At 15 she flew a Piper Cub solo. She would spend more than 10,000 hours in the air, about half of them teaching others to fly. In 2014 [Canada’s Aviation Hall of Fame inducted her as Lorna Vivian deBlicquy](https://cahf.ca/lorna-vivian-deblicquy/).
+
 ## Philip’s estate
 
 <p>Almost twenty-three years after Philip left the railway mail service, his <a href="https://archive.org/details/publicaccountsof192530canauoft/page/n917/mode/1up">last pension entry</a> came to $326.62. From April through October, the month he died, seven months at the same $46.66 he had received in 1906 add up to that sum.</p>
