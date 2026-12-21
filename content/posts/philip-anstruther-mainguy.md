@@ -285,7 +285,11 @@ On September 8, 1922, Louisa Euretta Andrews Mainguy died in Ottawa at 75. At 73
 
 Philip put the value of Louisa’s personal estate at **$8,999.33**. Most of it came from her mother. Louisa arranged for Philip to receive income from the estate in monthly payments for the rest of his life, up to $600 a year. How much he actually received is unknown. On Philip’s death, the remaining principal was to go to Louisa’s niece Esther Effie Andrews. Philip could use the furniture, books and pictures for the rest of his life. [Philip’s affidavit](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CST7-P5WS) · [The securities](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CST7-PYL9) · [Louisa’s instructions](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CST7-P5WM)
 
-<p>Clifford’s stay in New Jersey appears to have been short. The <a href="https://archive.org/details/opl-1923-OttawaCityDirectory/page/n344/mode/1up">1923 Ottawa directory</a> already listed him in business with Stewart Cross at 28 Wellington Street. By the time of the <a href="https://www.familysearch.org/ark:/61903/3:1:3QHJ-GQ53-DSV8">1931 census</a>, all five were together again in Ottawa, at 155 Strathcona Avenue.</p>
+<p>Clifford’s stay in New Jersey appears to have been short. The <a href="https://archive.org/details/opl-1923-OttawaCityDirectory/page/n344/mode/1up">1923 Ottawa directory</a> already listed him in business with Stewart Cross at 28 Wellington Street.</p>
+
+Herbert and Gwendoline stayed in New Jersey a little longer. Their daughters [Phyllis](https://www.familysearch.org/ark:/61903/3:1:3QHN-PQ3H-TZSG) and [Dorothy](https://www.familysearch.org/ark:/61903/3:1:3QHN-LQ3H-TZQP) were born in Cumberland County in October 1922 and July 1924. Eight months after Dorothy’s birth, on March 31, 1925, [Herbert (36) and Gwendoline bought a lot in Baltimore County, Maryland](/records/mainguy/1925-janssen-maingay-purchase-wpc613-93.pdf).
+
+Their son Holden, born in Maryland in 1928, later told his grandson Jonathan that Herbert had a chicken farm. Vineland is the likeliest place for it. Like Clifford, [Herbert called himself a farmer](/records/mainguy/1922-rouses-point-border-manifest-front.pdf) on his way there. No record of the farm itself has turned up. Where it stood, how it fared and why the family moved on remain unknown.
 
 ## The two walking sticks
 
