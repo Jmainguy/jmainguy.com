@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.18.2](https://github.com/Jmainguy/jmainguy.com/compare/v1.18.1...v1.18.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* trace Herbert’s short stay in New Jersey and Holden’s account of the poultry farm ([d89a289](https://github.com/Jmainguy/jmainguy.com/commit/d89a2895e45b639631d64479eb7368785c91d312))
+
 ## [1.18.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.18.0...v1.18.1) (2026-12-21)
 
 
