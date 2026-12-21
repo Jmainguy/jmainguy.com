@@ -315,6 +315,24 @@ Six days after signing his will, on October 13, 1929, Philip (80) died at the co
 
 <details class="cutting" open=""><summary>Read the notice · Vineland Daily Journal, October 14, 1929, p. 2</summary><figure><img alt="Newspaper clipping transcribed below" src="/records/mainguy/philip/plate-12.jpg"/><figcaption><a href="https://www.findagrave.com/memorial/207495156/philip_anstruther_w_w-mainguy/photo#view-photo=232944280">Vineland Daily Journal, October 14, 1929, p. 2</a></figcaption><blockquote><strong>Full transcription</strong><br/>PHILIP A. W. W. MAINGUY<br/>Philip Anst[unclear]th W. W. Mainguy, 80, died at his home at the corner of Main road and New Pear street yesterday, after an extended illness. Mr. Mainguy was a widower. The body will be shipped to Ottawa, Canada, for interment.</blockquote></figure></details>
 
+## The family Philip left behind
+
+Philip’s three surviving children lived in three different places. All three were married. Between them they had **at least eight living children**, and probably nine.
+
+**Gertrude** (51) gave Vineland, New Jersey, as her home. The following spring, the [census taker in Landis Township](https://www.familysearch.org/ark:/61903/3:1:33SQ-GRHT-4KC) found her there with her husband, John Joseph Stott. In [1941 Gertrude reported](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLX-3SGJ-H) that she had no children.
+
+In Ottawa, **Clifford** (45) and Mary Beatrice Loney had three surviving children, Roy, Gertrude Elizabeth and Gladys Irene. The [1931 census, lines 7–11](https://www.familysearch.org/ark:/61903/3:1:3QHJ-GQ53-DSV8), puts all five at 155 Strathcona Avenue, the street named in Helen’s funeral notice in January.
+
+**Herbert** turned 41 the day after his father died. The following April, [Herbert and Gwendoline Robins](/records/mainguy/1930-us-census-sparrows-point-sheet-7A.pdf) filled the last two lines of a census page at 1221 Forest Road in Sparrows Point, Maryland. [The next page](/records/mainguy/1930-us-census-sparrows-point-sheet-7B.pdf) begins with their children, Constance, Robert, Phyllis, Dorothy, Holden and baby Layton. The census gives Layton’s age as six months on April 1, 1930. That would put his birth just before his grandfather died.
+
+Philip was the last of William and Helen’s children known to be alive in 1929. His older brother Robert George would have been 91. What became of him after he left his apprenticeship remains unknown.
+
+When Philip’s brother [LeFeuvre died in 1920](https://www.familysearch.org/ark:/61903/3:1:S3HT-6QN9-78C), he left a widow, Anna Maria Layton, and two children. Anna Maria was also Philip’s sister-in-law through his marriage to Maria. In [1921](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CST7-5DY) their daughter Nora Eileen Bray lived in Exeter, Ontario, and their son Guy Wilson James Maingy in Rome. Nora [reported her mother’s death in 1934](https://www.familysearch.org/ark:/61903/3:1:9Q97-Y3S2-SWV).
+
+Two years after Philip died, the Canadian census found his brother William’s widow, Laura (88), living in [Montreal West](https://central.bac-lac.gc.ca/.item?app=Census1931&op=img&id=e011617069) with her son Philip Neville, his wife Jessie and three grandsons, Neville, Robert and Philip. In [Humphrey’s, New Brunswick](https://central.bac-lac.gc.ca/.item?id=e011562732&op=img&app=census1931), his eldest sister Euphemia’s son Charles Pope (73) lived with his wife Audrey and their two teenagers, Audrey Cecilia (17) and Charles (16).
+
+## Philip’s estate
+
 <p>Almost twenty-three years after Philip left the railway mail service, his <a href="https://archive.org/details/publicaccountsof192530canauoft/page/n917/mode/1up">last pension entry</a> came to $326.62. From April through October, the month he died, seven months at the same $46.66 he had received in 1906 add up to that sum.</p>
 
 When Gertrude went to Ottawa to settle the estate, she gave Vineland as her home and Ottawa as her father’s. Philip left no land or buildings. Royal Trust held $188.34. His belongings came to $201, down to the dollar apiece for the two walking sticks. His estate totalled **$389.34**. [Gertrude’s affidavit](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTW-4PP7) · [Inventory](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTW-4Y63) · [Real estate return](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTW-4PPX)
