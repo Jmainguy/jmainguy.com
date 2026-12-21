@@ -317,13 +317,13 @@ Six days after signing his will, on October 13, 1929, Philip (80) died at the co
 
 ## The family Philip left behind
 
-Philip’s three surviving children lived in three different places. All three were married. Between them they had **at least eight living children**, and probably nine.
+Philip’s three surviving children lived in three different places. Counting his daughter, two sons, one son-in-law, two daughters-in-law and **nine grandchildren**, Philip left fifteen close relatives across Canada and the United States.
 
 **Gertrude** (51) gave Vineland, New Jersey, as her home. The following spring, the [census taker in Landis Township](https://www.familysearch.org/ark:/61903/3:1:33SQ-GRHT-4KC) found her there with her husband, John Joseph Stott. In [1941 Gertrude reported](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLX-3SGJ-H) that she had no children.
 
 In Ottawa, **Clifford** (45) and Mary Beatrice Loney had three surviving children, Roy, Gertrude Elizabeth and Gladys Irene. The [1931 census, lines 7–11](https://www.familysearch.org/ark:/61903/3:1:3QHJ-GQ53-DSV8), puts all five at 155 Strathcona Avenue, the street named in Helen’s funeral notice in January.
 
-**Herbert** turned 41 the day after his father died. The following April, [Herbert and Gwendoline Robins](/records/mainguy/1930-us-census-sparrows-point-sheet-7A.pdf) filled the last two lines of a census page at 1221 Forest Road in Sparrows Point, Maryland. [The next page](/records/mainguy/1930-us-census-sparrows-point-sheet-7B.pdf) begins with their children, Constance, Robert, Phyllis, Dorothy, Holden and baby Layton. The census gives Layton’s age as six months on April 1, 1930. That would put his birth just before his grandfather died.
+**Herbert** turned 41 the day after his father died. The following April, [Herbert and Gwendoline Robins](/records/mainguy/1930-us-census-sparrows-point-sheet-7A.pdf) filled the last two lines of a census page at 1221 Forest Road in Sparrows Point, Maryland. [The next page](/records/mainguy/1930-us-census-sparrows-point-sheet-7B.pdf) begins with their children, Constance, Robert, Phyllis, Dorothy, Holden and baby Layton. The census gives Layton’s age as six months. [Herbert L. Mainguy’s entry at AncientFaces](https://www.ancientfaces.com/person/herbert-l-mainguy-birth-1929-death-1998/44056145) gives his birthday as October 8, 1929. That would make Philip’s youngest grandchild just five days old when his grandfather died.
 
 Philip was the last of William and Helen’s children known to be alive in 1929. His older brother Robert George would have been 91. What became of him after he left his apprenticeship remains unknown.
 
