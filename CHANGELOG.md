@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.18.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.17.1...v1.18.0) (2026-12-21)
+
+
+### Features
+
+* publish Philip Mainguy’s railway mail and family history ([66dd02d](https://github.com/Jmainguy/jmainguy.com/commit/66dd02d0226b6ddf1c788c703f9d43f3f5463da2))
+
 ## [1.17.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.17.0...v1.17.1) (2026-12-12)
 
 
