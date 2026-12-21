@@ -289,7 +289,7 @@ Philip put the value of Louisa’s personal estate at **$8,999.33**. Most of it 
 
 Herbert and Gwendoline stayed in New Jersey a little longer. Their daughters [Phyllis](https://www.familysearch.org/ark:/61903/3:1:3QHN-PQ3H-TZSG) and [Dorothy](https://www.familysearch.org/ark:/61903/3:1:3QHN-LQ3H-TZQP) were born in Cumberland County in October 1922 and July 1924. Eight months after Dorothy’s birth, on March 31, 1925, [Herbert (36) and Gwendoline bought a lot in Baltimore County, Maryland](/records/mainguy/1925-janssen-maingay-purchase-wpc613-93.pdf).
 
-Their son Holden, born in Maryland in 1928, later told his grandson Jonathan that Herbert had a chicken farm. Vineland is the likeliest place for it. Like Clifford, [Herbert called himself a farmer](/records/mainguy/1922-rouses-point-border-manifest-front.pdf) on his way there. No record of the farm itself has turned up. Where it stood, how it fared and why the family moved on remain unknown.
+Their son Holden, born in Maryland in 1928, later told his son David Holden Mainguy that Herbert had a chicken farm. Vineland is the likeliest place for it. Like Clifford, [Herbert called himself a farmer](/records/mainguy/1922-rouses-point-border-manifest-front.pdf) on his way there. No record of the farm itself has turned up. Where it stood, how it fared and why the family moved on remain unknown.
 
 ## The two walking sticks
 
