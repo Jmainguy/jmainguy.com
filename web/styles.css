@@ -277,3 +277,40 @@
 .family-notes h3 { font-weight: bold; margin-top: 1rem; }
 .family-notes li a { margin-top: .4rem; }
 .family-notes figure a { margin: 0; }
+
+/* Philip Mainguy — facsimiles and transcripts */
+.prose-custom .philip-1 { box-sizing:border-box;margin:1.8em 0;padding:1.15em 1.3em;border-left:5px solid #85633b;background:#f7f1e5;color:#282219; }
+.prose-custom .philip-2 { font:600 1rem/1.5 system-ui;color:#463218; }
+.prose-custom .philip-3 { display:block;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:#6b4827; }
+.prose-custom .philip-4 { margin:1em 0;padding:0;border:0;font:normal 1.15rem/1.65 Georgia,serif;opacity:1;color:#282219; }
+.prose-custom .philip-5 { font:500 .95rem/1.55 system-ui;color:#463218; }
+.prose-custom .philip-6 { color:#105562;text-decoration:underline; }
+.prose-custom .philip-7 { margin:2em 0; }
+.prose-custom .philip-8 { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1em; }
+.prose-custom .philip-9 { min-width:0; }
+.prose-custom .philip-10 { width:100%;height:auto;margin:0; }
+.prose-custom .philip-11 { font:1rem/1.45 system-ui;margin-top:.45em; }
+.prose-custom .philip-12 { font:1rem/1.55 system-ui;margin-top:1em; }
+.prose-custom .philip-13 { margin:1.8em 0; }
+.prose-custom .philip-14 { display:block;width:100%;height:auto; }
+.prose-custom .philip-15 { font:1rem/1.55 Georgia,serif;margin-top:.65em; }
+.prose-custom .philip-16 { margin:1em 0;padding:1em;background:#fff8e8;color:#282219;border-left:4px solid #936726; }
+.prose-custom .philip-17 { width:100%;height:auto;margin:1em 0; }
+.prose-custom .philip-18 { color:#282219;margin:0 0 1em;font:19px/1.6 Georgia,serif; }
+.prose-custom .philip-19 { color:#105562; }
+.prose-custom .philip-20 { max-width:448px;margin:1.8em auto; }
+.prose-custom .philip-21 { font:1rem/1.5 Georgia,serif;margin-top:.6em; }
+.prose-custom .philip-22 { margin:1.6em 0;padding:1em;background:#faf6ed;color:#282219;border:1px solid #cbbfa9; }
+.prose-custom .philip-23 { width:100%;border-collapse:collapse;font:1rem/1.45 system-ui,sans-serif;color:inherit; }
+.prose-custom .philip-24 { text-align:left;font:bold 1.15rem/1.4 Georgia,serif;padding:0 .4em .6em;color:inherit; }
+.prose-custom .philip-25 { text-align:left;padding:.7em .5em;border-bottom:1px solid #b7aa92;font-weight:normal; }
+.prose-custom .philip-26 { text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;padding:.7em .5em;border-bottom:1px solid #b7aa92;font-weight:normal; }
+.prose-custom .philip-27 { text-align:left;padding:.7em .5em;border-bottom:1px solid #b7aa92;font-weight:bold;border-top:2px solid #806030; }
+.prose-custom .philip-28 { text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;padding:.7em .5em;border-bottom:1px solid #b7aa92;font-weight:bold;border-top:2px solid #806030; }
+.prose-custom .philip-29 { margin:.8em .5em 0;font:0.9rem/1.5 system-ui,sans-serif; }
+.prose-custom .philip-30 { font:500 .95rem/1.55 system-ui;color:#105562;text-decoration:underline; }
+.prose-custom .philip-31 { margin:1.6em 0;background:#f6eedf;padding:1rem;border-left:4px solid #806030; }
+.prose-custom .philip-32 { cursor:pointer;font:bold 1.1rem/1.5 Georgia; }
+.prose-custom .philip-33 { margin:2rem 0;padding:1em;background:#faf6ed;color:#282219;border-left:4px solid #806030; }
+.prose-custom .philip-34 { color:#282219; }
+.prose-custom .transcription a { color: #105562; }
