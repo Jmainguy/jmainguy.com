@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.18.1](https://github.com/Jmainguy/jmainguy.com/compare/v1.18.0...v1.18.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* date the birth of Philip’s youngest grandson ([ba64741](https://github.com/Jmainguy/jmainguy.com/commit/ba64741267d3044068795643a4c63eaaea8d734c))
+* include Philip’s surviving family and their homes ([36e6434](https://github.com/Jmainguy/jmainguy.com/commit/36e6434a889035f2960848e6cacb9eaa9c2e0d79))
+
 ## [1.18.0](https://github.com/Jmainguy/jmainguy.com/compare/v1.17.1...v1.18.0) (2026-12-21)
 
 
