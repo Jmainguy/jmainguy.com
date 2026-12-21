@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.18.4](https://github.com/Jmainguy/jmainguy.com/compare/v1.18.3...v1.18.4) (2026-12-21)
+
+
+### Bug Fixes
+
+* credit David Holden Mainguy as the son who heard Holden’s farm story ([40d34bd](https://github.com/Jmainguy/jmainguy.com/commit/40d34bd095a30c57f24a1f4c7a5ca7dd1639fa61))
+
 ## [1.18.3](https://github.com/Jmainguy/jmainguy.com/compare/v1.18.2...v1.18.3) (2026-12-21)
 
 
